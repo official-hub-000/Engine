@@ -2,7 +2,8 @@
 """Generate the XAPK manifest.json from the signed split APKs in TMP."""
 import sys, os, json
 
-pkg, ver_name, ver_code, tmp, orig_manifest = sys.argv[1:5]
+pkg, ver_name, ver_code, tmp, orig_manifest = sys.argv[1:6]
+assert len(sys.argv) == 6, f"usage: {sys.argv[0]} PKG VER_NAME VER_CODE TMP ORIG_MANIFEST"
 
 apks = [f for f in os.listdir(tmp) if f.endswith(".apk")]
 base = "com.engine.apk"

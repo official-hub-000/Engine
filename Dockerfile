@@ -12,7 +12,7 @@ WORKDIR /workspace
 COPY . /workspace
 
 RUN curl -fsSL -o apktool.jar \
-      https://github.com/iBotPeaches/Apktool/releases/download/v2.10.0/apktool_2.10.0.jar \
+      https://github.com/iBotPeaches/Apktool/releases/download/v3.0.3/apktool_3.0.3.jar \
  && curl -fsSL -o uber-apk-signer.jar \
       https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
 

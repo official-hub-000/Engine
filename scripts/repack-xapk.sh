@@ -9,9 +9,11 @@ PKG=com.engine
 VER_NAME=B2.2026.05f8
 VER_CODE=2107
 TMP="$(mktemp -d)"
-cp "$IN"/*.apk "$TMP"/ 2>/dev/null || { echo "no signed apks in $IN"; exit 1; }
+echo "== signed apks ==" && ls -lh "$IN" && df -h "$ROOT" | tail -1
+cp "$IN"/*.apk "$TMP"/ 2>/dev/null || { echo "no signed apks in $IN"; ls -la "$IN"; exit 1; }
 python3 "$ROOT/scripts/_xapk_manifest.py" "$PKG" "$VER_NAME" "$VER_CODE" "$TMP" "$ROOT/original/manifest.json"
 [ -f "$ROOT/original/icon.png" ] && cp "$ROOT/original/icon.png" "$TMP/icon.png"
-( cd "$TMP" && zip -qXr "$OUT" . )
+( cd "$TMP" && zip -qXr "$OUT" . ) || { echo "!! zip failed"; exit 1; }
 rm -rf "$TMP"
+ls -lh "$OUT"
 echo "Repacked XAPK: $OUT"
