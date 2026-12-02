@@ -10,6 +10,7 @@ Only two transformations:
 Never touched: slash-form class refs, L-form refs, $SwitchMap fields,
 Lorg/ITsMagic/Atlas, URLs, storage paths, resource IDs, binaries.
 """
+import json
 import os
 import re
 
@@ -34,17 +35,19 @@ BRAND_SIMPLE = [
     (b"ITsMagic 2.0 Basic", b"Engine"),
     (b"ITs Magic", b"Engine"),
     (b"ITsMagic Video", b"Engine Video"),
+    (b"Foguinho", b"Engine"),
     (b"ITsMagic", b"Engine"),
     (b"ItsMagic", b"Engine"),
+    (b"ItMagic", b"Engine"),
     (b"ITSMAGIC", b"ENGINE"),
 ]
 
-RE_STRINGS_TEXT = re.compile(rb">(.*?ITsMagic.*?)<")
+RE_STRINGS_TEXT = re.compile(rb">(.*?(?:ITsMagic|ItsMagic|ITs Magic).*?)<", re.S)
 DISPLAY_ATTRS = r"text|hint|contentDescription|title|summary|description|subtitle"
 RE_LAYOUT_ATTR = re.compile(
-    rb'(android:(?:' + DISPLAY_ATTRS.encode() + rb')=")([^"]*ITsMagic[^"]*)(")'
+    rb'(android:(?:' + DISPLAY_ATTRS.encode() + rb')=")([^"]*(?:ITsMagic|ItsMagic|ITs Magic)[^"]*)(")'
 )
-RE_JSON_VAL = re.compile(rb'(:\s*")([^"]*ITsMagic[^"]*)(")')
+RE_JSON_VAL = re.compile(rb'(:\s*")([^"]*(?:ITsMagic|ItsMagic|ITs Magic)[^"]*)(")')
 
 APPNAME_RULES = [
     (rb'(<string name="app_name">)[^<]*(</string>)', rb'\1Engine\2'),
@@ -52,8 +55,17 @@ APPNAME_RULES = [
     (rb'(<string name="small_app_name">)[^<]*(</string>)', rb'\1Engine\2'),
 ]
 
-# smali const-string display pass: only multi-word human text.
+# smali const-string display pass: only multi-word human text, plus exact
+# single-token brand strings (e.g. a bare "ITsMagic" title).
 RE_SMALI_CONST = re.compile(rb'(const-string(?:/[a-z0-9]+)? [vp]\d+, ")([^"]+)(")')
+SMALI_EXACT_BRAND = {
+    b"ITsMagic": b"Engine",
+    b"ItsMagic": b"Engine",
+    b"ITSMAGIC": b"ENGINE",
+    b"ITsMagic 2.0": b"Engine 2.0",
+    b"ITsMagic 2.0 Basic": b"Engine 2.0",
+    b"ITsMagic Engine": b"Engine",
+}
 # values that must NEVER be rebranded (identifiers, paths, URLs, keys)
 SMALI_KEEP = re.compile(
     rb"[/$]|github|Salt|salt|http|\.so|\.png|\.jpg|\.jpeg|\.obj|\.cbm|"
@@ -94,9 +106,32 @@ def apply_brand_xml(data):
 
 
 def apply_brand_json(data):
-    return RE_JSON_VAL.sub(
-        lambda m: m.group(1) + apply_brand_simple(m.group(2)) + m.group(3), data
-    )
+    # Real JSON parse: robust against escaped quotes inside values.
+    try:
+        doc = json.loads(data.decode("utf-8"))
+    except Exception:
+        return RE_JSON_VAL.sub(
+            lambda m: m.group(1) + apply_brand_simple(m.group(2)) + m.group(3), data
+        )
+
+    changed = [False]
+
+    def walk(node):
+        if isinstance(node, dict):
+            return {k: walk(v) for k, v in node.items()}
+        if isinstance(node, list):
+            return [walk(v) for v in node]
+        if isinstance(node, str):
+            nb = apply_brand_simple(node.encode("utf-8")).decode("utf-8")
+            if nb != node:
+                changed[0] = True
+            return nb
+        return node
+
+    out = walk(doc)
+    if not changed[0]:
+        return data
+    return json.dumps(out, ensure_ascii=False, indent=4).encode("utf-8") + b"\n"
 
 
 def apply_brand_doc(data):
@@ -106,6 +141,8 @@ def apply_brand_doc(data):
 def apply_brand_smali(data):
     def repl(m):
         val = m.group(2)
+        if val in SMALI_EXACT_BRAND:
+            return m.group(1) + SMALI_EXACT_BRAND[val] + m.group(3)
         if not (b"ITsMagic" in val or b"ItsMagic" in val or b"ITs Magic" in val):
             return m.group(0)
         if SMALI_KEEP.search(val) or b" " not in val:

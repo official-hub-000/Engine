@@ -56,7 +56,7 @@ jobs:
             echo "##[error] renamed code-package refs present (would break JNI symbol binding)"; exit 1
           fi
           if grep -rq "com\.itsmagic\.enginestable" "$BASE" decoded/apktool/config.* decoded/apktool/gallery_files 2>/dev/null; then
-            echo "##[error] old appId (com.itsmagic.enginestable) strings remain"; exit 1
+            echo "##[error] old appId (com.engine) strings remain"; exit 1
           fi
           echo "::warning::code package kept as com.itsmagic.engine (JNI-safe); appId=com.engine"
           total=0

@@ -437,7 +437,7 @@
 
     move-result-object v1
 
-    const-string v2, "ITsMagic"
+    const-string v2, "Engine"
 
     invoke-virtual {v1, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 

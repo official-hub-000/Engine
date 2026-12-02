@@ -322,7 +322,7 @@
 
     new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    const-string v1, "ITsMagic"
+    const-string v1, "Engine"
 
     const/16 v2, 0x16
 

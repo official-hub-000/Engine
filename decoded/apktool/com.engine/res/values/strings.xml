@@ -259,7 +259,7 @@
     <string name="fab_transformation_sheet_behavior">com.google.android.material.transformation.FabTransformationSheetBehavior</string>
     <string name="facebook_app_id">2896278970595607</string>
     <string name="facebook_client_token">322642961667238</string>
-    <string name="facebookconsent">"ITs Magic uses Facebook to target user content, by continuing you agree to Facebook's terms and conditions of use."</string>
+    <string name="facebookconsent">"Engine uses Facebook to target user content, by continuing you agree to Facebook's terms and conditions of use."</string>
     <string name="fb_login_protocol_scheme">fb2896278970595607</string>
     <string name="fetch_notification_default_channel_id">fetch_downloads_channel_id</string>
     <string name="fetch_notification_default_channel_name">Downloads</string>
@@ -370,8 +370,8 @@
     <string name="non_conection_message_adguard">If you are connected to the internet, turn off the ad blocker or buy Engine ads remover.</string>
     <string name="non_conection_message_v2">"Connect to the internet =(
 
-ITsMagic is developed by a single person, who is maintained by ads earning.
-If you are interested in using ITsMagic without internet, become a VIP user, very cheap =)"</string>
+Engine is developed by a single person, who is maintained by ads earning.
+If you are interested in using Engine without internet, become a VIP user, very cheap =)"</string>
     <string name="non_conection_showme">Tap here to see more</string>
     <string name="non_conection_tittle">Ops no connection!</string>
     <string name="not_set">Not set</string>

@@ -27,7 +27,7 @@
 
     const-string v1, "Importing Texture"
 
-    const-string v2, "ITsMagic"
+    const-string v2, "Engine"
 
     const v3, 0x7f07026d
 

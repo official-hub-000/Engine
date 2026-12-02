@@ -224,7 +224,7 @@
 
     move-result-object v0
 
-    const-string v1, "ITsMagic"
+    const-string v1, "Engine"
 
     invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
