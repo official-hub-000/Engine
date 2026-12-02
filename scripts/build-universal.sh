@@ -63,7 +63,11 @@ UNSIGNED="$WORK/base-unsigned.apk"
 echo "  apktool build base (universal)"
 java -jar "$APKTOOL_JAR" b "$WORK/base" -o "$UNSIGNED" || { echo "!! universal build failed"; exit 1; }
 
-# Safety net: resources.arsc MUST be stored uncompressed (Android 11+).
+# Restore unknown/ classpath resources (ECJ bundles etc.) + arsc storage net.
+python3 "$ROOT/scripts/_pack_unknown.py" "$UNSIGNED" "$WORK/base/unknown" \
+  --require "org/eclipse/jdt/internal/compiler/batch/messages.properties" \
+  --require "org/eclipse/jdt/internal/compiler/problem/messages.properties" \
+  --require "org/eclipse/jdt/internal/compiler/parser/parser1.rsc"
 python3 "$ROOT/scripts/_fix_arsc_storage.py" "$UNSIGNED"
 
 KS="$ROOT/build/engine.keystore"
