@@ -1,0 +1,33 @@
+
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/arm64-v8a/config.arm64_v8a__libdemo.so:	file format elf64-littleaarch64
+
+Sections:
+Idx Name                Size     VMA              Type
+  0                     00000000 0000000000000000 
+  1 .note.android.ident 00000098 0000000000000238 DATA
+  2 .note.gnu.build-id  00000024 00000000000002d0 DATA
+  3 .dynsym             000057f0 00000000000002f8 DATA
+  4 .gnu.version        00000754 0000000000005ae8 DATA
+  5 .gnu.version_r      00000060 000000000000623c DATA
+  6 .gnu.hash           000018f0 00000000000062a0 DATA
+  7 .dynstr             0000608e 0000000000007b90 DATA
+  8 .rela.dyn           00009e28 000000000000dc20 DATA
+  9 .rela.plt           00002b80 0000000000017a48 DATA
+ 10 .rodata             0000d134 000000000001a5d0 DATA
+ 11 .gcc_except_table   00000b4c 0000000000027704 DATA
+ 12 .eh_frame_hdr       0000241c 0000000000028250 DATA
+ 13 .eh_frame           0000cd24 000000000002a670 DATA
+ 14 .text               00063f04 00000000000373a0 TEXT
+ 15 __lcxx_override     0000010c 000000000009b2a4 TEXT
+ 16 .plt                00001d20 000000000009b3b0 TEXT
+ 17 .data.rel.ro        00003a08 00000000000a10d0 DATA
+ 18 .fini_array         00000010 00000000000a4ad8 DATA
+ 19 .init_array         00000018 00000000000a4ae8 DATA
+ 20 .dynamic            000001b0 00000000000a4b00 DATA
+ 21 .got                00000128 00000000000a4cb0 DATA
+ 22 .got.plt            00000e98 00000000000a4dd8 DATA
+ 23 .relro_padding      00000390 00000000000a5c70 BSS
+ 24 .data               000043d0 00000000000a9c70 DATA
+ 25 .bss                000071f0 00000000000ae040 BSS
+ 26 .comment            000001e0 0000000000000000 
+ 27 .shstrtab           00000123 0000000000000000 

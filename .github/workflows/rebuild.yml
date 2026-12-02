@@ -1,0 +1,32 @@
+name: rebuild-clone
+on:
+  workflow_dispatch: {}
+  push: { branches: [ main, master ] }
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { lfs: true }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: '21' }
+      - name: Install apktool
+        run: |
+          wget -q https://raw.githubusercontent.com/iBotPeaches/Apktool/master/scripts/linux/apktool -O /usr/local/bin/apktool
+          wget -q https://bitbucket.org/iBotPeaches/apktool/downloads/apktool_2.10.0.jar -O /usr/local/bin/apktool.jar
+          chmod +x /usr/local/bin/apktool
+      - name: Rebuild decoded APKs
+        run: bash scripts/rebuild-apk.sh "$GITHUB_WORKSPACE/build"
+      - name: Generate a FRESH signing key (never reuse original keystore)
+        run: |
+          keytool -genkeypair -keystore build/clone.keystore -alias clone \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass "${CLONE_KS_PASS}" -keypass "${CLONE_KS_PASS}" -dname "CN=Clone"
+        env:
+          CLONE_KS_PASS: ${{ secrets.CLONE_KS_PASS }}
+      - name: Upload artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: rebuilt-apks
+          path: build

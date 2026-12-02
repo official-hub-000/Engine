@@ -1,0 +1,2 @@
+nm: error: /data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/aarch64/com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dylib: File format has no dynamic symbol table
+

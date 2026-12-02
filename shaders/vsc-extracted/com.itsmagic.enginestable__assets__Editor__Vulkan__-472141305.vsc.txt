@@ -1,0 +1,570 @@
+SREV_TAM
+TAEF_TAM
+EMAN_TAM*
+CopyPass-881a0bbf8a20464398fb2e262dffc4b5
+MRPC_TAM
+LDMS_TAM
+NMOD_TAM
+TLFV_TAM
+ BIU_TAM/
+MaterialParams
+_doubleSided
+ BIS_TAM&
+MaterialParams
+inputTex
+IDBD_TAM,
+MaterialParams
+materialParams_inputTex
+ILSD_TAM
+SNOC_TAM
+NOCP_TAM-
+pushConstants
+morphingBufferOffset
+ BUS_TAM
+MaterialParams
+SSOD_TAM
+ISOD_TAM
+NELB_TAM
+DMRT_TAM
+LFER_TAM
+IRWC_TAM
+SWED_TAM
+IRWD_TAM
+SETD_TAM
+TSNI_TAM
+SC2A_TAM
+OC2A_TAM
+OMUC_TAM
+PORP_TAM
+RETS_TAM
+DIUU_TAM
+)DAHS_TAM
+LMHS_TAM
+MFER_TAM
+TFER_TAM
+ROIC_TAM
+AQER_TAM
+AAPS_TAM
+RAVS_TAM
+>RHTS_TAM
+L>ODEV_TAM
+RTNI_TAM
+PDSC_TAM
+TXET_CID
+#version 300 es
+struct MaterialVertexInputs
+vec2 uv0;
+vec4 worldPosition;
+struct PerRenderableData
+mat4 worldFromModelMatrix;
+mat3 worldFromModelNormalMatrix;
+int morphTargetCount;
+int flagsChannels;
+int objectId;
+float userData;
+vec4 reserved[8];
+#ifndef SPIRV_CROSS_CONSTANT_ID_1
+#define SPIRV_CROSS_CONSTANT_ID_1 64
+#endif
+const int CONFIG_MAX_INSTANCES = SPIRV_CROSS_CONSTANT_ID_1;
+#ifndef SPIRV_CROSS_CONSTANT_ID_5
+#define SPIRV_CROSS_CONSTANT_ID_5 false
+const bool CONFIG_POWER_VR_SHADER_WORKAROUNDS = SPIRV_CROSS_CONSTANT_ID_5;
+layout(std140) uniform ObjectUniforms
+PerRenderableData a[CONFIG_MAX_INSTANCES];
+} objectUniforms;
+layout(std140) uniform FrameUniforms
+mat4 a;
+mat4 b;
+mat4 c;
+mat4 d;
+mat4 e[4];
+mat4 f[4];
+mat4 g;
+mat4 h;
+vec4 i;
+vec2 j;
+float k;
+float l;
+vec4 m;
+vec4 n;
+vec2 o;
+vec2 p;
+mediump float q;
+mediump float r;
+mediump vec2 s;
+float t;
+float u;
+float v;
+float w;
+mediump float x;
+mediump float y;
+mediump float z;
+mediump float az;
+mediump vec4 bz;
+mediump uvec3 cz;
+mediump int dz;
+mediump vec2 ez;
+mediump int fz;
+mediump int gz;
+mediump int hz;
+mediump int iz;
+mediump float jz;
+mediump float kz;
+mediump vec3 lz[9];
+vec3 mz;
+mediump float nz;
+mediump vec4 oz;
+mediump vec4 pz;
+vec2 qz;
+mediump int rz;
+mediump float sz;
+vec4 tz;
+mediump int uz;
+mediump float vz;
+vec2 wz;
+mediump float xz;
+mediump float yz;
+mediump float zz;
+mediump uint azz;
+vec3 bzz;
+float czz;
+mediump float dzz;
+uint ezz;
+float fzz;
+float gzz;
+mediump vec3 hzz;
+mediump float izz;
+float jzz;
+mediump float kzz;
+float lzz;
+float mzz;
+mat3 nzz;
+vec2 ozz;
+vec2 pzz;
+mat4 qzz;
+mat4 rzz;
+mediump float szz;
+mediump float tzz;
+mediump float uzz;
+mediump float vzz;
+vec4 wzz[4];
+mediump int xzz;
+mediump float yzz;
+mediump float zzz;
+mediump float azzz;
+mediump vec4 bzzz[22];
+} frameUniforms;
+layout(location = 0) in vec4 mesh_position;
+layout(location = 3) in vec2 mesh_uv0;
+flat out int instance_index;
+out vec2 vertex_uv01;
+out vec4 vertex_worldPosition;
+out vec4 vertex_position;
+void main()
+if (CONFIG_POWER_VR_SHADER_WORKAROUNDS)
+instance_index = (1 + gl_InstanceID) - 1;
+else
+instance_index = gl_InstanceID;
+MaterialVertexInputs 
+_15585
+ = MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), (objectUniforms.a[instance_index].worldFromModelMatrix[0] * mesh_position.xyz.x) + ((objectUniforms.a[instance_index].worldFromModelMatrix[1] * mesh_position.xyz.y) + ((objectUniforms.a[instance_index].worldFromModelMatrix[2] * mesh_position.xyz.z) + objectUniforms.a[instance_index].worldFromModelMatrix[3])));
+vec4 
+_6874
+.worldPosition;
+vertex_uv01 = 
+.uv0;
+vec3 
+_19231
+.xyz;
+vertex_worldPosition.x = 
+vertex_worldPosition.y = 
+vertex_worldPosition.z = 
+_6802
+ = frameUniforms.f[0] * 
+vertex_position = 
+.z = (
+.z * frameUniforms.j.x) + (
+.w * frameUniforms.j.y);
+gl_Position = 
+precision mediump float;
+precision mediump int;
+struct MaterialInputs
+vec4 baseColor;
+vec4 emissive;
+float clearCoat;
+float clearCoatRoughness;
+float anisotropy;
+vec3 anisotropyDirection;
+float 
+highp mat4 a;
+highp mat4 b;
+highp mat4 c;
+highp mat4 d;
+highp mat4 e[4];
+highp mat4 f[4];
+highp mat4 g;
+highp mat4 h;
+highp vec4 i;
+highp vec2 j;
+highp float k;
+highp float l;
+highp vec4 m;
+highp vec4 n;
+highp vec2 o;
+highp vec2 p;
+float q;
+float r;
+vec2 s;
+highp float t;
+highp float u;
+highp float v;
+highp float w;
+float x;
+float y;
+float z;
+float az;
+vec4 bz;
+uvec3 cz;
+int dz;
+vec2 ez;
+int fz;
+int gz;
+int hz;
+int iz;
+float jz;
+float kz;
+vec3 lz[9];
+highp vec3 mz;
+float nz;
+vec4 oz;
+vec4 pz;
+highp vec2 qz;
+int rz;
+float sz;
+highp vec4 tz;
+int uz;
+float vz;
+highp vec2 wz;
+float xz;
+float yz;
+float zz;
+uint azz;
+highp vec3 bzz;
+highp float czz;
+float dzz;
+highp uint ezz;
+highp float fzz;
+highp float gzz;
+vec3 hzz;
+float izz;
+highp float jzz;
+float kzz;
+highp float lzz;
+highp float mzz;
+highp mat3 nzz;
+highp vec2 ozz;
+highp vec2 pzz;
+highp mat4 qzz;
+highp mat4 rzz;
+float szz;
+float tzz;
+float uzz;
+float vzz;
+highp vec4 wzz[4];
+int xzz;
+float yzz;
+float zzz;
+float azzz;
+vec4 bzzz[22];
+uniform highp sampler2D materialParams_inputTex;
+in highp vec2 vertex_uv01;
+layout(location = 0) out vec4 fragColor;
+fragColor = MaterialInputs(MaterialInputs(texture(materialParams_inputTex, vertex_uv01, frameUniforms.q), 
+).baseColor, 
+).baseColor;
+struct BoneData
+mat3x4 transform;
+vec3 cof0;
+float cof1x;
+struct Constants
+int morphingBufferOffset;
+layout(std140) uniform BonesUniforms
+BoneData a[256];
+} bonesUniforms;
+layout(std140) uniform MorphingUniforms
+mediump vec4 a[256];
+} morphingUniforms;
+uniform highp sampler2D sampler1_indicesAndWeights;
+uniform Constants pushConstants;
+uniform highp sampler2DArray sampler1_positions;
+layout(location = 5) in uvec4 mesh_bone_indices;
+layout(location = 6) in vec4 mesh_bone_weights;
+void skinPosition(inout vec3 p, uvec4 ids, vec4 weights)
+if (weights.w >= 0.0)
+mat4x3 
+_6677
+ = transpose(bonesUniforms.a[ids.x].transform);
+_6678
+ = transpose(bonesUniforms.a[ids.y].transform);
+_6679
+ = transpose(bonesUniforms.a[ids.z].transform);
+_6680
+ = transpose(bonesUniforms.a[ids.w].transform);
+p = (((((
+[0] * p.x) + ((
+[1] * p.y) + ((
+[2] * p.z) + 
+[3]))) * weights.x) + (((
+[3]))) * weights.y)) + (((
+[3]))) * weights.z)) + (((
+[3]))) * weights.w);
+return;
+_6681
+_6682
+_6683
+uint 
+_23966
+ = uint((-weights.w) - 1.0);
+_21165
+ + (ids.w - 3u);
+_9099
+ = ((((
+[3]))) * weights.z);
+for (uint 
+_6464
+vec2 
+_19208
+ = texelFetch(sampler1_indicesAndWeights, ivec2(int(
+ % 2048u), int(
+ / 2048u)), 0).xy;
+_6684
+ = transpose(bonesUniforms.a[uint(
+.x)].transform);
+ += (((
+[3]))) * 
+.y);
+continue;
+p = 
+_17727
+if ((objectUniforms.a[instance_index].flagsChannels & 512) != 0)
+int 
+_19362
+ = gl_VertexID + pushConstants.morphingBufferOffset;
+ivec3 
+_11175
+_13052
+ = ivec3(
+ % 2048, 
+ / 2048, 0);
+ = mesh_position;
+_11251
+_13709
+for (int 
+_7865
+ = 0; 
+ < objectUniforms.a[instance_index].morphTargetCount; 
+if (morphingUniforms.a[
+].x != 0.0)
+_13091
+.z = 
+ + (texelFetch(sampler1_positions, 
+, 0) * morphingUniforms.a[
+].x);
+_17706
+if ((objectUniforms.a[instance_index].flagsChannels & 256) != 0)
+_8553
+skinPosition(
+, mesh_bone_indices, mesh_bone_weights);
+_15341
+.x = 
+.y = 
+ = MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), (objectUniforms.a[instance_index].worldFromModelMatrix[0] * 
+.xyz.x) + ((objectUniforms.a[instance_index].worldFromModelMatrix[1] * 
+.xyz.y) + ((objectUniforms.a[instance_index].worldFromModelMatrix[2] * 
+.xyz.z) + objectUniforms.a[instance_index].worldFromModelMatrix[3])));
+_10910
+ = frameUniforms.f[0] * MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), (objectUniforms.a[instance_index].worldFromModelMatrix[0] * mesh_position.xyz.x) + ((objectUniforms.a[instance_index].worldFromModelMatrix[1] * mesh_position.xyz.y) + ((objectUniforms.a[instance_index].worldFromModelMatrix[2] * mesh_position.xyz.z) + objectUniforms.a[instance_index].worldFromModelMatrix[3]))).worldPosition;
+ = frameUniforms.f[0] * MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), (objectUniforms.a[instance_index].worldFromModelMatrix[0] * 
+.xyz.z) + objectUniforms.a[instance_index].worldFromModelMatrix[3]))).worldPosition;
+uniform mediump samplerCube sampler0_fog;
+in highp vec4 vertex_worldPosition;
+vec4 fog(inout vec4 color, highp vec3 view)
+highp float 
+_7190
+ = length(view);
+if (
+ < frameUniforms.czz)
+return color;
+ > frameUniforms.gzz)
+_6558
+ = frameUniforms.fzz * view.y;
+_6674
+if (abs(
+) > 0.00125)
+ = (frameUniforms.bzz.z - (frameUniforms.bzz.x * exp(frameUniforms.bzz.y - 
+))) / 
+ = frameUniforms.bzz.z;
+_7434
+ = exp(-(
+ * max(
+ - frameUniforms.czz, 0.0)));
+mp_copy_7434
+_23000
+ = min(1.0 - 
+, frameUniforms.dzz);
+_18983
+if (frameUniforms.izz > 0.0)
+_24485
+ = (
+ * frameUniforms.lzz) - frameUniforms.mzz;
+mp_copy_24485
+highp vec2 
+_7516
+ = unpackHalf2x16(frameUniforms.ezz);
+ = frameUniforms.hzz * textureLod(sampler0_fog, transpose(mat3(frameUniforms.h[0].xyz, frameUniforms.h[1].xyz, frameUniforms.h[2].xyz)) * view, mix(
+.y, 
+.x, clamp(
+, 0.0, 1.0))).xyz;
+ = frameUniforms.hzz;
+_7063
+ * (frameUniforms.jz * 
+_20017
+if (frameUniforms.kzz > 0.0)
+_18776
+ - frameUniforms.jzz, 0.0)));
+mp_copy_18776
+_20968
+ = max(dot(normalize(view), frameUniforms.mz), 0.0);
+mp_copy_20968
+ + ((frameUniforms.oz.xyz * frameUniforms.oz.w) * (pow(
+, frameUniforms.kzz) * (1.0 - 
+)));
+_15806
+ = color;
+_14698
+.xyz * (1.0 - 
+)) + 
+color.x = 
+color.y = 
+color.z = 
+vec4 param = fragColor;
+highp vec3 param_1 = frameUniforms.nzz * (vertex_worldPosition.xyz - frameUniforms.b[3].xyz);
+_13373
+ = fog(param, param_1);
+fragColor = 
+highp mat4 worldFromModelMatrix;
+highp mat3 worldFromModelNormalMatrix;
+highp int morphTargetCount;
+highp int flagsChannels;
+highp int objectId;
+highp float userData;
+highp vec4 reserved[8];
+layout(location = 0) out highp uvec2 outPicking;
+in highp vec4 vertex_position;
+outPicking.x = uint(objectUniforms.a[
+].objectId);
+outPicking.y = floatBitsToUint(vertex_position.z / vertex_position.w);
+#extension GL_EXT_clip_cull_distance : require
+#ifndef SPIRV_CROSS_CONSTANT_ID_8
+#define SPIRV_CROSS_CONSTANT_ID_8 2
+const int CONFIG_STEREO_EYE_COUNT = SPIRV_CROSS_CONSTANT_ID_8;
+ = instance_index / CONFIG_STEREO_EYE_COUNT;
+_103
+ = MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), (objectUniforms.a[
+].worldFromModelMatrix[0] * mesh_position.xyz.x) + ((objectUniforms.a[
+].worldFromModelMatrix[1] * mesh_position.xyz.y) + ((objectUniforms.a[
+].worldFromModelMatrix[2] * mesh_position.xyz.z) + objectUniforms.a[
+].worldFromModelMatrix[3])));
+_105
+_106
+_117
+ = frameUniforms.f[instance_index % CONFIG_STEREO_EYE_COUNT] * 
+_119
+ = instance_index % CONFIG_STEREO_EYE_COUNT;
+_120
+ = float(CONFIG_STEREO_EYE_COUNT);
+_121
+ = 2.0 / 
+_125
+ * float(
+.x * (1.0 / 
+.x + ((((-1.0) + (
+ / 2.0)) + 
+) * 
+.w);
+gl_ClipDistance[0] = 
+.x + ((1.0 - 
+gl_ClipDistance[1] = -(
+.x + ((1.0 - (
+ + 1))) * 
+.w));
+instance_index = 
+_118
+_273
+_293
+_314
+_334
+_355
+_375
+_396
+_414
+_417
+_419
+_422
+_434
+_440
+_129
+_175
+if ((objectUniforms.a[
+].flagsChannels & 512) != 0)
+_150
+_155
+_158
+_156
+_159
+_160
+ < objectUniforms.a[
+].morphTargetCount; 
+_169
+_191
+].flagsChannels & 256) != 0)
+_186
+_206
+].worldFromModelMatrix[0] * 
+.xyz.x) + ((objectUniforms.a[
+].worldFromModelMatrix[1] * 
+.xyz.y) + ((objectUniforms.a[
+].worldFromModelMatrix[2] * 
+.xyz.z) + objectUniforms.a[
+_208
+_209
+_220
+_222
+_223
+_224
+_228
+_109
+ = frameUniforms.f[instance_index % CONFIG_STEREO_EYE_COUNT] * MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), (objectUniforms.a[
+].worldFromModelMatrix[3]))).worldPosition;
+_111
+_112
+_113
+_265
+_285
+_306
+_326
+_347
+_367
+_388
+_406
+_409
+_411
+_426
+_432
+_212
+_214
+_215
+_216
+LSLG_TAM
+ CRC_TAM

@@ -1,0 +1,131 @@
+.class public LO5/c$i;
+.super LV7/a;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LO5/c;->A1()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:LO5/c;
+
+
+# direct methods
+.method public constructor <init>(LO5/c;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            "this$0"
+        }
+    .end annotation
+
+    iput-object p1, p0, LO5/c$i;->a:LO5/c;
+
+    invoke-direct {p0}, LV7/a;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public c()Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/util/List<",
+            "LV7/i;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object v0, p0, LO5/c$i;->a:LO5/c;
+
+    invoke-static {v0}, LO5/c;->w1(LO5/c;)Ljava/util/List;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public e(LV7/i;)Ljava/util/List;
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "eElement"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LV7/i;",
+            ")",
+            "Ljava/util/List<",
+            "LV7/i;",
+            ">;"
+        }
+    .end annotation
+
+    iget-object v0, p0, LO5/c$i;->a:LO5/c;
+
+    invoke-static {v0, p1}, LO5/c;->v1(LO5/c;LV7/i;)Ljava/util/List;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public f(LV7/i;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "element"
+        }
+    .end annotation
+
+    iget-object v0, p1, LV7/i;->f:LV7/h;
+
+    iget-boolean v0, v0, LV7/h;->c:Z
+
+    if-nez v0, :cond_0
+
+    iget-object v0, p0, LO5/c$i;->a:LO5/c;
+
+    invoke-static {v0}, LO5/c;->x1(LO5/c;)LV7/l;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, LV7/l;->z(LV7/i;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, LO5/c$i;->a:LO5/c;
+
+    invoke-static {v0}, LO5/c;->x1(LO5/c;)LV7/l;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1}, LV7/l;->x(LV7/i;)V
+
+    :goto_0
+    return-void
+.end method

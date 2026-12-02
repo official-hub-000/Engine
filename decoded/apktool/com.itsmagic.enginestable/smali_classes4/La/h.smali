@@ -1,0 +1,234 @@
+.class public LLa/h;
+.super Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
+.source "SourceFile"
+
+# interfaces
+.implements Lwa/F;
+
+
+# static fields
+.field public static final h:Ljava/lang/String; = "SetAllowAnimations"
+
+.field public static final i:I = 0x0
+
+.field public static final j:I = 0x1
+
+
+# instance fields
+.field public final g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LLa/h$a;
+
+    invoke-direct {v0}, LLa/h$a;-><init>()V
+
+    invoke-static {v0}, Lwa/o;->a(Lwa/p;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 4
+
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
+
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const-string v1, "Object"
+
+    sget-object v2, Lwa/H;->GAME_OBJECT:Lwa/H;
+
+    invoke-direct {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_OBJECT:LKc/b;
+
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    move-result-object v0
+
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const-string v2, "Allow Animations"
+
+    sget-object v3, Lwa/H;->BOOLEAN:Lwa/H;
+
+    invoke-direct {v1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_ALLOW_ANIMATIONS:LKc/b;
+
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    move-result-object v1
+
+    filled-new-array {v0, v1}, [Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    move-result-object v0
+
+    iput-object v0, p0, LLa/h;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const-string v0, "SetAllowAnimations"
+
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+    .locals 1
+
+    iget-object v0, p0, LLa/h;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    return-object v0
+.end method
+
+.method public N()Lwa/B;
+    .locals 1
+
+    sget-object v0, Lwa/B;->BOTH:Lwa/B;
+
+    return-object v0
+.end method
+
+.method public O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "graphData"
+        }
+    .end annotation
+
+    const-string p1, "Set Allow Animations"
+
+    return-object p1
+.end method
+
+.method public a(ILwa/H;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "inputIndex",
+            "desiredType"
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    const-string p1, "Owner"
+
+    return-object p1
+
+    :cond_0
+    const/4 p2, 0x1
+
+    if-ne p1, p2, :cond_1
+
+    const-string p1, "true"
+
+    return-object p1
+
+    :cond_1
+    const-string p1, ""
+
+    return-object p1
+.end method
+
+.method public i0()V
+    .locals 3
+
+    :try_start_0
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
+
+    iget-object v1, p0, LLa/h;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const/4 v2, 0x0
+
+    aget-object v1, v1, v2
+
+    invoke-static {p0, v0, v1}, LOa/b;->b(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result v1
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    if-nez v1, :cond_0
+
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
+
+    return-void
+
+    :cond_0
+    :try_start_1
+    iget-object v1, p0, LLa/h;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const/4 v2, 0x1
+
+    aget-object v1, v1, v2
+
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lwa/m;->I(Ljava/lang/Object;)Z
+
+    move-result v1
+
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B1(Z)V
+    :try_end_1
+    .catchall {:try_start_1 .. :try_end_1} :catchall_0
+
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
+
+    return-void
+
+    :catchall_0
+    move-exception v0
+
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
+
+    throw v0
+.end method
+
+.method public y(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "graphData"
+        }
+    .end annotation
+
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SET_ALLOW_ANIMATIONS:LKc/b;
+
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method

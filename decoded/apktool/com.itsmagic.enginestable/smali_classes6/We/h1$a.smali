@@ -1,0 +1,166 @@
+.class public final LWe/h1$a;
+.super Ljava/util/ArrayDeque;
+.source "SourceFile"
+
+# interfaces
+.implements LJe/I;
+.implements LLe/c;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LWe/h1;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "a"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/util/ArrayDeque<",
+        "TT;>;",
+        "LJe/I<",
+        "TT;>;",
+        "LLe/c;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final e:J = -0x34d6eda843bdac95L
+
+
+# instance fields
+.field public final b:LJe/I;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LJe/I<",
+            "-TT;>;"
+        }
+    .end annotation
+.end field
+
+.field public final c:I
+
+.field public d:LLe/c;
+
+
+# direct methods
+.method public constructor <init>(LJe/I;I)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LJe/I<",
+            "-TT;>;I)V"
+        }
+    .end annotation
+
+    invoke-direct {p0, p2}, Ljava/util/ArrayDeque;-><init>(I)V
+
+    iput-object p1, p0, LWe/h1$a;->b:LJe/I;
+
+    iput p2, p0, LWe/h1$a;->c:I
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 1
+
+    iget-object v0, p0, LWe/h1$a;->b:LJe/I;
+
+    invoke-interface {v0}, LJe/I;->a()V
+
+    return-void
+.end method
+
+.method public c(LLe/c;)V
+    .locals 1
+
+    iget-object v0, p0, LWe/h1$a;->d:LLe/c;
+
+    invoke-static {v0, p1}, LOe/d;->j(LLe/c;LLe/c;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    iput-object p1, p0, LWe/h1$a;->d:LLe/c;
+
+    iget-object p1, p0, LWe/h1$a;->b:LJe/I;
+
+    invoke-interface {p1, p0}, LJe/I;->c(LLe/c;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method public d()Z
+    .locals 1
+
+    iget-object v0, p0, LWe/h1$a;->d:LLe/c;
+
+    invoke-interface {v0}, LLe/c;->d()Z
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public dispose()V
+    .locals 1
+
+    iget-object v0, p0, LWe/h1$a;->d:LLe/c;
+
+    invoke-interface {v0}, LLe/c;->dispose()V
+
+    return-void
+.end method
+
+.method public g(Ljava/lang/Object;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(TT;)V"
+        }
+    .end annotation
+
+    iget v0, p0, LWe/h1$a;->c:I
+
+    invoke-virtual {p0}, Ljava/util/AbstractCollection;->size()I
+
+    move-result v1
+
+    if-ne v0, v1, :cond_0
+
+    iget-object v0, p0, LWe/h1$a;->b:LJe/I;
+
+    invoke-virtual {p0}, Ljava/util/ArrayDeque;->poll()Ljava/lang/Object;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, LJe/I;->g(Ljava/lang/Object;)V
+
+    :cond_0
+    invoke-virtual {p0, p1}, Ljava/util/ArrayDeque;->offer(Ljava/lang/Object;)Z
+
+    return-void
+.end method
+
+.method public onError(Ljava/lang/Throwable;)V
+    .locals 1
+
+    iget-object v0, p0, LWe/h1$a;->b:LJe/I;
+
+    invoke-interface {v0, p1}, LJe/I;->onError(Ljava/lang/Throwable;)V
+
+    return-void
+.end method

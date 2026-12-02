@@ -1,0 +1,6 @@
+version: 3.0.3-dirty
+apkFileName: config.arm64_v8a.apk
+versionInfo:
+  versionCode: 2107
+doNotCompress:
+- so

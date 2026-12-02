@@ -1,0 +1,18 @@
+# Build outputs
+build/
+*.apk
+*.xapk
+*.aab
+
+# IDE / editor
+.idea/
+.vscode/
+*.iml
+*.class
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary / scratch (reverse-engineering work area lives outside this repo)
+*.log

@@ -1,0 +1,122 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: zlVDNZMygcVCaqNDxZx7B5FFQT4=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: 77zz8KfpJkMNtDrLhbpBIuQGWbM=
+
+Name: lib/arm64-v8a/libLiteRt.so
+SHA1-Digest: fTCwvEZQz/hcyzMhkOq3zhnIFxQ=
+
+Name: lib/arm64-v8a/libLiteRtClGlAccelerator.so
+SHA1-Digest: f8vy6NoHwSD5tOYQFs+XbrdvV/4=
+
+Name: lib/arm64-v8a/libMeshSerializer.so
+SHA1-Digest: PlZ7BNeCfv5Mf90O3ztivBg/ljE=
+
+Name: lib/arm64-v8a/libassimp.so
+SHA1-Digest: Seg9cUNTVQXhFhQAULoj+yLBO9I=
+
+Name: lib/arm64-v8a/libaudio-utils.so
+SHA1-Digest: /p+ZGRU72EBZ042l+5uMbkhlMyk=
+
+Name: lib/arm64-v8a/libbatcher.so
+SHA1-Digest: kISVRb/XEP1mhJbW+92gL5n+lM8=
+
+Name: lib/arm64-v8a/libbulletjme.so
+SHA1-Digest: 4CaogUmVnM5PM41KWZ6381pZGA4=
+
+Name: lib/arm64-v8a/libdemo.so
+SHA1-Digest: HiexCwwgiREB1q52cCkHMC1Dvec=
+
+Name: lib/arm64-v8a/libfilamat-jni.so
+SHA1-Digest: lsfoFbI8dQado0WJK+k9UF4MX3g=
+
+Name: lib/arm64-v8a/libfilament-jni.so
+SHA1-Digest: PrBBA4RNmYk3o63CThvjACwAAdk=
+
+Name: lib/arm64-v8a/libfilament-utils-jni.so
+SHA1-Digest: KxOY/GRgigi9x/oWO6JViCBflgU=
+
+Name: lib/arm64-v8a/libimgui-adapter.so
+SHA1-Digest: Ow6Uzoo9T+df/SPOAi/Gn9Ka+9U=
+
+Name: lib/arm64-v8a/libimported-audio-format.so
+SHA1-Digest: pAbupQZIngczo2zq5ga8XW/l8DM=
+
+Name: lib/arm64-v8a/liblitertlm_jni.so
+SHA1-Digest: PjGOqrevH90OUrWZmLfod+Kicoc=
+
+Name: lib/arm64-v8a/libnative-byte-buffer.so
+SHA1-Digest: udeobT4iVO5bXuSzZygTCUM98K0=
+
+Name: lib/arm64-v8a/libnative-char-buffer.so
+SHA1-Digest: NBSYWtLLIGGdYKKxmX286th4dPc=
+
+Name: lib/arm64-v8a/libnative-float-buffer.so
+SHA1-Digest: BV/Yroh5D2H6lEuJV6bVFD/BMFs=
+
+Name: lib/arm64-v8a/libnative-int-buffer.so
+SHA1-Digest: ZwsAJLYcdvZVk+B25mJEqGfxCS4=
+
+Name: lib/arm64-v8a/libnative-model-importer.so
+SHA1-Digest: 5oWWKHa+BhRK7HUBOeBP7MRvhxE=
+
+Name: lib/arm64-v8a/libnative-particles.so
+SHA1-Digest: ik0hIHQN53wTN0K8G/PHcTmOad8=
+
+Name: lib/arm64-v8a/libnative-short-buffer.so
+SHA1-Digest: S6xWDZtAZrEiUJBgSluHXdCqp2s=
+
+Name: lib/arm64-v8a/libnative-skinning.so
+SHA1-Digest: OH6N6mbv3CMRq285GOKdb5QI45c=
+
+Name: lib/arm64-v8a/libnative-sound-emitter.so
+SHA1-Digest: Ku+BsYWT+Koh6Oa8haTnqdLKn6w=
+
+Name: lib/arm64-v8a/libnative-texture-r32f.so
+SHA1-Digest: KO6vqR9ZSF9jpbMreW1/59HELrY=
+
+Name: lib/arm64-v8a/libnative-texture-r8.so
+SHA1-Digest: NWbxT0ovyI5PpR6TKexPCw62/3Y=
+
+Name: lib/arm64-v8a/libnative-texture-rgb8.so
+SHA1-Digest: siw/YSQUEctm5q8bELIgswu7vq8=
+
+Name: lib/arm64-v8a/libnative-texture-rgba8.so
+SHA1-Digest: fZ2zK9cm00O5eOO2LWB5AH3I5nY=
+
+Name: lib/arm64-v8a/libnative-transform-core.so
+SHA1-Digest: zhcYctYE0qyvEj56BLQ1kbUNLN0=
+
+Name: lib/arm64-v8a/libnative-transform.so
+SHA1-Digest: D+6qOA0hJ98IOqkYjoDknEBdczQ=
+
+Name: lib/arm64-v8a/libnative-video-frame-pull-decoder.so
+SHA1-Digest: 8Pp1LpAp0yvZNomiIUgU/tug+tA=
+
+Name: lib/arm64-v8a/libtiff.so
+SHA1-Digest: roIxLaJ5uejr2gIU5vUNfOYcqlo=
+
+Name: lib/arm64-v8a/libtiffconverter.so
+SHA1-Digest: yoHnU/5OznTMaCVkBDey4Cbm1s0=
+
+Name: lib/arm64-v8a/libtifffactory.so
+SHA1-Digest: pvZh9YrqcKbeBK++63gxPZMX1/o=
+
+Name: lib/arm64-v8a/libtiffsaver.so
+SHA1-Digest: QUm0UcuurMQMm9vcbeWYlKnush8=
+
+Name: lib/arm64-v8a/libui-style.so
+SHA1-Digest: PkXsJ1T6rnIJ22OL3LxFqa2t9iQ=
+
+Name: lib/arm64-v8a/libvertex.so
+SHA1-Digest: RNwgouNDRgpmhFn5zgtRwlxBhG4=
+
+Name: lib/arm64-v8a/libxatlas.so
+SHA1-Digest: VVoI3CyZwWsyRtvOlGlre+jAfZg=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+

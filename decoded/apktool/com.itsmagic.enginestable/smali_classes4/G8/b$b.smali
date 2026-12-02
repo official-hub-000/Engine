@@ -1,0 +1,75 @@
+.class public LG8/b$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lmd/d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LG8/b;->a(Ljava/io/File;)Lmd/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Ljava/io/File;
+
+.field public final synthetic b:LG8/b;
+
+
+# direct methods
+.method public constructor <init>(LG8/b;Ljava/io/File;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010
+        }
+        names = {
+            "this$0",
+            "val$folder"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LG8/b$b;->b:LG8/b;
+
+    iput-object p2, p0, LG8/b$b;->a:Ljava/io/File;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onSelected(Landroid/view/View;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "view"
+        }
+    .end annotation
+
+    new-instance v0, LG8/b$b$a;
+
+    invoke-direct {v0, p0, p1}, LG8/b$b$a;-><init>(LG8/b$b;Landroid/view/View;)V
+
+    invoke-static {v0}, Lt8/m;->b(LF8/d;)Z
+
+    return-void
+.end method

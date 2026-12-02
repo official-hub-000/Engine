@@ -1,0 +1,3538 @@
+SREV_TAM
+TAEF_TAM
+EMAN_TAM!
+2eb55cb803f54293bfffb562eb910f61
+MRPC_TAM
+LDMS_TAM
+NMOD_TAM
+TLFV_TAM
+ BIU_TAM/
+MaterialParams
+_doubleSided
+ BIS_TAM
+MaterialParams
+IDBD_TAM
+MaterialParams
+ILSD_TAM
+SNOC_TAM
+NOCP_TAM-
+pushConstants
+morphingBufferOffset
+ BUS_TAM
+MaterialParams
+SSOD_TAM
+ISOD_TAM
+NELB_TAM
+DMRT_TAM
+LFER_TAM
+IRWC_TAM
+SWED_TAM
+IRWD_TAM
+SETD_TAM
+TSNI_TAM
+SC2A_TAM
+OC2A_TAM
+OMUC_TAM
+PORP_TAM
+RETS_TAM
+DIUU_TAM
+vDAHS_TAM
+MFER_TAM
+TFER_TAM
+ROIC_TAM
+AQER_TAM
+AAPS_TAM
+RAVS_TAM
+>RHTS_TAM
+L>ODEV_TAM
+RTNI_TAM
+PDSC_TAM
+TXET_CID
+#version 300 es
+struct MaterialVertexInputs
+vec2 uv0;
+vec3 worldNormal;
+vec4 worldPosition;
+struct PerRenderableData
+mat4 worldFromModelMatrix;
+mat3 worldFromModelNormalMatrix;
+int morphTargetCount;
+int flagsChannels;
+int objectId;
+float userData;
+vec4 reserved[8];
+#ifndef SPIRV_CROSS_CONSTANT_ID_1
+#define SPIRV_CROSS_CONSTANT_ID_1 64
+#endif
+const int CONFIG_MAX_INSTANCES = SPIRV_CROSS_CONSTANT_ID_1;
+#ifndef SPIRV_CROSS_CONSTANT_ID_5
+#define SPIRV_CROSS_CONSTANT_ID_5 false
+const bool CONFIG_POWER_VR_SHADER_WORKAROUNDS = SPIRV_CROSS_CONSTANT_ID_5;
+vec3 
+layout(std140) uniform ObjectUniforms
+PerRenderableData a[CONFIG_MAX_INSTANCES];
+} objectUniforms;
+layout(std140) uniform FrameUniforms
+mat4 a;
+mat4 b;
+mat4 c;
+mat4 d;
+mat4 e[4];
+mat4 f[4];
+mat4 g;
+mat4 h;
+vec4 i;
+vec2 j;
+float k;
+float l;
+vec4 m;
+vec4 n;
+vec2 o;
+vec2 p;
+mediump float q;
+mediump float r;
+mediump vec2 s;
+float t;
+float u;
+float v;
+float w;
+mediump float x;
+mediump float y;
+mediump float z;
+mediump float az;
+mediump vec4 bz;
+mediump uvec3 cz;
+mediump int dz;
+mediump vec2 ez;
+mediump int fz;
+mediump int gz;
+mediump int hz;
+mediump int iz;
+mediump float jz;
+mediump float kz;
+mediump vec3 lz[9];
+vec3 mz;
+mediump float nz;
+mediump vec4 oz;
+mediump vec4 pz;
+vec2 qz;
+mediump int rz;
+mediump float sz;
+vec4 tz;
+mediump int uz;
+mediump float vz;
+vec2 wz;
+mediump float xz;
+mediump float yz;
+mediump float zz;
+mediump uint azz;
+vec3 bzz;
+float czz;
+mediump float dzz;
+uint ezz;
+float fzz;
+float gzz;
+mediump vec3 hzz;
+mediump float izz;
+float jzz;
+mediump float kzz;
+float lzz;
+float mzz;
+mat3 nzz;
+vec2 ozz;
+vec2 pzz;
+mat4 qzz;
+mat4 rzz;
+mediump float szz;
+mediump float tzz;
+mediump float uzz;
+mediump float vzz;
+vec4 wzz[4];
+mediump int xzz;
+mediump float yzz;
+mediump float zzz;
+mediump float azzz;
+mediump vec4 bzzz[22];
+} frameUniforms;
+layout(location = 0) in vec4 mesh_position;
+layout(location = 3) in vec2 mesh_uv0;
+flat out int instance_index;
+layout(location = 1) in vec4 mesh_tangents;
+out vec2 vertex_uv01;
+out vec4 vertex_worldPosition;
+out mediump vec3 vertex_worldNormal;
+out vec4 vertex_position;
+void main()
+if (CONFIG_POWER_VR_SHADER_WORKAROUNDS)
+instance_index = (1 + gl_InstanceID) - 1;
+else
+instance_index = gl_InstanceID;
+MaterialVertexInputs 
+_15585
+ = MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), 
+, (objectUniforms.a[instance_index].worldFromModelMatrix[0] * mesh_position.xyz.x) + ((objectUniforms.a[instance_index].worldFromModelMatrix[1] * mesh_position.xyz.y) + ((objectUniforms.a[instance_index].worldFromModelMatrix[2] * mesh_position.xyz.z) + objectUniforms.a[instance_index].worldFromModelMatrix[3])));
+vec2 
+_13956
+.uv0;
+vec4 
+_7085
+.worldPosition;
+_13609
+ = objectUniforms.a[instance_index].worldFromModelNormalMatrix * ((vec3(0.0, 0.0, 1.0) + ((vec3(2.0, -2.0, -2.0) * mesh_tangents.x) * mesh_tangents.zwx)) + ((vec3(2.0, 2.0, -2.0) * mesh_tangents.y) * mesh_tangents.wzy));
+vertex_uv01 = 
+_21653
+.xyz;
+vertex_worldPosition.x = 
+vertex_worldPosition.y = 
+vertex_worldPosition.z = 
+vertex_worldNormal = 
+_10910
+ = frameUniforms.f[0] * MaterialVertexInputs(
+).worldPosition;
+vertex_position = 
+.z = (
+.z * frameUniforms.j.x) + (
+.w * frameUniforms.j.y);
+gl_Position = 
+precision mediump float;
+precision mediump int;
+struct MaterialInputs
+vec4 baseColor;
+float roughness;
+float metallic;
+float reflectance;
+float ambientOcclusion;
+vec4 emissive;
+vec3 sheenColor;
+float sheenRoughness;
+float clearCoat;
+float clearCoatRoughness;
+float anisotropy;
+vec3 anisotropyDirection;
+struct PixelParams
+vec3 diffuseColor;
+float perceptualRoughness;
+float perceptualRoughnessUnclamped;
+vec3 f0;
+vec3 dfg;
+vec3 energyCompensation;
+struct SSAOInterpolationCache
+highp vec4 weights;
+highp vec2 uv;
+#ifndef SPIRV_CROSS_CONSTANT_ID_9
+#define SPIRV_CROSS_CONSTANT_ID_9 3
+const int CONFIG_SH_BANDS_COUNT = SPIRV_CROSS_CONSTANT_ID_9;
+const bool 
+ = (CONFIG_SH_BANDS_COUNT >= 2);
+ = (CONFIG_SH_BANDS_COUNT >= 3);
+#ifndef SPIRV_CROSS_CONSTANT_ID_2
+#define SPIRV_CROSS_CONSTANT_ID_2 false
+const bool CONFIG_STATIC_TEXTURE_TARGET_WORKAROUND = SPIRV_CROSS_CONSTANT_ID_2;
+float 
+highp mat4 a;
+highp mat4 b;
+highp mat4 c;
+highp mat4 d;
+highp mat4 e[4];
+highp mat4 f[4];
+highp mat4 g;
+highp mat4 h;
+highp vec4 i;
+highp vec2 j;
+highp float k;
+highp float l;
+highp vec4 m;
+highp vec4 n;
+highp vec2 o;
+highp vec2 p;
+float q;
+float r;
+vec2 s;
+highp float t;
+highp float u;
+highp float v;
+highp float w;
+float x;
+float y;
+float z;
+float az;
+vec4 bz;
+uvec3 cz;
+int dz;
+vec2 ez;
+int fz;
+int gz;
+int hz;
+int iz;
+float jz;
+float kz;
+vec3 lz[9];
+highp vec3 mz;
+float nz;
+vec4 oz;
+vec4 pz;
+highp vec2 qz;
+int rz;
+float sz;
+highp vec4 tz;
+int uz;
+float vz;
+highp vec2 wz;
+float xz;
+float yz;
+float zz;
+uint azz;
+highp vec3 bzz;
+highp float czz;
+float dzz;
+highp uint ezz;
+highp float fzz;
+highp float gzz;
+vec3 hzz;
+float izz;
+highp float jzz;
+float kzz;
+highp float lzz;
+highp float mzz;
+highp mat3 nzz;
+highp vec2 ozz;
+highp vec2 pzz;
+highp mat4 qzz;
+highp mat4 rzz;
+float szz;
+float tzz;
+float uzz;
+float vzz;
+highp vec4 wzz[4];
+int xzz;
+float yzz;
+float zzz;
+float azzz;
+vec4 bzzz[22];
+layout(std140) uniform MaterialParams
+highp uint a;
+} materialParams;
+uniform mediump sampler2DArray sampler0_ssao;
+uniform mediump sampler2D sampler0_iblDFG;
+uniform mediump samplerCube sampler0_iblSpecular;
+in vec3 vertex_worldNormal;
+in highp vec4 vertex_worldPosition;
+in highp vec4 vertex_position;
+layout(location = 0) out vec4 fragColor;
+highp vec3 shading_position;
+float evaluateSSAO(inout SSAOInterpolationCache cache)
+if (frameUniforms.z < 0.0)
+return 1.0;
+if (frameUniforms.z > 0.0)
+highp vec2 
+_19926
+ = cache.uv;
+_8339
+ = textureLodOffset(sampler0_ssao, vec3(
+, 0.0), 0.0, ivec2(0, 1)).xyz;
+_9910
+_8340
+, 0.0), 0.0, ivec2(1)).xyz;
+_9911
+_8341
+, 0.0), 0.0, ivec2(1, 0)).xyz;
+_9912
+_24330
+, 0.0), 0.0, ivec2(0)).xyz;
+_9302
+ = vec4(
+.y, 
+.y);
+_9303
+.z, 
+.z);
+_10289
+ = vec2(
+.x, 
+.x);
+_14944
+.x = (
+.x * 0.99610895) + (
+.y * 0.0038910506);
+_10290
+.y = (
+_10291
+_10292
+.w, 
+.w);
+.w = (
+highp vec4 
+_11287
+ * (-frameUniforms.v);
+mp_copy_11287
+_19166
+ = fract((cache.uv * vec2(vec3(textureSize(sampler0_ssao, 0)).xy)) - vec2(0.5));
+_13721
+_8452
+ = 1.0 - 
+_23080
+_7932
+.x = 
+.y = 
+_24061
+.z = 
+.w = 
+_16049
+ = (vec4(dot(vec3(frameUniforms.a[0].z, frameUniforms.a[1].z, frameUniforms.a[2].z), shading_position) + frameUniforms.a[3].z) - 
+) * frameUniforms.z;
+hp_copy_16049
+_24751
+ = max(vec4(6.1035156e-05), vec4(1.0) - (
+)) * 
+cache.weights = 
+ / vec4(((
+.x + 
+.y) + 
+.z) + 
+return dot(vec4(
+.x), cache.weights);
+return textureLod(sampler0_ssao, vec3(cache.uv, 0.0), 0.0).x;
+float sphericalCapsIntersection(float cosCap1, float cosCap2, float cosDistance)
+_24564
+ = (((-0.1565827) * cosCap1) + 1.570796) * sqrt(1.0 - cosCap1);
+_22269
+ = (((-0.1565827) * cosCap2) + 1.570796) * sqrt(1.0 - cosCap2);
+_21926
+ = abs(cosDistance);
+_23484
+ = (((-0.1565827) * 
+) + 1.570796) * sqrt(1.0 - 
+_10670
+if (cosDistance >= 0.0)
+ = 3.1415927 - 
+_22426
+if (min(
+) <= (max(
+) - 
+return 1.0 - max(cosCap1, cosCap2);
+if (
+ <= 
+return 0.0;
+_15414
+ = abs(
+_8663
+ = 1.0 - clamp((
+) / max(
+, 0.0001), 0.0, 1.0);
+return ((
+) * (((-2.0) * 
+) + 3.0)) * (1.0 - max(cosCap1, cosCap2));
+vec3 diffuseIrradiance(vec3 n)
+_14727
+if (CONFIG_STATIC_TEXTURE_TARGET_WORKAROUND)
+ = textureLod(sampler0_iblSpecular, n, frameUniforms.kz).xyz;
+if (frameUniforms.lz[0].x == 65504.0)
+return 
+return textureLod(sampler0_iblSpecular, n, frameUniforms.kz).xyz;
+_24974
+ = frameUniforms.lz[0] + (((frameUniforms.lz[1] * n.y) + (frameUniforms.lz[2] * n.z)) + (frameUniforms.lz[3] * n.x));
+ = frameUniforms.lz[0];
+_11139
+ + (((((frameUniforms.lz[4] * (n.y * n.x)) + (frameUniforms.lz[5] * (n.y * n.z))) + (frameUniforms.lz[6] * (((3.0 * n.z) * n.z) - 1.0))) + (frameUniforms.lz[7] * (n.z * n.x))) + (frameUniforms.lz[8] * ((n.x * n.x) - (n.y * n.y))));
+return max(
+, vec3(0.0));
+_16132
+ = vertex_worldNormal;
+highp vec3 
+hp_copy_16132
+_8214
+if (materialParams.a != 0u)
+_10540
+if (gl_FrontFacing)
+ = -
+_23420
+ = normalize(
+mp_copy_23420
+shading_position = vertex_worldPosition.xyz;
+_8215
+if (frameUniforms.c[2].w != 0.0)
+ = frameUniforms.b[3].xyz - shading_position;
+ = frameUniforms.b[2].xyz;
+_23421
+mp_copy_23421
+_19651
+ = reflect(-
+MaterialInputs 
+_9246
+ = MaterialInputs(vec4(0.0, 0.0, 0.0, 1.0), 0.0, 0.0, 0.0, MaterialInputs(vec4(1.0), 1.0, 0.0, 0.5, 1.0, vec4(0.0, 0.0, 0.0, 1.0), 
+).ambientOcclusion, 
+_16026
+ = MaterialInputs(
+.baseColor, 
+.roughness, 
+.metallic, 
+.reflectance, 
+.ambientOcclusion, 
+PixelParams 
+_16102
+ = PixelParams(
+_8956
+.metallic;
+_16555
+.baseColor.xyz;
+_7517
+_16531
+.reflectance;
+_11580
+.perceptualRoughness, 
+.perceptualRoughnessUnclamped, (
+) + vec3(((0.16 * 
+) * 
+.dfg, 
+.energyCompensation);
+_18186
+.roughness;
+_14783
+ = clamp(
+, 0.089, 1.0);
+_20229
+.diffuseColor, 
+.f0, 
+highp float 
+_22699
+.perceptualRoughness;
+_7280
+.f0;
+mp_copy_7280
+_12856
+ = textureLod(sampler0_iblDFG, vec2(max(dot(
+), 0.0001), 
+), 0.0).xyz;
+_16384
+.perceptualRoughnessUnclamped, 
+, vec3(1.0) + (
+ * ((1.0 / 
+.y) - 1.0)));
+_10888
+.dfg;
+_23950
+ = mix(
+.xxx, 
+.yyy, 
+.f0);
+_13633
+_10032
+_8387
+SSAOInterpolationCache 
+_14215
+ = SSAOInterpolationCache(
+, vec3((vertex_position.xy * (0.5 / vertex_position.w)) + vec2(0.5), 
+).xy);
+_11881
+ = evaluateSSAO(
+_15259
+ = min(
+_18519
+if (frameUniforms.az > 0.0)
+_7757
+_14605
+ = vec3(
+.uv, 1.0);
+_15404
+ = textureLodOffset(sampler0_ssao, 
+, 0.0, ivec2(0, 1)).xyz;
+_9766
+, 0.0, ivec2(1)).xyz;
+_9767
+, 0.0, ivec2(1, 0)).xyz;
+_25244
+, 0.0, ivec2(0)).xyz;
+_7854
+.x = dot(vec4(
+.x), 
+.weights);
+.y = dot(vec4(
+.y), 
+.z = dot(vec4(
+.z), 
+ = textureLod(sampler0_ssao, vec3(
+.uv, 1.0), 0.0).xyz;
+_14755
+ = exp2((-3.321928) * 
+_18377
+ = sqrt(1.0 - 
+_21893
+_14485
+ = dot(normalize((
+ * 2.0) - vec3(1.0)), 
+ = min(1.0, mix(1.0, sphericalCapsIntersection(
+) / (1.0 - 
+), smoothstep(0.01, 0.09, 
+)));
+ = 1.0;
+fragColor = vec4(vec3(0.0) + ((((
+ * textureLod(sampler0_iblSpecular, mix(
+, vec3(
+)), (frameUniforms.kz * 
+) * (2.0 - 
+)).xyz) * (
+.energyCompensation * 
+)) * frameUniforms.jz) + ((((
+.diffuseColor * diffuseIrradiance(
+)) * (vec3(1.0) - 
+) * frameUniforms.jz)), 1.0);
+struct Light
+vec4 colorIntensity;
+vec3 l;
+float attenuation;
+highp vec3 worldPosition;
+float NoL;
+highp vec3 direction;
+float zLight;
+bool castsShadows;
+bool contactShadows;
+uint lightType;
+int shadowIndex;
+int channels;
+highp mat4 worldFromModelMatrix;
+highp mat3 worldFromModelNormalMatrix;
+highp int morphTargetCount;
+highp int flagsChannels;
+highp int objectId;
+highp float userData;
+highp vec4 reserved[8];
+int 
+uint 
+bool 
+flat in highp int instance_index;
+highp int object_uniforms_flagsChannels;
+vec3 shading_view;
+vec3 shading_normal;
+float shading_NoV;
+_9978
+_23919
+_6419
+_23920
+_6420
+_23921
+_6421
+_20839
+_24882
+_24883
+_6799
+_11453
+_6800
+_6801
+_6802
+_7796
+mp_copy_7796
+_15675
+_22844
+_24032
+_19589
+_23512
+_20570
+_12558
+hp_copy_12558
+_21260
+_18825
+_16530
+_16186
+_17745
+_11388
+_16687
+_9676
+_21995
+_8988
+_19235
+_24471
+void evaluateDirectionalLight(MaterialInputs material, PixelParams pixel, inout vec3 color)
+Light 
+_7794
+ = Light(frameUniforms.oz, frameUniforms.mz, 1.0, 
+, clamp(dot(shading_normal, frameUniforms.mz), 0.0, 1.0), 
+, frameUniforms.dz & 255);
+if ((
+.channels & (object_uniforms_flagsChannels & 255)) == 0)
+return;
+.NoL <= 0.0)
+_14179
+_22151
+ = normalize(shading_view + 
+_7955
+.NoL, 0.0, 1.0);
+_13547
+ = cross(shading_normal, 
+_14002
+ = clamp(dot(shading_normal, 
+), 0.0, 1.0) * pixel.roughness;
+_13936
+ = min(pixel.roughness / (dot(
+) + (
+)), 453.5);
+_6822
+ = pow(1.0 - clamp(dot(
+), 0.0, 1.0), 5.0);
+color += ((((pixel.diffuseColor * 0.31830987) + (((vec3(
+) + (pixel.f0 * (1.0 - 
+))) * ((
+ * (
+ * 0.31830987)) * (0.5 / max(mix((2.0 * 
+) * shading_NoV, 
+ + shading_NoV, pixel.roughness), 7.7e-06)))) * pixel.energyCompensation)) * 
+.colorIntensity.xyz) * (((
+.colorIntensity.w * 
+.attenuation) * 
+) * 1.0));
+object_uniforms_flagsChannels = objectUniforms.a[instance_index].flagsChannels;
+_10541
+hp_copy_10541
+_8233
+shading_view = normalize(
+ = MaterialInputs(vec4(1.0), 1.0, 0.0, 0.5, 1.0, vec4(0.0, 0.0, 0.0, 1.0), 
+shading_normal = normalize(
+shading_NoV = max(dot(shading_normal, shading_view), 0.0001);
+_9132
+ = reflect(-shading_view, shading_normal);
+_20287
+ = MaterialInputs(vec4(0.0, 0.0, 0.0, 1.0), 0.0, 0.0, 0.0, 
+.emissive, 
+.sheenColor, 
+.sheenRoughness, 
+.clearCoat, 
+.clearCoatRoughness, 
+.anisotropy, 
+.anisotropyDirection);
+_16103
+_22700
+ = textureLod(sampler0_iblDFG, vec2(shading_NoV, 
+_16385
+_7351
+.dfg.xxx, 
+.dfg.yyy, 
+_9492
+.roughness * 
+_14447
+.roughness)));
+ = vec3(0.0) + ((((
+, shading_normal, vec3(
+.perceptualRoughness) * (2.0 - 
+.perceptualRoughness)).xyz) * (
+.diffuseColor * diffuseIrradiance(shading_normal)) * (vec3(1.0) - 
+) * frameUniforms.jz));
+evaluateDirectionalLight(
+fragColor = vec4(
+, 1.0);
+struct FroxelParams
+uint recordOffset;
+uint count;
+#ifndef SPIRV_CROSS_CONSTANT_ID_4
+#define SPIRV_CROSS_CONSTANT_ID_4 1024
+const int CONFIG_FROXEL_BUFFER_HEIGHT = SPIRV_CROSS_CONSTANT_ID_4;
+#ifndef SPIRV_CROSS_CONSTANT_ID_11
+#define SPIRV_CROSS_CONSTANT_ID_11 16384
+const int CONFIG_FROXEL_RECORD_BUFFER_HEIGHT = SPIRV_CROSS_CONSTANT_ID_11;
+#ifndef SPIRV_CROSS_CONSTANT_ID_7
+#define SPIRV_CROSS_CONSTANT_ID_7 false
+const bool CONFIG_DEBUG_FROXEL_VISUALIZATION = SPIRV_CROSS_CONSTANT_ID_7;
+const vec3 
+_1174
+[17] = vec3[](vec3(0.0), vec3(0.0, 0.0, 0.1647), vec3(0.0, 0.0, 0.3647), vec3(0.0, 0.0, 0.6647), vec3(0.0, 0.0, 0.9647), vec3(0.0, 0.9255, 0.9255), vec3(0.0, 0.5647, 0.0), vec3(0.0, 0.7843, 0.0), vec3(1.0, 1.0, 0.0), vec3(0.90588, 0.75294, 0.0), vec3(1.0, 0.5647, 0.0), vec3(1.0, 0.0, 0.0), vec3(0.8392, 0.0, 0.0), vec3(1.0, 0.0, 1.0), vec3(0.6, 0.3333, 0.7882), vec3(1.0), vec3(1.0));
+uvec3 
+layout(std140) uniform FroxelsUniforms
+highp uvec4 a[CONFIG_FROXEL_BUFFER_HEIGHT];
+} froxelsUniforms;
+layout(std140) uniform FroxelRecordUniforms
+highp uvec4 a[CONFIG_FROXEL_RECORD_BUFFER_HEIGHT];
+} froxelRecordUniforms;
+layout(std140) uniform LightsUniforms
+highp mat4 a[255];
+} lightsUniforms;
+_10839
+_24780
+_19894
+_24781
+_19895
+_24782
+_19896
+_21700
+_6672
+_6673
+_7659
+_12314
+_7666
+_7667
+_7668
+_8657
+mp_copy_8657
+_16536
+_23705
+_24893
+_20450
+_24373
+_21431
+_13419
+hp_copy_13419
+_22121
+_19686
+_17391
+_17047
+_18606
+_24865
+_17548
+_10536
+_22856
+_9849
+_20096
+_6261
+_14016
+hp_copy_14016
+_21168
+ = max(dot(
+), 0.0001);
+ = textureLod(sampler0_iblDFG, vec2(
+_18772
+_16199
+ = vec3((vertex_position.xy * (0.5 / vertex_position.w)) + vec2(0.5), gl_FragCoord.z);
+_24257
+.xy;
+_11037
+_14448
+_14449
+_13489
+.energyCompensation;
+_9386
+.diffuseColor;
+highp uvec2 
+_8834
+ = uvec2(
+ * frameUniforms.ez);
+_21768
+_18193
+ = log2((frameUniforms.bz.x * 
+.z) + frameUniforms.bz.y) * frameUniforms.bz.z;
+mp_copy_18193
+.z = uint(clamp(
+ + frameUniforms.bz.w, 0.0, frameUniforms.bz.w - 1.0));
+_7729
+ = ((
+.x * frameUniforms.cz.x) + (
+.y * frameUniforms.cz.y)) + (
+.z * frameUniforms.cz.z);
+_12978
+ & 3u;
+highp uvec4 
+ = froxelsUniforms.a[
+ >> 2u];
+FroxelParams 
+_7107
+ = FroxelParams(
+] >> 16u, 
+] & 255u);
+highp uint 
+_7414
+.recordOffset;
+mp_copy_7414
+_16807
+.count;
+mp_copy_16807
+_18472
+highp int 
+_12855
+ = objectUniforms.a[instance_index].flagsChannels & 255;
+_11176
+_13033
+ * diffuseIrradiance(
+_11479
+_12421
+for (uint 
+_8038
+ = froxelRecordUniforms.a[
+ >> 4u];
+_7370
+ = (
+ >> 2u) & 3u] >> ((
+ & 3u) * 8u)) & 255u;
+_12070
+ = floatBitsToUint(lightsUniforms.a[
+][3].z);
+_15200
+ = lightsUniforms.a[
+][0].xyz - shading_position;
+_15260
+ = vec4(unpackHalf2x16(floatBitsToUint(lightsUniforms.a[
+][2].x)), unpackHalf2x16(floatBitsToUint(lightsUniforms.a[
+][2].y)).x, 
+).xyz;
+_16944
+.w = lightsUniforms.a[
+][3].y * frameUniforms.w;
+_8824
+_11005
+][0].w;
+mp_copy_11005
+_19219
+ = dot(
+mp_copy_19219
+_6642
+_16882
+ = clamp(1.0 - (
+), 0.0, 1.0);
+_17242
+ = shading_position - frameUniforms.b[3].xyz;
+_21088
+) * clamp(frameUniforms.wz.x - (dot(
+) * frameUniforms.wz.y), 0.0, 1.0);
+mp_copy_21088
+_14549
+ / max(
+, 0.0001);
+_13508
+ & 1u;
+_17533
+ == 1u)
+_15552
+ = clamp((dot(-lightsUniforms.a[
+][1].xyz, 
+) * lightsUniforms.a[
+][2].zw.x) + lightsUniforms.a[
+][2].zw.y, 0.0, 1.0);
+mp_copy_15552
+_12176
+ = Light(
+, lightsUniforms.a[
+][0].xyz, clamp(dot(
+), 0.0, 1.0), lightsUniforms.a[
+ & 16u) != 0u, 
+, int(floatBitsToUint(lightsUniforms.a[
+][3].w)));
+.channels & 
+) == 0)
+continue;
+_21217
+.NoL <= 0.0;
+_10924
+if (!
+.attenuation <= 0.0;
+_10339
+_15712
+_13764
+_14854
+ = cross(
+_12291
+ = clamp(dot(
+), 0.0, 1.0) * 
+_12225
+ / (dot(
+_13955
+ + ((((
+ * 0.31830987) + (((vec3(
+ * (1.0 - 
+), 7.7e-06)))) * 
+_17360
+if (CONFIG_DEBUG_FROXEL_VISUALIZATION)
+_21847
+ > 0u;
+_10925
+ = frameUniforms.fz != 0;
+[clamp(
+, 0u, 16u)], vec3(0.8));
+_2230
+_7677
+_7678
+_7679
+_8655
+_15040
+_23012
+_8816
+_14408
+_14863
+_14797
+_7683
+_14450
+_14185
+mp_copy_14185
+_22325
+_20816
+ = object_uniforms_flagsChannels & 255;
+_13070
+][0].xyz, clamp(dot(shading_normal, 
+_12468
+_20440
+_6244
+_11289
+.roughness / (dot(
+.diffuseColor * 0.31830987) + (((vec3(
+.f0 * (1.0 - 
+ + shading_NoV, 
+.roughness), 7.7e-06)))) * 
+.energyCompensation)) * 
+_10542
+struct ShadowData
+mat4 lightFromWorldMatrix;
+vec4 lightFromWorldZ;
+vec4 scissorNormalized;
+mediump float texelSizeAtOneMeter;
+mediump float bulbRadiusLs;
+mediump float nearOverFarMinusNear;
+mediump float normalBias;
+uint elvsm;
+mediump uint layer;
+mediump uint reserved1;
+mediump uint reserved2;
+layout(std140) uniform ShadowUniforms
+ShadowData a[128];
+} shadowUniforms;
+out vec4 vertex_lightSpacePosition;
+_21484
+ = clamp(dot(vertex_worldNormal, frameUniforms.mz), 0.0, 1.0);
+_14308
+ = vertex_worldPosition.xyz + (vertex_worldNormal * (sqrt(1.0 - (
+)) * shadowUniforms.a[0].normalBias));
+vertex_lightSpacePosition = (shadowUniforms.a[0].lightFromWorldMatrix[0] * 
+.x) + ((shadowUniforms.a[0].lightFromWorldMatrix[1] * 
+.y) + ((shadowUniforms.a[0].lightFromWorldMatrix[2] * 
+.z) + shadowUniforms.a[0].lightFromWorldMatrix[3]));
+struct ScreenSpaceRay
+highp vec3 ssRayStart;
+highp vec3 ssRayEnd;
+highp vec3 ssViewRayEnd;
+highp vec3 uvRayStart;
+highp vec3 uvRay;
+highp mat4 lightFromWorldMatrix;
+highp vec4 lightFromWorldZ;
+highp vec4 scissorNormalized;
+float texelSizeAtOneMeter;
+float bulbRadiusLs;
+float nearOverFarMinusNear;
+float normalBias;
+highp uint elvsm;
+uint layer;
+uint reserved1;
+uint reserved2;
+#ifndef SPIRV_CROSS_CONSTANT_ID_10
+#define SPIRV_CROSS_CONSTANT_ID_10 1
+const int CONFIG_SHADOW_SAMPLING_METHOD = SPIRV_CROSS_CONSTANT_ID_10;
+ = (CONFIG_SHADOW_SAMPLING_METHOD == 0);
+ = (CONFIG_SHADOW_SAMPLING_METHOD == 1);
+#ifndef SPIRV_CROSS_CONSTANT_ID_6
+#define SPIRV_CROSS_CONSTANT_ID_6 false
+const bool CONFIG_DEBUG_DIRECTIONAL_SHADOWMAP = SPIRV_CROSS_CONSTANT_ID_6;
+_24534
+uniform highp sampler2D sampler0_structure;
+uniform mediump sampler2DArrayShadow sampler0_shadowMap;
+in highp vec4 vertex_lightSpacePosition;
+vec3 shading_geometricNormal;
+_7348
+_14832
+_16404
+_14833
+_16405
+_14834
+_16406
+_11752
+_15795
+_15796
+_16782
+_21437
+_16783
+_16784
+_16785
+_24237
+mp_copy_24237
+_13045
+_20214
+_21402
+_10502
+_20882
+_11483
+_22542
+hp_copy_22542
+_12173
+_9738
+_7443
+_7099
+_8658
+_21372
+_14057
+_7045
+_19365
+_23181
+_14357
+_19593
+highp vec4 getCascadeLightSpacePosition(int cascade)
+if (cascade == 0)
+return vertex_lightSpacePosition;
+_11655
+ = clamp(dot(shading_geometricNormal, frameUniforms.mz), 0.0, 1.0);
+_25153
+ = shading_position + (shading_geometricNormal * (sqrt(1.0 - (
+)) * shadowUniforms.a[cascade].normalBias));
+return (shadowUniforms.a[cascade].lightFromWorldMatrix[0] * 
+.x) + ((shadowUniforms.a[cascade].lightFromWorldMatrix[1] * 
+.y) + ((shadowUniforms.a[cascade].lightFromWorldMatrix[2] * 
+.z) + shadowUniforms.a[cascade].lightFromWorldMatrix[3]));
+float shadow(bool DIRECTIONAL, mediump sampler2DArrayShadow shadowMap, int index, highp vec4 shadowPosition, highp float zLight)
+_8865
+ = shadowPosition.xyz * (1.0 / shadowPosition.w);
+_23076
+ = vec4(clamp(
+.xy, shadowUniforms.a[index].scissorNormalized.xy, shadowUniforms.a[index].scissorNormalized.zw), float(shadowUniforms.a[index].layer), clamp(
+.z, 0.0, 1.0));
+return texture(shadowMap, vec4(
+.xyz, 
+.w));
+_12340
+_13405
+ = vec2(vec3(textureSize(shadowMap, 0)).xy);
+_22027
+ = vec2(1.0) / 
+_18768
+.xy, vec2(-1.0), vec2(2.0));
+_18620
+_11981
+.xy * 
+) + vec2(0.5);
+_23673
+ = (floor(
+) - vec2(0.5)) * 
+_11641
+ = fract(
+_23100
+_16030
+ = 2.0 * 
+_25253
+ = vec2(3.0 - 
+, 1.0 + 
+_13357
+_15551
+_15616
+_20462
+_7775
+_20463
+_7776
+_7924
+ = vec2(((2.0 - 
+) / 
+) - 1.0, (
+) + 1.0) * 
+_9030
+_14243
+_6394
+_10324
+ = float(shadowUniforms.a[index].layer);
+_19330
+.z, 0.0, 1.0);
+_23072
+ + vec2(
+), shadowUniforms.a[index].scissorNormalized.xy, shadowUniforms.a[index].scissorNormalized.zw), 
+_14548
+_23073
+_23074
+_23075
+return ((((0.0 + ((
+) * texture(shadowMap, vec4(
+.w)))) + ((
+.w)))) * 0.0625;
+_21987
+_22425
+mp_copy_22425
+_19149
+.NoL;
+ <= 0.0)
+_17653
+ > 0.0)
+ivec4 
+_16157
+ = ivec4(greaterThan(frameUniforms.tz, vec4(((frameUniforms.a[0] * shading_position.x) + ((frameUniforms.a[1] * shading_position.y) + ((frameUniforms.a[2] * shading_position.z) + frameUniforms.a[3]))).z)));
+_11701
+ = clamp(((
+.w, 0, (frameUniforms.uz & 15) - 1);
+_14560
+if (((frameUniforms.rz & 1) != int(0u)) && ((frameUniforms.uz & ((1 << 
+) << 8)) != int(0u)))
+_20464
+highp vec4 param = getCascadeLightSpacePosition(
+highp float param_1 = 0.0;
+_11507
+ = dot(transpose(frameUniforms.a)[2].xyz, shading_position - frameUniforms.b[3].xyz);
+ = 1.0 - ((1.0 - shadow(true, sampler0_shadowMap, 
+, param, param_1)) * clamp(frameUniforms.qz.x - ((
+) * frameUniforms.qz.y), 0.0, 1.0));
+_6532
+if (((frameUniforms.rz & 2) != 0) && (
+ > 0.0))
+_7373
+if ((object_uniforms_flagsChannels & 1024) != 0)
+_9787
+ = (frameUniforms.rz >> 8) & 255;
+_7921
+ = frameUniforms.f[0] * vec4(shading_position, 1.0);
+_9310
+ = frameUniforms.f[0] * vec4(shading_position + (
+ * frameUniforms.sz), 1.0);
+_16123
+ + (frameUniforms.c * vec4(0.0, 0.0, frameUniforms.sz, 0.0));
+_17702
+.xyz * (1.0 / 
+_17703
+_23088
+ = vec3((
+.xy * 0.5) + vec2(0.5), 
+ScreenSpaceRay 
+_20529
+ = ScreenSpaceRay(
+.w), 
+, vec3((
+.z) - 
+_24134
+.uvRayStart;
+_19419
+.uvRay;
+_16126
+ = 1.0 / float(
+hp_copy_16126
+_23336
+.ssViewRayEnd.z - 
+.ssRayStart.z) * 
+_19303
+ = fract(52.982918 * fract(dot(gl_FragCoord.xy, vec2(0.06711056, 0.00583715))));
+mp_copy_19303
+_22740
+ - 0.5;
+hp_copy_22740
+_8008
+_9885
+_23769
+) + 
+ = 0;
+_7527
+_23925
+_25115
+for (;;)
+ + (
+if (abs(
+ - (textureLod(sampler0_structure, 
+.xy, 0.0).x - 
+.z)) < 
+break;
+ += 
+ = 0.0;
+_15703
+ = max((abs(
+.xy - vec2(0.5)) * 12.0) - vec2(5.0), vec2(0.0));
+ * clamp(1.0 - dot(
+_10580
+_10112
+_17273
+_22148
+_8669
+_9124
+_9058
+_21015
+shading_geometricNormal = normalize(
+_8234
+shading_normal = shading_geometricNormal;
+_7281
+mp_copy_7281
+if (CONFIG_DEBUG_DIRECTIONAL_SHADOWMAP)
+_15627
+ = fragColor.w;
+_19324
+_6531
+ = getCascadeLightSpacePosition(
+_20542
+.xy * (1.0 / 
+_6712
+if (any(notEqual(
+.xy, clamp(
+.xy, vec2(0.0), vec2(1.0)))))
+fragColor = mix(fragColor, vec4(1.0, 0.0, 1.0, 1.0) * 
+, vec4(0.2));
+_15855
+ = vec2(vec3(textureSize(sampler0_shadowMap, 0)).xy);
+_14398
+ = float((int(floor(
+.x * 
+.x)) ^ int(floor(
+.y * 
+.y))) & 1) * 0.2;
+mp_copy_14398
+fragColor = mix(fragColor, vec4(vec3(
+), vec4(0.5));
+_1447
+_15903
+_6248
+_20189
+_15303
+_20190
+_15304
+_20191
+_15305
+_17109
+_14695
+_14696
+_15682
+_7723
+_15683
+_15684
+_15685
+_23137
+mp_copy_23137
+_11945
+_19114
+_20302
+_9403
+_19782
+_10383
+_21442
+hp_copy_21442
+_17530
+_15095
+_12800
+_25070
+_14015
+_20272
+_12957
+_25016
+_18265
+_22081
+_13257
+_18493
+int getPointLightFace(highp vec3 r)
+_21013
+ = abs(r.x);
+_12641
+ = abs(r.y);
+_24319
+ = max(
+, max(
+, abs(r.z)));
+ == 
+return (r.x >= 0.0) ? 0 : 1;
+return (r.y >= 0.0) ? 2 : 3;
+return (r.z >= 0.0) ? 4 : 5;
+_7765
+_21976
+_11240
+_12305
+_20927
+_17668
+_17520
+_10881
+_22573
+_9387
+_14930
+_24153
+_12257
+_14452
+_14515
+_19362
+_6675
+_19363
+_6677
+_6824
+_7930
+_13143
+_24365
+_9224
+_18230
+_21972
+_13448
+_21973
+_13449
+_21974
+_21975
+_14451
+_13842
+_15153
+_8952
+_22047
+_14344
+_20298
+][3].w);
+_8444
+_21945
+ = int((
+ >> 8u) & 255u);
+_8989
+ == 1u;
+ = dot(shadowUniforms.a[
+].lightFromWorldZ, vec4(shading_position, 1.0));
+ & 65536u) != 0u, (
+, int(
+_22702
+mp_copy_22702
+.attenuation;
+_7669
+.direction;
+_7670
+.zLight;
+_7671
+.castsShadows;
+_7672
+.contactShadows;
+_7673
+.lightType;
+_9904
+.shadowIndex;
+mp_copy_9904
+.channels;
+ <= 0.0;
+_11178
+_11210
+_21511
+_10054
+_10455
+hp_copy_7755
+_7755
+_10303
+ == 0u)
+_8099
+ + getPointLightFace(shading_position - 
+_10644
+ = shadowUniforms.a[
+].normalBias;
+hp_copy_10644
+_19881
+ = shading_position + (
+ * (sqrt(1.0 - (
+)) * (
+ = (shadowUniforms.a[
+].lightFromWorldMatrix[0] * 
+.x) + ((shadowUniforms.a[
+].lightFromWorldMatrix[1] * 
+.y) + ((shadowUniforms.a[
+].lightFromWorldMatrix[2] * 
+.z) + shadowUniforms.a[
+].lightFromWorldMatrix[3]));
+ = shadow(false, sampler0_shadowMap, 
+_10092
+_11629
+ && (
+_11251
+_13709
+if ((objectUniforms.a[instance_index].flagsChannels & 1024) != 0)
+_7121
+_11088
+_12477
+_19290
+_20869
+_20871
+_7184
+_23696
+_8230
+_22586
+_19293
+hp_copy_19293
+_7432
+_22470
+mp_copy_22470
+_6837
+hp_copy_6837
+_7865
+_11177
+_13052
+_10694
+_8021
+_9211
+_18870
+ * (1.0 - (
+), 0.0, 1.0)));
+_13897
+.colorIntensity, 
+_20860
+_10926
+_2164
+_11416
+_9357
+_16841
+_18412
+_16842
+_18413
+_16843
+_18414
+_13761
+_17804
+_17805
+_18791
+_23446
+_18792
+_18793
+_18794
+_19789
+mp_copy_19789
+_8597
+_22223
+_16954
+_12511
+_16434
+_13492
+_24551
+hp_copy_24551
+_14182
+_11747
+_9452
+_9110
+_10667
+_23381
+_9609
+_21668
+_21374
+_18733
+_9909
+_15145
+_10555
+_24053
+_10874
+_25085
+_14349
+_17579
+_14320
+_20629
+_13990
+_19225
+_7193
+_25109
+_18039
+_8194
+_15366
+_17560
+_17624
+_16014
+_22398
+_16015
+_22399
+_9933
+_23653
+_9795
+_21017
+_24947
+_14882
+_25081
+_10100
+_25082
+_10101
+_25083
+_25084
+_17539
+_17977
+mp_copy_17977
+_21158
+_19662
+_18166
+_7253
+_16570
+_16016
+_7059
+_8540
+_9382
+_24410
+_9930
+_11319
+_11675
+_19711
+_19712
+_18640
+_22538
+_14971
+_11678
+hp_copy_11678
+_6274
+_21312
+mp_copy_21312
+_18292
+hp_copy_18292
+_6707
+_10017
+_11894
+_9536
+_6863
+_20667
+_17712
+_12590
+_12119
+_19282
+_24157
+_10678
+_23747
+_11068
+_16567
+_24122
+_9293
+_8357
+_14453
+_22703
+mp_copy_22703
+_7680
+_7681
+_7682
+_7684
+_11209
+_21131
+ = clamp(dot(shading_geometricNormal, 
+_16445
+_12273
+struct BoneData
+mat3x4 transform;
+vec3 cof0;
+float cof1x;
+struct Constants
+int morphingBufferOffset;
+mat3 
+layout(std140) uniform BonesUniforms
+BoneData a[256];
+} bonesUniforms;
+layout(std140) uniform MorphingUniforms
+mediump vec4 a[256];
+} morphingUniforms;
+uniform highp sampler2D sampler1_indicesAndWeights;
+uniform Constants pushConstants;
+uniform highp sampler2DArray sampler1_positions;
+uniform highp isampler2DArray sampler1_tangents;
+layout(location = 5) in uvec4 mesh_bone_indices;
+layout(location = 6) in vec4 mesh_bone_weights;
+void skinPosition(inout vec3 p, uvec4 ids, vec4 weights)
+if (weights.w >= 0.0)
+mat4x3 
+_10073
+ = transpose(bonesUniforms.a[ids.x].transform);
+_10074
+ = transpose(bonesUniforms.a[ids.y].transform);
+_10075
+ = transpose(bonesUniforms.a[ids.z].transform);
+_10076
+ = transpose(bonesUniforms.a[ids.w].transform);
+p = (((((
+[0] * p.x) + ((
+[1] * p.y) + ((
+[2] * p.z) + 
+[3]))) * weights.x) + (((
+[3]))) * weights.y)) + (((
+[3]))) * weights.z)) + (((
+[3]))) * weights.w);
+_10077
+_10078
+_10079
+_20905
+ = uint((-weights.w) - 1.0);
+_24561
+ + (ids.w - 3u);
+ = ((((
+[3]))) * weights.z);
+_9860
+_16147
+ = texelFetch(sampler1_indicesAndWeights, ivec2(int(
+ % 2048u), int(
+ / 2048u)), 0).xy;
+_10080
+ = transpose(bonesUniforms.a[uint(
+.x)].transform);
+ += (((
+[3]))) * 
+p = 
+void skinNormal(inout vec3 n, uvec4 ids, vec4 weights)
+_8102
+[0] = bonesUniforms.a[ids.x].cof0;
+[1] = vec3(bonesUniforms.a[ids.x].cof1x, (bonesUniforms.a[ids.x].transform[0].x * bonesUniforms.a[ids.x].transform[2].z) - (bonesUniforms.a[ids.x].transform[0].z * bonesUniforms.a[ids.x].transform[2].x), (bonesUniforms.a[ids.x].transform[0].z * bonesUniforms.a[ids.x].transform[1].x) - (bonesUniforms.a[ids.x].transform[0].x * bonesUniforms.a[ids.x].transform[1].z));
+[2] = vec3((bonesUniforms.a[ids.x].transform[1].x * bonesUniforms.a[ids.x].transform[2].y) - (bonesUniforms.a[ids.x].transform[1].y * bonesUniforms.a[ids.x].transform[2].x), (bonesUniforms.a[ids.x].transform[0].y * bonesUniforms.a[ids.x].transform[2].x) - (bonesUniforms.a[ids.x].transform[0].x * bonesUniforms.a[ids.x].transform[2].y), (bonesUniforms.a[ids.x].transform[0].x * bonesUniforms.a[ids.x].transform[1].y) - (bonesUniforms.a[ids.x].transform[0].y * bonesUniforms.a[ids.x].transform[1].x));
+_8103
+[0] = bonesUniforms.a[ids.y].cof0;
+[1] = vec3(bonesUniforms.a[ids.y].cof1x, (bonesUniforms.a[ids.y].transform[0].x * bonesUniforms.a[ids.y].transform[2].z) - (bonesUniforms.a[ids.y].transform[0].z * bonesUniforms.a[ids.y].transform[2].x), (bonesUniforms.a[ids.y].transform[0].z * bonesUniforms.a[ids.y].transform[1].x) - (bonesUniforms.a[ids.y].transform[0].x * bonesUniforms.a[ids.y].transform[1].z));
+[2] = vec3((bonesUniforms.a[ids.y].transform[1].x * bonesUniforms.a[ids.y].transform[2].y) - (bonesUniforms.a[ids.y].transform[1].y * bonesUniforms.a[ids.y].transform[2].x), (bonesUniforms.a[ids.y].transform[0].y * bonesUniforms.a[ids.y].transform[2].x) - (bonesUniforms.a[ids.y].transform[0].x * bonesUniforms.a[ids.y].transform[2].y), (bonesUniforms.a[ids.y].transform[0].x * bonesUniforms.a[ids.y].transform[1].y) - (bonesUniforms.a[ids.y].transform[0].y * bonesUniforms.a[ids.y].transform[1].x));
+_8104
+[0] = bonesUniforms.a[ids.z].cof0;
+[1] = vec3(bonesUniforms.a[ids.z].cof1x, (bonesUniforms.a[ids.z].transform[0].x * bonesUniforms.a[ids.z].transform[2].z) - (bonesUniforms.a[ids.z].transform[0].z * bonesUniforms.a[ids.z].transform[2].x), (bonesUniforms.a[ids.z].transform[0].z * bonesUniforms.a[ids.z].transform[1].x) - (bonesUniforms.a[ids.z].transform[0].x * bonesUniforms.a[ids.z].transform[1].z));
+[2] = vec3((bonesUniforms.a[ids.z].transform[1].x * bonesUniforms.a[ids.z].transform[2].y) - (bonesUniforms.a[ids.z].transform[1].y * bonesUniforms.a[ids.z].transform[2].x), (bonesUniforms.a[ids.z].transform[0].y * bonesUniforms.a[ids.z].transform[2].x) - (bonesUniforms.a[ids.z].transform[0].x * bonesUniforms.a[ids.z].transform[2].y), (bonesUniforms.a[ids.z].transform[0].x * bonesUniforms.a[ids.z].transform[1].y) - (bonesUniforms.a[ids.z].transform[0].y * bonesUniforms.a[ids.z].transform[1].x));
+_8105
+[0] = bonesUniforms.a[ids.w].cof0;
+[1] = vec3(bonesUniforms.a[ids.w].cof1x, (bonesUniforms.a[ids.w].transform[0].x * bonesUniforms.a[ids.w].transform[2].z) - (bonesUniforms.a[ids.w].transform[0].z * bonesUniforms.a[ids.w].transform[2].x), (bonesUniforms.a[ids.w].transform[0].z * bonesUniforms.a[ids.w].transform[1].x) - (bonesUniforms.a[ids.w].transform[0].x * bonesUniforms.a[ids.w].transform[1].z));
+[2] = vec3((bonesUniforms.a[ids.w].transform[1].x * bonesUniforms.a[ids.w].transform[2].y) - (bonesUniforms.a[ids.w].transform[1].y * bonesUniforms.a[ids.w].transform[2].x), (bonesUniforms.a[ids.w].transform[0].y * bonesUniforms.a[ids.w].transform[2].x) - (bonesUniforms.a[ids.w].transform[0].x * bonesUniforms.a[ids.w].transform[2].y), (bonesUniforms.a[ids.w].transform[0].x * bonesUniforms.a[ids.w].transform[1].y) - (bonesUniforms.a[ids.w].transform[0].y * bonesUniforms.a[ids.w].transform[1].x));
+n = (((normalize(
+ * n) * weights.x) + (normalize(
+ * n) * weights.y)) + (normalize(
+ * n) * weights.z)) + (normalize(
+ * n) * weights.w);
+_8106
+_8107
+_8108
+_19231
+_22887
+_12132
+ = ((normalize(
+ * n) * weights.z);
+_8995
+_20930
+_22222
+ = uint(
+_8109
+[0] = bonesUniforms.a[
+].cof0;
+[1] = vec3(bonesUniforms.a[
+].cof1x, (bonesUniforms.a[
+].transform[0].x * bonesUniforms.a[
+].transform[2].z) - (bonesUniforms.a[
+].transform[0].z * bonesUniforms.a[
+].transform[2].x), (bonesUniforms.a[
+].transform[1].x) - (bonesUniforms.a[
+].transform[1].z));
+[2] = vec3((bonesUniforms.a[
+].transform[1].x * bonesUniforms.a[
+].transform[2].y) - (bonesUniforms.a[
+].transform[1].y * bonesUniforms.a[
+].transform[0].y * bonesUniforms.a[
+].transform[2].x) - (bonesUniforms.a[
+].transform[2].y), (bonesUniforms.a[
+].transform[1].y) - (bonesUniforms.a[
+].transform[1].x));
+ += (normalize(
+ * n) * 
+n = 
+_10467
+ = (objectUniforms.a[instance_index].flagsChannels & 512) != 0;
+_17727
+ = gl_VertexID + pushConstants.morphingBufferOffset;
+ivec3 
+_11175
+ = ivec3(
+ % 2048, 
+ / 2048, 0);
+ = mesh_position;
+for (int 
+ = 0; 
+ < objectUniforms.a[instance_index].morphTargetCount; 
+if (morphingUniforms.a[
+].x != 0.0)
+_13091
+ + (texelFetch(sampler1_positions, 
+, 0) * morphingUniforms.a[
+].x);
+ = (objectUniforms.a[instance_index].flagsChannels & 256) != 0;
+_17706
+_21949
+skinPosition(
+, mesh_bone_indices, mesh_bone_weights);
+_15341
+, (objectUniforms.a[instance_index].worldFromModelMatrix[0] * 
+.xyz.x) + ((objectUniforms.a[instance_index].worldFromModelMatrix[1] * 
+.xyz.y) + ((objectUniforms.a[instance_index].worldFromModelMatrix[2] * 
+.xyz.z) + objectUniforms.a[instance_index].worldFromModelMatrix[3])));
+_11761
+ = (vec3(0.0, 0.0, 1.0) + ((vec3(2.0, -2.0, -2.0) * mesh_tangents.x) * mesh_tangents.zwx)) + ((vec3(2.0, 2.0, -2.0) * mesh_tangents.y) * mesh_tangents.wzy);
+_13053
+_11252
+_13710
+_7866
+_13092
+_7813
+ = vec4(texelFetch(sampler1_tangents, 
+, 0)) * 3.051851e-05;
+ + ((((vec3(0.0, 0.0, 1.0) + ((vec3(2.0, -2.0, -2.0) * 
+.x) * 
+.zwx)) + ((vec3(2.0, 2.0, -2.0) * 
+.y) * 
+.wzy)) - 
+) * morphingUniforms.a[
+_6269
+vec3 param = 
+skinNormal(param, mesh_bone_indices, mesh_bone_weights);
+ = param;
+_6974
+ = objectUniforms.a[instance_index].worldFromModelNormalMatrix * 
+_8686
+_8687
+_8688
+_8689
+_8690
+_8691
+_8692
+_19518
+_23174
+_11108
+_8473
+_14760
+_8693
+_6715
+_6716
+_6717
+_6718
+_6719
+_6720
+_6721
+_17844
+_21500
+_10745
+_12603
+_7608
+_19543
+_20835
+_6722
+ = frameUniforms.f[0] * MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), 
+, (objectUniforms.a[instance_index].worldFromModelMatrix[0] * mesh_position.xyz.x) + ((objectUniforms.a[instance_index].worldFromModelMatrix[1] * mesh_position.xyz.y) + ((objectUniforms.a[instance_index].worldFromModelMatrix[2] * mesh_position.xyz.z) + objectUniforms.a[instance_index].worldFromModelMatrix[3]))).worldPosition;
+_6678
+_6679
+_6680
+_6681
+_6682
+_6683
+_23966
+_21165
+_9099
+_6464
+_19208
+_6684
+if ((objectUniforms.a[instance_index].flagsChannels & 512) != 0)
+if ((objectUniforms.a[instance_index].flagsChannels & 256) != 0)
+_8553
+.xyz.z) + objectUniforms.a[instance_index].worldFromModelMatrix[3]))).worldPosition;
+uniform mediump samplerCube sampler0_fog;
+_18826
+_7239
+_8810
+_7240
+_8811
+_7241
+_8812
+_23230
+_8202
+_8203
+_9189
+_13844
+_9190
+_9191
+_9192
+_10187
+mp_copy_10187
+_18066
+_12621
+_7352
+_21980
+_13289
+_22961
+_14949
+hp_copy_14949
+_23651
+_23464
+_21169
+_20825
+_22384
+_9570
+_21326
+_14314
+_7563
+_11379
+_21626
+_7791
+vec4 fog(inout vec4 color, highp vec3 view)
+_23822
+ = length(view);
+ < frameUniforms.czz)
+return color;
+ > frameUniforms.gzz)
+_23190
+ = frameUniforms.fzz * view.y;
+_23306
+) > 0.00125)
+ = (frameUniforms.bzz.z - (frameUniforms.bzz.x * exp(frameUniforms.bzz.y - 
+))) / 
+ = frameUniforms.bzz.z;
+_24066
+ = exp(-(
+ * max(
+ - frameUniforms.czz, 0.0)));
+mp_copy_24066
+_20561
+ = min(1.0 - 
+, frameUniforms.dzz);
+_16544
+if (frameUniforms.izz > 0.0)
+_22046
+ * frameUniforms.lzz) - frameUniforms.mzz;
+mp_copy_22046
+_24148
+ = unpackHalf2x16(frameUniforms.ezz);
+ = frameUniforms.hzz * textureLod(sampler0_fog, transpose(mat3(frameUniforms.h[0].xyz, frameUniforms.h[1].xyz, frameUniforms.h[2].xyz)) * view, mix(
+.x, clamp(
+, 0.0, 1.0))).xyz;
+ = frameUniforms.hzz;
+_23695
+ * (frameUniforms.jz * 
+_17578
+if (frameUniforms.kzz > 0.0)
+_16337
+ - frameUniforms.jzz, 0.0)));
+mp_copy_16337
+_18529
+ = max(dot(normalize(view), frameUniforms.mz), 0.0);
+mp_copy_18529
+ + ((frameUniforms.oz.xyz * frameUniforms.oz.w) * (pow(
+, frameUniforms.kzz) * (1.0 - 
+_13367
+ = color;
+_24873
+.xyz * (1.0 - 
+)) + 
+color.x = 
+color.y = 
+color.z = 
+vec4 param = fragColor;
+highp vec3 param_1 = frameUniforms.nzz * (shading_position - frameUniforms.b[3].xyz);
+_13373
+ = fog(param, param_1);
+fragColor = 
+_15335
+_22819
+_24390
+_22820
+_24391
+_22821
+_24392
+_19739
+_23782
+_23783
+_24769
+_10353
+_24770
+_24771
+_24772
+_6696
+mp_copy_6696
+_14575
+_21744
+_22932
+_18489
+_22412
+_19470
+_11458
+hp_copy_11458
+_20160
+_17725
+_15430
+_15086
+_16645
+_10288
+_15587
+_8575
+_20895
+_24711
+_15887
+_21123
+_23517
+_17288
+_25260
+_11064
+_16656
+_10654
+_17045
+_22545
+_1443
+_13661
+_21145
+_22716
+_21146
+_22717
+_21147
+_22718
+_18065
+_22108
+_22109
+_23095
+_8679
+_23096
+_23097
+_23098
+_24093
+mp_copy_24093
+_12901
+_7456
+_21258
+_16815
+_8124
+_17796
+_9784
+hp_copy_9784
+_18486
+_16051
+_13756
+_13412
+_8614
+_13913
+_6901
+_6607
+_23037
+_14213
+_19449
+_21516
+_21632
+_22392
+mp_copy_22392
+_6273
+_14870
+_20372
+mp_copy_20372
+_22474
+_22022
+_15904
+_14663
+mp_copy_14663
+_16855
+mp_copy_16855
+_11693
+_10585
+_2467
+_21843
+_15614
+_23586
+_9390
+_14982
+_15437
+_15371
+_22290
+_24745
+_19615
+_14729
+_19616
+_14730
+_19617
+_14731
+_16535
+_20578
+_20579
+_21565
+_7149
+_21566
+_21567
+_21568
+_22563
+mp_copy_22563
+_11371
+_18540
+_19728
+_15285
+_16266
+_8254
+hp_copy_8254
+_16956
+_14521
+_12226
+_11882
+_13441
+_19698
+_12383
+_24442
+_17691
+_21507
+_12683
+_17919
+_13648
+_17123
+_11731
+_20353
+_17094
+_23403
+_16764
+_21999
+_9967
+_14356
+_10965
+_18140
+_13877
+_20398
+_18788
+_25172
+_18789
+_25173
+_6250
+_7356
+_12569
+_23791
+_8650
+_17656
+_21398
+_12874
+_21399
+_12875
+_21400
+_21401
+_20313
+_20751
+mp_copy_20751
+_23932
+_15979
+_20940
+_10027
+_12887
+_18790
+_9833
+_23928
+_8113
+_12704
+_14093
+_16028
+_16029
+_21414
+_6241
+_22460
+hp_copy_14453
+_21662
+_24086
+mp_copy_24086
+_21066
+hp_copy_21066
+_6334
+_9481
+_14668
+_24924
+_22251
+_23441
+_14029
+_15364
+_8438
+_15599
+_20474
+_13452
+_7450
+_13841
+_19341
+_20522
+_19891
+_20006
+_20766
+mp_copy_20766
+_23718
+_13244
+_18746
+mp_copy_18746
+_20848
+_20395
+_14278
+_13037
+mp_copy_13037
+_15229
+mp_copy_15229
+_10067
+_8959
+_13259
+_1716
+_13659
+_23645
+_18515
+_13629
+_18516
+_13630
+_18517
+_13631
+_15435
+_19478
+_19479
+_20465
+_25120
+_20466
+_20467
+_20468
+_21463
+mp_copy_21463
+_10271
+_17440
+_18628
+_18108
+_15166
+_7154
+hp_copy_7154
+_15856
+_13421
+_11126
+_10782
+_12341
+_18599
+_11283
+_23342
+_16591
+_20407
+_11583
+_16819
+_21587
+_13215
+_12548
+_20303
+_16023
+_10631
+_19253
+_15994
+_22303
+_15664
+_20899
+_8867
+_7712
+_13256
+_9865
+_17040
+_12777
+_19298
+_17688
+_24072
+_17689
+_24073
+_24221
+_6256
+_11469
+_22691
+_7550
+_16556
+_20299
+_11774
+_20300
+_11775
+_20301
+_18848
+_18216
+_18332
+_19092
+mp_copy_19092
+_22044
+_11570
+_17072
+mp_copy_17072
+_19174
+_18721
+_12604
+_11363
+mp_copy_11363
+_13555
+mp_copy_13555
+_8393
+_7285
+_2401
+_9171
+_7688
+_15167
+_16738
+_15168
+_16739
+_15169
+_16740
+_12087
+_16130
+_16133
+_17117
+_21772
+_17118
+_17119
+_17120
+_18115
+mp_copy_18115
+_6923
+_20549
+_15280
+_10837
+_21218
+_11818
+_22877
+hp_copy_22877
+_12508
+_7778
+_7434
+_8993
+_21707
+_7935
+_19994
+_19700
+_14692
+_19928
+_9200
+_23412
+_12675
+_13740
+_15905
+_19103
+_18956
+_12316
+_24008
+_11976
+_23435
+_16365
+_6517
+_13692
+_15886
+_15950
+_14340
+_8110
+_14341
+_8111
+_8259
+_21979
+_14578
+_19343
+_23273
+_13208
+_23408
+_8426
+_23409
+_8427
+_23410
+_23411
+_15865
+_16303
+mp_copy_16303
+_19484
+_17988
+_16492
+_24650
+_14895
+_20798
+_24456
+_6866
+_7708
+_10122
+_8256
+_9645
+_10001
+_18037
+_18038
+_16966
+_20864
+_18012
+_13297
+_10004
+hp_copy_10004
+_23671
+_19638
+mp_copy_19638
+_16618
+hp_copy_16618
+_8343
+_10220
+_24104
+_7862
+_18993
+_24260
+_16038
+_10916
+_10445
+_17608
+_22483
+_9004
+_9459
+_9393
+_21350
+_24696
+_9867
+_21545
+_19422
+_18906
+_19666
+mp_copy_19666
+_22618
+_12144
+_17646
+mp_copy_17646
+_19748
+_19295
+_13178
+_11937
+mp_copy_11937
+_14129
+mp_copy_14129
+_8967
+_7859
+_14454
+_14455
+layout(location = 0) out highp uvec2 outPicking;
+outPicking.x = uint(objectUniforms.a[
+].objectId);
+outPicking.y = floatBitsToUint(vertex_position.z / vertex_position.w);
+fragColor = vec4(0.0);
+uniform highp sampler2DArray sampler0_shadowMap;
+vec2 poissonDisk[64];
+_24076
+_12489
+_14060
+_12490
+_14061
+_12491
+_14062
+_9409
+_13453
+_14439
+_19094
+_14440
+_14441
+_14442
+mp_copy_15437
+_23316
+_17871
+_12602
+_8159
+_12082
+_9140
+_20199
+hp_copy_20199
+_9830
+_7395
+_24171
+_23828
+_6315
+_19029
+_24328
+_17317
+_17022
+_14381
+_24628
+_10793
+return (shadowUniforms.a[cascade].lightFromWorldMatrix[0] * shading_position.x) + ((shadowUniforms.a[cascade].lightFromWorldMatrix[1] * shading_position.y) + ((shadowUniforms.a[cascade].lightFromWorldMatrix[2] * shading_position.z) + shadowUniforms.a[cascade].lightFromWorldMatrix[3]));
+float ShadowSample_DPCF(bool DIRECTIONAL, mediump sampler2DArray map, highp vec4 scissorNormalized, uint layer, int index, highp vec4 shadowPosition, highp float zLight)
+_16597
+_7246
+ = dFdx(
+_21227
+ = dFdy(
+_15976
+ = inverse(transpose(mat2(vec2(
+.xy), vec2(
+.xy)))) * vec2(
+_13035
+if (DIRECTIONAL)
+ = shadowUniforms.a[index].bulbRadiusLs;
+ = shadowUniforms.a[index].bulbRadiusLs / zLight;
+_12092
+ = fract(52.982918 * fract(dot(gl_FragCoord.xy + vec2(frameUniforms.l), vec2(0.06711056, 0.00583715))));
+mp_copy_12092
+_15920
+ * 6.2831855;
+_12466
+ = vec2(cos(
+), sin(
+_20879
+mat2 
+_23737
+ = mat2(vec2(
+.y), vec2(-
+_13673
+_8086
+mp_copy_8086
+_19238
+ = (vec2(1.0) / vec2(vec3(textureSize(map, 0)).xy)) * 
+_22499
+_24357
+ = 0u; 
+ < 12u; )
+_15528
+ * (poissonDisk[
+] * 
+_13911
+ = textureLod(map, vec3(clamp(
+, scissorNormalized.xy, scissorNormalized.zw), float(layer)), 0.0);
+_8722
+_21773
+mp_copy_21773
+_8345
+ = step(
+ += (
+ == 0.0)
+_7138
+_12001
+ = ((shadowUniforms.a[index].nearOverFarMinusNear + 
+) / (shadowUniforms.a[index].nearOverFarMinusNear + 
+)) - 1.0;
+_22964
+ * 0.083333336;
+_20777
+ = (2.0 * 
+) - 1.0;
+_14296
+ = sign(
+_14332
+ = 1.0 - (
+return 1.0 - mix((0.5 * (
+ - (((
+))) + 0.5, 
+, clamp(
+ * frameUniforms.vz, 0.0, 1.0));
+float ShadowSample_PCSS(bool DIRECTIONAL, mediump sampler2DArray map, highp vec4 scissorNormalized, uint layer, int index, highp vec4 shadowPosition, highp float zLight)
+_12028
+ = vec2(vec3(textureSize(map, 0)).xy);
+_21072
+_19192
+_20470
+_16837
+_7439
+_12953
+mp_copy_12953
+_16781
+_13327
+_21740
+_24598
+_14533
+_8947
+mp_copy_8947
+_20099
+_16903
+_25218
+_20223
+ < 16u; )
+_16389
+_14772
+_9583
+_22634
+mp_copy_22634
+_9206
+_20613
+_6405
+_17217
+ * frameUniforms.vz));
+_15592
+_19414
+_16390
+_9599
+ = (clamp(
+, scissorNormalized.xy, scissorNormalized.zw) * 
+) - vec2(0.5);
+_15436
+highp ivec3 
+_18560
+ = ivec3(ivec2(
+), int(layer));
+_13850
+.x = texelFetchOffset(map, 
+, 0, ivec2(0, 1)).x;
+.y = texelFetchOffset(map, 
+, 0, ivec2(1)).x;
+.z = texelFetchOffset(map, 
+, 0, ivec2(1, 0)).x;
+.w = texelFetchOffset(map, 
+, 0, ivec2(0)).x;
+_7325
+ = step(vec4(dot(
+)), 
+ - vec4(
+_17880
+ += mix(mix(
+), mix(
+return 1.0 - (
+ * 0.0625);
+float shadow(bool DIRECTIONAL, highp sampler2DArray shadowMap, int index, highp vec4 shadowPosition, highp float zLight)
+if (frameUniforms.azz == 1u)
+_23999
+ = vec3(shadowPosition.xy * (1.0 / shadowPosition.w), shadowPosition.z);
+_21676
+ = texture(shadowMap, vec3(
+.xy, float(shadowUniforms.a[index].layer)));
+_20170
+ = exp(frameUniforms.xz * ((
+.z * 2.0) - 1.0));
+_17906
+_20971
+ = frameUniforms.yz * 
+_20193
+_22543
+.y - (
+_25258
+_8274
+ / (
+mp_copy_8274
+ = 1.0 - frameUniforms.zz;
+_11757
+) ? 1.0 : clamp((
+ - frameUniforms.zz) / 
+, 0.0, 1.0);
+mp_copy_11757
+_14399
+if (shadowUniforms.a[index].elvsm != 0u)
+_10975
+.zw;
+_14580
+ = (-1.0) / 
+_12091
+_7534
+_22544
+_25259
+_8369
+mp_copy_8369
+mp_copy_21945
+if (frameUniforms.azz == 2u)
+return ShadowSample_DPCF(DIRECTIONAL, shadowMap, shadowUniforms.a[index].scissorNormalized, shadowUniforms.a[index].layer, index, shadowPosition, zLight);
+if (frameUniforms.azz == 3u)
+return ShadowSample_PCSS(DIRECTIONAL, shadowMap, shadowUniforms.a[index].scissorNormalized, shadowUniforms.a[index].layer, index, shadowPosition, zLight);
+if (frameUniforms.azz == 0u)
+_6484
+return step(0.0, 
+.z - textureLod(shadowMap, vec3(clamp(
+.xy, shadowUniforms.a[index].scissorNormalized.xy, shadowUniforms.a[index].scissorNormalized.zw), float(shadowUniforms.a[index].layer)), 0.0).x);
+_13187
+_13625
+mp_copy_13625
+_16806
+_15310
+_13814
+_12217
+_11663
+_21778
+_23259
+_24101
+_20058
+_24649
+_6967
+_7323
+_15359
+_15360
+_14288
+_18187
+_15334
+_10619
+_7326
+hp_copy_7326
+_20993
+_16960
+mp_copy_16960
+_13940
+hp_copy_13940
+_7542
+_21426
+_24736
+_24255
+_16315
+_21582
+_13360
+_8238
+_7767
+_19805
+_6326
+_19395
+_12216
+poissonDisk = vec2[](vec2(0.511749, 0.547686), vec2(0.58929, 0.257224), vec2(0.165018, 0.57663), vec2(0.407692, 0.742285), vec2(0.707012, 0.646523), vec2(0.31463, 0.466825), vec2(0.801257, 0.485186), vec2(0.418136, 0.146517), vec2(0.579889, 0.0368284), vec2(0.79801, 0.140114), vec2(-0.0413185, 0.371455), vec2(-0.0529108, 0.627352), vec2(0.0821375, 0.882071), vec2(0.17308, 0.301207), vec2(-0.120452, 0.867216), vec2(0.371096, 0.916454), vec2(-0.178381, 0.146101), vec2(-0.276489, 0.550525), vec2(0.12542, 0.126643), vec2(-0.296654, 0.286879), vec2(0.261744, -0.00604975), vec2(-0.213417, 0.715776), vec2(0.425684, -0.153211), vec2(-0.480054, 0.321357), vec2(-0.0717878, -0.0250567), vec2(-0.328775, -0.169666), vec2(-0.394923, 0.130802), vec2(-0.553681, -0.176777), vec2(-0.722615, 0.120616), vec2(-0.693065, 0.309017), vec2(0.603193, 0.791471), vec2(-0.0754941, -0.297988), vec2(0.109303, -0.156472), vec2(0.260605, -0.280111), vec2(0.129731, -0.487954), vec2(-0.537315, 0.520494), vec2(-0.42758, 0.800607), vec2(0.77309, -0.0728102), vec2(0.908777, 0.328356), vec2(0.985341, 0.0759158), vec2(0.947536, -0.11837), vec2(-0.103315, -0.610747), vec2(0.337171, -0.584), vec2(0.210919, -0.720055), vec2(0.41894, -0.36769), vec2(-0.254228, -0.49368), vec2(-0.428562, -0.404037), vec2(-0.831732, -0.189615), vec2(-0.922642, 0.0888026), vec2(-0.865914, 0.427795), vec2(0.706117, -0.311662), vec2(0.545465, -0.520942), vec2(-0.695738, 0.664492), vec2(0.389421, -0.899007), vec2(0.48842, -0.708054), vec2(0.760298, -0.62735), vec2(-0.390788, -0.707388), vec2(-0.591046, -0.686721), vec2(-0.769903, -0.413775), vec2(-0.604457, -0.502571), vec2(-0.557234, 0.00451362), vec2(0.147572, -0.924353), vec2(-0.0662488, -0.892081), vec2(0.863832, -0.407206));
+_14504
+_13966
+_2657
+_20728
+_9141
+_10712
+_9142
+_10713
+_9143
+_10714
+_25132
+_10104
+_10105
+_11091
+_15746
+_11092
+_11093
+_11094
+_18546
+mp_copy_18546
+_19968
+_14523
+_9254
+_23882
+_15191
+_16851
+hp_copy_16851
+_6482
+_23118
+_20823
+_20479
+_22038
+_15681
+_8366
+_20425
+_13674
+_17490
+_8666
+_13902
+_16422
+_8050
+_14923
+_24643
+_19553
+_14302
+_11361
+_10418
+mp_copy_10418
+_14246
+_17249
+_19205
+_22063
+_11998
+_6412
+mp_copy_6412
+_17564
+_22684
+_13854
+_18694
+_7048
+_7485
+mp_copy_7485
+_6671
+_24535
+_10327
+_8676
+_12622
+_19115
+_10354
+_19398
+_11649
+_17518
+_15163
+_12222
+_11279
+mp_copy_11279
+_15107
+_11653
+_20066
+_22924
+_12859
+_7273
+mp_copy_7273
+_18425
+_21686
+_23544
+_18549
+_14715
+_13098
+_7911
+_20960
+mp_copy_20960
+_7532
+_6325
+_11188
+_15543
+_20375
+_17740
+_14716
+_14382
+_13762
+_16886
+_12177
+_24722
+_16206
+_20651
+_18328
+_23280
+_14558
+_24080
+_16845
+_6581
+_21910
+_11383
+mp_copy_11383
+_22430
+_8409
+mp_copy_8409
+_17509
+_7627
+_11232
+_15201
+_10643
+_6582
+_21911
+_11478
+mp_copy_11478
+_18596
+mp_copy_18596
+_22207
+].lightFromWorldMatrix[0] * shading_position.x) + ((shadowUniforms.a[
+].lightFromWorldMatrix[1] * shading_position.y) + ((shadowUniforms.a[
+].lightFromWorldMatrix[2] * shading_position.z) + shadowUniforms.a[
+_11630
+_363
+_23837
+_12250
+_13821
+_12251
+_13822
+_12252
+_13823
+_9170
+_13213
+_13214
+_14200
+_18855
+_14201
+_14202
+_14203
+_15198
+mp_copy_15198
+_23077
+_11183
+_12363
+_7920
+_11843
+_8901
+_19960
+hp_copy_19960
+_9591
+_7156
+_23588
+_25147
+_24089
+_17079
+_10326
+_14142
+_24389
+_10554
+_15497
+_25217
+_20127
+_14876
+_11935
+_10993
+mp_copy_10993
+_14820
+_11366
+_19779
+_22637
+_12572
+_6986
+mp_copy_6986
+_18138
+_23258
+_18262
+_14428
+_12811
+_7623
+_20673
+mp_copy_20673
+_7245
+_10901
+_21864
+_19677
+_13196
+_19689
+_10928
+_19972
+_24837
+_18092
+_19370
+_15737
+_12796
+_11853
+mp_copy_11853
+_12227
+_20640
+_23500
+_13433
+_7847
+mp_copy_7847
+_18999
+_22260
+_24118
+_19123
+_15289
+_8483
+_21534
+mp_copy_21534
+_19513
+_11762
+_16117
+_20949
+_18314
+_15290
+_14956
+_14338
+_17460
+_12750
+_6225
+_16780
+_17303
+_19931
+_17667
+_20732
+_13497
+_22304
+_25019
+_8035
+mp_copy_8035
+_6468
+_24133
+mp_copy_24133
+_14160
+_10736
+_11852
+_7295
+_22305
+_25020
+_8130
+mp_copy_8130
+_21705
+mp_copy_21705
+_6245
+_12948
+_13386
+mp_copy_13386
+_15071
+_13575
+_21733
+_11978
+_11424
+_21539
+_23020
+_23862
+_19819
+_6728
+_7084
+_8664
+_14049
+_17947
+_10380
+_7087
+hp_copy_7087
+_20754
+_16721
+mp_copy_16721
+_13701
+hp_copy_13701
+_7303
+_21187
+_24497
+_24016
+_16076
+_21343
+_6664
+_7999
+_7528
+_14691
+_19566
+_25158
+_19156
+_6476
+_19531
+_23773
+_16380
+_8031
+_10011
+ = frameUniforms.f[0] * 
+vertex_worldPosition.w = ((((-(frameUniforms.a * 
+).z) * frameUniforms.t) - frameUniforms.u) * 2.0) - 1.0;
+layout(location = 0) out highp vec4 fragColor;
+_16219
+ = exp(frameUniforms.xz * vertex_worldPosition.w);
+_15380
+fragColor.x = 
+fragColor.y = 
+_20595
+fragColor.z = 
+fragColor.w = 
+_11173
+_11174
+_11179
+_11180
+_22005
+_6590
+_10960
+_17247
+_11181
+_22402
+_10815
+_12387
+_10816
+_12388
+_10817
+_12389
+_7735
+_11778
+_11779
+_12765
+_17420
+_12766
+_12767
+_12768
+_20220
+mp_copy_20220
+_21642
+_16197
+_6485
+_16865
+_7466
+_18525
+hp_copy_18525
+_8156
+_24792
+_22497
+_22153
+_23712
+_17356
+_22654
+_15642
+_15348
+_19164
+_10340
+_15576
+_20434
+_21801
+_16550
+_12666
+mp_copy_12666
+_16494
+_13040
+_21453
+_24311
+_8660
+mp_copy_8660
+_19812
+_24931
+_19936
+_16104
+_9296
+_22347
+mp_copy_22347
+_8919
+_20326
+_12575
+_23538
+_21351
+_14906
+_21646
+_7440
+_19766
+_21044
+_10954
+_8013
+_7070
+mp_copy_7070
+_17355
+_13901
+_15858
+_9521
+mp_copy_9521
+_14216
+_17477
+_16963
+_15346
+_10157
+_23208
+mp_copy_23208
+_9781
+_6979
+_11334
+_16166
+_19988
+_16964
+_10173
+_16010
+_19134
+_7968
+_20513
+_18454
+_20002
+_18496
+_16232
+_19297
+_18520
+_8255
+_23584
+_6600
+mp_copy_6600
+_10083
+mp_copy_10083
+_12725
+_9301
+_12906
+_10417
+_24932
+_23585
+_20270
+mp_copy_20270
+_23881
+_17970
+_18408
+mp_copy_18408
+_15132
+_13636
+_12141
+_10544
+_16446
+_20104
+_21585
+_22427
+_24841
+_22975
+_24364
+_12107
+_13685
+_13686
+_12614
+_16512
+_13660
+_8945
+_24723
+hp_copy_24723
+_19319
+_15286
+mp_copy_15286
+_12266
+hp_copy_12266
+_19752
+_23062
+_24939
+_22581
+_14641
+_19908
+_11686
+_6564
+_25164
+_18131
+_23723
+_24178
+_24112
+_16998
+_2926
+_19054
+_13924
+_9038
+_13925
+_9039
+_13926
+_9040
+_10844
+_14887
+_14888
+_15874
+_15875
+_15876
+_15877
+_16872
+mp_copy_16872
+_12849
+_14037
+_9594
+_13517
+_10576
+_21634
+hp_copy_21634
+_11265
+_8830
+_6535
+_25262
+_7750
+_14007
+_6692
+_18751
+_12000
+_15816
+_6992
+_12228
+_16996
+_8624
+_14337
+_18977
+_16654
+_21605
+_22406
+_15171
+_23978
+_20236
+_9709
+mp_copy_9709
+_8142
+_6735
+mp_copy_6735
+_15834
+_12410
+_13526
+_8970
+_23979
+_20237
+_9804
+mp_copy_9804
+_16922
+mp_copy_16922
+_7919
+_600
+_22163
+_12147
+_10577
+_12148
+_10578
+_12150
+_7496
+_11539
+_11540
+_12526
+_17181
+_12527
+_12528
+_12530
+_13524
+mp_copy_13524
+_21403
+_15958
+_10689
+_6246
+_16626
+_7227
+_18286
+hp_copy_18286
+_7917
+_24553
+_22258
+_21914
+_23473
+_17116
+_22415
+_15403
+_15109
+_22715
+_8880
+_9614
+_19334
+_20701
+_15450
+_12509
+_11566
+mp_copy_11566
+_15394
+_11940
+_23211
+_13146
+_7560
+mp_copy_7560
+_18712
+_23831
+_18836
+_15002
+_13385
+_8196
+_21247
+mp_copy_21247
+_7819
+_6612
+_11475
+_22438
+_20251
+_13770
+_13806
+_11502
+_20546
+_6340
+_18666
+_19944
+_16311
+_6913
+_12427
+mp_copy_12427
+_16255
+_12801
+_14757
+_8421
+mp_copy_8421
+_19573
+_16377
+_24692
+_13240
+_15863
+_9057
+mp_copy_22108
+_8680
+_20087
+_24950
+_16691
+_15066
+_18889
+_15864
+_9073
+_14910
+_18034
+_6867
+_19413
+_17354
+_22086
+_19763
+_18257
+_15993
+_19058
+_18280
+_20630
+_23346
+_6361
+mp_copy_6361
+_23865
+_9844
+mp_copy_9844
+_12486
+_9062
+_12667
+_10178
+_24693
+_20631
+_23347
+_6456
+mp_copy_6456
+_20031
+mp_copy_20031
+_23642
+_11274
+_11712
+mp_copy_11712
+_14893
+_13397
+_11901
+_20059
+_10304
+_9751
+_19865
+_21346
+_22188
+_24602
+_22736
+_24125
+_24481
+_13446
+_13447
+_12375
+_16273
+_8706
+_24484
+hp_copy_24484
+_19080
+_15047
+mp_copy_15047
+_12027
+hp_copy_12027
+_22823
+_24700
+_22342
+_14402
+_19669
+_11447
+_24925
+_13018
+_17892
+_17482
+_23873
+_10305
+_20105
+_24347
+#extension GL_EXT_clip_cull_distance : require
+#ifndef SPIRV_CROSS_CONSTANT_ID_8
+#define SPIRV_CROSS_CONSTANT_ID_8 2
+const int CONFIG_STEREO_EYE_COUNT = SPIRV_CROSS_CONSTANT_ID_8;
+ = instance_index / CONFIG_STEREO_EYE_COUNT;
+_115
+, (objectUniforms.a[
+].worldFromModelMatrix[0] * mesh_position.xyz.x) + ((objectUniforms.a[
+].worldFromModelMatrix[1] * mesh_position.xyz.y) + ((objectUniforms.a[
+].worldFromModelMatrix[2] * mesh_position.xyz.z) + objectUniforms.a[
+].worldFromModelMatrix[3])));
+_116
+_117
+_129
+ = objectUniforms.a[
+].worldFromModelNormalMatrix * ((vec3(0.0, 0.0, 1.0) + ((vec3(2.0, -2.0, -2.0) * mesh_tangents.x) * mesh_tangents.zwx)) + ((vec3(2.0, 2.0, -2.0) * mesh_tangents.y) * mesh_tangents.wzy));
+_131
+_143
+ = frameUniforms.f[instance_index % CONFIG_STEREO_EYE_COUNT] * MaterialVertexInputs(
+_145
+ = instance_index % CONFIG_STEREO_EYE_COUNT;
+_146
+ = float(CONFIG_STEREO_EYE_COUNT);
+_147
+ = 2.0 / 
+_151
+ * float(
+.x * (1.0 / 
+.x + ((((-1.0) + (
+ / 2.0)) + 
+gl_ClipDistance[0] = 
+.x + ((1.0 - 
+gl_ClipDistance[1] = -(
+.x + ((1.0 - (
+ + 1))) * 
+instance_index = 
+_101
+_127
+_128
+_141
+_158
+_164
+_183
+_185
+_186
+_187
+_191
+_139
+_140
+_364
+_384
+_405
+_425
+_446
+_466
+_487
+_505
+_508
+_510
+_513
+_525
+_531
+_575
+_623
+_672
+_720
+_769
+_817
+_866
+_894
+_897
+_899
+_902
+_904
+_916
+_918
+_940
+_152
+_169
+ = (objectUniforms.a[
+].flagsChannels & 512) != 0;
+_200
+_175
+_180
+_181
+_184
+ < objectUniforms.a[
+].morphTargetCount; 
+_194
+_202
+].flagsChannels & 256) != 0;
+_216
+_211
+_231
+].worldFromModelMatrix[0] * 
+.xyz.x) + ((objectUniforms.a[
+].worldFromModelMatrix[1] * 
+.xyz.y) + ((objectUniforms.a[
+].worldFromModelMatrix[2] * 
+.xyz.z) + objectUniforms.a[
+_232
+_233
+_244
+_289
+_250
+_255
+_258
+_256
+_259
+_260
+_269
+_274
+_296
+_297
+].worldFromModelNormalMatrix * 
+_299
+_311
+_313
+_314
+_315
+_319
+_150
+_403
+_423
+_444
+_464
+_485
+_526
+_544
+_547
+_549
+_552
+_564
+_570
+_614
+_662
+_711
+_759
+_808
+_856
+_905
+_933
+_936
+_938
+_941
+_943
+_955
+_957
+_979
+_163
+_192
+_195
+_196
+_205
+_213
+_227
+_154
+_222
+_242
+_243
+_300
+_261
+_266
+_267
+_270
+_271
+_280
+_285
+_307
+_308
+_310
+_325
+_331
+_350
+_352
+_353
+_354
+_358
+_112
+ = frameUniforms.f[instance_index % CONFIG_STEREO_EYE_COUNT] * MaterialVertexInputs(vec2(mesh_uv0.x, 1.0 - mesh_uv0.y), 
+].worldFromModelMatrix[3]))).worldPosition;
+_114
+_120
+_121
+_268
+_288
+_309
+_329
+_370
+_391
+_409
+_412
+_414
+_417
+_429
+_435
+_132
+_178
+if ((objectUniforms.a[
+].flagsChannels & 512) != 0)
+_153
+_161
+_159
+_162
+_172
+].flagsChannels & 256) != 0)
+_123
+_189
+_215
+_217
+_218
+_219
+_223
+ = frameUniforms.f[instance_index % CONFIG_STEREO_EYE_COUNT] * 
+_133
+_137
+_122
+_284
+_304
+_345
+_366
+_386
+_407
+_428
+_430
+_433
+_445
+_451
+_134
+_155
+_160
+_165
+_174
+_125
+_234
+_235
+_239
+LSLG_TAM
+ CRC_TAM

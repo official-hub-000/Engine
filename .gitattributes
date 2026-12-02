@@ -1,0 +1,36 @@
+# Git LFS - track large binaries/assets so the repo stays clonable
+*.apk filter=lfs diff=lfs merge=lfs -text
+*.xapk filter=lfs diff=lfs merge=lfs -text
+*.aab filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text
+*.dex filter=lfs diff=lfs merge=lfs -text
+*.jar filter=lfs diff=lfs merge=lfs -text
+*.zip filter=lfs diff=lfs merge=lfs -text
+*.jpg filter=lfs diff=lfs merge=lfs -text
+*.png filter=lfs diff=lfs merge=lfs -text
+*.cbm filter=lfs diff=lfs merge=lfs -text
+*.so filter=lfs diff=lfs merge=lfs -text
+*.dll filter=lfs diff=lfs merge=lfs -text
+*.dylib filter=lfs diff=lfs merge=lfs -text
+*.jks filter=lfs diff=lfs merge=lfs -text
+*.p8 filter=lfs diff=lfs merge=lfs -text
+*.cer filter=lfs diff=lfs merge=lfs -text
+*.obj filter=lfs diff=lfs merge=lfs -text
+*.blend filter=lfs diff=lfs merge=lfs -text
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+*.ktx filter=lfs diff=lfs merge=lfs -text
+# Exempt small text/docs/source from LFS
+*.md -text
+*.java -text
+*.smali -text
+*.xml -text
+*.glsl -text
+*.frag -text
+*.vert -text
+*.glsllib -text
+*.j3md -text
+*.j3m -text
+*.j3sn -text
+*.txt -text
+*.json -text
+*.c -text

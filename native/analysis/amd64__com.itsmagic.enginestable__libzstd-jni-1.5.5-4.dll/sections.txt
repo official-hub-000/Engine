@@ -1,0 +1,25 @@
+
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/amd64/com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dll:	file format coff-x86-64
+
+Sections:
+Idx Name            Size     VMA              Type
+  0 .text           000dca58 0000000352a01000 TEXT, DATA
+  1 .data           000000b0 0000000352ade000 DATA
+  2 .rdata          000070a0 0000000352adf000 DATA
+  3 .pdata          00001a88 0000000352ae7000 DATA
+  4 .xdata          0000284c 0000000352ae9000 DATA
+  5 .bss            00000000 0000000352aec000 BSS
+  6 .edata          000022f2 0000000352aed000 DATA
+  7 .idata          000006f0 0000000352af0000 DATA
+  8 .CRT            00000058 0000000352af1000 DATA
+  9 .tls            00000010 0000000352af2000 DATA
+ 10 .reloc          00000160 0000000352af3000 DATA
+ 11 .debug_aranges  000004c0 0000000352af4000 DATA, DEBUG
+ 12 .debug_info     0000f966 0000000352af5000 DATA, DEBUG
+ 13 .debug_abbrev   00002c17 0000000352b05000 DATA, DEBUG
+ 14 .debug_line     00006a04 0000000352b08000 DATA, DEBUG
+ 15 .debug_frame    000015c8 0000000352b0f000 DATA, DEBUG
+ 16 .debug_str      000001cf 0000000352b11000 DATA, DEBUG
+ 17 .debug_line_str 00001991 0000000352b12000 DATA, DEBUG
+ 18 .debug_loclists 00007669 0000000352b14000 DATA, DEBUG
+ 19 .debug_rnglists 00000521 0000000352b1c000 DATA, DEBUG

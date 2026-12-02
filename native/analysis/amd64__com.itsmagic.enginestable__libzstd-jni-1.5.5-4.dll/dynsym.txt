@@ -1,0 +1,5 @@
+
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/amd64/com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dll:	file format coff-x86-64
+
+DYNAMIC SYMBOL TABLE:
+objdump: warning: '/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/amd64/com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dll': this operation is not currently supported for this file format

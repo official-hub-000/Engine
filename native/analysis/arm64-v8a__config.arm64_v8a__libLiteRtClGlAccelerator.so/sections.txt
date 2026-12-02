@@ -1,0 +1,39 @@
+
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/arm64-v8a/config.arm64_v8a__libLiteRtClGlAccelerator.so:	file format elf64-littleaarch64
+
+Sections:
+Idx Name                Size     VMA              Type
+  0                     00000000 0000000000000000 
+  1 .note.android.ident 00000098 0000000000000238 DATA
+  2 .note.gnu.build-id  00000020 00000000000002d0 DATA
+  3 .dynsym             00001488 00000000000002f0 DATA
+  4 .gnu.version        000001b6 0000000000001778 DATA
+  5 .gnu.version_d      00000038 0000000000001930 DATA
+  6 .gnu.version_r      00000070 0000000000001968 DATA
+  7 .gnu.hash           00000040 00000000000019d8 DATA
+  8 .dynstr             00000b8c 0000000000001a18 DATA
+  9 .rela.dyn           0001f860 00000000000025a8 DATA
+ 10 .rela.plt           00001308 0000000000021e08 DATA
+ 11 .rodata             00058514 0000000000023140 DATA
+ 12 .gcc_except_table   00002690 000000000007b654 DATA
+ 13 .eh_frame_hdr       0001cd74 000000000007dce4 DATA
+ 14 .eh_frame           00058f64 000000000009aa58 DATA
+ 15 .text               001a2d24 00000000000f39c0 TEXT
+ 16 google_malloc       00000ef8 00000000002966e4 TEXT
+ 17 malloc_hook         00000180 00000000002975dc TEXT
+ 18 __lcxx_override     000000c8 000000000029775c TEXT
+ 19 .plt                00000cd0 0000000000297830 TEXT
+ 20 .data.rel.ro        00009858 000000000029c000 DATA
+ 21 .fini_array         00000010 00000000002a5858 DATA
+ 22 .init_array         00000080 00000000002a5868 DATA
+ 23 .dynamic            00000200 00000000002a58e8 DATA
+ 24 .got                000016c0 00000000002a5ae8 DATA
+ 25 .got.plt            00000670 00000000002a71a8 DATA
+ 26 .relro_padding      000007e8 00000000002a7818 BSS
+ 27 .data               000017a0 00000000002a8000 DATA
+ 28 pb_defaults         00000018 00000000002a97a0 DATA
+ 29 google_malloc_data  00000040 00000000002a97b8 DATA
+ 30 .bss                00017cf0 00000000002a9800 BSS
+ 31 google_malloc_bss   000000e0 00000000002c14f0 BSS
+ 32 .comment            000001d0 0000000000000000 
+ 33 .shstrtab           0000017d 0000000000000000 

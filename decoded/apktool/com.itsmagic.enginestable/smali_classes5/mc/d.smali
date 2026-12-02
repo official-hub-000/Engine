@@ -1,0 +1,34 @@
+.class public final synthetic Lmc/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic b:Lmc/e;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lmc/e;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lmc/d;->b:Lmc/e;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget-object v0, p0, Lmc/d;->b:Lmc/e;
+
+    invoke-static {v0}, Lmc/e;->l(Lmc/e;)V
+
+    return-void
+.end method

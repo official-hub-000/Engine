@@ -1,0 +1,5 @@
+
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/aarch64/com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dylib:	file format mach-o arm64
+
+DYNAMIC SYMBOL TABLE:
+objdump: warning: '/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/aarch64/com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dylib': this operation is not currently supported for this file format

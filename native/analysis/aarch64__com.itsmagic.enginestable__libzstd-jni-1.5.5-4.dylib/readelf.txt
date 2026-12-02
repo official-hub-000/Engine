@@ -1,0 +1,4759 @@
+
+File: /data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/aarch64/com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dylib
+Format: Mach-O arm64
+Arch: aarch64
+AddressSize: 64bit
+MachHeader {
+  Magic: Magic64 (0xFEEDFACF)
+  CpuType: Arm64 (0x100000C)
+  CpuSubType: CPU_SUBTYPE_ARM64_ALL (0x0)
+  FileType: DynamicLibrary (0x6)
+  NumOfLoadCommands: 15
+  SizeOfLoadCommands: 1696
+  Flags [ (0x100085)
+    MH_DYLDLINK (0x4)
+    MH_NOUNDEFS (0x1)
+    MH_NO_REEXPORTED_DYLIBS (0x100000)
+    MH_TWOLEVEL (0x80)
+  ]
+  Reserved: 0x0
+}
+Sections [
+  Section {
+    Index: 0
+    Name: __text (5F 5F 74 65 78 74 00 00 00 00 00 00 00 00 00 00)
+    Segment: __TEXT (5F 5F 54 45 58 54 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xE74
+    Size: 0xA9D6C
+    Offset: 3700
+    Alignment: 2
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: Regular (0x0)
+    Attributes [ (0x800004)
+      PureInstructions (0x800000)
+      SomeInstructions (0x4)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 1
+    Name: __stubs (5F 5F 73 74 75 62 73 00 00 00 00 00 00 00 00 00)
+    Segment: __TEXT (5F 5F 54 45 58 54 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xAABE0
+    Size: 0x12C
+    Offset: 699360
+    Alignment: 2
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: SymbolStubs (0x8)
+    Attributes [ (0x800004)
+      PureInstructions (0x800000)
+      SomeInstructions (0x4)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0xC
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 2
+    Name: __stub_helper (5F 5F 73 74 75 62 5F 68 65 6C 70 65 72 00 00 00)
+    Segment: __TEXT (5F 5F 54 45 58 54 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xAAD0C
+    Size: 0x144
+    Offset: 699660
+    Alignment: 2
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: Regular (0x0)
+    Attributes [ (0x800004)
+      PureInstructions (0x800000)
+      SomeInstructions (0x4)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 3
+    Name: __const (5F 5F 63 6F 6E 73 74 00 00 00 00 00 00 00 00 00)
+    Segment: __TEXT (5F 5F 54 45 58 54 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xAAE50
+    Size: 0x3968
+    Offset: 699984
+    Alignment: 4
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: Regular (0x0)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 4
+    Name: __cstring (5F 5F 63 73 74 72 69 6E 67 00 00 00 00 00 00 00)
+    Segment: __TEXT (5F 5F 54 45 58 54 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xAE7B8
+    Size: 0xB0A
+    Offset: 714680
+    Alignment: 0
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: CStringLiterals (0x2)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 5
+    Name: __unwind_info (5F 5F 75 6E 77 69 6E 64 5F 69 6E 66 6F 00 00 00)
+    Segment: __TEXT (5F 5F 54 45 58 54 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xAF2C4
+    Size: 0x490
+    Offset: 717508
+    Alignment: 2
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: Regular (0x0)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 6
+    Name: __eh_frame (5F 5F 65 68 5F 66 72 61 6D 65 00 00 00 00 00 00)
+    Segment: __TEXT (5F 5F 54 45 58 54 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xAF758
+    Size: 0x89C
+    Offset: 718680
+    Alignment: 3
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: Regular (0x0)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 7
+    Name: __got (5F 5F 67 6F 74 00 00 00 00 00 00 00 00 00 00 00)
+    Segment: __DATA_CONST (5F 5F 44 41 54 41 5F 43 4F 4E 53 54 00 00 00 00)
+    Address: 0xB0000
+    Size: 0x20
+    Offset: 720896
+    Alignment: 3
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: NonLazySymbolPointers (0x6)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x19
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 8
+    Name: __const (5F 5F 63 6F 6E 73 74 00 00 00 00 00 00 00 00 00)
+    Segment: __DATA_CONST (5F 5F 44 41 54 41 5F 43 4F 4E 53 54 00 00 00 00)
+    Address: 0xB0020
+    Size: 0x260
+    Offset: 720928
+    Alignment: 3
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: Regular (0x0)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 9
+    Name: __la_symbol_ptr (5F 5F 6C 61 5F 73 79 6D 62 6F 6C 5F 70 74 72 00)
+    Segment: __DATA (5F 5F 44 41 54 41 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xB4000
+    Size: 0xC8
+    Offset: 737280
+    Alignment: 3
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: LazySymbolPointers (0x7)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x1D
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 10
+    Name: __data (5F 5F 64 61 74 61 00 00 00 00 00 00 00 00 00 00)
+    Segment: __DATA (5F 5F 44 41 54 41 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xB40C8
+    Size: 0x8
+    Offset: 737480
+    Alignment: 3
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: Regular (0x0)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+  Section {
+    Index: 11
+    Name: __bss (5F 5F 62 73 73 00 00 00 00 00 00 00 00 00 00 00)
+    Segment: __DATA (5F 5F 44 41 54 41 00 00 00 00 00 00 00 00 00 00)
+    Address: 0xB40D0
+    Size: 0x70
+    Offset: 0
+    Alignment: 3
+    RelocationOffset: 0x0
+    RelocationCount: 0
+    Type: ZeroFill (0x1)
+    Attributes [ (0x0)
+    ]
+    Reserved1: 0x0
+    Reserved2: 0x0
+    Reserved3: 0x0
+  }
+]
+Relocations [
+]
+UnwindInfo not implemented.
+Symbols [
+  Symbol {
+    Name: _ZSTDMT_createCCtxPool (8170)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1198
+  }
+  Symbol {
+    Name: _ZSTDMT_freeCCtx (8193)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1320
+  }
+  Symbol {
+    Name: _ZSTDMT_expandBufferPool (8210)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1808
+  }
+  Symbol {
+    Name: _ZSTDMT_compressStream_generic (8235)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x197C
+  }
+  Symbol {
+    Name: _ZSTDMT_getBuffer (8266)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x28E4
+  }
+  Symbol {
+    Name: _ZSTDMT_compressionJob (8284)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x29A8
+  }
+  Symbol {
+    Name: _ZSTD_fillDoubleHashTable (8307)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x31F8
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_doubleFast (8333)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x359C
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_doubleFast_dictMatchState (8364)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6E44
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_doubleFast_extDict (8410)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xD854
+  }
+  Symbol {
+    Name: _ZSTD_fillHashTable (8449)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xF07C
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_fast (8469)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xF4F0
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_fast_dictMatchState (8494)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x13CD8
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_fast_extDict (8534)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x187F0
+  }
+  Symbol {
+    Name: _ZSTD_selectEncodingType (8567)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1981C
+  }
+  Symbol {
+    Name: _ZSTD_buildCTable (8592)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x19B50
+  }
+  Symbol {
+    Name: _ZSTD_encodeSequences (8610)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x19D4C
+  }
+  Symbol {
+    Name: _ZSTD_ldm_fillHashTable (8632)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1A27C
+  }
+  Symbol {
+    Name: _ZSTD_ldm_gear_feed (8656)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1A3F4
+  }
+  Symbol {
+    Name: _ZSTD_ldm_generateSequences (8676)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1A580
+  }
+  Symbol {
+    Name: _ZSTD_ldm_blockCompress (8704)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1B0D8
+  }
+  Symbol {
+    Name: _HIST_count_parallel_wksp (8728)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1BA90
+  }
+  Symbol {
+    Name: _ZSTD_CCtx_reset (8754)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1BDA8
+  }
+  Symbol {
+    Name: _ZSTD_freeCCtx (8771)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1BF00
+  }
+  Symbol {
+    Name: _ZSTD_CCtx_loadDictionary (8786)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1C098
+  }
+  Symbol {
+    Name: _ZSTD_CCtx_refCDict (8812)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1C20C
+  }
+  Symbol {
+    Name: _ZSTD_getCParamsFromCCtxParams (8832)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1C314
+  }
+  Symbol {
+    Name: _ZSTD_adjustCParams_internal (8863)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1C4D0
+  }
+  Symbol {
+    Name: _ZSTD_resetCCtx_internal (8892)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1C674
+  }
+  Symbol {
+    Name: _ZSTD_reset_matchState (8917)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1D408
+  }
+  Symbol {
+    Name: _ZSTD_compressStream2 (8940)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1DA84
+  }
+  Symbol {
+    Name: _ZSTD_compressEnd_public (8962)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1FA28
+  }
+  Symbol {
+    Name: _ZSTD_compressContinue_internal (8987)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1FB9C
+  }
+  Symbol {
+    Name: _ZSTD_overflowCorrectIfNeeded (9019)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x21E3C
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_internal (9049)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x22140
+  }
+  Symbol {
+    Name: _ZSTD_buildSeqStore (9078)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2228C
+  }
+  Symbol {
+    Name: _ZSTD_isRLE (9098)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x22C80
+  }
+  Symbol {
+    Name: _ZSTD_deriveBlockSplitsHelper (9110)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x22E00
+  }
+  Symbol {
+    Name: _ZSTD_compressSeqStore_singleBlock (9140)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x23368
+  }
+  Symbol {
+    Name: _ZSTD_entropyCompressSeqStore (9175)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x236F8
+  }
+  Symbol {
+    Name: _ZSTD_copyBlockSequences (9205)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x23E20
+  }
+  Symbol {
+    Name: _ZSTD_buildSequencesStatistics (9230)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x23FC0
+  }
+  Symbol {
+    Name: _ZSTD_buildEntropyStatisticsAndEstimateSubBlockSize (9261)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x245F4
+  }
+  Symbol {
+    Name: _ZSTD_buildBlockEntropyStats (9313)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x251E0
+  }
+  Symbol {
+    Name: _ZSTD_createCDict_advanced2 (9342)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x25934
+  }
+  Symbol {
+    Name: _ZSTD_compressBegin_internal (9370)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x25FC4
+  }
+  Symbol {
+    Name: _ZSTD_compress_insertDictionary (9399)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x265B4
+  }
+  Symbol {
+    Name: _ZSTD_loadDictionaryContent (9431)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x26F2C
+  }
+  Symbol {
+    Name: _ZSTD_createCDict (9459)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x27D08
+  }
+  Symbol {
+    Name: _ZSTD_compress_usingCDict (9477)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x27F40
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btlazy2 (9503)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2826C
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_noDict_4 (9531)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x28DD0
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_noDict_5 (9562)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x29494
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_noDict_6 (9593)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x29B5C
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy2 (9624)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2A224
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_noDict_4 (9650)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2AD88
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_noDict_5 (9681)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2B0EC
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_noDict_6 (9712)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2B454
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy (9743)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2B7BC
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_greedy (9768)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2C20C
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btlazy2_dictMatchState (9795)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2C958
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_dictMatchState_4 (9838)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2DA38
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_dictMatchState_5 (9877)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2E504
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_dictMatchState_6 (9916)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2EFC8
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy2_dictMatchState (9955)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x2FA8C
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_dictMatchState_4 (9996)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x30B6C
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_dictMatchState_5 (10035)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x311D8
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_dictMatchState_6 (10074)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x31848
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy_dictMatchState (10113)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x31EB8
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_greedy_dictMatchState (10153)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x32C2C
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy2_dedicatedDictSearch (10195)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x33648
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_dedicatedDictSearch_4 (10241)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x34728
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_dedicatedDictSearch_5 (10285)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3513C
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_dedicatedDictSearch_6 (10329)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x35B08
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy_dedicatedDictSearch (10373)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x364D4
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_greedy_dedicatedDictSearch (10418)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x37248
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy2_row (10465)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x37C64
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_4_4 (10495)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x39220
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_4_5 (10529)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x39864
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_4_6 (10563)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x39EC4
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_5_4 (10597)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3A53C
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_5_5 (10631)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3AB88
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_5_6 (10665)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3B1F0
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_6_4 (10699)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3B870
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_6_5 (10733)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3BEBC
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_noDict_6_6 (10767)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3C524
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy_row (10801)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3CBA4
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_greedy_row (10830)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3DF18
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy2_dictMatchState_row (10861)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x3EF74
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_4_4 (10906)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x40A80
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_4_5 (10948)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x41418
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_4_6 (10990)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x41DDC
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_5_4 (11032)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x427C0
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_5_5 (11074)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4315C
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_5_6 (11116)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x43B24
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_6_4 (11158)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4450C
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_6_5 (11200)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x44EA8
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dictMatchState_6_6 (11242)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x45870
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy_dictMatchState_row (11284)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x46258
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_greedy_dictMatchState_row (11328)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x47950
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy2_dedicatedDictSearch_row (11374)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x48C40
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_4_4 (11424)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4A74C
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_4_5 (11471)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4B3A4
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_4_6 (11518)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4C018
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_5_4 (11565)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4CC9C
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_5_5 (11612)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4D8F8
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_5_6 (11659)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4E570
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_6_4 (11706)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4F1F8
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_6_5 (11753)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x4FE54
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_dedicatedDictSearch_6_6 (11800)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x50ACC
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy_dedicatedDictSearch_row (11847)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x51754
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_greedy_dedicatedDictSearch_row (11896)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x52E4C
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_greedy_extDict (11947)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5413C
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_extDict_4 (11982)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x54B74
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_extDict_5 (12014)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x55084
+  }
+  Symbol {
+    Name: _ZSTD_HcFindBestMatch_extDict_6 (12046)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x55598
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy_extDict (12078)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x55AAC
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy2_extDict (12111)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x568FC
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btlazy2_extDict (12145)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x57A6C
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_extDict_4 (12181)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x58BDC
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_extDict_5 (12213)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x59854
+  }
+  Symbol {
+    Name: _ZSTD_BtFindBestMatch_extDict_6 (12245)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5A4D0
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_greedy_extDict_row (12277)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5B14C
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_4_4 (12316)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5C49C
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_4_5 (12351)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5CC8C
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_4_6 (12386)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5D498
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_5_4 (12421)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5DCBC
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_5_5 (12456)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5E4B4
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_5_6 (12491)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5ECC8
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_6_4 (12526)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5F4F4
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_6_5 (12561)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x5FCEC
+  }
+  Symbol {
+    Name: _ZSTD_RowFindBestMatch_extDict_6_6 (12596)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x60500
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy_extDict_row (12631)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x60D2C
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_lazy2_extDict_row (12668)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x624A8
+  }
+  Symbol {
+    Name: _HUF_writeCTable_wksp (12706)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x64030
+  }
+  Symbol {
+    Name: _HUF_buildCTable_wksp (12728)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x64904
+  }
+  Symbol {
+    Name: _HUF_simpleQuickSort (12750)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x65140
+  }
+  Symbol {
+    Name: _HUF_compress1X_usingCTable_internal (12771)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x652B0
+  }
+  Symbol {
+    Name: _HUF_compress4X_usingCTable_internal (12808)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x66624
+  }
+  Symbol {
+    Name: _HUF_optimalTableLog (12845)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x66778
+  }
+  Symbol {
+    Name: _HUF_compress1X_repeat (12866)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x66BB0
+  }
+  Symbol {
+    Name: _HUF_compress_internal (12889)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x66BEC
+  }
+  Symbol {
+    Name: _HUF_compress4X_repeat (12912)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x674D8
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btopt (12935)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x67514
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_opt0 (12961)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6751C
+  }
+  Symbol {
+    Name: _ZSTD_opt_getNextMatchAndUpdateSeqStore (12986)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x694B0
+  }
+  Symbol {
+    Name: _ZSTD_optLdm_processMatchCandidate (13026)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6964C
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_noDict_3 (13061)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x69790
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_noDict_4 (13092)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6A2DC
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_noDict_5 (13123)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6AC50
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_noDict_6 (13154)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6B5CC
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_extDict_3 (13185)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6BF48
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_extDict_4 (13217)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6D428
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_extDict_5 (13249)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6E468
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_extDict_6 (13281)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x6F4B0
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_dictMatchState_3 (13313)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x704F8
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_dictMatchState_4 (13352)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x715DC
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_dictMatchState_5 (13391)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x72514
+  }
+  Symbol {
+    Name: _ZSTD_btGetAllMatches_dictMatchState_6 (13430)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x73404
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btultra (13469)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x742F4
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_opt2 (13497)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x742FC
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btultra2 (13522)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76318
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btopt_dictMatchState (13551)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76430
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btultra_dictMatchState (13592)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76438
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btopt_extDict (13635)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76440
+  }
+  Symbol {
+    Name: _ZSTD_compressBlock_btultra_extDict (13669)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76448
+  }
+  Symbol {
+    Name: _FSE_buildCTable_wksp (13705)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76450
+  }
+  Symbol {
+    Name: _FSE_writeNCount_generic (13727)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76768
+  }
+  Symbol {
+    Name: _FSE_normalizeCount (13752)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x769A4
+  }
+  Symbol {
+    Name: _COVER_checkTotalCompressedSize (13772)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x77428
+  }
+  Symbol {
+    Name: _COVER_best_destroy (13804)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x7771C
+  }
+  Symbol {
+    Name: _ss_mintrosort (13824)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x77784
+  }
+  Symbol {
+    Name: _ss_swapmerge (13839)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x789DC
+  }
+  Symbol {
+    Name: _tr_partition (13853)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x79AFC
+  }
+  Symbol {
+    Name: _FASTCOVER_tryParameters (13867)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x79DF8
+  }
+  Symbol {
+    Name: _ZDICT_finalizeDictionary (13892)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x7A8E0
+  }
+  Symbol {
+    Name: _ZDICT_analyzeEntropy (13918)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x7AAE0
+  }
+  Symbol {
+    Name: _ZDICT_trainFromBuffer_legacy (13940)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x7BA40
+  }
+  Symbol {
+    Name: _ZDICT_tryMerge (13970)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x7F9C4
+  }
+  Symbol {
+    Name: _ZDICT_trainFromBuffer (13986)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x7FC50
+  }
+  Symbol {
+    Name: _ZSTD_createDDict_advanced (14009)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x803EC
+  }
+  Symbol {
+    Name: _HUF_readDTableX1_wksp (14036)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x8058C
+  }
+  Symbol {
+    Name: _HUF_readDTableX2_wksp (14059)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x812A8
+  }
+  Symbol {
+    Name: _HUF_fillDTableX2ForWeight (14082)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x819E4
+  }
+  Symbol {
+    Name: _HUF_decompress1X1_usingDTable_internal (14109)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x82D18
+  }
+  Symbol {
+    Name: _HUF_decompress4X2_usingDTable_internal (14149)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x82F68
+  }
+  Symbol {
+    Name: _HUF_decompress4X1_usingDTable_internal (14189)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x84F80
+  }
+  Symbol {
+    Name: _ZSTD_freeDCtx (14229)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x8631C
+  }
+  Symbol {
+    Name: _ZSTD_getFrameHeader_advanced (14244)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x86528
+  }
+  Symbol {
+    Name: _ZSTD_getFrameContentSize (14274)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x867D8
+  }
+  Symbol {
+    Name: _ZSTD_decompressMultiFrame (14300)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x868F0
+  }
+  Symbol {
+    Name: _ZSTD_loadDEntropy (14327)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x88088
+  }
+  Symbol {
+    Name: _ZSTD_decompressContinue (14346)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x882E4
+  }
+  Symbol {
+    Name: _ZSTD_DCtx_refDDict (14371)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x88964
+  }
+  Symbol {
+    Name: _ZSTD_decompressStream (14391)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x88D60
+  }
+  Symbol {
+    Name: _ZSTD_decompressLegacyStream (14414)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x8A610
+  }
+  Symbol {
+    Name: _ZSTD_buildFSETable (14443)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x8B8FC
+  }
+  Symbol {
+    Name: _ZSTD_buildSeqTable (14463)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x8BB78
+  }
+  Symbol {
+    Name: _ZSTD_decompressBlock_internal (14483)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x8BD10
+  }
+  Symbol {
+    Name: _ZSTD_execSequenceEnd (14514)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x909AC
+  }
+  Symbol {
+    Name: _ZSTD_execSequenceEndSplitLitBuffer (14536)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x90CE8
+  }
+  Symbol {
+    Name: _ZSTD_safecopy (14572)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x90FFC
+  }
+  Symbol {
+    Name: _FSEv05_buildDTable (14587)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x912F8
+  }
+  Symbol {
+    Name: _FSEv05_readNCount (14607)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x914E4
+  }
+  Symbol {
+    Name: _HUFv05_readStats (14626)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x91774
+  }
+  Symbol {
+    Name: _HUFv05_decodeStreamX2 (14644)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x92284
+  }
+  Symbol {
+    Name: _HUFv05_decompress4X2 (14667)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x924F8
+  }
+  Symbol {
+    Name: _HUFv05_readDTableX4 (14689)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x932D0
+  }
+  Symbol {
+    Name: _HUFv05_decodeStreamX4 (14710)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x937AC
+  }
+  Symbol {
+    Name: _HUFv05_decompress4X4 (14733)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x93A50
+  }
+  Symbol {
+    Name: _ZSTDv05_decompressBlock_internal (14755)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x94708
+  }
+  Symbol {
+    Name: _ZSTDv05_decompressBegin_usingDict (14789)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x96070
+  }
+  Symbol {
+    Name: _ZSTDv05_decompressContinue (14824)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x962BC
+  }
+  Symbol {
+    Name: _FSEv06_readNCount (14852)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x964F4
+  }
+  Symbol {
+    Name: _FSEv06_buildDTable (14871)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x96784
+  }
+  Symbol {
+    Name: _HUFv06_readStats (14891)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x96944
+  }
+  Symbol {
+    Name: _HUFv06_decodeStreamX2 (14909)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x973EC
+  }
+  Symbol {
+    Name: _HUFv06_decompress4X2 (14932)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x97660
+  }
+  Symbol {
+    Name: _HUFv06_readDTableX4 (14954)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x98424
+  }
+  Symbol {
+    Name: _HUFv06_decodeStreamX4 (14975)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x98994
+  }
+  Symbol {
+    Name: _HUFv06_decompress4X4 (14998)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x98C38
+  }
+  Symbol {
+    Name: _ZSTDv06_decompressBlock_internal (15020)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x99878
+  }
+  Symbol {
+    Name: _ZSTDv06_decompressBegin_usingDict (15054)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9B398
+  }
+  Symbol {
+    Name: _ZSTDv06_decompressContinue (15089)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9B5D8
+  }
+  Symbol {
+    Name: _FSEv07_readNCount (15117)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9B8CC
+  }
+  Symbol {
+    Name: _HUFv07_readStats (15136)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9BB5C
+  }
+  Symbol {
+    Name: _FSEv07_buildDTable (15154)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9C60C
+  }
+  Symbol {
+    Name: _HUFv07_readDTableX2 (15174)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9C7CC
+  }
+  Symbol {
+    Name: _HUFv07_decodeStreamX2 (15195)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9C9CC
+  }
+  Symbol {
+    Name: _HUFv07_readDTableX4 (15218)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9CC40
+  }
+  Symbol {
+    Name: _HUFv07_decodeStreamX4 (15239)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9D1E4
+  }
+  Symbol {
+    Name: _ZSTDv07_defaultAllocFunction (15262)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9D488
+  }
+  Symbol {
+    Name: _ZSTDv07_defaultFreeFunction (15292)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9D490
+  }
+  Symbol {
+    Name: _ZSTDv07_getFrameParams (15321)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9D498
+  }
+  Symbol {
+    Name: _ZSTDv07_decompressBlock_internal (15345)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x9D660
+  }
+  Symbol {
+    Name: _ZSTDv07_decompressBegin_usingDict (15379)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA0830
+  }
+  Symbol {
+    Name: _ZSTDv07_decompressContinue (15414)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA0B0C
+  }
+  Symbol {
+    Name: _ZSTD_decompressBlock_internal.378 (15442)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA0F10
+  }
+  Symbol {
+    Name: _FSE_readNCount.380 (15477)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA21A4
+  }
+  Symbol {
+    Name: _FSE_buildDTable (15497)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA2434
+  }
+  Symbol {
+    Name: _HUF_decompress4X2 (15514)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA2624
+  }
+  Symbol {
+    Name: _HUF_decompress4X4 (15533)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA33DC
+  }
+  Symbol {
+    Name: _HUF_readStats.381 (15552)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA4550
+  }
+  Symbol {
+    Name: _HUF_decodeStreamX4 (15571)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA5070
+  }
+  Symbol {
+    Name: _HUF_decodeStreamX2 (15591)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA5324
+  }
+  Symbol {
+    Name: _ZSTD_decompressContinue.384 (15611)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA5598
+  }
+  Symbol {
+    Name: _FSE_readNCount_bmi2 (15640)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA57D4
+  }
+  Symbol {
+    Name: _HUF_readStats_wksp (15661)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA5AA0
+  }
+  Symbol {
+    Name: _ZSTD_XXH64 (15681)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA6744
+  }
+  Symbol {
+    Name: _ZSTD_XXH64_update (15693)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA693C
+  }
+  Symbol {
+    Name: _ZSTD_XXH64_digest (15712)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA6AE0
+  }
+  Symbol {
+    Name: _POOL_create_advanced (15731)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA6C50
+  }
+  Symbol {
+    Name: _POOL_free (15753)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA6E38
+  }
+  Symbol {
+    Name: _POOL_thread (15764)
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA6F60
+  }
+  Symbol {
+    Name: _OF_defaultNorm (15777)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAB156
+  }
+  Symbol {
+    Name: _LL_defaultNorm (15793)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAB190
+  }
+  Symbol {
+    Name: _ML_defaultNorm (15809)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAB1D8
+  }
+  Symbol {
+    Name: _kInverseProbabilityLog256 (15825)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAB258
+  }
+  Symbol {
+    Name: _ZSTD_ldm_gearTab (15852)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAB658
+  }
+  Symbol {
+    Name: _ZSTD_defaultCParameters (15870)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xABE58
+  }
+  Symbol {
+    Name: _LL_defaultNorm.45 (15895)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAC868
+  }
+  Symbol {
+    Name: _OF_defaultNorm.46 (15914)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAC8B0
+  }
+  Symbol {
+    Name: _ML_defaultNorm.47 (15933)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAC8EA
+  }
+  Symbol {
+    Name: _attachDictSizeCutoffs (15952)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAC958
+  }
+  Symbol {
+    Name: _ZSTD_LLcode.LL_Code.158 (15975)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xACAB8
+  }
+  Symbol {
+    Name: _LL_bits.159 (16000)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xACAF8
+  }
+  Symbol {
+    Name: _ZSTD_MLcode.ML_Code.160 (16013)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xACB1C
+  }
+  Symbol {
+    Name: _ML_bits.161 (16038)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xACB9C
+  }
+  Symbol {
+    Name: _FSE_normalizeCount.rtbTable (16051)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xACBD4
+  }
+  Symbol {
+    Name: _lg_table (16080)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xACBF4
+  }
+  Symbol {
+    Name: _sqq_table (16090)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xACFF4
+  }
+  Symbol {
+    Name: _algoTime (16101)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD3F4
+  }
+  Symbol {
+    Name: _OF_base (16111)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD4F4
+  }
+  Symbol {
+    Name: _OF_bits (16120)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD574
+  }
+  Symbol {
+    Name: _LL_base.296 (16129)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD594
+  }
+  Symbol {
+    Name: _LL_bits.297 (16142)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD624
+  }
+  Symbol {
+    Name: _LL_defaultDTable (16155)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD648
+  }
+  Symbol {
+    Name: _OF_base.298 (16173)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD850
+  }
+  Symbol {
+    Name: _OF_bits.299 (16186)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD8D0
+  }
+  Symbol {
+    Name: _OF_defaultDTable (16199)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD8F0
+  }
+  Symbol {
+    Name: _ML_base.300 (16217)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAD9F8
+  }
+  Symbol {
+    Name: _ML_bits.301 (16230)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADACC
+  }
+  Symbol {
+    Name: _ML_defaultDTable (16243)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADB04
+  }
+  Symbol {
+    Name: _ZSTDv06_fcs_fieldSize (16261)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADD10
+  }
+  Symbol {
+    Name: _LL_defaultNorm.333 (16284)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADD30
+  }
+  Symbol {
+    Name: _OF_defaultNorm.334 (16304)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADD78
+  }
+  Symbol {
+    Name: _ML_defaultNorm.335 (16324)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADDB2
+  }
+  Symbol {
+    Name: _ZSTDv06_decodeSequence.OF_base (16344)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADE1C
+  }
+  Symbol {
+    Name: _ZSTDv06_decodeSequence.ML_base (16376)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADE90
+  }
+  Symbol {
+    Name: _repStartValue.352 (16408)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADF64
+  }
+  Symbol {
+    Name: _ZSTDv07_did_fieldSize (16427)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADF70
+  }
+  Symbol {
+    Name: _ZSTDv07_fcs_fieldSize (16450)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADF90
+  }
+  Symbol {
+    Name: _LL_defaultNorm.359 (16473)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADFB0
+  }
+  Symbol {
+    Name: _OF_defaultNorm.360 (16493)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xADFF8
+  }
+  Symbol {
+    Name: _ML_defaultNorm.361 (16513)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE032
+  }
+  Symbol {
+    Name: _LL_bits.362 (16533)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE09C
+  }
+  Symbol {
+    Name: _ML_bits.363 (16546)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE12C
+  }
+  Symbol {
+    Name: _ZSTDv07_decodeSequence.OF_base (16559)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE200
+  }
+  Symbol {
+    Name: _ZSTDv07_decodeSequence.ML_base (16591)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE274
+  }
+  Symbol {
+    Name: _ZSTDv07_decodeSequence.LL_base (16623)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE348
+  }
+  Symbol {
+    Name: _algoTime.379 (16655)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE3D8
+  }
+  Symbol {
+    Name: _ZSTD_decodeSequence.offsetPrefix (16669)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE558
+  }
+  Symbol {
+    Name: _ZSTD_execSequence.dec64table (16703)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE5D8
+  }
+  Symbol {
+    Name: _ZSTD_execSequence.dec32table (16733)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE5F8
+  }
+  Symbol {
+    Name: _HUF_readStats.l (16763)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE618
+  }
+  Symbol {
+    Name: _BIT_mask.403 (16780)
+    Type: Section (0xE)
+    Section: __const (0x4)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAE650
+  }
+  Symbol {
+    Name: _ZSTD_selectBlockCompressor.rowBasedBlockCompressors (16794)
+    Type: Section (0xE)
+    Section: __const (0x9)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB0020
+  }
+  Symbol {
+    Name: _ZSTD_selectBlockCompressor.blockCompressor (16847)
+    Type: Section (0xE)
+    Section: __const (0x9)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB0080
+  }
+  Symbol {
+    Name: _HUFv05_decompress.decompress (16891)
+    Type: Section (0xE)
+    Section: __const (0x9)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB0220
+  }
+  Symbol {
+    Name: _HUFv06_decompress.decompress (16921)
+    Type: Section (0xE)
+    Section: __const (0x9)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB0238
+  }
+  Symbol {
+    Name: _defaultCustomMem (16951)
+    Type: Section (0xE)
+    Section: __const (0x9)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB0250
+  }
+  Symbol {
+    Name: _HUF_decompress.decompress (16969)
+    Type: Section (0xE)
+    Section: __const (0x9)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB0268
+  }
+  Symbol {
+    Name: __dyld_private (16996)
+    Type: Section (0xE)
+    Section: __data (0xB)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB40C8
+  }
+  Symbol {
+    Name: _consumed_id (17011)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB40D0
+  }
+  Symbol {
+    Name: _produced_id (17024)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB40D8
+  }
+  Symbol {
+    Name: _src_pos_id (17037)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB40E0
+  }
+  Symbol {
+    Name: _dst_pos_id (17049)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB40E8
+  }
+  Symbol {
+    Name: _g_displayLevel.210 (17061)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB40F0
+  }
+  Symbol {
+    Name: _g_time.218 (17081)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB40F8
+  }
+  Symbol {
+    Name: _consumed_id.467 (17093)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB4100
+  }
+  Symbol {
+    Name: _produced_id.469 (17110)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB4108
+  }
+  Symbol {
+    Name: _src_pos_id.472 (17127)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB4110
+  }
+  Symbol {
+    Name: _dst_pos_id.474 (17143)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB4118
+  }
+  Symbol {
+    Name: _consumed_id.479 (17159)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB4120
+  }
+  Symbol {
+    Name: _produced_id.481 (17176)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB4128
+  }
+  Symbol {
+    Name: _compress_dict (17193)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB4130
+  }
+  Symbol {
+    Name: _decompress_dict (17208)
+    Type: Section (0xE)
+    Section: __bss (0xC)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xB4138
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdBufferDecompressingStreamNoFinalizer_createDStreamNative (2)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7064
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdBufferDecompressingStreamNoFinalizer_decompressStreamNative (91)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA721C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdBufferDecompressingStreamNoFinalizer_freeDStreamNative (183)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA70F8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdBufferDecompressingStreamNoFinalizer_initDStreamNative (270)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7100
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdBufferDecompressingStreamNoFinalizer_recommendedDOutSizeNative (357)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA705C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_compressByteArray0 (452)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA0CC
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_compressDirectByteBuffer0 (515)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9F6C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_compressDirectByteBufferStream0 (585)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9E20
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_free (661)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9A3C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_getFrameProgression0 (710)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9C20
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_init (775)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA99F8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_loadCDict0 (824)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9B4C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_loadCDictFast0 (879)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9AEC
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_reset0 (938)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9C14
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_setChecksum0 (989)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9A98
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_setContentSize0 (1046)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9AB4
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_setDictID0 (1106)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9AD0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_setLevel0 (1161)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9A44
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdCompressCtx_setPledgedSrcSize0 (1215)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9DF4
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDecompressCtx_decompressByteArray0 (1278)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA9C8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDecompressCtx_decompressDirectByteBuffer0 (1345)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA800
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDecompressCtx_decompressDirectByteBufferStream0 (1419)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA6B4
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDecompressCtx_free (1499)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA310
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDecompressCtx_init (1550)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA27C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDecompressCtx_loadDDict0 (1601)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA408
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDecompressCtx_loadDDictFast0 (1658)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA320
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDecompressCtx_reset0 (1719)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xAA5F4
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDictCompress_free (1772)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8FEC
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDictCompress_init (1822)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8E04
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDictCompress_initDirect (1872)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8F0C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDictDecompress_free (1928)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA92C8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDictDecompress_init (1980)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA90D0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDictDecompress_initDirect (2032)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA91E8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_compressDirectByteBuffer (2090)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA89FC
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_createCStream (2188)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8654
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_endStream (2275)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8BC0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_flushStream (2358)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8D00
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_freeCStream (2443)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8698
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_initCStream (2528)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA86A0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_initCStreamWithDict (2613)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA87A0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_initCStreamWithFastDict (2706)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA88E4
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferCompressingStreamNoFinalizer_recommendedCOutSize (2803)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8648
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferDecompressingStreamNoFinalizer_createDStreamNative (2896)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xE7C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferDecompressingStreamNoFinalizer_decompressStreamNative (2991)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x1034
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferDecompressingStreamNoFinalizer_freeDStreamNative (3089)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xF10
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferDecompressingStreamNoFinalizer_initDStreamNative (3182)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xF18
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdDirectBufferDecompressingStreamNoFinalizer_recommendedDOutSizeNative (3275)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xE74
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdInputStreamNoFinalizer_createDStream (3376)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x77154
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdInputStreamNoFinalizer_decompressStream (3445)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x77290
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdInputStreamNoFinalizer_freeDStream (3517)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x771E8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdInputStreamNoFinalizer_initDStream (3584)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x77200
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdInputStreamNoFinalizer_recommendedDInSize (3651)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x77140
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdInputStreamNoFinalizer_recommendedDOutSize (3725)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x7714C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_compressStream (3800)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA74F0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_createCStream (3871)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA73F8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_endStream (3941)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7668
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_flushStream (4007)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA773C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_freeCStream (4075)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA743C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_recommendedCOutSize (4143)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA73EC
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_ZstdOutputStreamNoFinalizer_resetCStream (4219)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7454
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_blockSizeMax (4288)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8570
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_chainLogMax (4334)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA853C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_chainLogMin (4379)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8534
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_compressBound (4424)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7E24
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_compressDirectByteBufferFastDict0 (4471)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9758
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_compressFastDict0 (4538)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9590
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_compressUnsafe (4589)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7810
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_decompressDirectByteBufferFastDict0 (4637)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9878
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_decompressFastDict0 (4706)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA9368
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_decompressUnsafe (4759)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7958
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_decompressedDirectByteBufferSize (4809)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7D58
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_decompressedSize0 (4875)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7A44
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_defaultCompressionLevel (4926)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8578
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errChecksumWrong (4983)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85C8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errCorruptionDetected (5033)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85C0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errDictionaryCorrupted (5088)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85D0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errDictionaryCreationFailed (5144)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85E0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errDictionaryWrong (5205)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85D8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errDstBufferNull (5257)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8640
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errDstSizeTooSmall (5307)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8630
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errFrameParameterUnsupported (5359)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85B0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errFrameParameterWindowTooLarge (5421)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85B8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errGeneric (5486)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8598
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errInitMissing (5530)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8618
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errMaxSymbolValueTooLarge (5578)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8600
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errMaxSymbolValueTooSmall (5637)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8608
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errMemoryAllocation (5696)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8620
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errNoError (5749)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8590
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errParameterOutOfBound (5793)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85F0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errParameterUnsupported (5849)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85E8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errPrefixUnknown (5906)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85A0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errSrcSizeWrong (5956)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8638
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errStageWrong (6005)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8610
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errTableLogTooLarge (6052)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85F8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errVersionUnsupported (6105)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA85A8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_errWorkSpaceTooSmall (6160)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8628
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_getDictIdFromDict (6214)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7C50
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_getDictIdFromDictDirect (6265)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7CF8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_getDictIdFromFrame (6322)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7B04
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_getDictIdFromFrameBuffer (6374)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7BBC
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_getErrorCode (6432)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA803C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_getErrorName (6478)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7E6C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_hashLogMax (6524)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA854C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_hashLogMin (6568)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8544
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_isError (6612)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA7E60
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_loadDictCompress (6653)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8224
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_loadDictDecompress (6703)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA804C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_loadFastDictCompress (6755)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA82B4
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_loadFastDictDecompress (6809)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8194
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_magicNumber (6865)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8564
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_maxCompressionLevel (6910)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8588
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_minCompressionLevel (6963)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8580
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_searchLogMax (7016)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA855C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_searchLogMin (7062)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8554
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_setCompressionChecksums (7108)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8344
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_setCompressionLevel (7165)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8384
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_setCompressionLong (7218)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA83E8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_setCompressionMagicless (7270)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8364
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_setCompressionWorkers (7327)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA84A0
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_setDecompressionLongMax (7382)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA842C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_setDecompressionMagicless (7439)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8474
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_setRefMultipleDDicts (7498)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA84E8
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_trainFromBuffer0 (7552)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76CD4
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_trainFromBufferDirect0 (7602)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0x76F6C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_windowLogMax (7658)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA852C
+  }
+  Symbol {
+    Name: _Java_com_github_luben_zstd_Zstd_windowLogMin (7704)
+    Extern
+    Type: Section (0xE)
+    Section: __text (0x1)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x0)
+    ]
+    Value: 0xA8524
+  }
+  Symbol {
+    Name: ___assert_rtn (7750)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: ___chkstk_darwin (7764)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: ___stack_chk_fail (7781)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: ___stack_chk_guard (7799)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: ___stderrp (7818)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _bzero (7829)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _calloc (7836)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _clock (7844)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _fflush (7851)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _fprintf (7859)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _free (7868)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _fwrite (7874)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _malloc (7882)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _memcpy (7890)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _memmove (7898)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _memset (7907)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _memset_pattern16 (7915)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_cond_broadcast (7933)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_cond_destroy (7957)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_cond_init (7979)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_cond_signal (7998)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_cond_wait (8019)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_create (8038)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_join (8054)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_mutex_destroy (8068)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_mutex_init (8091)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_mutex_lock (8111)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: _pthread_mutex_unlock (8131)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+  Symbol {
+    Name: dyld_stub_binder (8153)
+    Extern
+    Type: Undef (0x0)
+    Section:  (0x0)
+    RefType: UndefinedNonLazy (0x0)
+    Flags [ (0x100)
+      SymbolResolver (0x100)
+    ]
+    Value: 0x0
+  }
+]

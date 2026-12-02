@@ -1,0 +1,17 @@
+
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/aarch64/com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dylib:	file format mach-o arm64
+
+Sections:
+Idx Name            Size     VMA              Type
+  0 __text          000a9d6c 0000000000000e74 TEXT
+  1 __stubs         0000012c 00000000000aabe0 TEXT
+  2 __stub_helper   00000144 00000000000aad0c TEXT
+  3 __const         00003968 00000000000aae50 DATA
+  4 __cstring       00000b0a 00000000000ae7b8 DATA
+  5 __unwind_info   00000490 00000000000af2c4 DATA
+  6 __eh_frame      0000089c 00000000000af758 DATA
+  7 __got           00000020 00000000000b0000 DATA
+  8 __const         00000260 00000000000b0020 DATA
+  9 __la_symbol_ptr 000000c8 00000000000b4000 DATA
+ 10 __data          00000008 00000000000b40c8 DATA
+ 11 __bss           00000070 00000000000b40d0 BSS

@@ -1,0 +1,1 @@
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/arm64-v8a/config.arm64_v8a__libLiteRtClGlAccelerator.so: ELF shared object, 64-bit LSB arm64, for Android 26, built by NDK r29 (14206865), BuildID=7703de4e247a2df3dc180a632027b91a, stripped

@@ -1,0 +1,1 @@
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/arm64-v8a/config.arm64_v8a__libfilament-jni.so: ELF shared object, 64-bit LSB arm64, for Android 21, built by NDK r27-beta1 (11718014), BuildID=40f598320cf80b0da22ab6350c2e5c0227eef142, stripped

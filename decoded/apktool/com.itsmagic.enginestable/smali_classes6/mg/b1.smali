@@ -1,0 +1,32 @@
+.class public interface abstract Lmg/b1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lmg/K0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lmg/b1$a;
+    }
+.end annotation
+
+.annotation build Lmg/F0;
+.end annotation
+
+.annotation runtime Lvf/o;
+    level = .enum Lvf/q;->ERROR:Lvf/q;
+    message = "This is internal API and may be removed in the future releases"
+.end annotation
+
+
+# virtual methods
+.method public abstract z()Ljava/util/concurrent/CancellationException;
+    .annotation build Lmg/F0;
+    .end annotation
+
+    .annotation build Lorg/jetbrains/annotations/NotNull;
+    .end annotation
+.end method

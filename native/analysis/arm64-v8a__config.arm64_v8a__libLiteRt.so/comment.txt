@@ -1,0 +1,6 @@
+
+String dump of section '.comment':
+[     0] Android (13989888, +pgo, +bolt, +lto, +mlgo, based on r563880c) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349)
+[    b8] Android (dev, -pgo, -bolt, -lto, -mlgo, based on r563880b) clang version 21.0.0 (https://android.googlesource.com/toolchain/llvm-project 5e96669f06077099aa41290cdb4c5e6fa0f59349)
+[   16c] Linker: LLD google3-trunk
+[   186] google3 clang version 9999.0.0 (a70419505471bd8240ef3451dcdd541f8676477c)

@@ -1,0 +1,33 @@
+
+/data/user/0/com.aishub/files/usr/tmp/opencode/engine-rev/native/extracted/arm64-v8a/config.arm64_v8a__libfilamat-jni.so:	file format elf64-littleaarch64
+
+Sections:
+Idx Name                Size     VMA              Type
+  0                     00000000 0000000000000000 
+  1 .note.android.ident 00000098 0000000000000238 DATA
+  2 .note.gnu.build-id  00000024 00000000000002d0 DATA
+  3 .dynsym             0000f228 00000000000002f8 DATA
+  4 .gnu.version        0000142e 000000000000f520 DATA
+  5 .gnu.version_r      00000060 0000000000010950 DATA
+  6 .gnu.hash           00003ea0 00000000000109b0 DATA
+  7 .hash               000050c0 0000000000014850 DATA
+  8 .dynstr             0001ed62 0000000000019910 DATA
+  9 .rela.dyn           00057960 0000000000038678 DATA
+ 10 .rela.plt           00001260 000000000008ffd8 DATA
+ 11 .rodata             001035f4 0000000000091240 DATA
+ 12 .gcc_except_table   00005648 0000000000194834 DATA
+ 13 .eh_frame_hdr       000045ec 0000000000199e7c DATA
+ 14 .eh_frame           0001ae64 000000000019e468 DATA
+ 15 .text               00596810 00000000001b92d0 TEXT
+ 16 .plt                00000c60 000000000074fae0 TEXT
+ 17 .data.rel.ro        00023008 0000000000754740 DATA
+ 18 .fini_array         00000010 0000000000777748 DATA
+ 19 .init_array         00000060 0000000000777758 DATA
+ 20 .dynamic            000001d0 00000000007777b8 DATA
+ 21 .got                00000828 0000000000777988 DATA
+ 22 .got.plt            00000638 00000000007781b0 DATA
+ 23 .relro_padding      00000818 00000000007787e8 BSS
+ 24 .data               00000438 000000000077c7e8 DATA
+ 25 .bss                006165e0 000000000077cc20 BSS
+ 26 .comment            000000cb 0000000000000000 
+ 27 .shstrtab           00000113 0000000000000000 
