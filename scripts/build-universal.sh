@@ -62,6 +62,12 @@ PASS="${KEY_PASS:-enginepass}"
 java -jar "$UBER" --apks "$UNSIGNED" --out "$(dirname "$OUT_APK")" \
   --ks "$KS" --ks-key-alias "$ALIAS" --ks-pass "pass:$PASS" --key-pass "pass:$PASS" \
   --allowResign --overwrite
-mv -f "$(dirname "$OUT_APK")/$(basename "$UNSIGNED" .apk)-aligned-debugSigned.apk" "$OUT_APK" 2>/dev/null \
-  || mv -f "$(dirname "$OUT_APK")"/*debugSigned.apk "$OUT_APK" 2>/dev/null || true
+OUTDIR="$(dirname "$OUT_APK")"
+# uber-apk-signer writes <in>-signed.apk and <in>-signed-aligned.apk when a
+# keystore is given (the *debugSigned* names only appear without one).
+mv -f "$OUTDIR/base-unsigned-signed-aligned.apk" "$OUT_APK" 2>/dev/null \
+  || mv -f "$OUTDIR/base-unsigned-signed.apk" "$OUT_APK" 2>/dev/null \
+  || mv -f "$OUTDIR"/*debugSigned*.apk "$OUT_APK" 2>/dev/null \
+  || { echo "!! could not locate signed universal apk"; ls -lh "$OUTDIR"; exit 1; }
+ls -lh "$OUT_APK"
 echo "Universal APK: $OUT_APK"

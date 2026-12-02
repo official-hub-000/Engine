@@ -63,5 +63,4 @@ jobs:
             build/Engine_vB2.2026.05f8_com.engine.xapk
             build/Engine-universal.apk
             build/signed/*.apk
-            build/unsigned/*.apk
           if-no-files-found: warn
