@@ -39,20 +39,32 @@ for s in config.mdpi config.en; do
   fi
 done
 
-# Make the base manifest standalone (drop split attributes).
+# Make the base manifest standalone and installable:
+# - drop split attributes (requiredSplitTypes/splitTypes/isSplitRequired)
+# - flip extractNativeLibs to true: the merged tree compresses lib/*.so
+#   (base doNotCompress has no 'so'), and extractNativeLibs=false demands
+#   stored+aligned libs -> INSTALL_FAILED_INVALID_APK ("package appears to
+#   be invalid"). true makes the installer extract them on any device.
+# - drop Play split-requirement meta-data (meaningless outside the store).
 python3 - "$WORK/base/AndroidManifest.xml" <<'PY'
 import sys, re
 p = sys.argv[1]
 t = open(p, encoding="utf-8").read()
 t = re.sub(r'\s*android:requiredSplitTypes="[^"]*"', "", t)
 t = re.sub(r'\s*android:splitTypes="[^"]*"', "", t)
+t = re.sub(r'\s*android:isSplitRequired="[^"]*"', "", t)
+t = t.replace('android:extractNativeLibs="false"', 'android:extractNativeLibs="true"')
+t = re.sub(r'<meta-data\s+android:name="com\.android\.vending\.splits[^"]*"[^>]*/>', "", t)
 open(p, "w", encoding="utf-8").write(t)
-print("  stripped split attributes")
+print("  stripped split attributes; extractNativeLibs=true; removed vending.splits meta-data")
 PY
 
 UNSIGNED="$WORK/base-unsigned.apk"
 echo "  apktool build base (universal)"
 java -jar "$APKTOOL_JAR" b "$WORK/base" -o "$UNSIGNED" || { echo "!! universal build failed"; exit 1; }
+
+# Safety net: resources.arsc MUST be stored uncompressed (Android 11+).
+python3 "$ROOT/scripts/_fix_arsc_storage.py" "$UNSIGNED"
 
 KS="$ROOT/build/engine.keystore"
 ALIAS=engine
@@ -76,6 +88,16 @@ if [ -n "$BT" ] && [ -x "$BT/apksigner" ] && [ -x "$BT/zipalign" ]; then
     --min-sdk-version 26 --max-sdk-version 36 \
     --out "$OUT_APK" "$OUTDIR/base-unsigned-aligned.apk"
   rm -f "$OUTDIR/base-unsigned-aligned.apk"
+
+  echo "  verifying final universal APK"
+  "$BT/apksigner" verify --print-certs "$OUT_APK" >/dev/null \
+    || { echo "##[error] apksigner verify FAILED on $OUT_APK"; exit 1; }
+  if ! "$BT/aapt2" dump badging "$OUT_APK" > "$ROOT/build/universal-badging.txt" 2>&1; then
+    echo "##[error] aapt2 cannot read final universal APK:"; head -5 "$ROOT/build/universal-badging.txt"; exit 1
+  fi
+  echo "::warning::universal badging: $(head -4 "$ROOT/build/universal-badging.txt" | tr '\n' '|' | cut -c1-900)"
+  grep -q "native-code" "$ROOT/build/universal-badging.txt" \
+    || echo "::warning::universal badging shows NO native-code architectures"
 else
   echo "##[warning] Android build-tools not found; falling back to uber-apk-signer"
   java -jar "$UBER" --apks "$UNSIGNED" --out "$OUTDIR" \

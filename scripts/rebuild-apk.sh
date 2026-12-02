@@ -18,6 +18,7 @@ for d in "$ROOT"/decoded/apktool/*/; do
     tail -40 "$d/dist/dist.log" 2>/dev/null || true
     fail=1
   fi
+  python3 "$ROOT/scripts/_fix_arsc_storage.py" "$OUT/$name.apk"
 done
 [ "$fail" -eq 0 ] || { echo "!! one or more splits failed to build"; exit 1; }
 ls -lh "$OUT"
