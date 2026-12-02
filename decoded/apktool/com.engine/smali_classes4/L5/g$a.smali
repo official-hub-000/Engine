@@ -1,5 +1,5 @@
 .class public LL5/g$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, LL5/g$a;->b:LL5/g;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method

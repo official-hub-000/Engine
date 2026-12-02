@@ -11,11 +11,11 @@
 
 .field public final synthetic c:I
 
-.field public final synthetic d:Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.field public final synthetic d:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ly6/E;ILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+.method public synthetic constructor <init>(Ly6/E;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -24,7 +24,7 @@
 
     iput p2, p0, Ly6/n;->c:I
 
-    iput-object p3, p0, Ly6/n;->d:Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iput-object p3, p0, Ly6/n;->d:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     return-void
 .end method
@@ -38,9 +38,9 @@
 
     iget v1, p0, Ly6/n;->c:I
 
-    iget-object v2, p0, Ly6/n;->d:Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v2, p0, Ly6/n;->d:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
-    invoke-static {v0, v1, v2, p1}, Ly6/E;->f(Ly6/E;ILcom/engine/Engines/Engine/NoCode/NoCodeSlot;Landroid/view/View;)V
+    invoke-static {v0, v1, v2, p1}, Ly6/E;->f(Ly6/E;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Landroid/view/View;)V
 
     return-void
 .end method

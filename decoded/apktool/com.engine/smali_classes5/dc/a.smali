@@ -4,11 +4,11 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+.field public a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
-.field public b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+.field public b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
-.field public c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
 .field public d:LGb/p;
 
@@ -120,7 +120,7 @@
     move v4, p4
 
     .line 3
-    invoke-direct/range {v0 .. v5}, Ldc/a;-><init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;)V
+    invoke-direct/range {v0 .. v5}, Ldc/a;-><init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;)V
 
     return-void
 .end method
@@ -163,12 +163,12 @@
     move-object v8, p5
 
     .line 4
-    invoke-direct/range {v0 .. v8}, Ldc/a;-><init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;)V
+    invoke-direct/range {v0 .. v8}, Ldc/a;-><init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;)V
 
     return-void
 .end method
 
-.method public constructor <init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;)V
+.method public constructor <init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -202,12 +202,12 @@
     move v4, p4
 
     .line 6
-    invoke-direct/range {v0 .. v6}, Ldc/a;-><init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;Z)V
+    invoke-direct/range {v0 .. v6}, Ldc/a;-><init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;Z)V
 
     return-void
 .end method
 
-.method public constructor <init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;Z)V
+.method public constructor <init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;Z)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -245,12 +245,12 @@
     move v6, p6
 
     .line 7
-    invoke-direct/range {v0 .. v7}, Ldc/a;-><init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;ZZ)V
+    invoke-direct/range {v0 .. v7}, Ldc/a;-><init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;ZZ)V
 
     return-void
 .end method
 
-.method public constructor <init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;ZZ)V
+.method public constructor <init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;ZZ)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -292,12 +292,12 @@
 
     move/from16 v7, p7
 
-    invoke-direct/range {v0 .. v8}, Ldc/a;-><init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;)V
+    invoke-direct/range {v0 .. v8}, Ldc/a;-><init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;)V
 
     return-void
 .end method
 
-.method public constructor <init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;)V
+.method public constructor <init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -343,12 +343,12 @@
     move-object/from16 v8, p8
 
     .line 9
-    invoke-direct/range {v0 .. v9}, Ldc/a;-><init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;Z)V
+    invoke-direct/range {v0 .. v9}, Ldc/a;-><init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;Z)V
 
     return-void
 .end method
 
-.method public constructor <init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;Z)V
+.method public constructor <init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;ZZLcom/google/android/filament/TextureSampler$g;Z)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -492,11 +492,11 @@
 
     .line 22
     :cond_4
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;
 
     const-string p2, "Resultant width and height from the width*resolution and height*resolution can\'t be > 4096"
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
@@ -535,23 +535,23 @@
     if-lez p4, :cond_6
 
     .line 31
-    new-array p2, p4, [Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    new-array p2, p4, [Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
-    iput-object p2, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iput-object p2, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     :goto_2
     if-ge v0, p4, :cond_7
 
     .line 32
-    iget-object p2, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object p2, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
-    new-instance p3, Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     iget p7, p0, Ldc/a;->e:I
 
     iget p9, p0, Ldc/a;->f:I
 
-    invoke-direct {p3, p7, p9, p8}, Lcom/engine/Engines/Engine/Texture/ColorTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
+    invoke-direct {p3, p7, p9, p8}, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
 
     aput-object p3, p2, v0
 
@@ -561,7 +561,7 @@
 
     .line 33
     :cond_6
-    iput-object p1, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iput-object p1, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     :cond_7
     if-eqz p6, :cond_9
@@ -569,53 +569,53 @@
     if-nez p5, :cond_8
 
     .line 34
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     iget p2, p0, Ldc/a;->e:I
 
     iget p3, p0, Ldc/a;->f:I
 
-    invoke-direct {p1, p2, p3, p8}, Lcom/engine/Engines/Engine/Texture/DepthTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
+    invoke-direct {p1, p2, p3, p8}, Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
 
-    iput-object p1, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iput-object p1, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     goto :goto_3
 
     .line 35
     :cond_8
-    iput-object p5, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iput-object p5, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     goto :goto_3
 
     .line 36
     :cond_9
-    iput-object p1, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iput-object p1, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     .line 37
     :goto_3
-    new-instance p1, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
     iget p2, p0, Ldc/a;->e:I
 
     iget p3, p0, Ldc/a;->f:I
 
-    iget-object p4, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object p4, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
-    iget-object p5, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iget-object p5, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
-    invoke-direct {p1, p2, p3, p4, p5}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;-><init>(II[Lcom/engine/Engines/Engine/Texture/ColorTexture;Lcom/engine/Engines/Engine/Texture/DepthTexture;)V
+    invoke-direct {p1, p2, p3, p4, p5}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;-><init>(II[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;)V
 
-    iput-object p1, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iput-object p1, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
     return-void
 
     .line 38
     :cond_a
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;
 
     const-string p2, "Resultant width and height from the width*resolution and height*resolution can\'t be <= 0"
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
@@ -664,12 +664,12 @@
     move v6, p5
 
     .line 5
-    invoke-direct/range {v0 .. v6}, Ldc/a;-><init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;Z)V
+    invoke-direct/range {v0 .. v6}, Ldc/a;-><init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;Z)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Texture/ColorTexture;Lcom/engine/Engines/Engine/Texture/DepthTexture;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -748,25 +748,25 @@
     iput v0, p0, Ldc/a;->i:I
 
     .line 55
-    filled-new-array {p1}, [Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    filled-new-array {p1}, [Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object p1
 
-    iput-object p1, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iput-object p1, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     .line 56
-    iput-object p2, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iput-object p2, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     .line 57
-    new-instance v0, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
     iget v1, p0, Ldc/a;->e:I
 
     iget v2, p0, Ldc/a;->f:I
 
-    invoke-direct {v0, v1, v2, p1, p2}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;-><init>(II[Lcom/engine/Engines/Engine/Texture/ColorTexture;Lcom/engine/Engines/Engine/Texture/DepthTexture;)V
+    invoke-direct {v0, v1, v2, p1, p2}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;-><init>(II[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;)V
 
-    iput-object v0, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iput-object v0, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
     return-void
 
@@ -783,7 +783,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
+.method public a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -808,9 +808,9 @@
 
     invoke-static {}, Lac/a;->e()V
 
-    iget-object v0, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iget-object v0, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;->b(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;->b(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
 
     return-void
 
@@ -834,7 +834,7 @@
 .method public b()I
     .locals 1
 
-    iget-object v0, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object v0, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     array-length v0, v0
 
@@ -854,9 +854,9 @@
 
     invoke-static {}, Lac/a;->d()V
 
-    iget-object v0, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iget-object v0, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;->c()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;->c()V
 
     invoke-virtual {p0}, Ldc/a;->e()V
 
@@ -887,9 +887,9 @@
 
     invoke-static {}, Lac/a;->d()V
 
-    iget-object v0, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iget-object v0, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;->c()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;->c()V
 
     if-eqz p1, :cond_0
 
@@ -913,7 +913,7 @@
 .method public final e()V
     .locals 5
 
-    iget-object v0, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object v0, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     const/4 v1, 0x0
 
@@ -927,7 +927,7 @@
     move v2, v1
 
     :goto_0
-    iget-object v3, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iget-object v3, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     if-eqz v3, :cond_1
 
@@ -941,7 +941,7 @@
     move v0, v1
 
     :goto_1
-    iget-object v3, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object v3, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     array-length v4, v3
 
@@ -966,16 +966,16 @@
     :cond_4
     const/4 v0, 0x0
 
-    iput-object v0, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iput-object v0, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
-    iget-object v3, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iget-object v3, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     if-eqz v3, :cond_5
 
     aput-object v3, v2, v1
 
     :cond_5
-    iput-object v0, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iput-object v0, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     new-instance v0, Ldc/a$b;
 
@@ -1025,7 +1025,7 @@
 
     invoke-static {}, Lac/a;->d()V
 
-    invoke-virtual {p0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {p0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
@@ -1033,7 +1033,7 @@
 
     invoke-direct {v1, p0, p1, p2, p3}, Ldc/a$a;-><init>(Ldc/a;Ljava/io/File;ILjava/lang/Runnable;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Texture/ColorTexture;->S0(Lcom/engine/Engines/Engine/Texture/Data/a$b;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;->S0(Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;)V
 
     return-void
 .end method
@@ -1070,19 +1070,19 @@
     return-object v0
 .end method
 
-.method public l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+.method public l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
     .locals 1
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Ldc/a;->m(I)Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {p0, v0}, Ldc/a;->m(I)Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public m(I)Lcom/engine/Engines/Engine/Texture/ColorTexture;
+.method public m(I)Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1093,17 +1093,17 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object v0, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     aget-object p1, v0, p1
 
     return-object p1
 .end method
 
-.method public n()Lcom/engine/Engines/Engine/Texture/DepthTexture;
+.method public n()Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
     .locals 1
 
-    iget-object v0, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iget-object v0, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     return-object v0
 .end method
@@ -1132,10 +1132,10 @@
     return v0
 .end method
 
-.method public r()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;
+.method public r()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;
     .locals 1
 
-    iget-object v0, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iget-object v0, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
     if-nez v0, :cond_0
 
@@ -1144,7 +1144,7 @@
     return-object v0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;->d()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;->d()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;
 
     move-result-object v0
 
@@ -1154,7 +1154,7 @@
 .method public s()Z
     .locals 3
 
-    iget-object v0, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object v0, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     const/4 v1, 0x0
 
@@ -1168,7 +1168,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/ColorTexture;->W()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;->W()Z
 
     move-result v0
 
@@ -1183,7 +1183,7 @@
 .method public t()Z
     .locals 1
 
-    iget-object v0, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iget-object v0, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     if-eqz v0, :cond_0
 
@@ -1341,11 +1341,11 @@
     goto :goto_0
 
     :cond_3
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;
 
     const-string p2, "Resultant width and height from the width*resolution and height*resolution can\'t be > 4096"
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
@@ -1378,11 +1378,11 @@
 
     iput p2, p0, Ldc/a;->f:I
 
-    iget-object p1, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iget-object p1, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
     if-eqz p1, :cond_7
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;->c()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;->c()V
 
     :cond_7
     invoke-virtual {p0}, Ldc/a;->e()V
@@ -1393,18 +1393,18 @@
 
     if-lez p1, :cond_8
 
-    new-array p1, p1, [Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    new-array p1, p1, [Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
-    iput-object p1, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iput-object p1, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     :goto_2
     iget p1, p0, Ldc/a;->j:I
 
     if-ge v1, p1, :cond_9
 
-    iget-object p1, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object p1, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
-    new-instance p3, Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     iget v2, p0, Ldc/a;->e:I
 
@@ -1412,7 +1412,7 @@
 
     iget-object v4, p0, Ldc/a;->m:Lcom/google/android/filament/TextureSampler$g;
 
-    invoke-direct {p3, v2, v3, v4}, Lcom/engine/Engines/Engine/Texture/ColorTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
+    invoke-direct {p3, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
 
     aput-object p3, p1, v1
 
@@ -1421,14 +1421,14 @@
     goto :goto_2
 
     :cond_8
-    iput-object p2, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iput-object p2, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     :cond_9
     iget-boolean p1, p0, Ldc/a;->k:Z
 
     if-eqz p1, :cond_a
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     iget p2, p0, Ldc/a;->e:I
 
@@ -1436,38 +1436,38 @@
 
     iget-object v1, p0, Ldc/a;->m:Lcom/google/android/filament/TextureSampler$g;
 
-    invoke-direct {p1, p2, p3, v1}, Lcom/engine/Engines/Engine/Texture/DepthTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
+    invoke-direct {p1, p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
 
-    iput-object p1, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iput-object p1, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     goto :goto_3
 
     :cond_a
-    iput-object p2, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iput-object p2, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     :goto_3
-    new-instance p1, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
     iget p2, p0, Ldc/a;->e:I
 
     iget p3, p0, Ldc/a;->f:I
 
-    iget-object v1, p0, Ldc/a;->b:[Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    iget-object v1, p0, Ldc/a;->b:[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
-    iget-object v2, p0, Ldc/a;->c:Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    iget-object v2, p0, Ldc/a;->c:Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
-    invoke-direct {p1, p2, p3, v1, v2}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;-><init>(II[Lcom/engine/Engines/Engine/Texture/ColorTexture;Lcom/engine/Engines/Engine/Texture/DepthTexture;)V
+    invoke-direct {p1, p2, p3, v1, v2}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;-><init>(II[Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;)V
 
-    iput-object p1, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iput-object p1, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
     return v0
 
     :cond_b
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;
 
     const-string p2, "Resultant width and height from the width*resolution and height*resolution can\'t be <= 0"
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/InvalidTextureSizeException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
@@ -1550,9 +1550,9 @@
 
     invoke-static {}, Lac/a;->e()V
 
-    iget-object v0, p0, Ldc/a;->a:Lcom/engine/Engines/Graphics/FrameBuffer/FBO;
+    iget-object v0, p0, Ldc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/FrameBuffer/FBO;->e()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/FrameBuffer/FBO;->e()V
 
     return-void
 

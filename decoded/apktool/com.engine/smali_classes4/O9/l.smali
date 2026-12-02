@@ -24,7 +24,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ThreadLocal<",
-            "Lcom/engine/Engines/Engine/Color/ColorINT;",
+            "Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;",
             ">;"
         }
     .end annotation
@@ -50,7 +50,7 @@
 
 .field public final i:LO9/l$h;
 
-.field public final j:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+.field public final j:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
 .field public final k:Landroid/graphics/Bitmap$Config;
 
@@ -70,7 +70,7 @@
     return-void
 .end method
 
-.method public constructor <init>(IILO9/l$g;LO9/l$h;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+.method public constructor <init>(IILO9/l$g;LO9/l$h;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -122,7 +122,7 @@
     iput-object p4, p0, LO9/l;->i:LO9/l$h;
 
     .line 13
-    iput-object p5, p0, LO9/l;->j:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    iput-object p5, p0, LO9/l;->j:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     .line 14
     sget-object p1, Landroid/graphics/Bitmap$Config;->ARGB_8888:Landroid/graphics/Bitmap$Config;
@@ -160,7 +160,7 @@
     .line 1
     sget-object v4, LO9/l$h;->BillinearBorders:LO9/l$h;
 
-    sget-object v5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     move-object v0, p0
 
@@ -170,7 +170,7 @@
 
     move-object v3, p2
 
-    invoke-direct/range {v0 .. v5}, LO9/l;-><init>(IILO9/l$g;LO9/l$h;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+    invoke-direct/range {v0 .. v5}, LO9/l;-><init>(IILO9/l$g;LO9/l$h;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
 
     return-void
 .end method
@@ -191,7 +191,7 @@
     .end annotation
 
     .line 2
-    sget-object v5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     move-object v0, p0
 
@@ -203,12 +203,12 @@
 
     move-object v4, p3
 
-    invoke-direct/range {v0 .. v5}, LO9/l;-><init>(IILO9/l$g;LO9/l$h;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+    invoke-direct/range {v0 .. v5}, LO9/l;-><init>(IILO9/l$g;LO9/l$h;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
 
     return-void
 .end method
 
-.method public constructor <init>(ILO9/l$g;LO9/l$h;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+.method public constructor <init>(ILO9/l$g;LO9/l$h;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -238,12 +238,12 @@
     move-object v5, p4
 
     .line 4
-    invoke-direct/range {v0 .. v5}, LO9/l;-><init>(IILO9/l$g;LO9/l$h;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+    invoke-direct/range {v0 .. v5}, LO9/l;-><init>(IILO9/l$g;LO9/l$h;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
 
     return-void
 .end method
 
-.method public constructor <init>(ILO9/l$g;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+.method public constructor <init>(ILO9/l$g;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -271,7 +271,7 @@
 
     move-object v5, p3
 
-    invoke-direct/range {v0 .. v5}, LO9/l;-><init>(IILO9/l$g;LO9/l$h;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+    invoke-direct/range {v0 .. v5}, LO9/l;-><init>(IILO9/l$g;LO9/l$h;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
 
     return-void
 .end method
@@ -1500,29 +1500,29 @@
     invoke-virtual {p3}, LGb/p;->destroyImmediate()V
 
     :cond_4
-    new-instance p3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {p3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Clamp:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Clamp:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
-    iput-object v0, p3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->wrap:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    iput-object v0, p3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->wrap:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
-    iget-object v0, p0, LO9/l;->j:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    iget-object v0, p0, LO9/l;->j:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
-    invoke-virtual {p3, v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iput-boolean p4, p3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean p4, p3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
-    iput-boolean v1, p3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean v1, p3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->R32F:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->R32F:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
-    invoke-virtual {p3, v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     new-instance v0, LGb/n;
 
-    invoke-direct {v0, p1, p2, p3}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {v0, p1, p2, p3}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     iput-object v0, p0, LO9/l;->a:LGb/p;
 

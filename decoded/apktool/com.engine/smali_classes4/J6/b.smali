@@ -47,7 +47,7 @@
 
     iput-wide v0, p0, LJ6/b;->b:J
 
-    invoke-static {}, Lcom/engine/Engines/Engine/GC/SGC;->getConcreteCount()I
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->getConcreteCount()I
 
     move-result v0
 

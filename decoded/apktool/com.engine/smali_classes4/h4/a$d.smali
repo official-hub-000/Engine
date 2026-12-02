@@ -41,49 +41,49 @@
 
     const-string v0, "NEW_OBJECT_VOXEL_PLAYER"
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     new-instance v0, Ljava/util/LinkedList;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PlayerSystem/VoxelPlayerController;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PlayerSystem/VoxelPlayerController;
 
     const/high16 v2, 0x41200000    # 10.0f
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PlayerSystem/VoxelPlayerController;-><init>(F)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PlayerSystem/VoxelPlayerController;-><init>(F)V
 
-    new-instance v3, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunkSpawner;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunkSpawner;
 
-    invoke-direct {v3}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunkSpawner;-><init>()V
+    invoke-direct {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunkSpawner;-><init>()V
 
-    new-instance v4, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v5}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     const/high16 v6, 0x3f400000    # 0.75f
 
     const/high16 v7, 0x3f800000    # 1.0f
 
-    invoke-direct {v4, v6, v7, v5}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;-><init>(FFLcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v4, v6, v7, v5}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;-><init>(FFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    new-instance v5, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    new-instance v8, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v8, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v9, 0x0
 
-    invoke-direct {v8, v9, v7, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v8, v9, v7, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v5, v6, v7, v8}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;-><init>(FFLcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v5, v6, v7, v8}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;-><init>(FFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    new-instance v6, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelPhysics;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelPhysics;
 
-    invoke-direct {v6}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelPhysics;-><init>()V
+    invoke-direct {v6}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelPhysics;-><init>()V
 
     const/4 v7, 0x5
 
-    new-array v7, v7, [Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    new-array v7, v7, [Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     const/4 v8, 0x0
 
@@ -113,53 +113,53 @@
 
     const-string v6, "VPlayer"
 
-    invoke-static {v6, v0}, Lf4/b;->r(Ljava/lang/String;Ljava/util/List;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v6, v0}, Lf4/b;->r(Ljava/lang/String;Ljava/util/List;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
-    iget-object v6, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v6, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     const/high16 v7, 0x42340000    # 45.0f
 
-    invoke-virtual {v6, v9, v7, v9}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
+    invoke-virtual {v6, v9, v7, v9}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
 
-    new-instance v6, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     const-string v7, "Gizmo"
 
-    invoke-direct {v6, v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
+    invoke-direct {v6, v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
 
-    new-instance v7, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v7, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v10, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     const v11, 0x3e4ccccd    # 0.2f
 
-    invoke-direct {v10, v11}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;-><init>(F)V
+    invoke-direct {v10, v11}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;-><init>(F)V
 
-    new-instance v11, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
+    new-instance v11, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
 
-    invoke-direct {v11}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;-><init>()V
+    invoke-direct {v11}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;-><init>()V
 
-    new-instance v12, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    new-instance v12, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    sget-object v13, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;->Vertical:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
+    sget-object v13, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;->Vertical:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
 
     const/high16 v14, -0x3d4c0000    # -90.0f
 
     const/high16 v15, 0x42b40000    # 90.0f
 
-    invoke-direct {v12, v13, v2, v14, v15}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;FFF)V
+    invoke-direct {v12, v13, v2, v14, v15}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;FFF)V
 
-    new-instance v2, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PlayerSystem/VoxelHand;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PlayerSystem/VoxelHand;
 
-    new-instance v13, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;
+    new-instance v13, Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;
 
-    invoke-direct {v13, v6}, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v13, v6}, Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    invoke-direct {v2, v13}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PlayerSystem/VoxelHand;-><init>(Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;)V
+    invoke-direct {v2, v13}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PlayerSystem/VoxelHand;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;)V
 
-    new-array v5, v5, [Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    new-array v5, v5, [Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     aput-object v10, v5, v8
 
@@ -171,21 +171,21 @@
 
     const-string v2, "Head"
 
-    invoke-direct {v7, v2, v5}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;[Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {v7, v2, v5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;[Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    iget-object v2, v7, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v2, v7, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     const v3, 0x3fe66666    # 1.8f
 
-    invoke-virtual {v2, v9, v3, v9}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
+    invoke-virtual {v2, v9, v3, v9}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
 
-    invoke-virtual {v0, v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0, v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v2, v6, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v2, v6, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v2, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->v3(Z)V
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->v3(Z)V
 
-    invoke-virtual {v7, v6}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v7, v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     const-string v1, "@@ASSET@@Engine/Primitives/Models/cube.obj"
 
@@ -195,23 +195,23 @@
 
     const-string v3, "Cube"
 
-    invoke-static {v3, v1, v2}, Lf4/b;->d(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v3, v1, v2}, Lf4/b;->d(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    sget-object v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->ModelRenderer:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->ModelRenderer:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMaterialFile()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMaterialFile()Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-static {v3}, Lta/g;->t(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {v3}, Lta/g;->t(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v3
 
@@ -219,44 +219,44 @@
 
     const-string v4, "Transparent/SelfIlumin"
 
-    invoke-virtual {v3, v4}, Lcom/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
 
-    new-instance v4, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v5, 0x32
 
     const/16 v7, 0xff
 
-    invoke-direct {v4, v5, v7, v7, v7}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
+    invoke-direct {v4, v5, v7, v7, v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
 
     const-string v5, "color"
 
-    invoke-virtual {v3, v5, v4}, Lcom/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v3, v5, v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setMaterial(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setMaterial(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     :cond_0
-    iget-object v2, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     const/high16 v3, 0x3f000000    # 0.5f
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(F)V
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(F)V
 
-    iget-object v2, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     const v3, 0x3f866666    # 1.05f
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(F)V
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(F)V
 
-    invoke-virtual {v6, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v6, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     sget-object v1, Lm8/b;->h:Lr8/f;
 
-    invoke-virtual {v1, v0}, Lr8/f;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v1, v0}, Lr8/f;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->u1()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->u1()V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->S1()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->S1()V
 
     return-void
 .end method

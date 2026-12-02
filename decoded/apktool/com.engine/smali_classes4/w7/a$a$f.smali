@@ -67,9 +67,9 @@
 
     iget-object p1, p0, Lw7/a$a$f;->b:Lw7/a$a;
 
-    iget-object p1, p1, Lw7/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lw7/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
     iget-object v1, p0, Lw7/a$a$f;->a:Lq9/d;
 
@@ -77,9 +77,9 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     return-void
 .end method

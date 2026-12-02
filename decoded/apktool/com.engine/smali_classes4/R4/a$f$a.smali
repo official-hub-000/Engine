@@ -62,11 +62,11 @@
 
     move-result-object p3
 
-    invoke-static {p3}, LR4/a$e;->j(LR4/a$e;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p3}, LR4/a$e;->j(LR4/a$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p3
 
-    invoke-static {p3}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p3}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result p3
 
@@ -80,11 +80,11 @@
 
     move-result-object p3
 
-    invoke-static {p3}, LR4/a$e;->j(LR4/a$e;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p3}, LR4/a$e;->j(LR4/a$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p3
 
-    invoke-static {p2, p3, p1}, LA6/c;->d(Landroid/widget/ImageView;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/content/Context;)V
+    invoke-static {p2, p3, p1}, LA6/c;->d(Landroid/widget/ImageView;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/content/Context;)V
 
     goto :goto_0
 

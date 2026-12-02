@@ -82,7 +82,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;)",
             "Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$d;"
         }
@@ -127,43 +127,43 @@
 
     move-result-object v8
 
-    check-cast v8, Lcom/engine/Engines/Engine/Vertex/BVHMesh;
+    check-cast v8, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;
 
     if-nez v8, :cond_0
 
     goto :goto_1
 
     :cond_0
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->P()Z
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->P()Z
 
     move-result v9
 
     if-nez v9, :cond_1
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->apply()V
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->apply()V
 
     :cond_1
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->M()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->M()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v9
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->H()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->H()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v10
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->y()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->y()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v11
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->A()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->A()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v12
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->C()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->C()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v13
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->z()I
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->z()I
 
     move-result v8
 
@@ -184,7 +184,7 @@
     :cond_2
     const-wide/16 v14, 0x0
 
-    invoke-static {v9, v14, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v9, v14, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v16
 
@@ -194,7 +194,7 @@
 
     invoke-virtual {v0, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v10, v14, v15}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v10, v14, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v9
 
@@ -204,7 +204,7 @@
 
     invoke-virtual {v1, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v11, v14, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v11, v14, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v9
 
@@ -214,7 +214,7 @@
 
     invoke-virtual {v2, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v12, v14, v15}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v12, v14, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v9
 
@@ -224,7 +224,7 @@
 
     invoke-virtual {v3, v9}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v13, v14, v15}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v13, v14, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v9
 

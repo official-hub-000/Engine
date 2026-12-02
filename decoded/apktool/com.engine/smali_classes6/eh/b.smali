@@ -48,11 +48,11 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/Material/Material;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Material/Material;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;-><init>()V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->f0()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->f0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -92,17 +92,17 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/Material/Material;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Material/Material;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;-><init>()V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->t0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->t0()V
 
     const-string v1, "Albedo"
 
-    invoke-virtual {v0, v1, p2}, Lcom/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v1, p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->f0()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->f0()Ljava/lang/String;
 
     move-result-object p2
 
@@ -127,7 +127,7 @@
     return-void
 .end method
 
-.method public static c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public static c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -144,16 +144,16 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/Material/Material;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Material/Material;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;-><init>()V
 
     if-eqz p3, :cond_0
 
     :try_start_0
     const-string v1, "Color"
 
-    invoke-virtual {v0, v1, p3}, Lcom/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v1, p3}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -169,7 +169,7 @@
     :try_start_1
     const-string p3, "Albedo"
 
-    invoke-virtual {v0, p3, p2}, Lcom/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, p3, p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -181,7 +181,7 @@
     invoke-virtual {p2}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_1
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->f0()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->f0()Ljava/lang/String;
 
     move-result-object p2
 
@@ -206,7 +206,7 @@
     return-void
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/Vertex/Data/VertexData;Ljava/lang/String;Ljava/lang/String;)V
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;Ljava/lang/String;Ljava/lang/String;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -242,15 +242,15 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
 
     move-result-object p1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Data/VertexData;->v()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;->v()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
-    invoke-static {p1, p0}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->q(Ljava/io/File;Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-static {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->q(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
     :try_end_0
     .catch Ljava/lang/OutOfMemoryError; {:try_start_0 .. :try_end_0} :catch_2
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
@@ -309,7 +309,7 @@
     return-void
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;Ljava/lang/String;)V
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;Ljava/lang/String;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -345,11 +345,11 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
 
     move-result-object p1
 
-    invoke-static {p1, p0}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->q(Ljava/io/File;Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-static {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->q(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
     :try_end_0
     .catch Ljava/lang/OutOfMemoryError; {:try_start_0 .. :try_end_0} :catch_2
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
@@ -408,7 +408,7 @@
     return-void
 .end method
 
-.method public static f(Ljava/lang/String;Leh/c;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;Ljava/lang/String;)V
+.method public static f(Ljava/lang/String;Leh/c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;Ljava/lang/String;)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -441,13 +441,13 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Leh/d;->b(Lfh/o;LQb/a;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0, v1}, Leh/d;->b(Lfh/o;LQb/a;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
     const-string v2, "vertex_total"
 
-    invoke-static {v0, p3, v2}, Leh/b;->e(Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v0, p3, v2}, Leh/b;->e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;Ljava/lang/String;)V
 
     :try_start_0
     invoke-static {p0}, Lfh/w;->b(Lfh/A;)Ljava/util/Map;
@@ -536,15 +536,15 @@
 
     check-cast v2, Ljava/lang/String;
 
-    new-instance v4, Lcom/engine/Engines/Engine/Vertex/Data/VertexData;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Engine/Vertex/Data/VertexData;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;-><init>()V
 
     invoke-static {v3}, Lfh/p;->v(Lfh/A;)[F
 
     move-result-object v5
 
-    invoke-virtual {v4, v5}, Lcom/engine/Engines/Engine/Vertex/Data/VertexData;->p([F)V
+    invoke-virtual {v4, v5}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;->p([F)V
 
     const/4 v5, 0x2
 
@@ -552,7 +552,7 @@
 
     move-result-object v5
 
-    invoke-virtual {v4, v5}, Lcom/engine/Engines/Engine/Vertex/Data/VertexData;->r([F)V
+    invoke-virtual {v4, v5}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;->r([F)V
 
     invoke-static {v3}, Lfh/p;->G(Lfh/A;)[F
 
@@ -564,15 +564,15 @@
 
     move-result-object v5
 
-    invoke-virtual {v4, v5}, Lcom/engine/Engines/Engine/Vertex/Data/VertexData;->s([F)V
+    invoke-virtual {v4, v5}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;->s([F)V
 
     invoke-static {v3}, Lfh/p;->r(Lfh/A;)[I
 
     move-result-object v3
 
-    invoke-virtual {v4, v3}, Lcom/engine/Engines/Engine/Vertex/Data/VertexData;->m([I)V
+    invoke-virtual {v4, v3}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;->m([I)V
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vertex/Data/VertexData;->b()V
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;->b()V
 
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -588,7 +588,7 @@
 
     move-result-object v3
 
-    invoke-static {v4, p3, v3}, Leh/b;->d(Lcom/engine/Engines/Engine/Vertex/Data/VertexData;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v4, p3, v3}, Leh/b;->d(Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/VertexData;Ljava/lang/String;Ljava/lang/String;)V
 
     const-string v3, "_m"
 
@@ -623,7 +623,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v7
 
@@ -690,22 +690,22 @@
 
     move-result-object v5
 
-    invoke-static {v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->z(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->z(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v5
 
-    invoke-static {p3, v3, v4, v5}, Leh/b;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-static {p3, v3, v4, v5}, Leh/b;->c(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :goto_3
-    new-instance v3, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v4, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>()V
 
-    invoke-direct {v3, v2, v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+    invoke-direct {v3, v2, v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
 
-    new-instance v4, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     new-instance v5, Ljava/lang/StringBuilder;
 
@@ -739,11 +739,11 @@
 
     move-result-object v2
 
-    invoke-direct {v4, v5, v2}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v4, v5, v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v3, v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object v2
 
@@ -758,21 +758,21 @@
 
     if-ne v1, p0, :cond_5
 
-    invoke-virtual {p2, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
-    sget-object p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->ModelRenderer:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->ModelRenderer:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-virtual {p2, p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p2, p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object p0
 
@@ -782,7 +782,7 @@
     return-void
 .end method
 
-.method public static g(Ljava/io/File;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public static g(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -803,7 +803,7 @@
 
     move-result-object v0
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v1
 
@@ -813,7 +813,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->b0()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->b0()Z
 
     move-result v0
 
@@ -827,7 +827,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v1
 
@@ -879,7 +879,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -901,7 +901,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -962,11 +962,11 @@
     return-object v6
 
     :cond_1
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {v1, v3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, p0, v1, v2, v4}, Leh/b;->f(Ljava/lang/String;Leh/c;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {v3, p0, v1, v2, v4}, Leh/b;->f(Ljava/lang/String;Leh/c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance p0, Ljava/lang/StringBuilder;
 
@@ -982,7 +982,7 @@
 
     move-result-object p0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->A1()Lcom/google/gson/JsonElement;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->A1()Lcom/google/gson/JsonElement;
 
     move-result-object v3
 

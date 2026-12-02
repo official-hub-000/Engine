@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Consumer<",
-        "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+        "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
         ">;"
     }
 .end annotation
@@ -93,7 +93,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -114,13 +114,13 @@
 
     aput v2, v0, v1
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->G1()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->G1()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
     move-result-object v0
 
-    sget-object v2, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->STATIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->STATIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
     if-ne v0, v2, :cond_0
 
@@ -148,7 +148,7 @@
 
     aget v2, v0, v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v3
 
@@ -159,55 +159,55 @@
     move v0, v1
 
     :goto_1
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v2
 
     if-ge v0, v2, :cond_6
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     if-eqz v3, :cond_1
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v2
 
     goto :goto_3
 
     :cond_1
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
 
     if-eqz v3, :cond_2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v2
 
     goto :goto_3
 
     :cond_2
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     if-eqz v3, :cond_3
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->chunksCount()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->chunksCount()I
 
     move-result v3
 
     if-lez v3, :cond_4
 
-    invoke-virtual {v2, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->chunkAt(I)LK9/e;
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->chunkAt(I)LK9/e;
 
     move-result-object v2
 
@@ -248,13 +248,13 @@
     goto :goto_2
 
     :cond_3
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
     if-eqz v3, :cond_4
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getMaxParticles()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getMaxParticles()I
 
     :cond_4
     :goto_2
@@ -267,7 +267,7 @@
 
     aget v4, v3, v1
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v5
 
@@ -279,7 +279,7 @@
 
     aget v4, v3, v1
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e1()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e1()I
 
     move-result v2
 
@@ -293,7 +293,7 @@
     goto :goto_1
 
     :cond_6
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object p1
 
@@ -313,9 +313,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p0, p1}, LG6/d$b;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p0, p1}, LG6/d$b;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

@@ -6,11 +6,11 @@
 # instance fields
 .field public a:Z
 
-.field public b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.field public b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
 .field public c:Lbc/c;
 
-.field public d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.field public d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
 
 # direct methods
@@ -26,26 +26,26 @@
     return-void
 .end method
 
-.method public static synthetic a(LK9/d;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public static synthetic a(LK9/d;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, LK9/d;->i(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {p0, p1}, LK9/d;->i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     return-void
 .end method
 
-.method public static synthetic b(LK9/d;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.method public static synthetic b(LK9/d;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
     .locals 0
 
-    iget-object p0, p0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object p0, p0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     return-object p0
 .end method
 
-.method public static synthetic c(LK9/d;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.method public static synthetic c(LK9/d;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
     .locals 0
 
-    iput-object p1, p0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object p1, p0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     return-object p1
 .end method
@@ -58,10 +58,10 @@
     return-object p1
 .end method
 
-.method public static synthetic e(LK9/d;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public static synthetic e(LK9/d;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
     .locals 0
 
-    iput-object p1, p0, LK9/d;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object p1, p0, LK9/d;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     return-object p1
 .end method
@@ -111,7 +111,7 @@
     return-void
 .end method
 
-.method public final h(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;[F)V
+.method public final h(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;[F)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -138,7 +138,7 @@
 
     const/4 v5, 0x0
 
-    iget-object v6, v0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v6, v0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-nez v6, :cond_0
 
@@ -160,7 +160,7 @@
 
     aget v7, v7, v5
 
-    iget v8, v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iget v8, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     const/high16 v9, 0x40000000    # 2.0f
 
@@ -186,7 +186,7 @@
 
     aget v7, v7, v5
 
-    iget v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     div-float/2addr v1, v9
 
@@ -206,7 +206,7 @@
 
     invoke-direct {v14, v11, v2}, Lcom/google/android/filament/Box;-><init>([F[F)V
 
-    new-instance v1, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     new-instance v2, Lcom/google/android/filament/RenderableManager$a;
 
@@ -220,11 +220,11 @@
 
     move-result-object v8
 
-    iget-object v9, v0, LK9/d;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v9, v0, LK9/d;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     iget-object v10, v0, LK9/d;->c:Lbc/c;
 
-    invoke-virtual/range {p2 .. p2}, LO9/e;->m()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual/range {p2 .. p2}, LO9/e;->m()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v11
 
@@ -236,9 +236,9 @@
 
     move-object v7, v1
 
-    invoke-direct/range {v7 .. v14}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
+    invoke-direct/range {v7 .. v14}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
 
-    iput-object v1, v0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object v1, v0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     invoke-static {}, Lac/a;->i()Lcom/google/android/filament/TransformManager;
 
@@ -266,21 +266,21 @@
 
     invoke-virtual {v1, v2, v4}, Lcom/google/android/filament/TransformManager;->u(I[F)V
 
-    iget-object v1, v0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v1, v0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1, v5, v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setGlobalBlendOrderEnabledAt(IZ)V
+    invoke-virtual {v1, v5, v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setGlobalBlendOrderEnabledAt(IZ)V
 
-    iget-object v1, v0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v1, v0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v1, v5, v5}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setBlendOrderAt(II)V
+    invoke-virtual {v1, v5, v5}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setBlendOrderAt(II)V
 
     :cond_0
     return-void
 .end method
 
-.method public final i(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public final i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -300,13 +300,13 @@
     if-eqz v0, :cond_0
 
     :try_start_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getEffectiveScene()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getEffectiveScene()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object p1
 
     iget-object v0, p0, LK9/d;->c:Lbc/c;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -320,13 +320,13 @@
     :try_start_1
     iget-object p1, p0, LK9/d;->c:Lbc/c;
 
-    invoke-static {p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->z(Lbc/c;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->z(Lbc/c;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object p1
 
     iget-object v0, p0, LK9/d;->c:Lbc/c;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -346,7 +346,7 @@
     return-void
 .end method
 
-.method public j(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public j(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -357,12 +357,12 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1}, LK9/d;->i(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {p0, p1}, LK9/d;->i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     return-void
 .end method
 
-.method public k(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public k(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -375,7 +375,7 @@
 
     new-instance v0, LK9/d$a;
 
-    invoke-direct {v0, p0, p1}, LK9/d$a;-><init>(LK9/d;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-direct {v0, p0, p1}, LK9/d$a;-><init>(LK9/d;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     invoke-static {v0}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
@@ -385,7 +385,7 @@
 .method public l()Z
     .locals 1
 
-    iget-object v0, p0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, p0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v0, :cond_0
 
@@ -400,7 +400,7 @@
     return v0
 .end method
 
-.method public m(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public m(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -411,12 +411,12 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1}, LK9/d;->i(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {p0, p1}, LK9/d;->i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     return-void
 .end method
 
-.method public n(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;)V
+.method public n(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -449,12 +449,12 @@
 
     move-object v5, p5
 
-    invoke-virtual/range {v0 .. v6}, LK9/d;->o(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;Z)V
+    invoke-virtual/range {v0 .. v6}, LK9/d;->o(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;Z)V
 
     return-void
 .end method
 
-.method public o(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;Z)V
+.method public o(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;Z)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -475,7 +475,7 @@
         }
     .end annotation
 
-    iget-object p2, p0, LK9/d;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object p2, p0, LK9/d;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     if-nez p2, :cond_0
 
@@ -483,11 +483,11 @@
 
     move-result-object p2
 
-    invoke-virtual {p2}, Lnc/e;->u()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p2}, Lnc/e;->u()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object p2
 
-    iput-object p2, p0, LK9/d;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object p2, p0, LK9/d;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     const/high16 p5, -0x40800000    # -1.0f
 
@@ -499,7 +499,7 @@
 
     const/4 p5, 0x0
 
-    invoke-virtual {p2, p5, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->U(FF)V
+    invoke-virtual {p2, p5, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->U(FF)V
 
     :cond_0
     if-eqz p3, :cond_1
@@ -510,7 +510,7 @@
 
     if-eqz p2, :cond_1
 
-    invoke-virtual {p0, p1, p3, p4}, LK9/d;->h(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;[F)V
+    invoke-virtual {p0, p1, p3, p4}, LK9/d;->h(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;[F)V
 
     :cond_1
     if-eqz p6, :cond_2
@@ -523,13 +523,13 @@
 
     if-eqz p2, :cond_2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getEffectiveScene()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getEffectiveScene()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object p1
 
     iget-object p2, p0, LK9/d;->c:Lbc/c;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
 
     const/4 p1, 0x1
 
@@ -550,13 +550,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, p0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v0, :cond_0
 
     sget-object v1, Lcom/google/android/filament/RenderableManager$b;->TRIANGLES:Lcom/google/android/filament/RenderableManager$b;
 
-    invoke-virtual {p1}, LO9/e;->m()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {p1}, LO9/e;->m()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v2
 
@@ -566,15 +566,15 @@
 
     const/4 v4, 0x0
 
-    invoke-virtual {v0, v4, v1, v2, v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setGeometryAt(ILcom/google/android/filament/RenderableManager$b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;)V
+    invoke-virtual {v0, v4, v1, v2, v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setGeometryAt(ILcom/google/android/filament/RenderableManager$b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;)V
 
-    iget-object v0, p0, LK9/d;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, p0, LK9/d;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     invoke-virtual {p1}, LO9/e;->g()Lcom/google/android/filament/Box;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setBounding(Lcom/google/android/filament/Box;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setBounding(Lcom/google/android/filament/Box;)V
 
     :cond_0
     return-void

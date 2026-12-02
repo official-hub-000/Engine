@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Consumer<",
-        "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+        "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
         ">;"
     }
 .end annotation
@@ -37,7 +37,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,15 +48,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     move-result-object v0
 
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->STATIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->STATIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Z3(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Z3(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object p1
 
@@ -76,9 +76,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$s;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$s;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

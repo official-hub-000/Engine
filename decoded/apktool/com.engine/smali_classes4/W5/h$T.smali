@@ -128,7 +128,7 @@
 
     iget-object v4, p0, LW5/h$T;->b:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -160,7 +160,7 @@
 
     iget-object v5, p0, LW5/h$T;->b:Landroid/content/Context;
 
-    invoke-static {v5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -196,7 +196,7 @@
 
     iget-object v4, p0, LW5/h$T;->b:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -255,15 +255,15 @@
 
     iget-object v1, v1, LW5/b;->b:LX5/h;
 
-    new-instance v2, Lcom/engine/Engines/Utils/Variable;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual {p1}, Lsd/b;->f()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-direct {v2, v0, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, v0, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {v1, v2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v1, v2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     goto :goto_2
 
@@ -272,13 +272,13 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, ""
 
-    invoke-direct {v1, v0, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {p1, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p1, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     :cond_3
     :goto_2

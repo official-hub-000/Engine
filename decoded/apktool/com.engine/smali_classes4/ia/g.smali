@@ -20,7 +20,7 @@
 .method public final applyAsInt(Ljava/lang/Object;)I
     .locals 0
 
-    check-cast p1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     invoke-interface {p1}, Lia/f;->getLayer()I
 

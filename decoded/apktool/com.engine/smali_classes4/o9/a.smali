@@ -28,7 +28,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;FFLcom/engine/Engines/Engine/Quaternion/Quaternion;)Z
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;FFLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -47,30 +47,30 @@
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_2
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-nez v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    invoke-static {p1, p2, v0}, Lo9/a;->b(FFLcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p1, p2, v0}, Lo9/a;->b(FFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
     if-eqz p3, :cond_1
 
-    invoke-virtual {p3, p1, p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->D0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3, p1, p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->D0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result p2
 
@@ -80,18 +80,18 @@
 
     if-lez p2, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :cond_1
-    iget-object p0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->e0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->e0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->I3(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->I3(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     const/4 p0, 0x1
 
@@ -104,7 +104,7 @@
     return p0
 .end method
 
-.method public static b(FFLcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public static b(FFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -121,9 +121,9 @@
 
     if-nez p2, :cond_0
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     :cond_0
     invoke-static {p1}, Lo9/a;->i(F)F
@@ -210,9 +210,9 @@
 
     mul-float/2addr p0, v0
 
-    invoke-virtual {p2, v4, v2, p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, v4, v2, p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result p0
 
@@ -222,18 +222,18 @@
 
     if-lez p0, :cond_2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     goto :goto_1
 
     :cond_2
-    invoke-virtual {p2, v1, v3, v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, v1, v3, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_1
     return-object p2
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/Vector/Vector3;FLcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -257,12 +257,12 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p0, v1, v0, v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {p0, v1, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v2
 
@@ -272,62 +272,62 @@
 
     if-gtz v2, :cond_1
 
-    new-instance p0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p0, v1, v0, v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {p0, v1, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     :cond_1
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0, p0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 p0, 0x0
 
-    invoke-static {v0, p1, p0}, Lo9/a;->e(Lcom/engine/Engines/Engine/Vector/Vector3;FLcom/engine/Engines/Engine/Quaternion/Quaternion;)F
+    invoke-static {v0, p1, p0}, Lo9/a;->e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)F
 
     move-result p0
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    invoke-static {p0, p1, v1}, Lo9/a;->b(FFLcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p0, p1, v1}, Lo9/a;->b(FFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->e0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->e0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p1
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->e0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->e0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
-    invoke-static {p0, v0}, Lo9/a;->g(Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p0, v0}, Lo9/a;->g(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
     if-nez p2, :cond_2
 
-    new-instance p2, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {p2, p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-direct {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     goto :goto_1
 
     :cond_2
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->H0(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->H0(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     :goto_1
-    invoke-virtual {p2, p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->v0(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {p2, p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->v0(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->y0()Z
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->y0()Z
 
     return-object p2
 .end method
@@ -354,7 +354,7 @@
     return p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/Vector/Vector3;FLcom/engine/Engines/Engine/Quaternion/Quaternion;)F
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)F
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -373,7 +373,7 @@
 
     if-eqz p0, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v1
 
@@ -386,25 +386,25 @@
     goto :goto_1
 
     :cond_0
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eqz p2, :cond_1
 
-    new-instance p0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
-    invoke-static {p2, p0}, Lo9/a;->g(Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p2, p0}, Lo9/a;->g(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
-    invoke-virtual {p0, v1, v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->D0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->D0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result p0
 
@@ -412,7 +412,7 @@
 
     if-lez p0, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :cond_1
     invoke-static {p1}, Lo9/a;->i(F)F
@@ -465,7 +465,7 @@
     :goto_0
     mul-float/2addr p1, p0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p0
 
@@ -473,7 +473,7 @@
 
     mul-float/2addr p0, p2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p2
 
@@ -483,7 +483,7 @@
 
     add-float/2addr p0, p2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p1
 
@@ -532,7 +532,7 @@
     return p0
 .end method
 
-.method public static g(Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public static g(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -547,33 +547,33 @@
 
     if-nez p1, :cond_0
 
-    new-instance p1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
     :cond_0
     if-nez p0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Q0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Q0()V
 
     return-object p1
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v1
 
     mul-float/2addr v0, v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v2
 
@@ -581,11 +581,11 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v2
 
@@ -593,11 +593,11 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v2
 
@@ -611,7 +611,7 @@
 
     if-gtz v1, :cond_2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Q0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Q0()V
 
     return-object p1
 
@@ -620,13 +620,13 @@
 
     div-float/2addr v1, v0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v0
 
     mul-float/2addr v0, v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v2
 
@@ -634,7 +634,7 @@
 
     mul-float/2addr v2, v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v3
 
@@ -642,7 +642,7 @@
 
     mul-float/2addr v3, v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result p0
 
@@ -650,7 +650,7 @@
 
     mul-float/2addr p0, v1
 
-    invoke-virtual {p1, v0, v2, v3, p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->G0(FFFF)V
+    invoke-virtual {p1, v0, v2, v3, p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->G0(FFFF)V
 
     return-object p1
 .end method

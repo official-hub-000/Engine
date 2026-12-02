@@ -37,11 +37,11 @@
 
     new-instance v0, Llc/d;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitORMBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitORMBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitORMBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitORMBinder;-><init>()V
 
-    invoke-direct {v0, p0, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
+    invoke-direct {v0, p0, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
 
     const-string p0, "PBR/easy_lit_orm_frag.glsl"
 

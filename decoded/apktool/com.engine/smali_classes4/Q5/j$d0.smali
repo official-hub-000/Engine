@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Panels/Files/Utils/a$c;
+.implements Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/a$c;
 
 
 # annotations
@@ -48,7 +48,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Sound/Imported/AudioConfig;)V
+.method public a(Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -67,7 +67,7 @@
 
     new-instance v2, LQ5/j$d0$a;
 
-    invoke-direct {v2, p0, p1, v0}, LQ5/j$d0$a;-><init>(LQ5/j$d0;Lcom/engine/Engines/Sound/Imported/AudioConfig;LG7/a;)V
+    invoke-direct {v2, p0, p1, v0}, LQ5/j$d0$a;-><init>(LQ5/j$d0;Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;LG7/a;)V
 
     invoke-direct {v1, v2}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 

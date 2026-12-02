@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIFitParent;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIFitParent;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIFitParent;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
+    iput-object p1, p0, LJAVARuntime/UIFitParent;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -86,9 +86,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIFitParent;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
+    iget-object v0, p0, LJAVARuntime/UIFitParent;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitHeight()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitHeight()Z
 
     move-result v0
 
@@ -100,9 +100,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIFitParent;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
+    iget-object v0, p0, LJAVARuntime/UIFitParent;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitWidth()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitWidth()Z
 
     move-result v0
 
@@ -131,9 +131,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIFitParent;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
+    iget-object v0, p0, LJAVARuntime/UIFitParent;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->setFitHeight(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->setFitHeight(Z)V
 
     return-void
 .end method
@@ -160,9 +160,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIFitParent;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
+    iget-object v0, p0, LJAVARuntime/UIFitParent;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->setFitWidth(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->setFitWidth(Z)V
 
     return-void
 .end method

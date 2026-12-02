@@ -81,9 +81,9 @@
 
     iget-object v1, p0, Lfc/a$b$a;->c:Lfc/a$b;
 
-    iget-object v1, v1, Lfc/a$b;->h:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iget-object v1, v1, Lfc/a$b;->h:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
-    iget-object v1, v1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->name:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->name:Ljava/lang/String;
 
     invoke-static {v1}, Lcd/b;->v(Ljava/lang/String;)Ljava/lang/String;
 
@@ -121,7 +121,7 @@
 
     iget-object v1, p0, Lfc/a$b$a;->c:Lfc/a$b;
 
-    iget-object v2, v1, Lfc/a$b;->j:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    iget-object v2, v1, Lfc/a$b;->j:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
     iget-object v1, v1, Lfc/a$b;->m:Ljava/lang/StringBuilder;
 
@@ -129,7 +129,7 @@
 
     move-result-object v1
 
-    iput-object v1, v2, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b:Ljava/lang/String;
+    iput-object v1, v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b:Ljava/lang/String;
 
     array-length v1, v0
 

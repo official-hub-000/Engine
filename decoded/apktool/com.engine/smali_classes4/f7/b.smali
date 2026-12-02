@@ -20,27 +20,27 @@
     return-void
 .end method
 
-.method public static synthetic a(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
+.method public static synthetic a(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
     .locals 0
 
-    invoke-static {p0}, Lf7/b;->e(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
+    invoke-static {p0}, Lf7/b;->e(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic b(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
+.method public static synthetic b(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
     .locals 0
 
-    invoke-static {p0}, Lf7/b;->i(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
+    invoke-static {p0}, Lf7/b;->i(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -56,7 +56,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;",
+            "Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;",
             "Lf7/b$z;",
             ")",
             "Ljava/util/List<",
@@ -73,21 +73,21 @@
 
     new-instance v2, LW5/a;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DOMAIN_WRAP:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DOMAIN_WRAP:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
-    iget-boolean v4, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->enableDomainWarp:Z
+    iget-boolean v4, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->enableDomainWarp:Z
 
     new-instance v5, Lf7/b$e;
 
-    invoke-direct {v5, p0, p1}, Lf7/b$e;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v5, p0, p1}, Lf7/b$e;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
-    iget-object v6, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->domainWrapEditor:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iget-object v6, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->domainWrapEditor:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
-    invoke-direct {v2, v3, v4, v5, v6}, LW5/a;-><init>(Ljava/lang/String;ZLX5/h;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-direct {v2, v3, v4, v5, v6}, LW5/a;-><init>(Ljava/lang/String;ZLX5/h;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     invoke-direct {v1, v2}, LW5/b;-><init>(LW5/a;)V
 
@@ -99,21 +99,21 @@
 
     iget-object v2, v2, LW5/a;->o:Ljava/util/List;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TYPE:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TYPE:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->getDomainWarpType()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->getDomainWarpType()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
 
     move-result-object v4
 
     new-instance v5, Lf7/b$f;
 
-    invoke-direct {v5, p1, p0}, Lf7/b$f;-><init>(Lf7/b$z;Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+    invoke-direct {v5, p1, p0}, Lf7/b$f;-><init>(Lf7/b$z;Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
 
-    const-class v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
+    const-class v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
 
     invoke-static {v3, v6, v4, v5}, LZ5/c;->f(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;LZ5/c$p0;)LW5/b;
 
@@ -129,7 +129,7 @@
 
     new-instance v4, Lf7/b$g;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$g;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$g;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     sget-object v5, LW5/b$a;->SLFloat:LW5/b$a;
 
@@ -147,7 +147,7 @@
 
     new-instance v4, Lf7/b$h;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$h;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$h;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string v6, "Frequency"
 
@@ -159,21 +159,21 @@
 
     iget-object v2, v2, LW5/a;->o:Ljava/util/List;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FRACTAL_TYPE:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FRACTAL_TYPE:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->getDomainWarpFractalType()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->getDomainWarpFractalType()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
 
     move-result-object v4
 
     new-instance v6, Lf7/b$i;
 
-    invoke-direct {v6, p1, p0}, Lf7/b$i;-><init>(Lf7/b$z;Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+    invoke-direct {v6, p1, p0}, Lf7/b$i;-><init>(Lf7/b$z;Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
 
-    const-class v7, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+    const-class v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
 
     invoke-static {v3, v7, v4, v6}, LZ5/c;->f(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;LZ5/c$p0;)LW5/b;
 
@@ -189,7 +189,7 @@
 
     new-instance v4, Lf7/b$j;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$j;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$j;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string v6, "Octaves"
 
@@ -207,7 +207,7 @@
 
     new-instance v4, Lf7/b$l;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$l;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$l;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string v6, "Gain"
 
@@ -223,7 +223,7 @@
 
     new-instance v4, Lf7/b$m;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$m;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$m;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string p0, "Lacunarity"
 
@@ -236,7 +236,7 @@
     return-object v0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -252,7 +252,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;",
+            "Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;",
             "Lf7/b$z;",
             ")",
             "Ljava/util/List<",
@@ -265,21 +265,21 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TYPE:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TYPE:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->getNoiseType()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->getNoiseType()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
 
     move-result-object v2
 
     new-instance v3, Lf7/b$t;
 
-    invoke-direct {v3, p1, p0}, Lf7/b$t;-><init>(Lf7/b$z;Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+    invoke-direct {v3, p1, p0}, Lf7/b$t;-><init>(Lf7/b$z;Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
 
-    const-class v4, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
 
     invoke-static {v1, v4, v2, v3}, LZ5/c;->f(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;LZ5/c$p0;)LW5/b;
 
@@ -291,7 +291,7 @@
 
     new-instance v2, Lf7/b$u;
 
-    invoke-direct {v2, p0, p1}, Lf7/b$u;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v2, p0, p1}, Lf7/b$u;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string v3, "Seed"
 
@@ -305,7 +305,7 @@
 
     new-instance v2, Lf7/b$v;
 
-    invoke-direct {v2, p0, p1}, Lf7/b$v;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v2, p0, p1}, Lf7/b$v;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string p1, "Frequency"
 
@@ -315,19 +315,19 @@
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OFFSET:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OFFSET:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p1
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->offset:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->offset:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    invoke-static {p1, p0, v1}, LZ5/c;->I(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+    invoke-static {p1, p0, v1}, LZ5/c;->I(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
 
     move-result-object p0
 
@@ -336,7 +336,7 @@
     return-object v0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -347,11 +347,11 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     sget-object v0, Lf7/b$q;->b:[I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     move-result-object p0
 
@@ -384,7 +384,7 @@
     return-object p0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -400,7 +400,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;",
+            "Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;",
             "Lf7/b$z;",
             ")",
             "Ljava/util/List<",
@@ -413,13 +413,13 @@
 
     invoke-direct {v0}, Ljava/util/LinkedList;-><init>()V
 
-    iget-object v1, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     new-instance v5, Ljava/util/ArrayList;
 
     invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
 
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     array-length v3, v2
 
@@ -457,15 +457,15 @@
 
     new-instance v3, Lf7/b$k;
 
-    invoke-direct {v3, v1, p1}, Lf7/b$k;-><init>(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;)V
+    invoke-direct {v3, v1, p1}, Lf7/b$k;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;)V
 
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget v7, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v7, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v4, v4, v7
 
@@ -473,9 +473,9 @@
 
     invoke-virtual {v2, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget v6, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v6, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v4, v4, v6
 
@@ -499,7 +499,7 @@
 
     new-instance v3, Lf7/b$r;
 
-    invoke-direct {v3, v1, p1}, Lf7/b$r;-><init>(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;)V
+    invoke-direct {v3, v1, p1}, Lf7/b$r;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;)V
 
     const-string v1, "Quality"
 
@@ -509,7 +509,7 @@
 
     invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object v1, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->coloRamp:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->coloRamp:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
@@ -521,31 +521,31 @@
 
     const-string v4, "Color ramp"
 
-    invoke-static {v4, v1, v2, v3}, Lda/a;->b(Ljava/lang/String;Lcom/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
+    invoke-static {v4, v1, v2, v3}, Lda/a;->b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
 
     move-result-object v1
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {p0, p1}, Lf7/b;->d(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    invoke-static {p0, p1}, Lf7/b;->d(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 
     move-result-object v1
 
     invoke-interface {v0, v1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
 
-    invoke-static {p0, p1}, Lf7/b;->g(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    invoke-static {p0, p1}, Lf7/b;->g(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 
     move-result-object v1
 
     invoke-interface {v0, v1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
 
-    invoke-static {p0, p1}, Lf7/b;->c(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    invoke-static {p0, p1}, Lf7/b;->c(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 
     move-result-object v1
 
     invoke-interface {v0, v1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
 
-    invoke-static {p0, p1}, Lf7/b;->h(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    invoke-static {p0, p1}, Lf7/b;->h(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 
     move-result-object p0
 
@@ -554,7 +554,7 @@
     return-object v0
 .end method
 
-.method public static g(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+.method public static g(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -570,7 +570,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;",
+            "Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;",
             "Lf7/b$z;",
             ")",
             "Ljava/util/List<",
@@ -587,17 +587,17 @@
 
     new-instance v2, LW5/a;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FRACTAL:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FRACTAL:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
-    iget-object v4, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->fractalEditor:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iget-object v4, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->fractalEditor:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     const/4 v5, 0x1
 
-    invoke-direct {v2, v3, v5, v4}, LW5/a;-><init>(Ljava/lang/String;ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-direct {v2, v3, v5, v4}, LW5/a;-><init>(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     invoke-direct {v1, v2}, LW5/b;-><init>(LW5/a;)V
 
@@ -609,21 +609,21 @@
 
     iget-object v2, v2, LW5/a;->o:Ljava/util/List;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TYPE:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TYPE:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->getFractalType()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->getFractalType()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
 
     move-result-object v4
 
     new-instance v5, Lf7/b$w;
 
-    invoke-direct {v5, p1, p0}, Lf7/b$w;-><init>(Lf7/b$z;Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+    invoke-direct {v5, p1, p0}, Lf7/b$w;-><init>(Lf7/b$z;Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
 
-    const-class v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+    const-class v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
 
     invoke-static {v3, v6, v4, v5}, LZ5/c;->f(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;LZ5/c$p0;)LW5/b;
 
@@ -633,7 +633,7 @@
 
     sget-object v2, Lf7/b$q;->a:[I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->getFractalType()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->getFractalType()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
 
     move-result-object v3
 
@@ -674,7 +674,7 @@
 
     new-instance v4, Lf7/b$x;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$x;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$x;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string v5, "Ping pong strength"
 
@@ -693,7 +693,7 @@
 
     new-instance v4, Lf7/b$y;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$y;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$y;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string v5, "Octaves"
 
@@ -711,7 +711,7 @@
 
     new-instance v4, Lf7/b$a;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$a;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$a;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     sget-object v5, LW5/b$a;->SLFloat:LW5/b$a;
 
@@ -729,7 +729,7 @@
 
     new-instance v4, Lf7/b$b;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$b;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$b;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string v6, "Gain"
 
@@ -745,7 +745,7 @@
 
     new-instance v4, Lf7/b$c;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$c;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string v6, "Bounding"
 
@@ -761,7 +761,7 @@
 
     new-instance v4, Lf7/b$d;
 
-    invoke-direct {v4, p0, p1}, Lf7/b$d;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
+    invoke-direct {v4, p0, p1}, Lf7/b$d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)V
 
     const-string p0, "Weighted Strength"
 
@@ -775,7 +775,7 @@
     return-object v0
 .end method
 
-.method public static h(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+.method public static h(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
     .locals 17
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -791,7 +791,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;",
+            "Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;",
             "Lf7/b$z;",
             ")",
             "Ljava/util/List<",
@@ -808,23 +808,23 @@
 
     invoke-direct {v2}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v3, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v3, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     new-instance v4, LW5/b;
 
     new-instance v5, LW5/a;
 
-    sget-object v6, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TEXTURE:LKc/b;
+    sget-object v6, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TEXTURE:LKc/b;
 
-    invoke-static {v6}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v6}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v6
 
     const/4 v7, 0x1
 
-    iget-object v8, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->textureEditor:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iget-object v8, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->textureEditor:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
-    invoke-direct {v5, v6, v7, v8}, LW5/a;-><init>(Ljava/lang/String;ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-direct {v5, v6, v7, v8}, LW5/a;-><init>(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     invoke-direct {v4, v5}, LW5/b;-><init>(LW5/a;)V
 
@@ -854,9 +854,9 @@
 
     new-instance v8, Lf7/b$n;
 
-    invoke-direct {v8, v3, v1, v0}, Lf7/b$n;-><init>(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+    invoke-direct {v8, v3, v1, v0}, Lf7/b$n;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
 
-    invoke-static/range {p0 .. p0}, Lf7/b;->e(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
+    invoke-static/range {p0 .. p0}, Lf7/b;->e(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
 
     move-result-object v9
 
@@ -896,9 +896,9 @@
 
     new-instance v12, Lf7/b$o;
 
-    invoke-direct {v12, v3, v1, v0}, Lf7/b$o;-><init>(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+    invoke-direct {v12, v3, v1, v0}, Lf7/b$o;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
 
-    invoke-static/range {p0 .. p0}, Lf7/b;->i(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
+    invoke-static/range {p0 .. p0}, Lf7/b;->i(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
 
     move-result-object v13
 
@@ -918,7 +918,7 @@
 
     new-instance v6, Lf7/b$p;
 
-    invoke-direct {v6, v3, v1}, Lf7/b$p;-><init>(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;)V
+    invoke-direct {v6, v3, v1}, Lf7/b$p;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;)V
 
     const-string v1, "Mipmaps"
 
@@ -933,7 +933,7 @@
     return-object v2
 .end method
 
-.method public static i(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
+.method public static i(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)Ljava/lang/String;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -944,11 +944,11 @@
         }
     .end annotation
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     sget-object v0, Lf7/b$q;->c:[I
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->wrap:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->wrap:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
     invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
 

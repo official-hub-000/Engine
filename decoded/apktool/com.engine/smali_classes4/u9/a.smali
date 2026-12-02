@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract calculateRoadPointPosition()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public abstract calculateRoadPointPosition()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 .end method
 
 .method public abstract isConnected()Z
@@ -48,7 +48,7 @@
     .end annotation
 .end method
 
-.method public abstract setUsageComponent(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public abstract setUsageComponent(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

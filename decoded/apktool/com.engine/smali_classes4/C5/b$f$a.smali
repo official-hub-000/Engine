@@ -47,9 +47,9 @@
 
     iget-object v0, p0, LC5/b$f$a;->b:LC5/b$f;
 
-    iget-object v0, v0, LC5/b$f;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    iget-object v0, v0, LC5/b$f;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->p1()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->p1()V
 
     return-void
 .end method

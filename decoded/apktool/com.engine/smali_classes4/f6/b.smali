@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+.field public a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
 .field public b:Ljava/lang/String;
 
@@ -89,7 +89,7 @@
 
     iget-object v1, p0, Lf6/b;->b:Ljava/lang/String;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -128,10 +128,10 @@
     return-object v0
 .end method
 
-.method public g()Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+.method public g()Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
     .locals 1
 
-    iget-object v0, p0, Lf6/b;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, Lf6/b;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     return-object v0
 .end method

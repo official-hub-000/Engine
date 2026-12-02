@@ -66,7 +66,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 1
 
     const/4 v0, 0x0
@@ -74,7 +74,7 @@
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

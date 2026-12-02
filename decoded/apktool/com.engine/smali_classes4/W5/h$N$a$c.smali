@@ -57,11 +57,11 @@
 
     iget-object p1, p1, LW5/h$N$a;->b:LW5/h$N;
 
-    iget-object p1, p1, LW5/h$N;->e:Lcom/engine/Engines/Utils/Variable;
+    iget-object p1, p1, LW5/h$N;->e:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz p1, :cond_0
 
@@ -73,7 +73,7 @@
 
     if-nez p1, :cond_0
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
@@ -83,13 +83,13 @@
 
     iget-object v1, v1, LW5/h$N$a;->b:LW5/h$N;
 
-    iget-object v1, v1, LW5/h$N;->e:Lcom/engine/Engines/Utils/Variable;
+    iget-object v1, v1, LW5/h$N;->e:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object v1, v1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-direct {v0, v1}, LQ5/k;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     :cond_0
     return-void

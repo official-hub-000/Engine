@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->values()[Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->values()[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, Lq4/b$f;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->Percentage:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->Percentage:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, Lq4/b$f;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->FixedResolution:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->FixedResolution:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, Lq4/b$f;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->FreeAspectResolution:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->FreeAspectResolution:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

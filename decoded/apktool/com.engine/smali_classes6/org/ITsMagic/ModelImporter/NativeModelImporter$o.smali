@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Consumer<",
-        "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+        "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
         ">;"
     }
 .end annotation
@@ -87,7 +87,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -131,7 +131,7 @@
 
     invoke-virtual {v0, v1}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->X()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->X()V
 
     iget-object v0, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$o;->b:Ldh/b;
 
@@ -146,13 +146,13 @@
     .catch Ljava/lang/OutOfMemoryError; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    invoke-static {v0}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    invoke-static {v0, p1, v1}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->r(Ljava/io/File;Lcom/engine/Engines/Engine/Vertex/Vertex;Z)Z
+    invoke-static {v0, p1, v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->r(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)Z
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
     .catch Ljava/lang/OutOfMemoryError; {:try_start_1 .. :try_end_1} :catch_0
@@ -174,7 +174,7 @@
 
     :goto_0
     :try_start_3
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->j0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->j0()V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_2
     .catch Ljava/lang/OutOfMemoryError; {:try_start_3 .. :try_end_3} :catch_0
@@ -276,7 +276,7 @@
     :goto_1
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     :cond_0
     :goto_2
@@ -294,9 +294,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Vertex/Vertex;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$o;->a(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$o;->a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     return-void
 .end method

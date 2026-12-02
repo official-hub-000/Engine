@@ -55,9 +55,9 @@
 
     const-string p1, "EDITOR_TOP_BAR_CREATE_NEW_BACKUP_BUTTON"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object p1
 
@@ -65,7 +65,7 @@
 
     invoke-direct {v0, p0}, Lt7/a$i$c$a$c$a$a;-><init>(Lt7/a$i$c$a$c$a;)V
 
-    invoke-static {p1, v0}, Lcom/engine/Core/Components/ProjectController/a;->e0(Ljava/lang/String;Lcom/engine/Core/Components/ProjectController/a$e;)V
+    invoke-static {p1, v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->e0(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/ProjectController/a$e;)V
 
     return-void
 .end method

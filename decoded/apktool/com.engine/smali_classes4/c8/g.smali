@@ -380,11 +380,11 @@
 
     invoke-virtual {p0, p2}, Lc8/g;->b(Landroid/graphics/Rect;)V
 
-    invoke-virtual {p1}, LCc/h;->g()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p1}, LCc/h;->g()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    iget v0, p1, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v0, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     iget v1, p2, Landroid/graphics/Rect;->left:I
 
@@ -408,7 +408,7 @@
 
     if-gtz v0, :cond_1
 
-    iget v0, p1, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v0, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     iget v1, p2, Landroid/graphics/Rect;->top:I
 
@@ -438,7 +438,7 @@
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/Vector/Vector2;->k1(I)Ljava/lang/String;
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k1(I)Ljava/lang/String;
 
     move-result-object p1
 
@@ -480,7 +480,7 @@
 
     invoke-virtual {v1, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/Vector/Vector2;->k1(I)Ljava/lang/String;
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k1(I)Ljava/lang/String;
 
     move-result-object p1
 

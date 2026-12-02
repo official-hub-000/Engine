@@ -124,7 +124,7 @@
 
     move-result-object p0
 
-    const-class v5, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+    const-class v5, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
 
     invoke-virtual {v5}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
@@ -253,7 +253,7 @@
 
     sget-object v13, Lm8/b;->j:Lt8/j;
 
-    invoke-static {v11}, Lt8/j;->J(Ljava/lang/String;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-static {v11}, Lt8/j;->J(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v11
 
@@ -517,7 +517,7 @@
 
     invoke-direct {v0}, Le5/b$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     return-void
 .end method
@@ -535,7 +535,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v0
 
@@ -608,7 +608,7 @@
 
     invoke-virtual {p0}, Le5/b;->r()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v0
 
@@ -651,7 +651,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v1
 
@@ -696,7 +696,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v2
 
@@ -728,7 +728,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -858,7 +858,7 @@
 
     iget-object v0, p0, Le5/b;->g:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v1
 
@@ -966,7 +966,7 @@
 
     iget-object v3, p0, Le5/b;->g:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v4
 

@@ -17,7 +17,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -269,13 +269,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    invoke-static {p0}, LAb/a;->F(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p0}, LAb/a;->F(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p0
 
@@ -358,13 +358,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    invoke-static {p0}, LAb/a;->I(Ljava/lang/String;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p0}, LAb/a;->I(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
 
     move-result-object p0
 
@@ -419,13 +419,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    invoke-static {p0}, LAb/a;->K(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {p0}, LAb/a;->K(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object p0
 
@@ -456,13 +456,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    invoke-static {p0}, LAb/a;->L(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p0}, LAb/a;->L(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p0
 
@@ -523,9 +523,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {p0, p1}, LAb/a;->y(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-static {p0, p1}, LAb/a;->y(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -606,9 +606,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object p1, p1, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object p1, p1, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-static {p0, p1}, LAb/a;->z(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-static {p0, p1}, LAb/a;->z(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     return-void
 .end method
@@ -660,9 +660,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-static {p0, p1}, LAb/a;->A(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-static {p0, p1}, LAb/a;->A(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -689,9 +689,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {p0, p1}, LAb/a;->B(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-static {p0, p1}, LAb/a;->B(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method

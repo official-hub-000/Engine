@@ -264,7 +264,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->A()Z
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->A()Z
 
     move-result v0
 
@@ -320,19 +320,19 @@
 
     if-eqz v0, :cond_3
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-eqz v0, :cond_2
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/World/World;->e:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->e:Z
 
     new-instance v1, Lr8/f$c;
 
     invoke-direct {v1, p0, p1, p2}, Lr8/f$c;-><init>(Lr8/f;Landroid/app/Activity;Lr8/g;)V
 
-    iput-object v1, v0, Lcom/engine/Engines/Engine/World/World;->f:LWb/g;
+    iput-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->f:LWb/g;
 
     goto :goto_0
 
@@ -365,7 +365,7 @@
     return-void
 .end method
 
-.method public h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -380,7 +380,7 @@
 
     iget-object v0, v0, Lq8/a;->a:Lq8/b;
 
-    iget-object v0, v0, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     const/4 v1, 0x1
 
@@ -402,12 +402,12 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->deflateTopbarElements(Landroid/content/Context;)V
+    invoke-virtual {v0, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->deflateTopbarElements(Landroid/content/Context;)V
 
     :cond_1
     if-eqz p1, :cond_2
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_2
 
@@ -416,20 +416,20 @@
     :cond_2
     if-eqz p1, :cond_3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     :goto_1
     if-eqz v0, :cond_3
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getEditor()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getEditor()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v3
 
-    invoke-virtual {v3, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
+    invoke-virtual {v3, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -440,7 +440,7 @@
 
     iget-object v1, v0, Lq8/a;->a:Lq8/b;
 
-    iput-object p1, v1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, v1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz p1, :cond_5
 
@@ -450,7 +450,7 @@
 
     move-result-object v1
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->inflateTopbarElements(Landroid/content/Context;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->inflateTopbarElements(Landroid/content/Context;)V
 
     :cond_4
     iget-object v1, v0, Lq8/a;->a:Lq8/b;
@@ -482,7 +482,7 @@
     goto :goto_3
 
     :cond_6
-    invoke-static {p1}, LU5/a;->w1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {p1}, LU5/a;->w1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     :goto_3
     return-void

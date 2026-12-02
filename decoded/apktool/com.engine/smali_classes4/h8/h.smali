@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public q:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/FolderManifest;
+.field public q:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/FolderManifest;
 
 
 # direct methods

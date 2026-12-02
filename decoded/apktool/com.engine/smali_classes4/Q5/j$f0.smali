@@ -71,7 +71,7 @@
 
     iget-object v0, p0, LQ5/j$f0;->a:Landroid/content/Context;
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -91,7 +91,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lq7/a;->w1(Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1}, Lq7/a;->w1(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

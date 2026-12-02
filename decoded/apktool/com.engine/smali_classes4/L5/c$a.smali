@@ -57,7 +57,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v1
 

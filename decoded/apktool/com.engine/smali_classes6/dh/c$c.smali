@@ -20,7 +20,7 @@
 # instance fields
 .field public final synthetic a:Ldh/c$e;
 
-.field public final synthetic b:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
 .field public final synthetic c:Ljava/io/File;
 
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ldh/c$e;Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;Ljava/io/File;Z)V
+.method public constructor <init>(Ldh/c$e;Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;Ljava/io/File;Z)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -53,7 +53,7 @@
 
     iput-object p1, p0, Ldh/c$c;->a:Ldh/c$e;
 
-    iput-object p2, p0, Ldh/c$c;->b:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iput-object p2, p0, Ldh/c$c;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
     iput-object p3, p0, Ldh/c$c;->c:Ljava/io/File;
 

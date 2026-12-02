@@ -56,7 +56,7 @@
 
     iget-object p1, p0, Lh7/a$c;->b:Lh7/a;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     return-void
 .end method

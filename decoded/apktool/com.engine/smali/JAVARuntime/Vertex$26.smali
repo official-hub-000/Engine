@@ -91,11 +91,11 @@
 
     iget-object p1, p0, LJAVARuntime/Vertex$26;->this$0:LJAVARuntime/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v0, p0, LJAVARuntime/Vertex$26;->val$transform:LJAVARuntime/Transform;
 
-    iget-object v0, v0, LJAVARuntime/Transform;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, v0, LJAVARuntime/Transform;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     iget-object v1, p0, LJAVARuntime/Vertex$26;->val$ray:LJAVARuntime/Ray;
 
@@ -105,7 +105,7 @@
 
     iget-boolean v3, p0, LJAVARuntime/Vertex$26;->val$backfaceCulling:Z
 
-    invoke-virtual {p1, v0, v1, v2, v3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->J2(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
+    invoke-virtual {p1, v0, v1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->J2(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
 
     move-result-object p1
 

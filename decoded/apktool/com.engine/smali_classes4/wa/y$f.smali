@@ -66,17 +66,17 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lqa/d;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p1, Lqa/d;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p1, p1, Lqa/d;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, Lqa/d;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    invoke-virtual {p1, v1, v1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, v1, v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method

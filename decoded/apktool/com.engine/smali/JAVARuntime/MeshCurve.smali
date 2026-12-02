@@ -20,7 +20,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -31,11 +31,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/MeshCurve;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;)V
+    invoke-direct {p0, v0}, LJAVARuntime/MeshCurve;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;)V
 
     return-void
 .end method
@@ -60,7 +60,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -75,18 +75,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iput-object p1, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;)LJAVARuntime/MeshCurve$ForwardAxis;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;)LJAVARuntime/MeshCurve$ForwardAxis;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -109,7 +109,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;)LJAVARuntime/MeshCurve$UpMode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;)LJAVARuntime/MeshCurve$UpMode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -132,7 +132,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/MeshCurve$ForwardAxis;)Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;
+.method private static ENUMCONVERT(LJAVARuntime/MeshCurve$ForwardAxis;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -148,14 +148,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/MeshCurve$UpMode;)Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;
+.method private static ENUMCONVERT(LJAVARuntime/MeshCurve$UpMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -171,7 +171,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;
 
     move-result-object p0
 
@@ -187,9 +187,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getCurveQuality()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getCurveQuality()F
 
     move-result v0
 
@@ -201,13 +201,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getForwardAxis()Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getForwardAxis()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/MeshCurve;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;)LJAVARuntime/MeshCurve$ForwardAxis;
+    invoke-static {v0}, LJAVARuntime/MeshCurve;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;)LJAVARuntime/MeshCurve$ForwardAxis;
 
     move-result-object v0
 
@@ -221,13 +221,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getOffset()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getOffset()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -241,13 +241,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getScale()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getScale()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -261,9 +261,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getSpacing()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getSpacing()F
 
     move-result v0
 
@@ -277,9 +277,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getStartOffset()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getStartOffset()F
 
     move-result v0
 
@@ -291,13 +291,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getUpMode()Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->getUpMode()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/MeshCurve;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;)LJAVARuntime/MeshCurve$UpMode;
+    invoke-static {v0}, LJAVARuntime/MeshCurve;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;)LJAVARuntime/MeshCurve$UpMode;
 
     move-result-object v0
 
@@ -326,9 +326,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setCurveQuality(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setCurveQuality(F)V
 
     return-void
 .end method
@@ -355,13 +355,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-static {p1}, LJAVARuntime/MeshCurve;->ENUMCONVERT(LJAVARuntime/MeshCurve$ForwardAxis;)Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;
+    invoke-static {p1}, LJAVARuntime/MeshCurve;->ENUMCONVERT(LJAVARuntime/MeshCurve$ForwardAxis;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setForwardAxis(Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setForwardAxis(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$m;)V
 
     return-void
 .end method
@@ -388,11 +388,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setOffset(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setOffset(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -419,11 +419,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setScale(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setScale(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -450,9 +450,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setSpacing(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setSpacing(F)V
 
     return-void
 .end method
@@ -479,9 +479,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setStartOffset(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setStartOffset(F)V
 
     return-void
 .end method
@@ -508,13 +508,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
+    iget-object v0, p0, LJAVARuntime/MeshCurve;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;
 
-    invoke-static {p1}, LJAVARuntime/MeshCurve;->ENUMCONVERT(LJAVARuntime/MeshCurve$UpMode;)Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;
+    invoke-static {p1}, LJAVARuntime/MeshCurve;->ENUMCONVERT(LJAVARuntime/MeshCurve$UpMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setUpMode(Lcom/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve;->setUpMode(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Path/MeshCurve$o;)V
 
     return-void
 .end method

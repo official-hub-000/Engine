@@ -55,7 +55,7 @@
 
     const-string p1, "EDITOR_TOP_BAR_LEGAL_INFORMATION_BUTTON"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     invoke-static {}, Ld8/c;->a0()V
 

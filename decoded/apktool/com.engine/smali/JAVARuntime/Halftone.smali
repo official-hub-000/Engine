@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Halftone;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Halftone;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iput-object p1, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -95,9 +95,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getAngle()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getDotSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getDotSize()F
 
     move-result v0
 
@@ -143,9 +143,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getIntensity()F
 
     move-result v0
 
@@ -167,9 +167,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getSmoothness()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getSmoothness()F
 
     move-result v0
 
@@ -191,15 +191,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getTint()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->getTint()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -241,9 +241,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setAngle(F)V
 
     return-void
 .end method
@@ -278,9 +278,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setDotSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setDotSize(F)V
 
     return-void
 .end method
@@ -315,9 +315,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setIntensity(F)V
 
     return-void
 .end method
@@ -352,9 +352,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setSmoothness(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setSmoothness(F)V
 
     return-void
 .end method
@@ -391,11 +391,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
+    iget-object v0, p0, LJAVARuntime/Halftone;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setTint(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Halftone;->setTint(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 

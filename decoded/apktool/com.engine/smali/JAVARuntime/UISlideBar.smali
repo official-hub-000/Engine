@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,11 +30,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UISlideBar;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UISlideBar;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;)V
 
     return-void
 .end method
@@ -59,7 +59,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -74,13 +74,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iput-object p1, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -140,15 +140,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getBackgroundColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getBackgroundColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -167,9 +167,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getBackgroundTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getBackgroundTexture()LGb/p;
 
     move-result-object v0
 
@@ -194,9 +194,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getBorder()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getBorder()F
 
     move-result v0
 
@@ -210,15 +210,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getHandlerColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getHandlerColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -237,9 +237,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getHandlerTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getHandlerTexture()LGb/p;
 
     move-result-object v0
 
@@ -264,9 +264,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getJRPaddingBottom()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getJRPaddingBottom()I
 
     move-result v0
 
@@ -280,9 +280,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getJRPaddingLeft()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getJRPaddingLeft()I
 
     move-result v0
 
@@ -296,9 +296,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getJRPaddingRight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getJRPaddingRight()I
 
     move-result v0
 
@@ -312,9 +312,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getJRPaddingTop()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getJRPaddingTop()I
 
     move-result v0
 
@@ -328,9 +328,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getOrientation()Lha/a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getOrientation()Lha/a;
 
     move-result-object v0
 
@@ -348,9 +348,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getValue()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->getValue()F
 
     move-result v0
 
@@ -381,11 +381,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setBackgroundColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setBackgroundColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -423,11 +423,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setBackgroundTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setBackgroundTexture(LGb/p;)V
 
     return-void
 
@@ -463,9 +463,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setBorder(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setBorder(F)V
 
     return-void
 .end method
@@ -494,11 +494,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setHandlerColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setHandlerColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -536,11 +536,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setHandlerTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setHandlerTexture(LGb/p;)V
 
     return-void
 
@@ -576,9 +576,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setJRPaddingBottom(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setJRPaddingBottom(I)V
 
     return-void
 .end method
@@ -605,9 +605,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setJRPaddingLeft(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setJRPaddingLeft(I)V
 
     return-void
 .end method
@@ -634,9 +634,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setJRPaddingRight(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setJRPaddingRight(I)V
 
     return-void
 .end method
@@ -663,9 +663,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setJRPaddingTop(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setJRPaddingTop(I)V
 
     return-void
 .end method
@@ -692,13 +692,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
     invoke-static {p1}, LJAVARuntime/UISlideBar;->ENUMCONVERT(LJAVARuntime/UISlideBar$Orientation;)Lha/a;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setOrientation(Lha/a;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setOrientation(Lha/a;)V
 
     return-void
 .end method
@@ -725,9 +725,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
+    iget-object v0, p0, LJAVARuntime/UISlideBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setValue(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UISlideBar;->setValue(F)V
 
     return-void
 .end method

@@ -63,7 +63,7 @@
     .end annotation
 .end method
 
-.method public abstract c(Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;IIILcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+.method public abstract c(Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;IIILcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

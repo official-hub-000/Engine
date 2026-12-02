@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/VoxelCollider;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;)V
+    invoke-direct {p0, v0}, LJAVARuntime/VoxelCollider;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    iput-object p1, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->getHorizontalSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->getHorizontalSize()F
 
     move-result v0
 
@@ -104,15 +104,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->getPositionOffset()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->getPositionOffset()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -131,9 +131,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->getVerticalSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->getVerticalSize()F
 
     move-result v0
 
@@ -162,9 +162,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->setHorizontalSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->setHorizontalSize(F)V
 
     return-void
 .end method
@@ -193,11 +193,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->setPositionOffset(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->setPositionOffset(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 
@@ -233,9 +233,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
+    iget-object v0, p0, LJAVARuntime/VoxelCollider;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->setVerticalSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/PhysicsSystem/VoxelCollider;->setVerticalSize(F)V
 
     return-void
 .end method

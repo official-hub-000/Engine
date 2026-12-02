@@ -1,11 +1,11 @@
 .class public Lx6/e$d;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lx6/e;->p1(Landroid/view/View;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    value = Lx6/e;->p1(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -15,13 +15,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
 .field public final synthetic c:Lx6/e;
 
 
 # direct methods
-.method public constructor <init>(Lx6/e;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public constructor <init>(Lx6/e;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,9 +36,9 @@
 
     iput-object p1, p0, Lx6/e$d;->c:Lx6/e;
 
-    iput-object p2, p0, Lx6/e$d;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object p2, p0, Lx6/e$d;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -58,9 +58,9 @@
 
     iget-object p1, p0, Lx6/e$d;->c:Lx6/e;
 
-    iget-object v0, p0, Lx6/e$d;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iget-object v0, p0, Lx6/e$d;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    invoke-static {p1, v0}, Lx6/e;->n1(Lx6/e;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    invoke-static {p1, v0}, Lx6/e;->n1(Lx6/e;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 
     return-void
 .end method

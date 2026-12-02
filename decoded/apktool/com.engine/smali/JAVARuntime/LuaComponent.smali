@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/LuaComponent;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;)V
+    invoke-direct {p0, v0}, LJAVARuntime/LuaComponent;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iput-object p1, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -251,9 +251,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -504,9 +504,9 @@
 
     new-instance v0, LJAVARuntime/ValueObject;
 
-    iget-object v1, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v1, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v1
 
@@ -543,9 +543,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -582,9 +582,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -623,9 +623,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -662,9 +662,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -703,9 +703,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 13
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -744,9 +744,9 @@
     if-eqz p2, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -756,9 +756,9 @@
 
     .line 3
     :cond_0
-    iget-object p2, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object p2, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object p2
 
@@ -794,9 +794,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 15
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -831,9 +831,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -868,9 +868,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -905,9 +905,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -944,9 +944,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -981,9 +981,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -1020,9 +1020,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -1059,9 +1059,9 @@
 
     if-eqz p2, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object v0, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object v0
 
@@ -1074,9 +1074,9 @@
     goto :goto_0
 
     :cond_0
-    iget-object p2, p0, LJAVARuntime/LuaComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
+    iget-object p2, p0, LJAVARuntime/LuaComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/LuaComponent/LuaComponent;->getGlobals()Lorg/luaj/vm2/Globals;
 
     move-result-object p2
 

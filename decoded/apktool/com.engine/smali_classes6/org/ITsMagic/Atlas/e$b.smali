@@ -62,7 +62,7 @@
     return-void
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

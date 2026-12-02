@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/VSMShadow;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;)V
+    invoke-direct {p0, v0}, LJAVARuntime/VSMShadow;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iput-object p1, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->getAnisotropy()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->getAnisotropy()I
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->getLightBleedReduction()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->getLightBleedReduction()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->getMinVarianceScale()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->getMinVarianceScale()F
 
     move-result v0
 
@@ -135,9 +135,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->getMsaaSamples()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->getMsaaSamples()I
 
     move-result v0
 
@@ -151,9 +151,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->isHighPrecision()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->isHighPrecision()Z
 
     move-result v0
 
@@ -167,9 +167,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->isMipmapping()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->isMipmapping()Z
 
     move-result v0
 
@@ -198,9 +198,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setAnisotropy(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setAnisotropy(I)V
 
     return-void
 .end method
@@ -227,9 +227,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setHighPrecision(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setHighPrecision(Z)V
 
     return-void
 .end method
@@ -256,9 +256,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setLightBleedReduction(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setLightBleedReduction(F)V
 
     return-void
 .end method
@@ -285,9 +285,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setMinVarianceScale(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setMinVarianceScale(F)V
 
     return-void
 .end method
@@ -314,9 +314,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setMipmapping(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setMipmapping(Z)V
 
     return-void
 .end method
@@ -343,9 +343,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
+    iget-object v0, p0, LJAVARuntime/VSMShadow;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setMsaaSamples(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VSMShadow;->setMsaaSamples(I)V
 
     return-void
 .end method

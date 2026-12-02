@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Posterize;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Posterize;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iput-object p1, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -95,9 +95,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->getContrast()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->getContrast()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->getGamma()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->getGamma()F
 
     move-result v0
 
@@ -143,9 +143,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->getIntensity()F
 
     move-result v0
 
@@ -167,9 +167,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->getLevels()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->getLevels()F
 
     move-result v0
 
@@ -206,9 +206,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setContrast(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setContrast(F)V
 
     return-void
 .end method
@@ -243,9 +243,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setGamma(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setGamma(F)V
 
     return-void
 .end method
@@ -280,9 +280,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setIntensity(F)V
 
     return-void
 .end method
@@ -317,9 +317,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
+    iget-object v0, p0, LJAVARuntime/Posterize;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setLevels(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Posterize;->setLevels(F)V
 
     return-void
 .end method

@@ -58,15 +58,15 @@
 
     iget-object p1, p1, Lq8/a;->a:Lq8/b;
 
-    iget-object p1, p1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    sget-object v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->ModelRenderer:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->ModelRenderer:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -80,7 +80,7 @@
 
     if-eqz p1, :cond_1
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz p1, :cond_0
 
@@ -99,7 +99,7 @@
 
     iget-object v3, v3, LQ5/j$n;->c:Landroid/content/Context;
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -119,7 +119,7 @@
 
     move-result-object v1
 
-    invoke-virtual {p1, v0, v1}, Lcom/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {p1, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -137,9 +137,9 @@
 
     iget-object p1, p1, LQ5/j$n;->d:Landroid/app/Activity;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NO_MATERIAL_IN_MODEL_RENDERER_FOUND:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NO_MATERIAL_IN_MODEL_RENDERER_FOUND:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -156,9 +156,9 @@
 
     iget-object p1, p1, LQ5/j$n;->d:Landroid/app/Activity;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NO_MODEL_RENDERER_FOUND:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NO_MODEL_RENDERER_FOUND:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 

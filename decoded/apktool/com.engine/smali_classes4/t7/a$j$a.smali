@@ -55,13 +55,13 @@
 
     const-string p1, "NEW_OBJECT_EMPTY"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     iget-object p1, p0, Lt7/a$j$a;->a:Lt7/a$j;
 
-    iget-object p1, p1, Lt7/a$j;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lt7/a$j;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/World/b;->m(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/World/b;->m(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     return-void
 .end method

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -31,11 +31,11 @@
     .end annotation
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/CustomVFXEffect;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;)V
+    invoke-direct {p0, v0}, LJAVARuntime/CustomVFXEffect;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;)V
 
     return-void
 .end method
@@ -60,7 +60,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -75,13 +75,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iput-object p1, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->getShaderFile()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->getShaderFile()Ljava/lang/String;
 
     move-result-object v0
 
@@ -127,9 +127,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->getTime()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->getTime()F
 
     move-result v0
 
@@ -177,9 +177,9 @@
     if-nez v0, :cond_0
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;F)V
 
     return-void
 
@@ -237,11 +237,11 @@
     if-eqz p2, :cond_0
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -309,9 +309,9 @@
     if-eqz p2, :cond_0
 
     .line 21
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;Ljava/lang/Object;)V
 
     return-void
 
@@ -377,9 +377,9 @@
     if-nez v0, :cond_0
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;Z)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;Z)V
 
     return-void
 
@@ -437,9 +437,9 @@
     if-eqz p2, :cond_0
 
     .line 16
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;[F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setParam(Ljava/lang/String;[F)V
 
     return-void
 
@@ -502,9 +502,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setShaderFile(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setShaderFile(Ljava/lang/String;)V
 
     return-void
 
@@ -548,9 +548,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
+    iget-object v0, p0, LJAVARuntime/CustomVFXEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setTime(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/CustomVFXEffect;->setTime(F)V
 
     return-void
 .end method

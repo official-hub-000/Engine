@@ -41,11 +41,11 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
 
     sput-object v0, LJ6/c;->i:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT:LKc/b;
 
     sput-object v0, LJ6/c;->j:LKc/b;
 
@@ -174,7 +174,7 @@
 
     sget-object v0, LJ6/c;->i:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -182,7 +182,7 @@
 
     sget-object v0, LJ6/c;->j:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -201,9 +201,9 @@
     iput v0, v1, LJ6/c;->g:I
 
     :cond_3
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 

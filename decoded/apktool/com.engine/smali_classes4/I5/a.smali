@@ -4,9 +4,9 @@
 
 
 # instance fields
-.field public a:[[Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public a:[[Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public b:[[Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public b:[[Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public c:[[I
 
@@ -37,15 +37,15 @@
 
     aput p1, v1, v3
 
-    const-class v4, Lcom/engine/Engines/Engine/Vector/Vector3;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     invoke-static {v4, v1}, Ljava/lang/reflect/Array;->newInstance(Ljava/lang/Class;[I)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, [[Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v1, [[Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iput-object v1, p0, LI5/a;->a:[[Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v1, p0, LI5/a;->a:[[Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     new-array v1, v0, [I
 
@@ -57,9 +57,9 @@
 
     move-result-object v1
 
-    check-cast v1, [[Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v1, [[Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iput-object v1, p0, LI5/a;->b:[[Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v1, p0, LI5/a;->b:[[Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     new-array v0, v0, [I
 

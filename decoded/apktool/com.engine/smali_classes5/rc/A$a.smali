@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Graphics/ShaderGraph/q;
+.implements Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/q;
 
 
 # annotations
@@ -28,7 +28,7 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
+.method public a()Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
     .locals 1
 
     new-instance v0, Lrc/A;
@@ -45,7 +45,7 @@
             "()",
             "Ljava/lang/Class<",
             "+",
-            "Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;",
+            "Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;",
             ">;"
         }
     .end annotation
@@ -63,7 +63,7 @@
     return-object v0
 .end method
 
-.method public d(Lcom/google/gson/JsonObject;)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
+.method public d(Lcom/google/gson/JsonObject;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -84,7 +84,7 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
 
     return-object p1
 .end method

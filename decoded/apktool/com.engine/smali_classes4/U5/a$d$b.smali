@@ -57,13 +57,13 @@
 
     iget-object v0, v0, Lq8/a;->a:Lq8/b;
 
-    iget-object v0, v0, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
     sget-object v1, LL4/a$e;->Right:LL4/a$e;
 
-    invoke-static {v0, p1, v1}, Lrb/e;->M(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/view/View;LL4/a$e;)V
+    invoke-static {v0, p1, v1}, Lrb/e;->M(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/view/View;LL4/a$e;)V
 
     :cond_0
     return-void

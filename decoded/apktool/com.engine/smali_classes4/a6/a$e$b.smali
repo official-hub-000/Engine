@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -61,7 +61,7 @@
 
     move-result-object v0
 
-    invoke-interface {v0, p1}, La6/a$k;->c(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-interface {v0, p1}, La6/a$k;->c(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object p1, p0, La6/a$e$b;->a:La6/a$e;
 

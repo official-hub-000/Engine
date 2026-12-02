@@ -4,10 +4,10 @@
 
 
 # virtual methods
-.method public abstract get()Lcom/engine/Engines/Utils/Variable;
+.method public abstract get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 .end method
 
-.method public abstract set(Lcom/engine/Engines/Utils/Variable;)V
+.method public abstract set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

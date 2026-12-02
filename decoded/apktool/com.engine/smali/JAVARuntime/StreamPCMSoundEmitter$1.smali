@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public fillAudio(Lcom/engine/Engines/Native/Base/NativeShortBuffer;IF)LOc/e$b;
+.method public fillAudio(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;IF)LOc/e$b;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -69,7 +69,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
 
     move-result-object v2
 

@@ -83,13 +83,13 @@
 
     iget-object p2, p2, LW5/b;->b:LX5/h;
 
-    new-instance p3, Lcom/engine/Engines/Utils/Variable;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v0, ""
 
-    invoke-direct {p3, v0, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {p3, v0, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
-    invoke-interface {p2, p3}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p2, p3}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     iget-object p1, p0, LW5/h$e0;->c:LY5/f;
 

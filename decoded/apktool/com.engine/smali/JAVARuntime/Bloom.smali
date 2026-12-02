@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Bloom;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Bloom;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,13 +73,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iput-object p1, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getChromaticAberration()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getChromaticAberration()F
 
     move-result v0
 
@@ -155,9 +155,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getGhostCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getGhostCount()I
 
     move-result v0
 
@@ -171,9 +171,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getGhostSpacing()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getGhostSpacing()F
 
     move-result v0
 
@@ -187,9 +187,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getGhostThreshold()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getGhostThreshold()F
 
     move-result v0
 
@@ -203,9 +203,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getHaloRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getHaloRadius()F
 
     move-result v0
 
@@ -219,9 +219,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getHaloThickness()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getHaloThickness()F
 
     move-result v0
 
@@ -235,9 +235,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getHaloThreshold()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getHaloThreshold()F
 
     move-result v0
 
@@ -251,9 +251,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getHighlight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getHighlight()F
 
     move-result v0
 
@@ -267,9 +267,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getLevels()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getLevels()I
 
     move-result v0
 
@@ -283,9 +283,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getQuality()Lcom/google/android/filament/View$n;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getQuality()Lcom/google/android/filament/View$n;
 
     move-result-object v0
 
@@ -303,9 +303,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getResolutionID()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getResolutionID()I
 
     move-result v0
 
@@ -319,9 +319,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->getStrength()F
 
     move-result v0
 
@@ -333,9 +333,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->isLensFlare()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->isLensFlare()Z
 
     move-result v0
 
@@ -347,9 +347,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->isStarburst()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->isStarburst()Z
 
     move-result v0
 
@@ -378,9 +378,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setChromaticAberration(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setChromaticAberration(F)V
 
     return-void
 .end method
@@ -407,9 +407,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setGhostCount(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setGhostCount(I)V
 
     return-void
 .end method
@@ -436,9 +436,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setGhostSpacing(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setGhostSpacing(F)V
 
     return-void
 .end method
@@ -465,9 +465,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setGhostThreshold(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setGhostThreshold(F)V
 
     return-void
 .end method
@@ -494,9 +494,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setHaloRadius(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setHaloRadius(F)V
 
     return-void
 .end method
@@ -523,9 +523,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setHaloThickness(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setHaloThickness(F)V
 
     return-void
 .end method
@@ -552,9 +552,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setHaloThreshold(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setHaloThreshold(F)V
 
     return-void
 .end method
@@ -581,9 +581,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setHighlight(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setHighlight(F)V
 
     return-void
 .end method
@@ -610,9 +610,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setLensFlare(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setLensFlare(Z)V
 
     return-void
 .end method
@@ -639,9 +639,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setLevels(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setLevels(I)V
 
     return-void
 .end method
@@ -668,13 +668,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
     invoke-static {p1}, LJAVARuntime/Bloom;->ENUMCONVERT(LJAVARuntime/Bloom$QualityLevel;)Lcom/google/android/filament/View$n;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setQuality(Lcom/google/android/filament/View$n;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setQuality(Lcom/google/android/filament/View$n;)V
 
     return-void
 .end method
@@ -701,9 +701,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setResolutionID(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setResolutionID(I)V
 
     return-void
 .end method
@@ -730,9 +730,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setStarburst(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setStarburst(Z)V
 
     return-void
 .end method
@@ -759,9 +759,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
+    iget-object v0, p0, LJAVARuntime/Bloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Bloom;->setStrength(F)V
 
     return-void
 .end method

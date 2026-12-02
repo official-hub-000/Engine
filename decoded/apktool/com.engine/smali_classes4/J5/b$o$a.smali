@@ -58,7 +58,7 @@
 
     invoke-direct {v0, p0, p1}, LJ5/b$o$a$a;-><init>(LJ5/b$o$a;LG7/a;)V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/p$i;->j(Lcom/engine/Activities/Editor/Utils/p$i$K;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$i;->j(Lcom/itsmagic/engine/Activities/Editor/Utils/p$i$K;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+.method public a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -82,11 +82,11 @@
 
     check-cast v2, LB9/b;
 
-    iget-object v2, v2, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v2, v2, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2, v0, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setMaterialInstanceAt(ILcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+    invoke-virtual {v2, v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setMaterialInstanceAt(ILcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
 
     :cond_0
     add-int/lit8 v1, v1, 0x1

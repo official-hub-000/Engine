@@ -6,11 +6,11 @@
 # instance fields
 .field public final a:LW9/a;
 
-.field public final b:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -31,7 +31,7 @@
 
     iput-object v0, p0, LT9/c;->a:LW9/a;
 
-    iput-object p1, p0, LT9/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iput-object p1, p0, LT9/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     return-void
 .end method
@@ -75,13 +75,13 @@
 
     iget-object p1, p0, LT9/c;->a:LW9/a;
 
-    invoke-virtual {p1, p5, p2, p6}, LW9/a;->c(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-virtual {p1, p5, p2, p6}, LW9/a;->c(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1, p5, p2, p6}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getBlock(III)I
+    invoke-virtual {p1, p5, p2, p6}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getBlock(III)I
 
     move-result p1
 

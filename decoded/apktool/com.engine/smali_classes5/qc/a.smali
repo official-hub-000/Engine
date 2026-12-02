@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static a:Lcom/engine/Engines/Engine/World/World;
+.field public static a:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
 .field public static final b:[F
 
@@ -36,23 +36,23 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public static l:Lcom/engine/Engines/Engine/Material/Material;
+.field public static l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-.field public static final m:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.field public static final m:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-.field public static n:Lcom/engine/Engines/Engine/Material/Material;
+.field public static n:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-.field public static final o:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.field public static final o:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-.field public static final p:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public static final p:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public static final q:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static final q:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 
 # direct methods
@@ -101,31 +101,31 @@
 
     sput-object v1, Lqc/a;->k:Ljava/util/List;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>()V
 
-    sput-object v1, Lqc/a;->m:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    sput-object v1, Lqc/a;->m:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>()V
 
-    sput-object v1, Lqc/a;->o:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    sput-object v1, Lqc/a;->o:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    sput-object v1, Lqc/a;->p:Lcom/engine/Engines/Engine/Vector/Vector3;
+    sput-object v1, Lqc/a;->p:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v2, 0xff
 
-    invoke-direct {v1, v0, v2, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v1, v0, v2, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    sput-object v1, Lqc/a;->q:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v1, Lqc/a;->q:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 
@@ -156,7 +156,7 @@
     return-void
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     .locals 12
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -167,7 +167,7 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-nez v0, :cond_0
 
@@ -176,13 +176,13 @@
     :cond_0
     if-eqz p0, :cond_10
 
-    iget-boolean v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->Y:Z
+    iget-boolean v0, p0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->Y:Z
 
     if-eqz v0, :cond_10
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -209,9 +209,9 @@
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object v2
 
@@ -235,45 +235,45 @@
     move-object v0, v1
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageWidth()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageWidth()I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageHeight()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageHeight()I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->determineImageResolutionPercentage()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->determineImageResolutionPercentage()I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getViewMatrix()[F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getViewMatrix()[F
 
     move-result-object v2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getInverseViewMatrix()[F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getInverseViewMatrix()[F
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFrustumMatrix()[F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFrustumMatrix()[F
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getInverseFrustumMatrix()[F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getInverseFrustumMatrix()[F
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraPosition()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraPosition()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     sget-object v3, Lqc/a;->d:LMb/f;
 
     invoke-virtual {v3, v2}, LMb/f;->K0([F)V
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFilamentCamera()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFilamentCamera()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
 
     move-result-object v2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageBuffer()Ldc/a;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageBuffer()Ldc/a;
 
     move-result-object v3
 
     if-eqz v3, :cond_f
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getView()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getView()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
     move-result-object v10
 
     if-eqz v10, :cond_e
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->resetPostProcessingeBeforeRender()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->resetPostProcessingeBeforeRender()V
 
     invoke-static {}, LI6/d;->B1()Z
 
@@ -313,21 +313,21 @@
 
     move-result-object v7
 
-    check-cast v7, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;
+    check-cast v7, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
-
-    move-result v8
-
-    if-eqz v8, :cond_4
-
-    invoke-virtual {v7, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->isAttached(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)Z
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v8
 
     if-eqz v8, :cond_4
 
-    invoke-virtual {v7, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->beforeRender(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+    invoke-virtual {v7, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->isAttached(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)Z
+
+    move-result v8
+
+    if-eqz v8, :cond_4
+
+    invoke-virtual {v7, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->beforeRender(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -351,35 +351,35 @@
     move v6, v5
 
     :goto_5
-    iget-object v7, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v7, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v7
 
     if-ge v6, v7, :cond_7
 
-    iget-object v7, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v7, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v7, v6}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v7, v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v7
 
-    instance-of v8, v7, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;
+    instance-of v8, v7, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;
 
     if-eqz v8, :cond_6
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v8
 
     if-eqz v8, :cond_6
 
-    check-cast v7, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;
+    check-cast v7, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;->preRender()V
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;->preRender()V
 
-    invoke-virtual {v7, p0, v2, v10, v3}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;->applyBeforeRender(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;Ldc/a;)V
+    invoke-virtual {v7, p0, v2, v10, v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;->applyBeforeRender(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;Ldc/a;)V
 
     :cond_6
     add-int/lit8 v6, v6, 0x1
@@ -389,7 +389,7 @@
     :cond_7
     invoke-static {v4}, LI6/d;->G1(LI6/g;)V
 
-    invoke-virtual {v3, v10}, Ldc/a;->a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
+    invoke-virtual {v3, v10}, Ldc/a;->a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
 
     invoke-static {}, LI6/d;->B1()Z
 
@@ -413,7 +413,7 @@
 
     invoke-static {v6, v6}, Lac/a;->b(ZZ)V
 
-    invoke-static {v10}, Lac/a;->o(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
+    invoke-static {v10}, Lac/a;->o(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
 
     invoke-static {v4}, LI6/d;->G1(LI6/g;)V
 
@@ -450,21 +450,21 @@
 
     move-result-object v6
 
-    check-cast v6, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;
+    check-cast v6, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
-
-    move-result v7
-
-    if-eqz v7, :cond_a
-
-    invoke-virtual {v6, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->isAttached(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)Z
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v7
 
     if-eqz v7, :cond_a
 
-    invoke-virtual {v6, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->afterRender(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+    invoke-virtual {v6, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->isAttached(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)Z
+
+    move-result v7
+
+    if-eqz v7, :cond_a
+
+    invoke-virtual {v6, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->afterRender(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -488,33 +488,33 @@
     move v11, v5
 
     :goto_a
-    iget-object v4, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v4, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v4
 
     if-ge v11, v4, :cond_d
 
-    iget-object v4, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v4, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v4, v11}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v4, v11}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v4
 
-    instance-of v5, v4, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;
+    instance-of v5, v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;
 
     if-eqz v5, :cond_c
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v5
 
     if-eqz v5, :cond_c
 
-    check-cast v4, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;
+    check-cast v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getCacheBuffer()Ldc/a;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getCacheBuffer()Ldc/a;
 
     move-result-object v9
 
@@ -526,7 +526,7 @@
 
     move-object v8, v3
 
-    invoke-virtual/range {v4 .. v9}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;->applyAfterRender(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;Ldc/a;Ldc/a;)V
+    invoke-virtual/range {v4 .. v9}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Core/BasePostProcessing;->applyAfterRender(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;Ldc/a;Ldc/a;)V
 
     :cond_c
     add-int/lit8 v11, v11, 0x1
@@ -547,7 +547,7 @@
     return-void
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/World/World;)V
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/World/World;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -560,7 +560,7 @@
 
     invoke-static {}, Lqc/a;->d()V
 
-    sput-object p0, Lqc/a;->a:Lcom/engine/Engines/Engine/World/World;
+    sput-object p0, Lqc/a;->a:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     invoke-static {}, Lb9/c;->b()I
 
@@ -616,15 +616,15 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v4
 
     if-eqz v4, :cond_1
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->preRender()V
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;->preRender()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -677,9 +677,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-static {v2}, Lqc/a;->b(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+    invoke-static {v2}, Lqc/a;->b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
 
     add-int/lit8 v1, v1, 0x1
 
@@ -688,7 +688,7 @@
     :cond_4
     invoke-static {p0}, LI6/d;->G1(LI6/g;)V
 
-    sput-object v0, Lqc/a;->a:Lcom/engine/Engines/Engine/World/World;
+    sput-object v0, Lqc/a;->a:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     invoke-static {}, LZb/a$a;->c()V
 

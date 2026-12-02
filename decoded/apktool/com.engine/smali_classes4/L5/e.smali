@@ -35,9 +35,9 @@
 
     check-cast v1, Landroid/widget/TextView;
 
-    iget-object v2, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v2, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v2, v2, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -77,25 +77,25 @@
 
     check-cast v3, Landroid/widget/TextView;
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE2_TITTLE:LKc/b;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE2_TITTLE:LKc/b;
 
-    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v4
 
     invoke-virtual {v1, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE2_TEXT:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE2_TEXT:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
     invoke-virtual {v2, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE2_SELECT_WORLD:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE2_SELECT_WORLD:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -107,15 +107,15 @@
 .method public d()Z
     .locals 2
 
-    iget-object v0, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     iget-object v1, p0, LK5/a;->b:Landroid/content/Context;
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->d(Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;Landroid/content/Context;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->d(Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;Landroid/content/Context;)V
 
-    iget-object v0, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
@@ -134,9 +134,9 @@
 
     :cond_1
     :goto_0
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_SELECT_WORLD_REQUIRED:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_SELECT_WORLD_REQUIRED:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 

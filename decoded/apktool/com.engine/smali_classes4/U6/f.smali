@@ -39,12 +39,12 @@
 
 
 # virtual methods
-.method public final a()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.method public final a()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
     .locals 1
 
     iget-object v0, p0, LU6/f;->a:LX6/b;
 
-    invoke-interface {v0}, LX6/b;->d()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-interface {v0}, LX6/b;->d()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v0
 

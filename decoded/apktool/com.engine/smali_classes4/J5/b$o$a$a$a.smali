@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/p$i$J;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/p$i$J;
 
 
 # annotations
@@ -81,7 +81,7 @@
 .method public b()V
     .locals 1
 
-    invoke-static {}, Lp6/a;->m1()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, Lp6/a;->m1()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     iget-object v0, p0, LJ5/b$o$a$a$a;->a:LJ5/b$o$a$a;
 
@@ -109,9 +109,9 @@
 
     iget-object v2, v2, LJ5/b$o;->b:LJ5/b;
 
-    iget-object v2, v2, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v2, v2, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {v0, v1, v2}, LL8/c;->c(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;)V
+    invoke-virtual {v0, v1, v2}, LL8/c;->c(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;)V
 
     iget-object v0, p0, LJ5/b$o$a$a$a;->a:LJ5/b$o$a$a;
 
@@ -121,7 +121,7 @@
 
     iget-object v0, v0, LJ5/b$o;->b:LJ5/b;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     iget-object v0, p0, LJ5/b$o$a$a$a;->a:LJ5/b$o$a$a;
 

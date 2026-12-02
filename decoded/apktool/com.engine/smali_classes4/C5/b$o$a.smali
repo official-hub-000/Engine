@@ -60,10 +60,10 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     iget-object v1, p0, LC5/b$o$a;->c:LC5/b$o;
 
@@ -75,12 +75,12 @@
 
     const-string v2, "temp"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -102,7 +102,7 @@
 
     if-eqz p1, :cond_1
 
-    iget-object v1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
@@ -114,7 +114,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v2, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v2, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v2}, Lcd/b;->O(Ljava/lang/String;)Ljava/lang/String;
 
@@ -138,7 +138,7 @@
 
     iget-object v4, p0, LC5/b$o$a;->b:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -170,7 +170,7 @@
 
     iget-object v5, p0, LC5/b$o$a;->b:Landroid/content/Context;
 
-    invoke-static {v5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -210,7 +210,7 @@
 
     iget-object v4, p0, LC5/b$o$a;->b:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -218,7 +218,7 @@
 
     invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -253,7 +253,7 @@
     :goto_1
     if-eqz p1, :cond_2
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
 
@@ -265,7 +265,7 @@
 
     new-instance v1, LC5/b$o$a$a;
 
-    invoke-direct {v1, p0, p1}, LC5/b$o$a$a;-><init>(LC5/b$o$a;Lcom/engine/Engines/Utils/Variable;)V
+    invoke-direct {v1, p0, p1}, LC5/b$o$a$a;-><init>(LC5/b$o$a;Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     invoke-direct {v0, v1}, Ljava/lang/Thread;-><init>(Ljava/lang/Runnable;)V
 

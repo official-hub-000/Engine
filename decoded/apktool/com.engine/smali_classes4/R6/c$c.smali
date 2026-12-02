@@ -1,5 +1,5 @@
 .class public LR6/c$c;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -38,7 +38,7 @@
 
     iput-object p2, p0, LR6/c$c;->b:Landroid/content/Context;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -58,15 +58,15 @@
 
     sget-object v0, LL4/a$e;->Below:LL4/a$e;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTENTION:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTENTION:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->REINSTALL_ALL_JAVA_LIBRARIES:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->REINSTALL_ALL_JAVA_LIBRARIES:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 

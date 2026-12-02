@@ -189,9 +189,9 @@
 
     aput v3, v1, v5
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     move v3, v5
 
@@ -212,11 +212,11 @@
 
     check-cast v6, LIi/e;
 
-    invoke-virtual {v6}, LIi/e;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v6}, LIi/e;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v7
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v7
     :try_end_0
@@ -228,39 +228,39 @@
     if-ge v8, v7, :cond_0
 
     :try_start_1
-    invoke-virtual {v6}, LIi/e;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v6}, LIi/e;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v9
 
-    invoke-virtual {v9, v8}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v9, v8}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v9
 
-    invoke-virtual {v1, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {v1, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
-    invoke-virtual {v6}, LIi/e;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v6}, LIi/e;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v9
 
     add-int/lit8 v10, v8, 0x1
 
-    invoke-virtual {v9, v10}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v9, v10}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v9
 
-    invoke-virtual {v1, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {v1, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
-    invoke-virtual {v6}, LIi/e;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v6}, LIi/e;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v9
 
     add-int/lit8 v10, v8, 0x2
 
-    invoke-virtual {v9, v10}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v9, v10}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v9
 
-    invoke-virtual {v1, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {v1, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
     :try_end_1
     .catch Ljava/lang/IndexOutOfBoundsException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -270,7 +270,7 @@
 
     aget v10, v9, v5
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v11
 
@@ -284,7 +284,7 @@
 
     aget v10, v9, v4
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v11
 
@@ -298,7 +298,7 @@
 
     aget v10, v9, v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v11
 
@@ -312,7 +312,7 @@
 
     aget v10, v9, v5
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v11
 
@@ -326,7 +326,7 @@
 
     aget v10, v9, v4
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v11
 
@@ -340,7 +340,7 @@
 
     aget v10, v9, v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v11
 

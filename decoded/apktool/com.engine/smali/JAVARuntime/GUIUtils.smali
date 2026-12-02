@@ -23,7 +23,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -289,12 +289,12 @@
     if-eqz v3, :cond_0
 
     .line 6
-    invoke-virtual {v2}, LCc/h;->b()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v2}, LCc/h;->b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v3
 
     .line 7
-    iget v4, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v4, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     int-to-float v5, p0
 
@@ -311,7 +311,7 @@
     if-gtz v4, :cond_0
 
     .line 8
-    iget v3, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     int-to-float v4, p1
 
@@ -463,12 +463,12 @@
     if-eqz v4, :cond_0
 
     .line 7
-    invoke-virtual {v3}, LCc/h;->b()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v3}, LCc/h;->b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v4
 
     .line 8
-    iget v5, v4, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v5, v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     int-to-float v6, p0
 
@@ -485,7 +485,7 @@
     if-gtz v5, :cond_0
 
     .line 9
-    iget v4, v4, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     int-to-float v5, p1
 
@@ -617,12 +617,12 @@
     if-eqz v5, :cond_0
 
     .line 7
-    invoke-virtual {v4}, LCc/h;->b()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v4}, LCc/h;->b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v5
 
     .line 8
-    iget v6, v5, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v6, v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     int-to-float v7, p0
 
@@ -639,7 +639,7 @@
     if-gtz v6, :cond_0
 
     .line 9
-    iget v5, v5, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v5, v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     int-to-float v6, p1
 
@@ -743,11 +743,11 @@
 
     iget-object p0, p0, LJAVARuntime/Touch;->touch:LCc/h;
 
-    invoke-virtual {p0}, LCc/h;->b()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p0}, LCc/h;->b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
-    iget v0, p0, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v0, p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     int-to-float v1, p1
 
@@ -763,7 +763,7 @@
 
     if-gtz p1, :cond_0
 
-    iget p0, p0, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget p0, p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     int-to-float p1, p2
 

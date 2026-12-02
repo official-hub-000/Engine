@@ -58,7 +58,7 @@
     :try_start_0
     iget-object v0, p0, LU6/c$j;->a:LU6/c;
 
-    invoke-virtual {v0}, LU6/c;->q()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-virtual {v0}, LU6/c;->q()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v0
 
@@ -66,11 +66,11 @@
 
     iget-object v0, p0, LU6/c$j;->a:LU6/c;
 
-    invoke-virtual {v0}, LU6/c;->q()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-virtual {v0}, LU6/c;->q()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object v0, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 

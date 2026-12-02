@@ -20,7 +20,7 @@
 
 .field public d:Ljava/lang/Object;
 
-.field public e:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.field public e:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
 
 # direct methods
@@ -168,10 +168,10 @@
     return-object v0
 .end method
 
-.method public c()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public c()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 1
 
-    iget-object v0, p0, Lz4/b;->e:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, Lz4/b;->e:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     return-object v0
 .end method
@@ -215,7 +215,7 @@
     return-object v0
 .end method
 
-.method public g(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lz4/b;
+.method public g(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lz4/b;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -226,7 +226,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lz4/b;->e:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iput-object p1, p0, Lz4/b;->e:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     return-object p0
 .end method

@@ -65,16 +65,16 @@
 
     iget-object v0, p0, Lfc/a$a;->b:Lfc/a$d;
 
-    iget-object v0, v0, Lfc/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    iget-object v0, v0, Lfc/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
-    iget-boolean v1, v0, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->a:Z
+    iget-boolean v1, v0, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->a:Z
 
     if-eqz v1, :cond_0
 
     return-void
 
     :cond_0
-    iget-object v0, v0, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_1
 
@@ -83,7 +83,7 @@
     :cond_1
     iget v0, p0, Lfc/a$a;->c:I
 
-    invoke-static {v0}, Lfc/a;->a(I)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lfc/a;->a(I)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
@@ -91,17 +91,17 @@
 
     iget-object v1, p0, Lfc/a$a;->b:Lfc/a$d;
 
-    iget-object v2, v1, Lfc/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    iget-object v2, v1, Lfc/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
     const/4 v3, 0x0
 
-    iput-boolean v3, v2, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->a:Z
+    iput-boolean v3, v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->a:Z
 
-    iput-object v0, v2, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iput-object v0, v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-    iget-object v0, v1, Lfc/a$d;->b:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iget-object v0, v1, Lfc/a$d;->b:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
-    iput-object v0, v2, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->d:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iput-object v0, v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->d:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
     iget-object v0, v1, Lfc/a$d;->d:Ljava/util/Map;
 
@@ -111,11 +111,11 @@
 
     move-result-object v0
 
-    iput-object v0, v2, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->f:Ljava/util/List;
+    iput-object v0, v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->f:Ljava/util/List;
 
     iget-object v0, p0, Lfc/a$a;->b:Lfc/a$d;
 
-    iget-object v0, v0, Lfc/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    iget-object v0, v0, Lfc/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
     iget-object v1, p0, Lfc/a$a;->d:Lxc/b;
 
@@ -123,7 +123,7 @@
 
     move-result-wide v1
 
-    invoke-virtual {v0, v1, v2}, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->d(J)V
+    invoke-virtual {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->d(J)V
 
     :cond_2
     return-void

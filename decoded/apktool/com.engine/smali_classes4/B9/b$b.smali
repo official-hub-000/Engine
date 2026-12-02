@@ -47,11 +47,11 @@
 
     iget-object v0, p0, LB9/b$b;->b:LB9/b;
 
-    iget-object v0, v0, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, v0, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->applyLayers()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->applyLayers()V
 
     :cond_0
     return-void

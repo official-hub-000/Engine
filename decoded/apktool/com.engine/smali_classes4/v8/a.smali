@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/Class;)V
+.method public a(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/Class;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

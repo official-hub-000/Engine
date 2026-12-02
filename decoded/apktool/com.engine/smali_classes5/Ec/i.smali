@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+.field public b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
 
 # direct methods
@@ -23,11 +23,11 @@
 
     if-lez p1, :cond_0
 
-    invoke-static {p1}, LDc/a;->h(I)Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    invoke-static {p1}, LDc/a;->h(I)Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     move-result-object p1
 
-    iput-object p1, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object p1, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     goto :goto_0
 
@@ -40,7 +40,7 @@
 
 
 # virtual methods
-.method public A(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+.method public A(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,7 +51,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz v0, :cond_1
 
@@ -60,7 +60,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->O(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->O(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 
@@ -84,9 +84,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->P(I)C
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->P(I)C
 
     move-result p1
 
@@ -102,9 +102,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->B()[C
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->B()[C
 
     move-result-object v0
 
@@ -155,18 +155,18 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    iget-object p1, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->S(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)I
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->S(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)I
 
     move-result p1
 
     return p1
 .end method
 
-.method public F(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)I
+.method public F(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)I
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -177,9 +177,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->S(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)I
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->S(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)I
 
     move-result p1
 
@@ -189,7 +189,7 @@
 .method public G()Z
     .locals 1
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-nez v0, :cond_0
 
@@ -207,7 +207,7 @@
 .method public H()Z
     .locals 1
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz v0, :cond_0
 
@@ -239,9 +239,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->T(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->T(I)V
 
     return-void
 
@@ -266,9 +266,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->U(C)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->U(C)V
 
     return-void
 .end method
@@ -284,11 +284,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    iget-object p1, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->V(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->V(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
     return-void
 .end method
@@ -304,9 +304,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->W([C)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->W([C)V
 
     return-void
 .end method
@@ -370,9 +370,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->i()I
 
     move-result v0
 
@@ -381,7 +381,7 @@
     :cond_0
     if-lez p1, :cond_4
 
-    invoke-static {p1}, LDc/a;->h(I)Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    invoke-static {p1}, LDc/a;->h(I)Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     move-result-object v0
 
@@ -393,9 +393,9 @@
 
     if-eqz p2, :cond_2
 
-    iget-object p2, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p2, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->i()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->i()I
 
     move-result p2
 
@@ -403,24 +403,24 @@
 
     if-le p1, p2, :cond_1
 
-    iget-object p1, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
     goto :goto_0
 
     :cond_1
-    iget-object p2, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p2, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->i()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->i()I
 
     move-result p2
 
     if-ge p1, p2, :cond_2
 
-    iget-object p2, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p2, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, v1, p2, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/engine/Engines/Native/Base/NativeCharBuffer;II)V
+    invoke-virtual {v0, v1, p2, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;II)V
 
     :cond_2
     :goto_0
@@ -432,12 +432,12 @@
 
     if-eqz p3, :cond_3
 
-    iget-object p1, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     :cond_3
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     goto :goto_1
 
@@ -462,9 +462,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->X(IC)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->X(IC)V
 
     return-void
 .end method
@@ -486,29 +486,29 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     add-int v1, p1, p4
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     :cond_0
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    iget-object p2, p2, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p2, p2, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/engine/Engines/Native/Base/NativeCharBuffer;II)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;II)V
 
     return-void
 .end method
 
-.method public R(ILcom/engine/Engines/Native/Base/NativeCharBuffer;II)V
+.method public R(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;II)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -525,22 +525,22 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     add-int v1, p1, p4
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     :cond_0
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/engine/Engines/Native/Base/NativeCharBuffer;II)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;II)V
 
     return-void
 .end method
@@ -558,9 +558,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
 
     return-void
 .end method
@@ -582,22 +582,22 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     add-int v1, p1, p4
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     :cond_0
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->b0(I[CII)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->b0(I[CII)V
 
     return-void
 .end method
@@ -605,16 +605,16 @@
 .method public U()V
     .locals 1
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     :cond_0
     const/4 v0, 0x0
 
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     return-void
 .end method
@@ -633,9 +633,9 @@
     return v0
 
     :cond_0
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->i()I
 
     move-result v0
 
@@ -653,20 +653,20 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz v0, :cond_1
 
     if-eqz p1, :cond_1
 
-    iget-object p1, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-nez p1, :cond_0
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->e0(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->e0(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 
@@ -679,7 +679,7 @@
     return p1
 .end method
 
-.method public X(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+.method public X(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -690,7 +690,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz v0, :cond_1
 
@@ -699,7 +699,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->e0(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->e0(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 
@@ -723,9 +723,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    new-instance v1, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     invoke-virtual {p0}, LEc/i;->i()I
 
@@ -733,7 +733,7 @@
 
     sub-int/2addr v2, p1
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
     invoke-virtual {p0}, LEc/i;->i()I
 
@@ -743,11 +743,11 @@
 
     const/4 v3, 0x0
 
-    invoke-virtual {v1, v3, v0, p1, v2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/engine/Engines/Native/Base/NativeCharBuffer;II)V
+    invoke-virtual {v1, v3, v0, p1, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;II)V
 
-    iput-object v1, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v1, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     return-void
 .end method
@@ -765,21 +765,21 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    new-instance v1, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     sub-int/2addr p2, p1
 
-    invoke-direct {v1, p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
     const/4 v2, 0x0
 
-    invoke-virtual {v1, v2, v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/engine/Engines/Native/Base/NativeCharBuffer;II)V
+    invoke-virtual {v1, v2, v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;II)V
 
-    iput-object v1, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v1, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     return-void
 .end method
@@ -808,9 +808,9 @@
     return v0
 
     :cond_0
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->i()I
 
     move-result v0
 
@@ -828,13 +828,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    new-instance v2, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     invoke-virtual {p0}, LEc/i;->i()I
 
@@ -846,38 +846,38 @@
 
     add-int/2addr v3, v4
 
-    invoke-direct {v2, v3}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v2, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    invoke-virtual {v2, v1, v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v2, v1, v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->i()I
 
     move-result v1
 
-    iget-object p1, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v2, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v2, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
-    iput-object v2, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v2, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     invoke-virtual {p1}, LEc/i;->i()I
 
     move-result v2
 
-    invoke-direct {v0, v2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v0, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    iget-object p1, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     :goto_0
     return-void
@@ -894,13 +894,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    new-instance v2, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     invoke-virtual {p0}, LEc/i;->i()I
 
@@ -910,32 +910,32 @@
 
     add-int/2addr v3, v4
 
-    invoke-direct {v2, v3}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v2, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    invoke-virtual {v2, v1, v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v2, v1, v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->i()I
 
     move-result v1
 
-    invoke-virtual {v2, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
+    invoke-virtual {v2, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
 
-    iput-object v2, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v2, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     array-length v2, p1
 
-    invoke-direct {v0, v2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v0, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
 
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     :goto_0
     return-void
@@ -960,13 +960,13 @@
 
     if-nez v0, :cond_1
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    new-instance v2, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     invoke-virtual {p0}, LEc/i;->i()I
 
@@ -978,38 +978,38 @@
 
     add-int/2addr v3, v4
 
-    invoke-direct {v2, v3}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v2, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    iget-object v3, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v3, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
     invoke-virtual {p1}, LEc/i;->i()I
 
     move-result p1
 
-    invoke-virtual {v2, p1, v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v2, p1, v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
-    iput-object v2, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v2, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     invoke-virtual {p1}, LEc/i;->i()I
 
     move-result v2
 
-    invoke-direct {v0, v2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v0, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    iget-object p1, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     :cond_1
     :goto_0
@@ -1033,13 +1033,13 @@
 
     if-lez v0, :cond_1
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    new-instance v2, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     invoke-virtual {p0}, LEc/i;->i()I
 
@@ -1049,30 +1049,30 @@
 
     add-int/2addr v3, v4
 
-    invoke-direct {v2, v3}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v2, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    invoke-virtual {v2, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
+    invoke-virtual {v2, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
 
     array-length p1, p1
 
-    invoke-virtual {v2, p1, v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v2, p1, v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
-    iput-object v2, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v2, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     array-length v2, p1
 
-    invoke-direct {v0, v2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v0, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
 
-    iput-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     :cond_1
     :goto_0
@@ -1114,13 +1114,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz v0, :cond_2
 
     if-eqz p1, :cond_2
 
-    iget-object p1, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-nez p1, :cond_0
 
@@ -1134,7 +1134,7 @@
     return p1
 
     :cond_1
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->N(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->N(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 
@@ -1147,7 +1147,7 @@
     return p1
 .end method
 
-.method public y(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+.method public y(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1158,7 +1158,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz v0, :cond_1
 
@@ -1167,7 +1167,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->N(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->N(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 
@@ -1191,13 +1191,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz v0, :cond_2
 
     if-eqz p1, :cond_2
 
-    iget-object p1, p1, LEc/i;->b:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LEc/i;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-nez p1, :cond_0
 
@@ -1211,7 +1211,7 @@
     return p1
 
     :cond_1
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->O(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->O(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 

@@ -1,5 +1,5 @@
 .class public Lb6/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -59,7 +59,7 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     const p1, 0x3d4ccccd    # 0.05f
 
@@ -73,7 +73,7 @@
 
     const/4 p1, 0x0
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     iput-object p2, p0, Lb6/a;->X:Lb6/a$i;
 
@@ -159,11 +159,11 @@
         }
     .end annotation
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->Q()Landroid/graphics/Rect;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->Q()Landroid/graphics/Rect;
 
     move-result-object v0
 
@@ -229,7 +229,7 @@
 
     move-object v4, p2
 
-    invoke-static/range {v3 .. v8}, LL4/a;->i(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FFLL4/a$f;)V
+    invoke-static/range {v3 .. v8}, LL4/a;->i(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FFLL4/a$f;)V
 
     return-object p2
 .end method
@@ -239,7 +239,7 @@
 .method public A0()Landroid/view/View;
     .locals 3
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c00a8
 
@@ -272,12 +272,12 @@
     return-void
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 3
 
     new-instance v0, Lb6/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->X()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->X()Ljava/lang/String;
 
     move-result-object v1
 
@@ -303,7 +303,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->e()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->e()V
 
     :cond_0
     return-void
@@ -468,31 +468,31 @@
 
     invoke-virtual {v0, v1}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setMaxValue(I)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
     invoke-virtual {v0, v2}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setFillColor(I)V
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
     invoke-virtual {v0, v1}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setBaseColor(I)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
     invoke-virtual {v0, v1}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setCircleFillColor(I)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -500,7 +500,7 @@
 
     const/high16 v1, 0x40c00000    # 6.0f
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -512,7 +512,7 @@
 
     const/high16 v1, 0x41000000    # 8.0f
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -524,7 +524,7 @@
 
     const/16 v1, 0x8
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -578,11 +578,11 @@
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotS:F
+    iget v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotS:F
 
     const/high16 v1, 0x43b40000    # 360.0f
 
@@ -590,17 +590,17 @@
 
     iput v0, p0, Lb6/a;->Z:F
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotS:F
+    iget v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotS:F
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotE:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotE:F
 
     iget-object v2, p0, Lb6/a;->Y:Lcom/bozapro/circularsliderrange/CircularSliderRange;
 

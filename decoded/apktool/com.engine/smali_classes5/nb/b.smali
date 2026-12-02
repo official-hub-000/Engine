@@ -777,11 +777,11 @@
     return-object p1
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
 
     const-string p2, "nth_lowest must be greater than 0, 1 = first, 2 = second..."
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -826,11 +826,11 @@
     return p1
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
 
     const-string p2, "nth_lowest must be greater than 0, 1 = first, 2 = second..."
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method

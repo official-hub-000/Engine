@@ -1,5 +1,5 @@
 .class public LR6/b$a$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, LR6/b$a$a;->b:LR6/b$a;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -60,7 +60,7 @@
 
     iget-object v1, v1, LR6/b$a;->a:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 

@@ -54,23 +54,23 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     iget-object v1, p0, LZ5/c$f0;->b:LJAVARuntime/Color;
 
-    iget-object v1, v1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v1, v1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const-string v2, "temp"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -83,7 +83,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Utils/Variable;->e()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;->e()Z
 
     move-result v0
 
@@ -91,9 +91,9 @@
 
     iget-object v0, p0, LZ5/c$f0;->a:LZ5/c$o0;
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->color_value:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->color_value:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 

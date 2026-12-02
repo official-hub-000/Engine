@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LEa/a;->D0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
+    value = LEa/a;->D0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LV5/d;->n(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)LW5/d;
+    value = LV5/d;->n(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)LW5/d;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

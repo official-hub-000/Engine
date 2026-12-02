@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Material/Material;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 .field public final b:Le9/i;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -37,7 +37,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Le9/e;->a:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, Le9/e;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     new-instance p1, Le9/i;
 
@@ -64,7 +64,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -77,14 +77,14 @@
 
     if-eqz p1, :cond_3
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-nez v0, :cond_0
 
     return-void
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
@@ -93,7 +93,7 @@
     return-void
 
     :cond_1
-    iget-boolean v0, p1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->billboard:Z
+    iget-boolean v0, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->billboard:Z
 
     if-eqz v0, :cond_2
 
@@ -102,7 +102,7 @@
     :cond_2
     iget-object v0, p0, Le9/e;->b:Le9/i;
 
-    invoke-virtual {v0, p1}, Le9/i;->a(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+    invoke-virtual {v0, p1}, Le9/i;->a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
 
     return-void
 
@@ -136,7 +136,7 @@
     return-void
 .end method
 
-.method public d(I)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public d(I)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -149,7 +149,7 @@
 
     iget-object v0, p0, Le9/e;->b:Le9/i;
 
-    invoke-virtual {v0, p1}, Le9/i;->f(I)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0, p1}, Le9/i;->f(I)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
@@ -168,7 +168,7 @@
     return v0
 .end method
 
-.method public f(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+.method public f(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -181,11 +181,11 @@
 
     if-eqz p1, :cond_2
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
@@ -197,7 +197,7 @@
     :try_start_0
     iget-object v0, p0, Le9/e;->b:Le9/i;
 
-    invoke-virtual {v0, p1}, Le9/i;->h(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+    invoke-virtual {v0, p1}, Le9/i;->h(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -211,7 +211,7 @@
     :try_start_1
     iget-object v0, p0, Le9/e;->b:Le9/i;
 
-    invoke-virtual {v0, p1}, Le9/i;->i(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+    invoke-virtual {v0, p1}, Le9/i;->i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -227,7 +227,7 @@
 
     :cond_1
     :goto_1
-    invoke-virtual {p0, p1}, Le9/e;->g(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+    invoke-virtual {p0, p1}, Le9/e;->g(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
 
     return-void
 
@@ -239,7 +239,7 @@
     throw p1
 .end method
 
-.method public g(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+.method public g(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -254,7 +254,7 @@
 
     iget-object v0, p0, Le9/e;->b:Le9/i;
 
-    invoke-virtual {v0, p1}, Le9/i;->i(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+    invoke-virtual {v0, p1}, Le9/i;->i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
 
     return-void
 

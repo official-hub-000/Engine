@@ -32,7 +32,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -46,14 +46,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 7
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -85,14 +85,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 12
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 13
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFF)V
+    invoke-direct {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFF)V
 
-    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -127,14 +127,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 18
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 19
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -166,14 +166,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 9
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 10
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -208,19 +208,19 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 15
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 16
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
 
-    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation runtime LJAVARuntime/MethodArgs;
         value = {
@@ -244,13 +244,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->o0(LJAVARuntime/Color;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->o0(LJAVARuntime/Color;)V
 
     return-void
 .end method
@@ -276,17 +276,17 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 21
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 22
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 23
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->h0(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->h0(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -301,13 +301,13 @@
         value = "Retorna a Cor preta (255, 0, 0, 0)."
     .end annotation
 
-    sget-object v0, LRc/H;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LRc/H;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -324,13 +324,13 @@
         value = "Retorna a Cor azul (255, 0, 0, 255)."
     .end annotation
 
-    sget-object v0, LRc/H;->e:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LRc/H;->e:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -347,13 +347,13 @@
         value = "Retorna a Cor verde (255, 0, 255, 0)."
     .end annotation
 
-    sget-object v0, LRc/H;->d:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LRc/H;->d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -370,13 +370,13 @@
         value = "Retorna a Cor vermelha (255, 255, 0, 255)."
     .end annotation
 
-    sget-object v0, LRc/H;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LRc/H;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -393,13 +393,13 @@
         value = "Retorna a Cor vermelha (255, 255, 0, 0)."
     .end annotation
 
-    sget-object v0, LRc/H;->c:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LRc/H;->c:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -416,13 +416,13 @@
         value = "Retorna a Cor branca (255, 255, 255, 255)."
     .end annotation
 
-    sget-object v0, LRc/H;->a:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LRc/H;->a:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -439,13 +439,13 @@
         value = "Retorna a Cor amarela (255, 241, 196, 15)."
     .end annotation
 
-    sget-object v0, LRc/H;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LRc/H;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -557,7 +557,7 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move v1, p1
 
@@ -569,7 +569,7 @@
 
     move v5, p2
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->u(FFFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->u(FFFFF)V
 
     return-void
 .end method
@@ -612,7 +612,7 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move v1, p2
 
@@ -624,7 +624,7 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->u(FFFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->u(FFFFF)V
 
     return-void
 .end method
@@ -658,11 +658,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->v(Lcom/engine/Engines/Engine/Color/ColorINT;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->v(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)V
 
     return-void
 .end method
@@ -699,7 +699,7 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move v1, p1
 
@@ -711,11 +711,11 @@
 
     move v5, p2
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->s(FFFFF)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->s(FFFFF)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -763,7 +763,7 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move v1, p2
 
@@ -775,11 +775,11 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->s(FFFFF)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->s(FFFFF)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -818,15 +818,15 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->t(Lcom/engine/Engines/Engine/Color/ColorINT;F)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->t(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -843,13 +843,13 @@
         value = "Retorna uma c\u00f3pia da inst\u00e2ncia da Cor atual."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -876,17 +876,17 @@
     .end annotation
 
     :try_start_0
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->o0(LJAVARuntime/Color;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->o0(LJAVARuntime/Color;)V
 
     goto :goto_0
 
@@ -939,9 +939,9 @@
 
     move-result v1
 
-    iget-object v2, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2, v1, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->f0(FI)V
+    invoke-virtual {v2, v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->f0(FI)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1423,7 +1423,7 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -1469,7 +1469,7 @@
     div-float/2addr v4, p1
 
     .line 5
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -1500,7 +1500,7 @@
     .end annotation
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -1534,7 +1534,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {v0, v1, v2, v3, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -1565,7 +1565,7 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -1605,7 +1605,7 @@
     div-float/2addr v4, p1
 
     .line 10
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -1641,11 +1641,11 @@
 
     check-cast p1, LJAVARuntime/Color;
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v0, p1}, Lh9/a;->b(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;)Z
+    invoke-static {v0, p1}, Lh9/a;->b(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Z
 
     move-result p1
 
@@ -1658,11 +1658,11 @@
 
     check-cast p1, LJAVARuntime/Vector3;
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {v0, p1}, Lh9/a;->d(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-static {v0, p1}, Lh9/a;->d(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
@@ -1675,9 +1675,9 @@
 
     check-cast p1, LJAVARuntime/Point3;
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v0, p1}, Lh9/a;->a(Lcom/engine/Engines/Engine/Color/ColorINT;LJAVARuntime/Point3;)Z
+    invoke-static {v0, p1}, Lh9/a;->a(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;LJAVARuntime/Point3;)Z
 
     move-result p1
 
@@ -1750,9 +1750,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->h0(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->h0(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1782,9 +1782,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->h0(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->h0(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1799,9 +1799,9 @@
         value = "Retorna o valor float da opacidade (canal alfa) da Cor (0.0f - 1.0f)."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v0
 
@@ -1818,9 +1818,9 @@
         value = "Retorna o valor float do canal azul da Cor (0.0f - 1.0f)."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
@@ -1837,9 +1837,9 @@
         value = "Retorna o valor float do canal verde da Cor (0.0f - 1.0f)."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
@@ -1856,9 +1856,9 @@
         value = "Retorna o valor float do canal vermelho da Cor (0.0f - 1.0f)."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
@@ -1875,9 +1875,9 @@
         value = "Retorna o c\u00f3digo hexadecimal da Cor."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->K()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->K()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1894,9 +1894,9 @@
         value = "Retorna o valor int da Cor."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     return v0
 .end method
@@ -1911,9 +1911,9 @@
         value = "Retorna o valor int da opacidade (canal alfa) da Cor (0-255)."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->B()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->B()I
 
     move-result v0
 
@@ -1930,9 +1930,9 @@
         value = "Retorna o valor int do canal azul da Cor (0-255)."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v0
 
@@ -1949,9 +1949,9 @@
         value = "Retorna o valor int do canal verde da Cor (0-255)."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v0
 
@@ -1968,9 +1968,9 @@
         value = "Retorna o valor int do canal vermelho da Cor (0-255)."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v0
 
@@ -2241,15 +2241,15 @@
     check-cast p1, LJAVARuntime/Color;
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v2
 
@@ -2258,15 +2258,15 @@
     if-ltz v0, :cond_2
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v2
 
@@ -2277,15 +2277,15 @@
     if-ltz v0, :cond_2
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v2
 
@@ -2296,15 +2296,15 @@
     if-ltz v0, :cond_2
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result p1
 
@@ -2324,15 +2324,15 @@
     check-cast p1, LJAVARuntime/Vector3;
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v2
 
@@ -2341,15 +2341,15 @@
     if-ltz v0, :cond_2
 
     .line 10
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
@@ -2358,15 +2358,15 @@
     if-ltz v0, :cond_2
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -2386,15 +2386,15 @@
     check-cast p1, LJAVARuntime/Vector2;
 
     .line 14
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v2, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
@@ -2403,15 +2403,15 @@
     if-ltz v0, :cond_2
 
     .line 15
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result p1
 
@@ -2733,15 +2733,15 @@
     check-cast p1, LJAVARuntime/Color;
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v2
 
@@ -2750,15 +2750,15 @@
     if-lez v0, :cond_2
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v2
 
@@ -2769,15 +2769,15 @@
     if-lez v0, :cond_2
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v2
 
@@ -2788,15 +2788,15 @@
     if-lez v0, :cond_2
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result p1
 
@@ -2816,15 +2816,15 @@
     check-cast p1, LJAVARuntime/Vector3;
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v2
 
@@ -2833,15 +2833,15 @@
     if-lez v0, :cond_2
 
     .line 10
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
@@ -2850,15 +2850,15 @@
     if-lez v0, :cond_2
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -2878,15 +2878,15 @@
     check-cast p1, LJAVARuntime/Vector2;
 
     .line 14
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v2, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
@@ -2895,15 +2895,15 @@
     if-lez v0, :cond_2
 
     .line 15
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result p1
 
@@ -2990,7 +2990,7 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move v1, p1
 
@@ -3002,7 +3002,7 @@
 
     move v5, p2
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->R(FFFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->R(FFFFF)V
 
     return-void
 .end method
@@ -3045,7 +3045,7 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move v1, p2
 
@@ -3057,7 +3057,7 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->R(FFFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->R(FFFFF)V
 
     return-void
 .end method
@@ -3091,11 +3091,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->S(Lcom/engine/Engines/Engine/Color/ColorINT;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->S(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)V
 
     return-void
 .end method
@@ -3129,7 +3129,7 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-static {}, Lb9/d;->b()F
 
@@ -3145,7 +3145,7 @@
 
     move v4, p1
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->R(FFFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->R(FFFFF)V
 
     return-void
 .end method
@@ -3188,7 +3188,7 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-static {}, Lb9/d;->b()F
 
@@ -3204,7 +3204,7 @@
 
     move v4, p1
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->R(FFFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->R(FFFFF)V
 
     return-void
 .end method
@@ -3238,9 +3238,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-static {}, Lb9/d;->b()F
 
@@ -3248,7 +3248,7 @@
 
     mul-float/2addr p2, v1
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->S(Lcom/engine/Engines/Engine/Color/ColorINT;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->S(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)V
 
     return-void
 .end method
@@ -3285,7 +3285,7 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move v1, p1
 
@@ -3297,11 +3297,11 @@
 
     move v5, p2
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->P(FFFFF)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->P(FFFFF)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -3349,7 +3349,7 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move v1, p2
 
@@ -3361,11 +3361,11 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->P(FFFFF)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->P(FFFFF)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -3404,15 +3404,15 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->Q(Lcom/engine/Engines/Engine/Color/ColorINT;F)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->Q(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -3451,7 +3451,7 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-static {}, Lb9/d;->b()F
 
@@ -3467,11 +3467,11 @@
 
     move v4, p1
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->P(FFFFF)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->P(FFFFF)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -3519,7 +3519,7 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-static {}, Lb9/d;->b()F
 
@@ -3535,11 +3535,11 @@
 
     move v4, p1
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->P(FFFFF)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->P(FFFFF)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -3578,9 +3578,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-static {}, Lb9/d;->b()F
 
@@ -3588,11 +3588,11 @@
 
     mul-float/2addr p2, v1
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->Q(Lcom/engine/Engines/Engine/Color/ColorINT;F)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->Q(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -3863,15 +3863,15 @@
     check-cast p1, LJAVARuntime/Color;
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v2
 
@@ -3880,15 +3880,15 @@
     if-gtz v0, :cond_2
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v2
 
@@ -3899,15 +3899,15 @@
     if-gtz v0, :cond_2
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v2
 
@@ -3918,15 +3918,15 @@
     if-gtz v0, :cond_2
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result p1
 
@@ -3946,15 +3946,15 @@
     check-cast p1, LJAVARuntime/Vector3;
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v2
 
@@ -3963,15 +3963,15 @@
     if-gtz v0, :cond_2
 
     .line 10
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
@@ -3980,15 +3980,15 @@
     if-gtz v0, :cond_2
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -4008,15 +4008,15 @@
     check-cast p1, LJAVARuntime/Vector2;
 
     .line 14
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v2, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
@@ -4025,15 +4025,15 @@
     if-gtz v0, :cond_2
 
     .line 15
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result p1
 
@@ -4355,15 +4355,15 @@
     check-cast p1, LJAVARuntime/Color;
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v2
 
@@ -4372,15 +4372,15 @@
     if-gez v0, :cond_2
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v2
 
@@ -4391,15 +4391,15 @@
     if-gez v0, :cond_2
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v2
 
@@ -4410,15 +4410,15 @@
     if-gez v0, :cond_2
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result p1
 
@@ -4438,15 +4438,15 @@
     check-cast p1, LJAVARuntime/Vector3;
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v2
 
@@ -4455,15 +4455,15 @@
     if-gez v0, :cond_2
 
     .line 10
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
@@ -4472,15 +4472,15 @@
     if-gez v0, :cond_2
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -4500,15 +4500,15 @@
     check-cast p1, LJAVARuntime/Vector2;
 
     .line 14
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget-object v2, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v2, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
@@ -4517,15 +4517,15 @@
     if-gez v0, :cond_2
 
     .line 15
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result p1
 
@@ -5046,7 +5046,7 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -5092,7 +5092,7 @@
     mul-float/2addr v4, p1
 
     .line 5
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -5123,7 +5123,7 @@
     .end annotation
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -5157,7 +5157,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {v0, v1, v2, v3, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -5188,7 +5188,7 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -5228,7 +5228,7 @@
     mul-float/2addr v4, p1
 
     .line 10
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -5264,11 +5264,11 @@
 
     check-cast p1, LJAVARuntime/Color;
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v0, p1}, Lh9/a;->b(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;)Z
+    invoke-static {v0, p1}, Lh9/a;->b(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Z
 
     move-result p1
 
@@ -5283,11 +5283,11 @@
 
     check-cast p1, LJAVARuntime/Vector3;
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {v0, p1}, Lh9/a;->d(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-static {v0, p1}, Lh9/a;->d(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
@@ -5302,9 +5302,9 @@
 
     check-cast p1, LJAVARuntime/Point3;
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v0, p1}, Lh9/a;->a(Lcom/engine/Engines/Engine/Color/ColorINT;LJAVARuntime/Point3;)Z
+    invoke-static {v0, p1}, Lh9/a;->a(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;LJAVARuntime/Point3;)Z
 
     move-result p1
 
@@ -5410,9 +5410,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v1, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v1
 
@@ -5422,19 +5422,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
-
-    move-result v2
-
-    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
-
-    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
-
-    iget-object v2, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
-
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v2
 
@@ -5442,9 +5432,19 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
+
+    move-result v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v1
 
@@ -5486,13 +5486,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     return-void
 .end method
@@ -5522,9 +5522,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->Z(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->Z(F)V
 
     return-void
 .end method
@@ -5554,9 +5554,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->a0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->a0(F)V
 
     return-void
 .end method
@@ -5586,9 +5586,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->b0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->b0(F)V
 
     return-void
 .end method
@@ -5618,9 +5618,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->c0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->c0(F)V
 
     return-void
 .end method
@@ -5657,9 +5657,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Color/ColorINT;->d0(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->d0(FFF)V
 
     return-void
 .end method
@@ -5699,9 +5699,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -5731,9 +5731,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     return-void
 .end method
@@ -5763,9 +5763,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->X(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->X(I)V
 
     return-void
 .end method
@@ -5795,9 +5795,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->Y(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->Y(I)V
 
     return-void
 .end method
@@ -5827,9 +5827,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->g0(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->g0(I)V
 
     return-void
 .end method
@@ -5859,9 +5859,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->n0(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->n0(I)V
 
     return-void
 .end method
@@ -5898,9 +5898,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Color/ColorINT;->j0(III)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->j0(III)V
 
     return-void
 .end method
@@ -5940,9 +5940,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Color/ColorINT;->k0(IIII)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->k0(IIII)V
 
     return-void
 .end method
@@ -6410,7 +6410,7 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -6456,7 +6456,7 @@
     sub-float/2addr v4, p1
 
     .line 5
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -6487,7 +6487,7 @@
     .end annotation
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -6521,7 +6521,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {v0, v1, v2, v3, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -6552,7 +6552,7 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -6592,7 +6592,7 @@
     sub-float/2addr v4, p1
 
     .line 10
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -7060,7 +7060,7 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -7106,7 +7106,7 @@
     add-float/2addr v4, p1
 
     .line 5
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -7137,7 +7137,7 @@
     .end annotation
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -7171,7 +7171,7 @@
     move-result p1
 
     .line 15
-    invoke-virtual {v0, v1, v2, v3, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -7202,7 +7202,7 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, LJAVARuntime/Color;->getFloatAlpha()F
 
@@ -7242,7 +7242,7 @@
     add-float/2addr v4, p1
 
     .line 10
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method
@@ -7257,9 +7257,9 @@
         value = "Retorna o c\u00f3digo hexadecimal da Cor."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->K()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->K()Ljava/lang/String;
 
     move-result-object v0
 
@@ -7276,9 +7276,9 @@
         value = "Retorna uma String dos valores int ARGB (alfa, vermelho, verde e azul) da Cor."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->s0()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->s0()Ljava/lang/String;
 
     move-result-object v0
 

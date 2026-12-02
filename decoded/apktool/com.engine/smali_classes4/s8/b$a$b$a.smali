@@ -45,20 +45,20 @@
 .method public run()V
     .locals 2
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/World/World;->b:Ljava/util/List;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->b:Ljava/util/List;
 
     if-eqz v0, :cond_0
 
     const/4 v0, 0x0
 
     :goto_0
-    sget-object v1, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/World/World;->b:Ljava/util/List;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/World/World;->b:Ljava/util/List;
 
     invoke-interface {v1}, Ljava/util/List;->size()I
 
@@ -66,17 +66,17 @@
 
     if-ge v0, v1, :cond_0
 
-    sget-object v1, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/World/World;->b:Ljava/util/List;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/World/World;->b:Ljava/util/List;
 
     invoke-interface {v1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v1}, Ls8/b;->c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {v1}, Ls8/b;->c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     add-int/lit8 v0, v0, 0x1
 

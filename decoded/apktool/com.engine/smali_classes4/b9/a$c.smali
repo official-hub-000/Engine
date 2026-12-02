@@ -31,11 +31,11 @@
 .method public run()V
     .locals 1
 
-    invoke-static {}, Ld8/c;->F()Lcom/engine/Engines/Engine/Renders/OGLSurfaceView;
+    invoke-static {}, Ld8/c;->F()Lcom/itsmagic/engine/Engines/Engine/Renders/OGLSurfaceView;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Renders/OGLSurfaceView;->A()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Renders/OGLSurfaceView;->A()V
 
     return-void
 .end method

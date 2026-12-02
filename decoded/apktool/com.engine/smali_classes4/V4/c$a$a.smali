@@ -49,7 +49,7 @@
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -77,7 +77,7 @@
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -87,13 +87,13 @@
 
     move-result v1
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingW:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingW:F
 
     iget-object v0, p0, LV4/c$a$a;->b:LV4/c$a;
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -103,13 +103,13 @@
 
     move-result v1
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingH:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingH:F
 
     iget-object v0, p0, LV4/c$a$a;->b:LV4/c$a;
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -117,11 +117,11 @@
 
     iget-object v1, v1, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingW:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingW:F
 
     const/high16 v2, 0x3f800000    # 1.0f
 
@@ -131,13 +131,13 @@
 
     sub-float/2addr v1, v3
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingX:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingX:F
 
     iget-object v0, p0, LV4/c$a$a;->b:LV4/c$a;
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -145,11 +145,11 @@
 
     iget-object v1, v1, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingH:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingH:F
 
     sub-float/2addr v2, v1
 
@@ -157,13 +157,13 @@
 
     sub-float/2addr v2, v1
 
-    iput v2, v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingY:F
+    iput v2, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingY:F
 
     iget-object v0, p0, LV4/c$a$a;->b:LV4/c$a;
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -171,19 +171,19 @@
 
     iget-object v1, v1, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingX:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingX:F
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->x:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->x:F
 
     iget-object v0, p0, LV4/c$a$a;->b:LV4/c$a;
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -191,19 +191,19 @@
 
     iget-object v1, v1, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingY:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingY:F
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->y:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->y:F
 
     iget-object v0, p0, LV4/c$a$a;->b:LV4/c$a;
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -211,19 +211,19 @@
 
     iget-object v1, v1, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingW:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingW:F
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->width:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->width:F
 
     iget-object v0, p0, LV4/c$a$a;->b:LV4/c$a;
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -231,23 +231,23 @@
 
     iget-object v1, v1, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v1}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingH:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingH:F
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->height:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->height:F
 
     iget-object v0, p0, LV4/c$a$a;->b:LV4/c$a;
 
     iget-object v0, v0, LV4/c$a;->a:LV4/c;
 
-    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LV4/c;->q1(LV4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->K0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->K0()V
 
     :cond_0
     return-void

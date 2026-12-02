@@ -26,7 +26,7 @@
 
 .field public final synthetic e:Ljava/lang/Runnable;
 
-.field public final synthetic f:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final synthetic f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
 .field public final synthetic g:I
 
@@ -38,7 +38,7 @@
 
 
 # direct methods
-.method public constructor <init>(LY5/e;[F[FLandroid/os/Handler;Ljava/lang/Runnable;Lcom/engine/Engines/Engine/Vector/Vector2;ILW5/b;Landroid/view/View;)V
+.method public constructor <init>(LY5/e;[F[FLandroid/os/Handler;Ljava/lang/Runnable;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;ILW5/b;Landroid/view/View;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -81,7 +81,7 @@
 
     iput-object p5, p0, LY5/e$b;->e:Ljava/lang/Runnable;
 
-    iput-object p6, p0, LY5/e$b;->f:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p6, p0, LY5/e$b;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     iput p7, p0, LY5/e$b;->g:I
 
@@ -158,13 +158,13 @@
 
     sub-float/2addr v3, v5
 
-    iget-object v5, p0, LY5/e$b;->f:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v5, p0, LY5/e$b;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v5, v4, v3}, Lcom/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
+    invoke-virtual {v5, v4, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
 
-    iget-object v3, p0, LY5/e$b;->f:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v3, p0, LY5/e$b;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Vector/Vector2;->n0()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->n0()F
 
     move-result v3
 
@@ -241,7 +241,7 @@
 
     iget-object v3, p0, LY5/e$b;->i:Landroid/view/View;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object v3
 
@@ -268,13 +268,13 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    new-instance v5, Lcom/engine/Engines/Utils/Variable;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v6, "temp"
 
-    invoke-direct {v5, v6, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v5, v6, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
-    invoke-interface {p1, v5}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p1, v5}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -288,7 +288,7 @@
     :goto_2
     iget-object p1, p0, LY5/e$b;->i:Landroid/view/View;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object p1
 

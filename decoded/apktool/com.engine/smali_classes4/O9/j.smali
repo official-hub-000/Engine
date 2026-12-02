@@ -216,7 +216,7 @@
     throw p1
 .end method
 
-.method public c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.method public c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
     .locals 2
 
     iget-object v0, p0, LO9/j;->a:LEc/e;
@@ -226,7 +226,7 @@
     :try_start_0
     iget-object v1, p0, LO9/j;->a:LEc/e;
 
-    invoke-virtual {v1}, LEc/k;->g()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v1}, LEc/k;->g()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v1
 

@@ -20,7 +20,7 @@
 # instance fields
 .field public final synthetic a:Ljava/io/File;
 
-.field public final synthetic b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
 .field public final synthetic c:Ljava/io/File;
 
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public constructor <init>(LB4/k;Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;Ljava/io/File;Ljava/lang/String;)V
+.method public constructor <init>(LB4/k;Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;Ljava/io/File;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -59,7 +59,7 @@
 
     iput-object p2, p0, LB4/k$g;->a:Ljava/io/File;
 
-    iput-object p3, p0, LB4/k$g;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iput-object p3, p0, LB4/k$g;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
     iput-object p4, p0, LB4/k$g;->c:Ljava/io/File;
 
@@ -127,9 +127,9 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, p0, LB4/k$g;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v2, p0, LB4/k$g;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
 
     move-result-object v2
 
@@ -147,9 +147,9 @@
 .method public d()J
     .locals 2
 
-    iget-object v0, p0, LB4/k$g;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v0, p0, LB4/k$g;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->f()J
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->f()J
 
     move-result-wide v0
 
@@ -159,9 +159,9 @@
 .method public e()Ljava/lang/String;
     .locals 1
 
-    iget-object v0, p0, LB4/k$g;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v0, p0, LB4/k$g;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->b()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->b()Ljava/lang/String;
 
     move-result-object v0
 
@@ -221,10 +221,10 @@
     return-object v0
 .end method
 
-.method public g()Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+.method public g()Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
     .locals 1
 
-    iget-object v0, p0, LB4/k$g;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v0, p0, LB4/k$g;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
     return-object v0
 .end method
@@ -232,9 +232,9 @@
 .method public getMode()I
     .locals 1
 
-    iget-object v0, p0, LB4/k$g;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v0, p0, LB4/k$g;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->d()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->d()I
 
     move-result v0
 
@@ -244,9 +244,9 @@
 .method public getName()Ljava/lang/String;
     .locals 1
 
-    iget-object v0, p0, LB4/k$g;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v0, p0, LB4/k$g;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
 
     move-result-object v0
 
@@ -256,9 +256,9 @@
 .method public h()Ljava/lang/String;
     .locals 1
 
-    iget-object v0, p0, LB4/k$g;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v0, p0, LB4/k$g;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->e()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->e()Ljava/lang/String;
 
     move-result-object v0
 

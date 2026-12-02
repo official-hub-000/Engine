@@ -47,9 +47,9 @@
 
     iget-object v0, p0, Le7/p$e$a;->a:Le7/p$e;
 
-    iget-object v0, v0, Le7/p$e;->a:Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
+    iget-object v0, v0, Le7/p$e;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;->K()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;->K()Ljava/lang/String;
 
     move-result-object v0
 
@@ -69,9 +69,9 @@
 
     iget-object v0, p0, Le7/p$e$a;->a:Le7/p$e;
 
-    iget-object v0, v0, Le7/p$e;->a:Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
+    iget-object v0, v0, Le7/p$e;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;->P(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;->P(Ljava/lang/String;)V
 
     iget-object p1, p0, Le7/p$e$a;->a:Le7/p$e;
 

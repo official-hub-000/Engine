@@ -18,7 +18,7 @@
 .method public abstract B()V
 .end method
 
-.method public abstract C()Lcom/engine/Activities/Editor/EditorActivity$p;
+.method public abstract C()Lcom/itsmagic/engine/Activities/Editor/EditorActivity$p;
 .end method
 
 .method public abstract D()Landroidx/fragment/app/FragmentManager;
@@ -62,7 +62,7 @@
 .method public abstract getPackageName()Ljava/lang/String;
 .end method
 
-.method public abstract h()Lcom/engine/Engines/Engine/Renders/OGLSurfaceView;
+.method public abstract h()Lcom/itsmagic/engine/Engines/Engine/Renders/OGLSurfaceView;
 .end method
 
 .method public abstract i()LP0/b;
@@ -89,7 +89,7 @@
 .method public abstract p()Landroid/view/View;
 .end method
 
-.method public abstract q()Lcom/engine/Activities/Editor/Interface/PanelsController;
+.method public abstract q()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 .end method
 
 .method public abstract r()V
@@ -140,7 +140,7 @@
 .method public abstract w()V
 .end method
 
-.method public abstract x(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
+.method public abstract x(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

@@ -60,7 +60,7 @@
 
     iget-object v1, p0, Lf7/a$c;->b:Lf7/a;
 
-    invoke-static {v1}, Lf7/a;->n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v1}, Lf7/a;->n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
@@ -68,11 +68,11 @@
 
     move-result v2
 
-    iput v2, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iput v2, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
     iget-object v1, p0, Lf7/a$c;->b:Lf7/a;
 
-    invoke-static {v1}, Lf7/a;->n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v1}, Lf7/a;->n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
@@ -80,11 +80,11 @@
 
     move-result v2
 
-    iput v2, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
+    iput v2, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
 
     iget-object v1, p0, Lf7/a$c;->b:Lf7/a;
 
-    invoke-static {v1}, Lf7/a;->n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v1}, Lf7/a;->n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
@@ -92,11 +92,11 @@
 
     move-result v2
 
-    iput v2, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
+    iput v2, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
 
     iget-object v1, p0, Lf7/a$c;->b:Lf7/a;
 
-    invoke-static {v1}, Lf7/a;->n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v1}, Lf7/a;->n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
@@ -104,7 +104,7 @@
 
     move-result v0
 
-    iput v0, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
+    iput v0, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
 
     new-instance v0, Lf7/a$c$a;
 

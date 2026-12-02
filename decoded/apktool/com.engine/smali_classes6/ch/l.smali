@@ -19,7 +19,7 @@
 
 .field public final synthetic g:Lorg/ITsMagic/Atlas/d$f;
 
-.field public final synthetic h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public final synthetic h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
 .field public final synthetic i:Lorg/ITsMagic/Atlas/a$c;
 
@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)V
+.method public synthetic constructor <init>(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -48,7 +48,7 @@
 
     iput-object p6, p0, Lch/l;->g:Lorg/ITsMagic/Atlas/d$f;
 
-    iput-object p7, p0, Lch/l;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p7, p0, Lch/l;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     iput-object p8, p0, Lch/l;->i:Lorg/ITsMagic/Atlas/a$c;
 
@@ -78,7 +78,7 @@
 
     iget-object v5, p0, Lch/l;->g:Lorg/ITsMagic/Atlas/d$f;
 
-    iget-object v6, p0, Lch/l;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v6, p0, Lch/l;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     iget-object v7, p0, Lch/l;->i:Lorg/ITsMagic/Atlas/a$c;
 
@@ -88,7 +88,7 @@
 
     iget v10, p0, Lch/l;->l:I
 
-    invoke-static/range {v0 .. v10}, Lorg/ITsMagic/Atlas/d;->b(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)Ljava/lang/Object;
+    invoke-static/range {v0 .. v10}, Lorg/ITsMagic/Atlas/d;->b(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)Ljava/lang/Object;
 
     move-result-object v0
 

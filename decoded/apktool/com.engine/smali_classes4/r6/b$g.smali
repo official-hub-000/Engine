@@ -1,5 +1,5 @@
 .class public Lr6/b$g;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, Lr6/b$g;->b:Lr6/b;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -52,13 +52,13 @@
 
     iget-object p1, p0, Lr6/b$g;->b:Lr6/b;
 
-    invoke-static {p1}, Lr6/b;->r1(Lr6/b;)Lcom/engine/Activities/Editor/Utils/NoAnimationViewPager;
+    invoke-static {p1}, Lr6/b;->r1(Lr6/b;)Lcom/itsmagic/engine/Activities/Editor/Utils/NoAnimationViewPager;
 
     move-result-object p1
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Utils/NoAnimationViewPager;->setCurrentItem(I)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/NoAnimationViewPager;->setCurrentItem(I)V
 
     return-void
 .end method

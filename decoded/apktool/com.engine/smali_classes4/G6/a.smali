@@ -19,7 +19,7 @@
 
     invoke-static {}, LI6/d;->x1()V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/a;->x1()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/a;->x1()V
 
     invoke-static {}, LK6/e;->w1()V
 
@@ -43,7 +43,7 @@
 
     invoke-static {p0}, LI6/d;->A1(F)V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/a;->A1(F)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/a;->A1(F)V
 
     invoke-static {p0}, LK6/e;->z1(F)V
 

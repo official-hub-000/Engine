@@ -94,7 +94,7 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v1, :cond_0
 
@@ -102,7 +102,7 @@
 
     iget-object v3, p0, Lorg/ITsMagic/Atlas/g$a;->c:Lorg/ITsMagic/Atlas/XAtlas;
 
-    invoke-static {v2, v3, v1}, Lorg/ITsMagic/Atlas/g;->b(Lorg/ITsMagic/Atlas/g;Lorg/ITsMagic/Atlas/XAtlas;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {v2, v3, v1}, Lorg/ITsMagic/Atlas/g;->b(Lorg/ITsMagic/Atlas/g;Lorg/ITsMagic/Atlas/XAtlas;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     :cond_0
     add-int/lit8 v0, v0, 0x1

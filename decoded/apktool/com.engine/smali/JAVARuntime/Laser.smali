@@ -28,7 +28,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     const/4 v0, 0x1
 
@@ -71,7 +71,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     const/4 v0, 0x1
 
@@ -93,9 +93,9 @@
     .line 15
     iget-object v0, p0, LJAVARuntime/Laser;->raycast:Lqa/e;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lqa/e;->C(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lqa/e;->C(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -118,7 +118,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     const/4 v0, 0x1
 
@@ -150,11 +150,11 @@
 
     iget-object v0, p0, LJAVARuntime/Laser;->raycast:Lqa/e;
 
-    invoke-virtual {v0}, Lqa/e;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lqa/e;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -178,11 +178,11 @@
 
     iget-object v0, p0, LJAVARuntime/Laser;->raycast:Lqa/e;
 
-    invoke-virtual {v0}, Lqa/e;->x()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lqa/e;->x()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -320,9 +320,9 @@
 
     iget-object v0, p0, LJAVARuntime/Laser;->raycast:Lqa/e;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lqa/e;->C(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lqa/e;->C(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -405,9 +405,9 @@
 
     iget-object v0, p0, LJAVARuntime/Laser;->raycast:Lqa/e;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lqa/e;->D(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lqa/e;->D(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -563,11 +563,11 @@
 
     new-instance v2, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const/4 p1, 0x0
 
@@ -647,11 +647,11 @@
 
     new-instance v2, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v1, v2, p3}, Lqa/c;-><init>(Lqa/d;F)V
 
@@ -730,20 +730,20 @@
 
     new-instance v1, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v0, v1, p3}, Lqa/c;-><init>(Lqa/d;F)V
 
     if-eqz p4, :cond_0
 
     .line 17
-    iget-object p1, p4, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p4, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iput-object p1, v0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, v0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 18
     :cond_0
@@ -820,11 +820,11 @@
 
     new-instance v1, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const/4 p1, 0x0
 
@@ -833,9 +833,9 @@
     if-eqz p3, :cond_0
 
     .line 23
-    iget-object p1, p3, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p3, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iput-object p1, v0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, v0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 24
     :cond_0
@@ -1037,11 +1037,11 @@
 
     new-instance v2, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const/4 p1, 0x0
 
@@ -1171,11 +1171,11 @@
 
     new-instance v2, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v1, v2, p3}, Lqa/c;-><init>(Lqa/d;F)V
 
@@ -1306,20 +1306,20 @@
 
     new-instance v1, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v0, v1, p3}, Lqa/c;-><init>(Lqa/d;F)V
 
     if-eqz p4, :cond_0
 
     .line 23
-    iget-object p1, p4, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p4, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iput-object p1, v0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, v0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 24
     :cond_0
@@ -1447,11 +1447,11 @@
 
     new-instance v1, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const/4 p1, 0x0
 
@@ -1460,9 +1460,9 @@
     if-eqz p3, :cond_0
 
     .line 31
-    iget-object p1, p3, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p3, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iput-object p1, v0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, v0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 32
     :cond_0
@@ -1648,11 +1648,11 @@
 
     new-instance v2, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const/4 p1, 0x0
 
@@ -1735,11 +1735,11 @@
 
     new-instance v2, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v1, v2, p3}, Lqa/c;-><init>(Lqa/d;F)V
 
@@ -1821,20 +1821,20 @@
 
     new-instance v1, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v0, v1, p3}, Lqa/c;-><init>(Lqa/d;F)V
 
     if-eqz p4, :cond_0
 
     .line 18
-    iget-object p1, p4, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p4, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iput-object p1, v0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, v0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 19
     :cond_0
@@ -1915,11 +1915,11 @@
 
     new-instance v1, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const/4 p1, 0x0
 
@@ -1928,9 +1928,9 @@
     if-eqz p3, :cond_0
 
     .line 25
-    iget-object p1, p3, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p3, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iput-object p1, v0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, v0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 26
     :cond_0
@@ -2140,11 +2140,11 @@
 
     new-instance v2, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const/4 p1, 0x0
 
@@ -2277,11 +2277,11 @@
 
     new-instance v2, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v1, v2, p3}, Lqa/c;-><init>(Lqa/d;F)V
 
@@ -2415,20 +2415,20 @@
 
     new-instance v1, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v0, v1, p3}, Lqa/c;-><init>(Lqa/d;F)V
 
     if-eqz p4, :cond_0
 
     .line 24
-    iget-object p1, p4, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p4, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iput-object p1, v0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, v0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 25
     :cond_0
@@ -2560,11 +2560,11 @@
 
     new-instance v1, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const/4 p1, 0x0
 
@@ -2573,9 +2573,9 @@
     if-eqz p3, :cond_0
 
     .line 33
-    iget-object p1, p3, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p3, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iput-object p1, v0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, v0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 34
     :cond_0

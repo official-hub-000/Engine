@@ -132,7 +132,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p1}, LX7/a;->c()Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+    invoke-virtual {p1}, LX7/a;->c()Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
 
     move-result-object p1
 
@@ -315,7 +315,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;",
             ">;)V"
         }
     .end annotation

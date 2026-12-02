@@ -77,7 +77,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -287,7 +287,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -326,7 +326,7 @@
     return-void
 .end method
 
-.method public c(Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
+.method public c(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -376,7 +376,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v1, p1, p2}, LB4/c;->a(Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
+    invoke-virtual {v1, p1, p2}, LB4/c;->a(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
 
     move-result-object p1
 
@@ -428,7 +428,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -502,7 +502,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v3
 

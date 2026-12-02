@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LK9/d;->k(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    value = LK9/d;->k(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
 .field public final synthetic c:LK9/d;
 
 
 # direct methods
-.method public constructor <init>(LK9/d;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public constructor <init>(LK9/d;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LK9/d$a;->c:LK9/d;
 
-    iput-object p2, p0, LK9/d$a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iput-object p2, p0, LK9/d$a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -80,13 +80,13 @@
     :try_start_0
     iget-object v2, p0, LK9/d$a;->c:LK9/d;
 
-    iget-object v3, p0, LK9/d$a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v3, p0, LK9/d$a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-static {v2, v3}, LK9/d;->a(LK9/d;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-static {v2, v3}, LK9/d;->a(LK9/d;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     iget-object v2, p0, LK9/d$a;->c:LK9/d;
 
-    invoke-static {v2}, LK9/d;->b(LK9/d;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    invoke-static {v2}, LK9/d;->b(LK9/d;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     move-result-object v2
 
@@ -94,11 +94,11 @@
 
     iget-object v2, p0, LK9/d$a;->c:LK9/d;
 
-    invoke-static {v2}, LK9/d;->b(LK9/d;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    invoke-static {v2}, LK9/d;->b(LK9/d;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
 
     goto :goto_1
 
@@ -116,7 +116,7 @@
     :goto_1
     iget-object v2, p0, LK9/d$a;->c:LK9/d;
 
-    invoke-static {v2, v1}, LK9/d;->c(LK9/d;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    invoke-static {v2, v1}, LK9/d;->c(LK9/d;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     iget-object v2, p0, LK9/d$a;->c:LK9/d;
 
@@ -124,7 +124,7 @@
 
     iget-object v2, p0, LK9/d$a;->c:LK9/d;
 
-    invoke-static {v2, v1}, LK9/d;->e(LK9/d;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v2, v1}, LK9/d;->e(LK9/d;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     iget-object v1, p0, LK9/d$a;->c:LK9/d;
 

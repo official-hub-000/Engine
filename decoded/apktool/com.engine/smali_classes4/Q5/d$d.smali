@@ -106,11 +106,11 @@
 
     iget-object v1, p0, LQ5/d$d;->y:LQ5/d;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -159,11 +159,11 @@
 
     iget-object v2, p0, LQ5/d$d;->y:LQ5/d;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -208,13 +208,13 @@
     :cond_0
     iget-object p1, p0, LQ5/d$d;->y:LQ5/d;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v3
 
     iget-object p1, p0, LQ5/d$d;->y:LQ5/d;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v4
 

@@ -53,11 +53,11 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->p()Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->p()Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;->b()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;->b()Ljava/lang/String;
 
     move-result-object p1
 

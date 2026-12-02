@@ -79,7 +79,7 @@
 
     move-result-object p3
 
-    check-cast p3, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    check-cast p3, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     iget-object p4, p0, LW7/f;->a:LW7/g;
 
@@ -87,13 +87,13 @@
 
     move-result p4
 
-    invoke-virtual {p3, p4}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
+    invoke-virtual {p3, p4}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
 
     new-instance p4, LW7/f$a;
 
     invoke-direct {p4, p0}, LW7/f$a;-><init>(LW7/f;)V
 
-    invoke-virtual {p3, p4}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
+    invoke-virtual {p3, p4}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
 
     invoke-virtual {p1, p2}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 

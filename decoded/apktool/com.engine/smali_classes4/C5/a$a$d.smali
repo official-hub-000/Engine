@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LC5/a$a;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+    value = LC5/a$a;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public final synthetic c:LGb/n;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(LC5/a$a;Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+.method public constructor <init>(LC5/a$a;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,7 +49,7 @@
 
     iput-object p1, p0, LC5/a$a$d;->d:LC5/a$a;
 
-    iput-object p2, p0, LC5/a$a$d;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p2, p0, LC5/a$a$d;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iput-object p3, p0, LC5/a$a$d;->c:LGb/n;
 
@@ -71,11 +71,11 @@
 
     move-result-object v0
 
-    iget-object v1, p0, LC5/a$a$d;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, LC5/a$a$d;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v2, p0, LC5/a$a$d;->c:LGb/n;
 
-    invoke-interface {v0, v1, v2}, Lorg/ITsMagic/Atlas/e$c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+    invoke-interface {v0, v1, v2}, Lorg/ITsMagic/Atlas/e$c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
 
     return-void
 .end method

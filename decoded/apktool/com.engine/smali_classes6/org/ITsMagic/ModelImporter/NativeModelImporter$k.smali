@@ -147,9 +147,9 @@
 
     move-result-object v3
 
-    iget-object v3, v3, Ldh/b;->c:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v3, v3, Ldh/b;->c:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
-    iget v3, v3, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->scale:F
+    iget v3, v3, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->scale:F
 
     mul-float v7, v2, v3
 
@@ -175,7 +175,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v5
 
@@ -217,9 +217,9 @@
 
     move-result-object v0
 
-    iget-object v0, v0, Ldh/b;->c:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v0, v0, Ldh/b;->c:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->boneCorrectionMode:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions$a;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->boneCorrectionMode:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions$a;
 
     invoke-virtual {v0}, Ljava/lang/Enum;->ordinal()I
 
@@ -229,9 +229,9 @@
 
     move-result-object v0
 
-    iget-object v0, v0, Ldh/b;->c:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v0, v0, Ldh/b;->c:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
-    iget v9, v0, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->maxBonesPerChunk:I
+    iget v9, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->maxBonesPerChunk:I
 
     invoke-static/range {v4 .. v9}, Lorg/ITsMagic/ModelImporter/NativeModelImporter;->nativeImportFile(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;FII)V
 

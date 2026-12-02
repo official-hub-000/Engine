@@ -49,7 +49,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;)Lorg/ITsMagic/Atlas/BounceGIRasterizer$d;
+.method public static a(Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;)Lorg/ITsMagic/Atlas/BounceGIRasterizer$d;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -62,7 +62,7 @@
 
     if-nez p0, :cond_0
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->BALANCED:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->BALANCED:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
 
     :cond_0
     sget-object v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$b;->a:[I

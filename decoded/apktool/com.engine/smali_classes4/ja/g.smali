@@ -7,7 +7,7 @@
 .method public abstract a()V
 .end method
 
-.method public abstract b(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
+.method public abstract b(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

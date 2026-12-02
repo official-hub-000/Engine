@@ -7,16 +7,16 @@
 .method public abstract allowSelect()Z
 .end method
 
-.method public abstract get()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public abstract get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 .end method
 
 .method public abstract getExtraTittle()Ljava/lang/String;
 .end method
 
-.method public abstract getParent()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public abstract getParent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 .end method
 
-.method public abstract set(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract set(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

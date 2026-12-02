@@ -1,5 +1,5 @@
 .class public Ld5/d;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -112,7 +112,7 @@
 
     invoke-direct {v0}, Ld5/d$i;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel$k;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->a(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel$k;)V
 
     new-instance v0, Ljava/util/ArrayList;
 
@@ -127,9 +127,9 @@
     .locals 3
 
     .line 12
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TERMINAL:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TERMINAL:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -137,7 +137,7 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {p0, v2, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 13
     new-instance v0, Ljava/util/LinkedList;
@@ -214,7 +214,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Lb9/a;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Lb9/a;)V
 
     .line 2
     new-instance p1, Ljava/util/LinkedList;
@@ -615,11 +615,11 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->catchTerminalExceptionsEvenIfClosed:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->catchTerminalExceptionsEvenIfClosed:Z
 
     if-eqz v0, :cond_0
 
@@ -1855,7 +1855,7 @@
 
     move-result-object v11
 
-    const-class v0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
 
     invoke-virtual {v0}, Ljava/lang/Class;->getName()Ljava/lang/String;
 
@@ -2101,13 +2101,13 @@
 
     if-nez v6, :cond_6
 
-    invoke-static {v1}, Lt8/j;->J(Ljava/lang/String;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-static {v1}, Lt8/j;->J(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v1
 
     if-eqz v1, :cond_6
 
-    invoke-virtual {v1}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->f()Ljava/io/File;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->f()Ljava/io/File;
 
     move-result-object v1
 
@@ -3046,7 +3046,7 @@
 
     move-result v12
 
-    invoke-static {v11}, Lt8/j;->J(Ljava/lang/String;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-static {v11}, Lt8/j;->J(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v13
 
@@ -3318,7 +3318,7 @@
 .method public A0()Landroid/view/View;
     .locals 8
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0061
 
@@ -3356,7 +3356,7 @@
 
     new-instance v1, Ld5/d$n;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v3
 
@@ -3376,7 +3376,7 @@
 
     new-instance v1, Ld5/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v3
 
@@ -3618,7 +3618,7 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
 
     return-void
 
@@ -3912,14 +3912,14 @@
 .method public i()V
     .locals 0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->i()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->i()V
 
     return-void
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 1
 
     new-instance v0, Ld5/d;
@@ -4236,11 +4236,11 @@
 
     move-result v3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maxTerminalHistory:I
+    iget v4, v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maxTerminalHistory:I
 
     if-le v3, v4, :cond_7
 
@@ -4250,11 +4250,11 @@
 
     move-result v3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maxTerminalHistory:I
+    iget v4, v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maxTerminalHistory:I
 
     sub-int/2addr v3, v4
 
@@ -4568,11 +4568,11 @@
 
     move-result p1
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maxTerminalHistory:I
+    iget v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maxTerminalHistory:I
 
     if-le p1, v0, :cond_0
 
@@ -4582,11 +4582,11 @@
 
     move-result v0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maxTerminalHistory:I
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maxTerminalHistory:I
 
     sub-int/2addr v0, v1
 
@@ -4796,9 +4796,9 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->z(LI4/b;)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->z(LI4/b;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
 
     move-result p1
 

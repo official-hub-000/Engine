@@ -147,7 +147,7 @@
     :try_start_3
     new-instance v13, Lorg/ITsMagic/Atlas/b;
 
-    invoke-virtual {v11}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v11}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
@@ -162,7 +162,7 @@
     :try_start_4
     new-instance v14, Lorg/ITsMagic/Atlas/b;
 
-    invoke-virtual/range {v18 .. v18}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual/range {v18 .. v18}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 

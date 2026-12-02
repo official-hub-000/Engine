@@ -616,24 +616,24 @@ ColorGradient.fromJson(String):Performs the fromJson operation using the provide
 Component.getSimpleName(UserPointer):Returns the current simple name.
 Component.getInspector(Context, Field, Object, String, GetSetterListener, UserPointer):Returns the current inspector.
 Component.get():Returns the current value.
-Component.match(com.engine.Engines.Engine.ObjectOriented.Components.Component):Performs the match operation using the provided parameters (component).
-Component.set(com.engine.Engines.Engine.ObjectOriented.Components.Component):Sets or updates the the value.
+Component.match(com.itsmagic.engine.Engines.Engine.ObjectOriented.Components.Component):Performs the match operation using the provided parameters (component).
+Component.set(com.itsmagic.engine.Engines.Engine.ObjectOriented.Components.Component):Sets or updates the the value.
 Component.getAllowObject():Returns the current allow object.
 Component.allowSelect():Performs the allowSelect operation.
 Component.getExtraTittle():Returns the current extra tittle.
 Component.getTittle():Returns the current tittle.
 Component.getInspectorForArray(Context, Object[], int, Object, String, GetSetterListener, UserPointer):Returns the current inspector for array.
 Component.get():Returns the current value.
-Component.match(com.engine.Engines.Engine.ObjectOriented.Components.Component):Performs the match operation using the provided parameters (component).
-Component.set(com.engine.Engines.Engine.ObjectOriented.Components.Component):Sets or updates the the value.
+Component.match(com.itsmagic.engine.Engines.Engine.ObjectOriented.Components.Component):Performs the match operation using the provided parameters (component).
+Component.set(com.itsmagic.engine.Engines.Engine.ObjectOriented.Components.Component):Sets or updates the the value.
 Component.getAllowObject():Returns the current allow object.
 Component.allowSelect():Performs the allowSelect operation.
 Component.getExtraTittle():Returns the current extra tittle.
 Component.getTittle():Returns the current tittle.
 Component.getInspectorForList(Context, GhostList, int, Object, String, GetSetterListener, UserPointer):Returns the current inspector for list.
 Component.get():Returns the current value.
-Component.match(com.engine.Engines.Engine.ObjectOriented.Components.Component):Performs the match operation using the provided parameters (component).
-Component.set(com.engine.Engines.Engine.ObjectOriented.Components.Component):Sets or updates the the value.
+Component.match(com.itsmagic.engine.Engines.Engine.ObjectOriented.Components.Component):Performs the match operation using the provided parameters (component).
+Component.set(com.itsmagic.engine.Engines.Engine.ObjectOriented.Components.Component):Sets or updates the the value.
 Component.getAllowObject():Returns the current allow object.
 Component.allowSelect():Performs the allowSelect operation.
 Component.getExtraTittle():Returns the current extra tittle.
@@ -960,7 +960,7 @@ FixedFraming.getFixedFrames():Returns the current fixed frames.
 FixedFraming.setFixedFrames(int):Sets or updates the fixed frames.
 FixedFraming.setFixedFrameListener(FixedFrameListener):Sets or updates the fixed frame listener.
 FixedFraming.repeat(float):Performs the repeat operation using the provided parameters (deltaTime).
-FloatingPanelArea.FloatingPanelArea(com.engine.Activities.Editor.Interface.Areas.PanelArea):Creates a new instance of FloatingPanelArea.
+FloatingPanelArea.FloatingPanelArea(com.itsmagic.engine.Activities.Editor.Interface.Areas.PanelArea):Creates a new instance of FloatingPanelArea.
 FloatingPanelArea.FloatingPanelArea():Creates a new instance of FloatingPanelArea.
 FloatingPanelArea.isOpen():Returns whether open is true.
 FloatingPanelArea.isCloseWhenClickOutside():Returns whether close when click outside is true.
@@ -1278,7 +1278,7 @@ GizmoTransform.setScale(Vector3):Sets or updates the scale.
 GizmoTransform.setScale(float, float, float):Sets or updates the scale.
 GizmoTransform.setScale(float):Sets or updates the scale.
 GizmoTransform.getMatrix():Returns the current matrix.
-GizmoTransform.getMatrixForCamera(com.engine.Engines.Engine.Vector.Vector3):Returns the current matrix for camera.
+GizmoTransform.getMatrixForCamera(com.itsmagic.engine.Engines.Engine.Vector.Vector3):Returns the current matrix for camera.
 GizmoTransform.initialValue():Performs the initialValue operation.
 GizmoTransform.setMatrix(float[]):Sets or updates the matrix.
 GraphicsSettings.isAdvancedGraphicsEnabled():Returns whether advanced graphics enabled is true.
@@ -2705,7 +2705,7 @@ OpenGLPanel.run():Performs the run operation.
 OpenGLPanel.run():Performs the run operation.
 OpenGLPanel.run():Performs the run operation.
 OpenGLPanel.start():Performs the start operation.
-OpenGLPanel.preUpdate(com.engine.Engines.Graphics.FBOS.FrameBuffer):Performs the preUpdate operation using the provided parameters (frameBuffer).
+OpenGLPanel.preUpdate(com.itsmagic.engine.Engines.Graphics.FBOS.FrameBuffer):Performs the preUpdate operation using the provided parameters (frameBuffer).
 OpenGLPanel.parallelUpdate():Performs the parallelUpdate operation.
 OpenGLPanel.OpenGLPanel(String):Creates a new instance of OpenGLPanel.
 OpenGLPanel.start(OGLES):Performs the start operation using the provided parameters (gl).
@@ -4169,9 +4169,9 @@ Text3D.getResolution():Returns the current resolution.
 Text3D.setResolution(int):Sets or updates the resolution.
 TextScriptingExtension.convertFromJavaRuntime(LineTip):Performs the convertFromJavaRuntime operation using the provided parameters (sUnitType).
 TextScriptingExtension.convertToJavaRuntime(RequestLineTips.Type):Performs the convertToJavaRuntime operation using the provided parameters (unitType).
-TextScriptingExtension.replaceScript(com.engine.Utils.ProjectFile.PFile, Context):Performs the replaceScript operation using the provided parameters (script, context).
+TextScriptingExtension.replaceScript(com.itsmagic.engine.Utils.ProjectFile.PFile, Context):Performs the replaceScript operation using the provided parameters (script, context).
 TextScriptingExtension.run():Performs the run operation.
-TextScriptingExtension.openScript(com.engine.Utils.ProjectFile.PFile, Context):Performs the openScript operation using the provided parameters (script, context).
+TextScriptingExtension.openScript(com.itsmagic.engine.Utils.ProjectFile.PFile, Context):Performs the openScript operation using the provided parameters (script, context).
 TextScriptingExtension.run():Performs the run operation.
 TextScriptingExtension.onClose(Context):Performs the onClose operation using the provided parameters (context).
 TextScriptingExtension.run():Performs the run operation.

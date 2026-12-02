@@ -113,9 +113,9 @@
 
     iget-object p3, p1, Le4/c;->b:Landroid/widget/TextView;
 
-    iget-object v0, p2, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p2, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v0, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {p3, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -160,7 +160,7 @@
 
     iget-object v0, p0, Le4/a$b;->a:Le4/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 
@@ -183,9 +183,9 @@
 
     iget-object p3, p1, Le4/c;->c:Landroid/widget/TextView;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN_DARK:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN_DARK:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -206,9 +206,9 @@
 
     iget-object p3, p1, Le4/c;->c:Landroid/widget/TextView;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_TEXT_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_TEXT_COLOR:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -229,9 +229,9 @@
 
     iget-object p3, p1, Le4/c;->c:Landroid/widget/TextView;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -244,9 +244,9 @@
     goto :goto_1
 
     :cond_4
-    iget-object p3, p2, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object p3, p2, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object p3, p3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object p3, p3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     invoke-interface {p3}, Ljava/util/List;->isEmpty()Z
 
@@ -254,9 +254,9 @@
 
     if-nez p3, :cond_5
 
-    iget-object p3, p2, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object p3, p2, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object p3, p3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object p3, p3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     const/4 v0, 0x0
 
@@ -296,7 +296,7 @@
 
     iget-object v0, p0, Le4/a$b;->a:Le4/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 
@@ -311,15 +311,15 @@
     :goto_1
     iget-object p3, p1, Le4/c;->d:Landroid/widget/ImageView;
 
-    iget-object v0, p2, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p2, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->g()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->g()Ljava/lang/String;
 
     move-result-object v0
 
     iget-object v1, p0, Le4/a$b;->a:Le4/a;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 

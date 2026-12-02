@@ -1,5 +1,5 @@
 .class public LW5/h$J;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -50,7 +50,7 @@
 
     iput-object p4, p0, LW5/h$J;->e:Landroid/view/View;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -159,13 +159,13 @@
     :cond_3
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, ""
 
-    invoke-direct {v1, v2, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Landroid/view/View;)V
+    invoke-direct {v1, v2, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Landroid/view/View;)V
 
-    invoke-interface {v0, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v0, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

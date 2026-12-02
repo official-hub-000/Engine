@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LE5/d$z;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+    value = LE5/d$z;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,15 +18,15 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
 .field public final synthetic d:LE5/d$z;
 
 
 # direct methods
-.method public constructor <init>(LE5/d$z;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+.method public constructor <init>(LE5/d$z;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,9 +49,9 @@
 
     iput-object p1, p0, LE5/d$z$a;->d:LE5/d$z;
 
-    iput-object p2, p0, LE5/d$z$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p2, p0, LE5/d$z$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iput-object p3, p0, LE5/d$z$a;->c:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iput-object p3, p0, LE5/d$z$a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -63,42 +63,42 @@
 .method public run()V
     .locals 5
 
-    iget-object v0, p0, LE5/d$z$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, LE5/d$z$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAlignment:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAlignment:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;-><init>()V
 
-    iget-object v1, p0, LE5/d$z$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, LE5/d$z$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     :cond_0
-    iget-object v1, p0, LE5/d$z$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, LE5/d$z$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    sget-object v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIFitParent:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIFitParent:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;
 
     const/4 v2, 0x1
 
     if-eqz v1, :cond_4
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitWidth()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitWidth()Z
 
     move-result v3
 
@@ -106,87 +106,87 @@
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitHeight()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitHeight()Z
 
     move-result v3
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopLeftEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopCenterEnabled(Z)V
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopRightEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopRightEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterLeftEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterRightEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterRightEnabled(Z)V
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomLeftEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomCenterEnabled(Z)V
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomRightEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomRightEnabled(Z)V
 
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitWidth()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitWidth()Z
 
     move-result v3
 
     if-eqz v3, :cond_2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopLeftEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopCenterEnabled(Z)V
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopRightEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopRightEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterLeftEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterRightEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterRightEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomLeftEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomCenterEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomRightEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomRightEnabled(Z)V
 
     goto :goto_0
 
     :cond_2
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitHeight()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIFitParent;->isFitHeight()Z
 
     move-result v3
 
     if-eqz v3, :cond_3
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopLeftEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopCenterEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopRightEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopRightEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterLeftEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterRightEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterRightEnabled(Z)V
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomLeftEnabled(Z)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomLeftEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomCenterEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomCenterEnabled(Z)V
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomRightEnabled(Z)V
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomRightEnabled(Z)V
 
     :cond_3
     :goto_0
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->destroyComponent()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->destroyComponent()V
 
     :cond_4
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
@@ -197,7 +197,7 @@
 
     invoke-direct {v3, p0}, LE5/d$z$a$a;-><init>(LE5/d$z$a;)V
 
-    invoke-virtual {v0, v1, v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->getInspectorEntries(Landroid/content/Context;Lja/a;)Ljava/util/List;
+    invoke-virtual {v0, v1, v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->getInspectorEntries(Landroid/content/Context;Lja/a;)Ljava/util/List;
 
     move-result-object v0
 
@@ -211,17 +211,17 @@
 
     move-result-object v0
 
-    iget-object v1, v0, La5/c;->Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iget-object v1, v0, La5/c;->Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v1, v2}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
 
-    iget-object v1, v0, La5/c;->Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iget-object v1, v0, La5/c;->Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v1, v2}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->E1(Z)V
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->E1(Z)V
 
-    iget-object v0, v0, La5/c;->Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iget-object v0, v0, La5/c;->Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     return-void
 .end method

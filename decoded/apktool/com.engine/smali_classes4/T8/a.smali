@@ -10,7 +10,7 @@
 
 .field public c:LY8/a;
 
-.field public d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+.field public d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
 .field public e:Ljava/lang/String;
 
@@ -51,7 +51,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iput-object v0, p0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
     const-string v0, ""
 

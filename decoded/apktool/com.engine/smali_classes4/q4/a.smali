@@ -1,5 +1,5 @@
 .class public Lq4/a;
-.super Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 .source "SourceFile"
 
 
@@ -9,7 +9,7 @@
 
     const-string v0, "3D Editor"
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method

@@ -42,7 +42,7 @@
 .method public abstract enableCollisionEvents()Z
 .end method
 
-.method public abstract findColliderFromHash(I)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+.method public abstract findColliderFromHash(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -53,7 +53,7 @@
     .end annotation
 .end method
 
-.method public abstract findCollision(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ly9/a;
+.method public abstract findCollision(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ly9/a;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -70,7 +70,7 @@
 .method public abstract getBulletShapeChildren()[Lcom/jme3/bullet/collision/shapes/infos/ChildCollisionShape;
 .end method
 
-.method public abstract getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public abstract getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 .end method
 
 .method public abstract invalidateBulletShapeChildrenCache()V

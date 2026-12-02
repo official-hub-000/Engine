@@ -49,7 +49,7 @@
 
     iget-object v0, v0, LY6/g$a;->a:LY6/g;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->removeAllErrors()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->removeAllErrors()V
 
     return-void
 .end method

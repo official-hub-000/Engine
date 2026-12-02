@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public final b:I
 
@@ -37,18 +37,18 @@
 
     iput p3, p0, LRb/d;->b:I
 
-    invoke-virtual {p0}, LRb/d;->a()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p0}, LRb/d;->a()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
-    iput-object p1, p0, LRb/d;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, LRb/d;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final a()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public final a()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 11
 
     iget v0, p0, LRb/d;->c:F
@@ -79,19 +79,19 @@
 
     invoke-direct {v2}, Ljava/util/LinkedList;-><init>()V
 
-    new-instance v3, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v4, 0x0
 
-    invoke-direct {v3, v4, v4, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v3, v4, v4, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     invoke-interface {v1, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    new-instance v3, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget v5, p0, LRb/d;->d:F
 
-    invoke-direct {v3, v4, v4, v5}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v3, v4, v4, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     invoke-interface {v1, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -138,9 +138,9 @@
 
     iget v6, p0, LRb/d;->d:F
 
-    new-instance v8, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v8, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v8, v7, v5, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v8, v7, v5, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     invoke-interface {v1, v8}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -197,23 +197,23 @@
     goto :goto_2
 
     :cond_2
-    new-instance v0, Lcom/engine/Engines/Engine/Vertex/Vertex;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;-><init>()V
 
-    invoke-static {v1, v0}, LTb/i;->K(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {v1, v0}, LTb/i;->K(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
-    invoke-static {v2, v0}, LTb/i;->E(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {v2, v0}, LTb/i;->E(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->apply()V
 
     return-object v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, LRb/d;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LRb/d;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method

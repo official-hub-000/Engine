@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIVerticalLayout;-><init>(Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIVerticalLayout;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIVerticalLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
+    iput-object p1, p0, LJAVARuntime/UIVerticalLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVerticalLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
+    iget-object v0, p0, LJAVARuntime/UIVerticalLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;->getSpacing()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;->getSpacing()I
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVerticalLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
+    iget-object v0, p0, LJAVARuntime/UIVerticalLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;->setSpacing(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;->setSpacing(I)V
 
     return-void
 .end method

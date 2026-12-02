@@ -202,7 +202,7 @@
 
     iget-object v0, v0, Lorg/ITsMagic/Atlas/e$a;->b:Lorg/ITsMagic/Atlas/e$c;
 
-    invoke-interface {v0, v2, v2}, Lorg/ITsMagic/Atlas/e$c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+    invoke-interface {v0, v2, v2}, Lorg/ITsMagic/Atlas/e$c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
 
     return-void
 
@@ -230,17 +230,17 @@
 
     check-cast v0, Lch/k;
 
-    invoke-virtual {v0}, Lch/k;->d()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0}, Lch/k;->d()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    invoke-static {v3, v0}, Lorg/ITsMagic/Atlas/e;->e(Lorg/ITsMagic/Atlas/e;Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v3, v0}, Lorg/ITsMagic/Atlas/e;->e(Lorg/ITsMagic/Atlas/e;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v0, v1, Lorg/ITsMagic/Atlas/e$a$a;->b:Lorg/ITsMagic/Atlas/e$a;
 
     iget-object v0, v0, Lorg/ITsMagic/Atlas/e$a;->e:Lorg/ITsMagic/Atlas/e;
 
-    invoke-static {v0}, Lorg/ITsMagic/Atlas/e;->d(Lorg/ITsMagic/Atlas/e;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, Lorg/ITsMagic/Atlas/e;->d(Lorg/ITsMagic/Atlas/e;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
@@ -250,7 +250,7 @@
 
     iget-object v0, v0, Lorg/ITsMagic/Atlas/e$a;->b:Lorg/ITsMagic/Atlas/e$c;
 
-    invoke-interface {v0, v2, v2}, Lorg/ITsMagic/Atlas/e$c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+    invoke-interface {v0, v2, v2}, Lorg/ITsMagic/Atlas/e$c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
 
     return-void
 
@@ -306,7 +306,7 @@
 
     check-cast v3, Lch/h;
 
-    invoke-virtual {v3, v2}, Lch/h;->f(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {v3, v2}, Lch/h;->f(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     goto :goto_0
 
@@ -391,7 +391,7 @@
 
     iget-object v0, v0, Lorg/ITsMagic/Atlas/e$a;->e:Lorg/ITsMagic/Atlas/e;
 
-    invoke-static {v0}, Lorg/ITsMagic/Atlas/e;->d(Lorg/ITsMagic/Atlas/e;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, Lorg/ITsMagic/Atlas/e;->d(Lorg/ITsMagic/Atlas/e;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v5
 
@@ -427,7 +427,7 @@
 
     const/4 v11, 0x1
 
-    invoke-virtual/range {v3 .. v12}, Lorg/ITsMagic/Atlas/c;->e(LGb/p;Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLorg/ITsMagic/Atlas/c$b;)V
+    invoke-virtual/range {v3 .. v12}, Lorg/ITsMagic/Atlas/c;->e(LGb/p;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLorg/ITsMagic/Atlas/c$b;)V
 
     :cond_3
     new-instance v0, Lorg/ITsMagic/Atlas/e$a$a$c;

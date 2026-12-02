@@ -96,7 +96,7 @@
     return-void
 .end method
 
-.method public static A(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;ZLxc/b;)Ljava/lang/String;
+.method public static A(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;ZLxc/b;)Ljava/lang/String;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -159,7 +159,7 @@
 
     const-string v5, "lit"
 
-    iget-object v6, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
+    iget-object v6, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
 
     invoke-virtual {v5, v6}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -179,7 +179,7 @@
 
     const-string v6, "true"
 
-    iget-object v7, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->refraction:Ljava/lang/String;
+    iget-object v7, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->refraction:Ljava/lang/String;
 
     invoke-virtual {v6, v7}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -214,7 +214,7 @@
     :goto_2
     if-nez p2, :cond_6
 
-    invoke-static {v2, v5, v3}, Lcom/engine/Engines/Graphics/ShaderGraph/v;->b(Ljava/lang/String;ZZ)Ljava/lang/String;
+    invoke-static {v2, v5, v3}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/v;->b(Ljava/lang/String;ZZ)Ljava/lang/String;
 
     move-result-object v2
 
@@ -223,7 +223,7 @@
 
     move-result-object p0
 
-    invoke-static {p3, p1, p2}, Lfc/a;->m(Lxc/b;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Z)Ljava/lang/String;
+    invoke-static {p3, p1, p2}, Lfc/a;->m(Lxc/b;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Z)Ljava/lang/String;
 
     move-result-object p1
 
@@ -299,7 +299,7 @@
 
     if-eqz v2, :cond_4
 
-    iget-object v3, v2, Lfc/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    iget-object v3, v2, Lfc/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
     if-nez v3, :cond_1
 
@@ -314,9 +314,9 @@
 
     iget-object v5, v2, Lfc/a$d;->g:Ljava/lang/String;
 
-    iget-object v6, v2, Lfc/a$d;->b:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iget-object v6, v2, Lfc/a$d;->b:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
-    invoke-static {v4, v5, v6, v3}, Lfc/a;->g(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)I
+    invoke-static {v4, v5, v6, v3}, Lfc/a;->g(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)I
 
     move-result v11
 
@@ -344,13 +344,13 @@
 
     iget-object v7, v2, Lfc/a$d;->e:Ljava/util/Map;
 
-    iget-object v8, v2, Lfc/a$d;->b:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iget-object v8, v2, Lfc/a$d;->b:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
     iget-object v10, v2, Lfc/a$d;->h:Ljava/lang/String;
 
     move-object v9, v3
 
-    invoke-static/range {v4 .. v10}, Lfc/a;->k(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;Ljava/lang/String;)V
+    invoke-static/range {v4 .. v10}, Lfc/a;->k(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;Ljava/lang/String;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -359,17 +359,17 @@
     :catch_0
     move-exception v3
 
-    iget-object v4, v2, Lfc/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    iget-object v4, v2, Lfc/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
     const/4 v5, 0x1
 
-    iput-boolean v5, v4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->a:Z
+    iput-boolean v5, v4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->a:Z
 
     invoke-virtual {v3}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object v5
 
-    iput-object v5, v4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b:Ljava/lang/String;
+    iput-object v5, v4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b:Ljava/lang/String;
 
     invoke-static {}, Ld5/d;->B1()V
 
@@ -454,7 +454,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lcom/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -518,7 +518,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lcom/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -582,7 +582,7 @@
 .method public static F()V
     .locals 1
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->b0()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->b0()Z
 
     move-result v0
 
@@ -608,15 +608,15 @@
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
 
     monitor-enter v1
 
@@ -630,15 +630,15 @@
     move v3, v2
 
     :goto_0
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
 
     invoke-interface {v4}, Ljava/util/List;->size()I
 
@@ -646,31 +646,31 @@
 
     if-ge v3, v4, :cond_1
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
 
     invoke-interface {v4, v3}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
     move-result-object v4
 
-    check-cast v4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    check-cast v4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b()Ljava/lang/String;
 
     move-result-object v5
 
     if-eqz v5, :cond_0
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b()Ljava/lang/String;
 
     move-result-object v5
 
@@ -696,7 +696,7 @@
 
     new-instance v4, Ljava/io/File;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v5
 
@@ -759,27 +759,27 @@
     goto :goto_2
 
     :cond_4
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
 
     invoke-interface {v0, v3}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
 
@@ -805,10 +805,10 @@
     throw v1
 .end method
 
-.method public static synthetic a(I)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static synthetic a(I)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 0
 
-    invoke-static {p0}, Lfc/a;->q(I)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {p0}, Lfc/a;->q(I)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
@@ -835,10 +835,10 @@
     return-wide v0
 .end method
 
-.method public static synthetic d(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static synthetic d(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 0
 
-    invoke-static/range {p0 .. p5}, Lfc/a;->j(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {p0 .. p5}, Lfc/a;->j(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
@@ -1054,7 +1054,7 @@
     return-object v0
 .end method
 
-.method public static g(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)I
+.method public static g(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)I
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1079,11 +1079,11 @@
 
     move-result-object v2
 
-    invoke-static {p0, p2, p3}, Lfc/a;->h(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
+    invoke-static {p0, p2, p3}, Lfc/a;->h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-static {p1, p2, p3}, Lfc/a;->i(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
+    invoke-static {p1, p2, p3}, Lfc/a;->i(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1124,7 +1124,7 @@
     return p0
 .end method
 
-.method public static h(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
+.method public static h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1176,7 +1176,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0, p2}, Lfc/a;->A(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;ZLxc/b;)Ljava/lang/String;
+    invoke-static {p0, p1, v0, p2}, Lfc/a;->A(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;ZLxc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1185,7 +1185,7 @@
     return-object p0
 .end method
 
-.method public static i(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
+.method public static i(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1237,7 +1237,7 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, p1, v0, p2}, Lfc/a;->A(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;ZLxc/b;)Ljava/lang/String;
+    invoke-static {p0, p1, v0, p2}, Lfc/a;->A(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;ZLxc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1246,7 +1246,7 @@
     return-object p0
 .end method
 
-.method public static j(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static j(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1280,10 +1280,10 @@
             "Ljava/lang/String;",
             "Lcom/google/android/filament/filamat/MaterialBuilder$l;",
             ">;",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
             "Ljava/lang/String;",
             ")",
-            "Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;"
+            "Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;"
         }
     .end annotation
 
@@ -1294,15 +1294,15 @@
 
     move-result-object v1
 
-    invoke-static {p0, p4, v1}, Lfc/a;->h(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
+    invoke-static {p0, p4, v1}, Lfc/a;->h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {p1, p4, v1}, Lfc/a;->i(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
+    invoke-static {p1, p4, v1}, Lfc/a;->i(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-static {p0, p1, p4, v1}, Lfc/a;->g(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)I
+    invoke-static {p0, p1, p4, v1}, Lfc/a;->g(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)I
 
     move-result p0
 
@@ -1318,7 +1318,7 @@
 
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    new-instance p1, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance p2, Lcom/google/android/filament/Material$b;
 
@@ -1332,7 +1332,7 @@
 
     move-result-object p0
 
-    invoke-direct {p1, p0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {p1, p0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
     return-object p1
 
@@ -1387,23 +1387,23 @@
 
     move-result-object p1
 
-    sget-object v5, Lcom/engine/Engines/Engine/Vertex/a;->a:Lcom/engine/Engines/Engine/Vertex/a$a;
+    sget-object v5, Lcom/itsmagic/engine/Engines/Engine/Vertex/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/a$a;
 
-    iget-object v5, v5, Lcom/engine/Engines/Engine/Vertex/a$a;->a:Lcom/google/android/filament/filamat/MaterialBuilder$s;
-
-    invoke-virtual {p1, v5}, Lcom/google/android/filament/filamat/MaterialBuilder;->A(Lcom/google/android/filament/filamat/MaterialBuilder$s;)Lcom/google/android/filament/filamat/MaterialBuilder;
-
-    move-result-object p1
-
-    sget-object v5, Lcom/engine/Engines/Engine/Vertex/a;->b:Lcom/engine/Engines/Engine/Vertex/a$a;
-
-    iget-object v5, v5, Lcom/engine/Engines/Engine/Vertex/a$a;->a:Lcom/google/android/filament/filamat/MaterialBuilder$s;
+    iget-object v5, v5, Lcom/itsmagic/engine/Engines/Engine/Vertex/a$a;->a:Lcom/google/android/filament/filamat/MaterialBuilder$s;
 
     invoke-virtual {p1, v5}, Lcom/google/android/filament/filamat/MaterialBuilder;->A(Lcom/google/android/filament/filamat/MaterialBuilder$s;)Lcom/google/android/filament/filamat/MaterialBuilder;
 
     move-result-object p1
 
-    iget-object v5, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
+    sget-object v5, Lcom/itsmagic/engine/Engines/Engine/Vertex/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/a$a;
+
+    iget-object v5, v5, Lcom/itsmagic/engine/Engines/Engine/Vertex/a$a;->a:Lcom/google/android/filament/filamat/MaterialBuilder$s;
+
+    invoke-virtual {p1, v5}, Lcom/google/android/filament/filamat/MaterialBuilder;->A(Lcom/google/android/filament/filamat/MaterialBuilder$s;)Lcom/google/android/filament/filamat/MaterialBuilder;
+
+    move-result-object p1
+
+    iget-object v5, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
 
     invoke-virtual {v5}, Ljava/lang/String;->hashCode()I
 
@@ -1469,7 +1469,7 @@
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v5, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
+    iget-object v5, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1500,7 +1500,7 @@
     :goto_2
     const-string v4, "true"
 
-    iget-object v5, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->refraction:Ljava/lang/String;
+    iget-object v5, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->refraction:Ljava/lang/String;
 
     invoke-virtual {v4, v5}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -1527,7 +1527,7 @@
 
     :goto_3
     :try_start_2
-    iget-object v4, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->blendingMode:Ljava/lang/String;
+    iget-object v4, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->blendingMode:Ljava/lang/String;
 
     sget-object v5, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
@@ -1562,7 +1562,7 @@
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v5, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->blendingMode:Ljava/lang/String;
+    iget-object v5, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->blendingMode:Ljava/lang/String;
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1577,7 +1577,7 @@
     invoke-static {p5}, Ld5/d;->J1(Ljava/lang/String;)V
 
     :goto_4
-    iget-boolean p4, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->doubleSided:Z
+    iget-boolean p4, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->doubleSided:Z
 
     invoke-virtual {p1, p4}, Lcom/google/android/filament/filamat/MaterialBuilder;->l(Z)Lcom/google/android/filament/filamat/MaterialBuilder;
 
@@ -1695,7 +1695,7 @@
 
     invoke-static {p0, p1}, Lnc/b;->l(ILjava/nio/ByteBuffer;)V
 
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance p1, Lcom/google/android/filament/Material$b;
 
@@ -1709,7 +1709,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
     return-object p0
 
@@ -1730,7 +1730,7 @@
     throw p0
 .end method
 
-.method public static k(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;Ljava/lang/String;)V
+.method public static k(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;Ljava/lang/String;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1766,22 +1766,22 @@
             "Ljava/lang/String;",
             "Lcom/google/android/filament/filamat/MaterialBuilder$l;",
             ">;",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
             "Lxc/b;",
             "Ljava/lang/String;",
             ")V"
         }
     .end annotation
 
-    invoke-static {p0, p4, p5}, Lfc/a;->h(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
+    invoke-static {p0, p4, p5}, Lfc/a;->h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {p1, p4, p5}, Lfc/a;->i(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
+    invoke-static {p1, p4, p5}, Lfc/a;->i(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {p0, p1, p4, p5}, Lfc/a;->g(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)I
+    invoke-static {p0, p1, p4, p5}, Lfc/a;->g(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;)I
 
     move-result p0
 
@@ -1853,23 +1853,23 @@
 
     move-result-object p1
 
-    sget-object v2, Lcom/engine/Engines/Engine/Vertex/a;->a:Lcom/engine/Engines/Engine/Vertex/a$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Vertex/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/a$a;
 
-    iget-object v2, v2, Lcom/engine/Engines/Engine/Vertex/a$a;->a:Lcom/google/android/filament/filamat/MaterialBuilder$s;
-
-    invoke-virtual {p1, v2}, Lcom/google/android/filament/filamat/MaterialBuilder;->A(Lcom/google/android/filament/filamat/MaterialBuilder$s;)Lcom/google/android/filament/filamat/MaterialBuilder;
-
-    move-result-object p1
-
-    sget-object v2, Lcom/engine/Engines/Engine/Vertex/a;->b:Lcom/engine/Engines/Engine/Vertex/a$a;
-
-    iget-object v2, v2, Lcom/engine/Engines/Engine/Vertex/a$a;->a:Lcom/google/android/filament/filamat/MaterialBuilder$s;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/Vertex/a$a;->a:Lcom/google/android/filament/filamat/MaterialBuilder$s;
 
     invoke-virtual {p1, v2}, Lcom/google/android/filament/filamat/MaterialBuilder;->A(Lcom/google/android/filament/filamat/MaterialBuilder$s;)Lcom/google/android/filament/filamat/MaterialBuilder;
 
     move-result-object p1
 
-    iget-object v2, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Vertex/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/a$a;
+
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/Vertex/a$a;->a:Lcom/google/android/filament/filamat/MaterialBuilder$s;
+
+    invoke-virtual {p1, v2}, Lcom/google/android/filament/filamat/MaterialBuilder;->A(Lcom/google/android/filament/filamat/MaterialBuilder$s;)Lcom/google/android/filament/filamat/MaterialBuilder;
+
+    move-result-object p1
+
+    iget-object v2, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
 
     invoke-virtual {v2}, Ljava/lang/String;->hashCode()I
 
@@ -1901,7 +1901,7 @@
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
+    iget-object v4, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1932,7 +1932,7 @@
     :goto_0
     const-string v2, "true"
 
-    iget-object v4, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->refraction:Ljava/lang/String;
+    iget-object v4, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->refraction:Ljava/lang/String;
 
     invoke-virtual {v2, v4}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -1957,7 +1957,7 @@
 
     :goto_1
     :try_start_0
-    iget-object v2, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->blendingMode:Ljava/lang/String;
+    iget-object v2, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->blendingMode:Ljava/lang/String;
 
     sget-object v4, Ljava/util/Locale;->ROOT:Ljava/util/Locale;
 
@@ -1990,7 +1990,7 @@
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->blendingMode:Ljava/lang/String;
+    iget-object v4, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->blendingMode:Ljava/lang/String;
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -2005,7 +2005,7 @@
     invoke-static {p6}, Ld5/d;->J1(Ljava/lang/String;)V
 
     :goto_2
-    iget-boolean p4, p4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->doubleSided:Z
+    iget-boolean p4, p4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->doubleSided:Z
 
     invoke-virtual {p1, p4}, Lcom/google/android/filament/filamat/MaterialBuilder;->l(Z)Lcom/google/android/filament/filamat/MaterialBuilder;
 
@@ -2281,7 +2281,7 @@
     return-object p0
 .end method
 
-.method public static m(Lxc/b;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Z)Ljava/lang/String;
+.method public static m(Lxc/b;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Z)Ljava/lang/String;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2342,7 +2342,7 @@
 
     const-string v3, "lit"
 
-    iget-object v4, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
+    iget-object v4, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->shadingModel:Ljava/lang/String;
 
     invoke-virtual {v3, v4}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -2362,7 +2362,7 @@
 
     const-string v4, "true"
 
-    iget-object p1, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->refraction:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->refraction:Ljava/lang/String;
 
     invoke-virtual {v4, p1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -2478,7 +2478,7 @@
 
     if-nez p2, :cond_5
 
-    invoke-static {v4, v3, v2}, Lcom/engine/Engines/Graphics/ShaderGraph/v;->b(Ljava/lang/String;ZZ)Ljava/lang/String;
+    invoke-static {v4, v3, v2}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/v;->b(Ljava/lang/String;ZZ)Ljava/lang/String;
 
     move-result-object v4
 
@@ -2528,10 +2528,10 @@
             "Ljava/io/File;",
             "Ljava/util/Map<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
             ">;",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
             ">;)V"
         }
     .end annotation
@@ -2584,7 +2584,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -2609,15 +2609,15 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
     const/4 v2, 0x0
 
     if-nez p1, :cond_1
 
-    new-instance p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;-><init>()V
 
     goto :goto_1
 
@@ -2627,22 +2627,22 @@
     goto/16 :goto_2
 
     :cond_1
-    iget-object v3, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->g:Ljava/util/List;
+    iget-object v3, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->g:Ljava/util/List;
 
     invoke-interface {v3}, Ljava/util/List;->clear()V
 
-    iput-object v2, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iput-object v2, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     const-wide/16 v3, 0x0
 
-    invoke-virtual {p1, v3, v4}, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->d(J)V
+    invoke-virtual {p1, v3, v4}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->d(J)V
 
     :goto_1
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->e(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->e(Ljava/lang/String;)V
 
-    iput-boolean v1, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->a:Z
+    iput-boolean v1, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->a:Z
 
-    iput-object v2, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b:Ljava/lang/String;
+    iput-object v2, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->b:Ljava/lang/String;
 
     invoke-static {p0}, LRc/o;->g(Ljava/io/File;)Ljava/lang/String;
 
@@ -2664,7 +2664,7 @@
 
     move-result-object v3
 
-    const-class v4, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    const-class v4, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
     invoke-virtual {v3, v2, v4}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
@@ -2672,9 +2672,9 @@
 
     move-object v6, v2
 
-    check-cast v6, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    check-cast v6, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
-    iget-object v2, v6, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->name:Ljava/lang/String;
+    iget-object v2, v6, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->name:Ljava/lang/String;
 
     if-nez v2, :cond_2
 
@@ -2682,12 +2682,12 @@
 
     move-result-object p0
 
-    iput-object p0, v6, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->name:Ljava/lang/String;
+    iput-object p0, v6, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->name:Ljava/lang/String;
 
     :cond_2
-    iget-object p0, p1, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->g:Ljava/util/List;
+    iget-object p0, p1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->g:Ljava/util/List;
 
-    invoke-static {v6, v8, v9, p0, v0}, Lfc/d;->e(Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/lang/String;)V
+    invoke-static {v6, v8, v9, p0, v0}, Lfc/d;->e(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/lang/String;)V
 
     invoke-static {v1}, Lfc/a;->r(Ljava/lang/String;)Ljava/lang/String;
 
@@ -2701,19 +2701,19 @@
 
     move-result-object v7
 
-    iget-object p0, v6, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->name:Ljava/lang/String;
+    iget-object p0, v6, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->name:Ljava/lang/String;
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->f(Ljava/lang/String;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;->f(Ljava/lang/String;)V
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
-
-    move-result-object p0
-
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object p0
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
+
+    move-result-object p0
+
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->materialShaders:Ljava/util/List;
 
     invoke-interface {p0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -2725,7 +2725,7 @@
 
     move-object v12, v0
 
-    invoke-direct/range {v4 .. v12}, Lfc/a$d;-><init>(Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct/range {v4 .. v12}, Lfc/a$d;-><init>(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     sget-object v1, Lfc/a;->k:Ljava/util/List;
 
@@ -2810,7 +2810,7 @@
     return-void
 .end method
 
-.method public static o(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+.method public static o(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;Ljava/lang/StringBuilder;Ljava/lang/String;)V
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2850,8 +2850,8 @@
             "Ljava/lang/String;",
             "Lcom/google/android/filament/filamat/MaterialBuilder$l;",
             ">;",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
             "Ljava/lang/String;",
             "Ljava/lang/StringBuilder;",
             "Ljava/lang/String;",
@@ -2895,7 +2895,7 @@
 
     move-object/from16 v10, p7
 
-    invoke-direct/range {v0 .. v10}, Lfc/a$b;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Ljava/util/concurrent/Semaphore;Ljava/lang/String;Ljava/lang/StringBuilder;)V
+    invoke-direct/range {v0 .. v10}, Lfc/a$b;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Ljava/util/concurrent/Semaphore;Ljava/lang/String;Ljava/lang/StringBuilder;)V
 
     invoke-static {v12}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
@@ -2908,7 +2908,7 @@
     return-void
 .end method
 
-.method public static p(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;Ljava/lang/StringBuilder;Ljava/lang/String;)V
+.method public static p(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;Ljava/lang/StringBuilder;Ljava/lang/String;)V
     .locals 11
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2948,8 +2948,8 @@
             "Ljava/lang/String;",
             "Lcom/google/android/filament/filamat/MaterialBuilder$l;",
             ">;",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
             "Ljava/lang/String;",
             "Ljava/lang/StringBuilder;",
             "Ljava/lang/String;",
@@ -2989,7 +2989,7 @@
 
     move-object v8, v9
 
-    invoke-direct/range {v0 .. v8}, Lfc/a$c;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Ljava/util/concurrent/Semaphore;)V
+    invoke-direct/range {v0 .. v8}, Lfc/a$c;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/Map;Ljava/util/Map;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Ljava/util/concurrent/Semaphore;)V
 
     invoke-static {v10}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
@@ -3002,7 +3002,7 @@
     return-void
 .end method
 
-.method public static q(I)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static q(I)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3030,7 +3030,7 @@
 
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    new-instance v0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance v1, Lcom/google/android/filament/Material$b;
 
@@ -3044,7 +3044,7 @@
 
     move-result-object p0
 
-    invoke-direct {v0, p0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {v0, p0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
     return-object v0
 .end method
@@ -3227,7 +3227,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3252,7 +3252,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3277,7 +3277,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -3302,7 +3302,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/v;->c(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 

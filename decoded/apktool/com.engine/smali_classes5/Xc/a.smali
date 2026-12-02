@@ -121,7 +121,7 @@
     const/4 v1, 0x0
 
     :try_start_0
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -141,7 +141,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v4
 
@@ -190,7 +190,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v4
 
@@ -300,9 +300,9 @@
 
     new-instance v4, Lkd/a;
 
-    const-string v5, "Invalid .obj model does not contain any vertex, triangle, or any other information. If this file was exported by Prisma3D application, it has an export error that has no connection with Engine, you need to research about this Prisma3D export bug and solve it."
+    const-string v5, "Invalid .obj model does not contain any vertex, triangle, or any other information. If this file was exported by Prisma3D application, it has an export error that has no connection with ITsMagic, you need to research about this Prisma3D export bug and solve it."
 
-    const-string v6, "Modelo .obj invalido, n\u00e3o contem nenhum vertice, triangulo, ou qualquer outra informa\u00e7\u00e3o. Se esse arquivo foi exportado pelo aplicativo Prisma3D, o mesmo possui um erro de exporta\u00e7\u00e3o que n\u00e3o tem liga\u00e7\u00e3o com a Engine, voc\u00ea precisa pesquisar sobre esse bug de exporta\u00e7\u00e3o do Prisma3D e resolver."
+    const-string v6, "Modelo .obj invalido, n\u00e3o contem nenhum vertice, triangulo, ou qualquer outra informa\u00e7\u00e3o. Se esse arquivo foi exportado pelo aplicativo Prisma3D, o mesmo possui um erro de exporta\u00e7\u00e3o que n\u00e3o tem liga\u00e7\u00e3o com a ITsMagic, voc\u00ea precisa pesquisar sobre esse bug de exporta\u00e7\u00e3o do Prisma3D e resolver."
 
     invoke-direct {v4, v5, v6}, Lkd/a;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 

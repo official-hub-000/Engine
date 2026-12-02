@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a(LH4/f;Lcom/engine/Activities/Editor/Interface/PanelsController;)Z
+.method public abstract a(LH4/f;Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

@@ -353,9 +353,9 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Lm8/b;->b:Lcom/engine/Core/Components/ProjectController/a;
+    sget-object v2, Lm8/b;->b:Lcom/itsmagic/engine/Core/Components/ProjectController/a;
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -375,7 +375,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -545,13 +545,13 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/World/World;->h(Ljava/lang/String;)Lcom/engine/Engines/Engine/World/World;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/World/World;->h(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     move-result-object v0
 
     if-eqz v0, :cond_8
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/World/World;->q()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/World/World;->q()Ljava/util/List;
 
     move-result-object v0
 
@@ -571,11 +571,11 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1, p0, p1, p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->G0(Landroid/content/Context;LRc/k;Ljava/io/File;)V
+    invoke-virtual {v1, p0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->G0(Landroid/content/Context;LRc/k;Ljava/io/File;)V
 
     goto :goto_0
 
@@ -600,13 +600,13 @@
 
     const/4 v2, 0x0
 
-    invoke-static {v0, v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->c0(Ljava/lang/String;ZZ)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->c0(Ljava/lang/String;ZZ)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_8
 
-    invoke-virtual {v0, p0, p1, p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->G0(Landroid/content/Context;LRc/k;Ljava/io/File;)V
+    invoke-virtual {v0, p0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->G0(Landroid/content/Context;LRc/k;Ljava/io/File;)V
 
     goto/16 :goto_1
 
@@ -629,13 +629,13 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Material/Material;->z(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->z(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object p0
 
     if-eqz p0, :cond_8
 
-    invoke-virtual {p0, v2}, Lcom/engine/Engines/Engine/Material/Material;->getDependencyFiles(LRc/h;)LRc/k;
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->getDependencyFiles(LRc/h;)LRc/k;
 
     move-result-object p0
 
@@ -663,19 +663,19 @@
     if-eqz v1, :cond_4
 
     :try_start_0
-    invoke-static {p2}, LHb/e;->f(Ljava/io/File;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {p2}, LHb/e;->f(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object p0
 
     if-eqz p0, :cond_8
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->f()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->f()Ljava/lang/String;
 
     move-result-object p1
 
     if-eqz p1, :cond_8
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->f()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->f()Ljava/lang/String;
 
     move-result-object p1
 
@@ -691,7 +691,7 @@
 
     iget-object p1, p1, LRc/k;->a:Ljava/util/List;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->f()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->f()Ljava/lang/String;
 
     move-result-object p0
 
@@ -725,30 +725,30 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Graphics/ShaderGraph/VulkanGraph;->a(Ljava/lang/String;)Lcom/engine/Engines/Graphics/ShaderGraph/VulkanGraph;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/VulkanGraph;->a(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/VulkanGraph;
 
     move-result-object p0
 
     if-eqz p0, :cond_8
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Graphics/ShaderGraph/VulkanGraph;->d()Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/VulkanGraph;->d()Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     move-result-object p2
 
     if-nez p2, :cond_5
 
-    invoke-static {}, Lcom/engine/Engines/Graphics/ShaderGraph/A;->e()Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/A;->e()Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     move-result-object p2
 
-    invoke-virtual {p0, p2}, Lcom/engine/Engines/Graphics/ShaderGraph/VulkanGraph;->j(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
+    invoke-virtual {p0, p2}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/VulkanGraph;->j(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
 
     :cond_5
-    invoke-virtual {p2}, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->e()V
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->e()V
 
-    invoke-static {p2}, Lcom/engine/Engines/Graphics/ShaderGraph/A;->h(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
+    invoke-static {p2}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/A;->h(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
 
-    invoke-virtual {p0, v2}, Lcom/engine/Engines/Graphics/ShaderGraph/VulkanGraph;->c(LRc/h;)LRc/k;
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/VulkanGraph;->c(LRc/h;)LRc/k;
 
     move-result-object p0
 
@@ -783,28 +783,28 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;->a(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;->a(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;
 
     move-result-object p0
 
     if-eqz p0, :cond_8
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;->d()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;->d()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object p2
 
     if-nez p2, :cond_7
 
-    invoke-static {}, Lwa/E;->c()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-static {}, Lwa/E;->c()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object p2
 
-    invoke-virtual {p0, p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;->j(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-virtual {p0, p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;->j(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
     :cond_7
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->I()V
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->I()V
 
-    invoke-virtual {p0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;->c(LRc/h;)LRc/k;
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;->c(LRc/h;)LRc/k;
 
     move-result-object p0
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lg9/f;->A(Ljava/lang/Class;Ljava/lang/Object;Landroid/content/Context;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZLg9/p;)Ljava/util/List;
+    value = Lg9/f;->A(Ljava/lang/Class;Ljava/lang/Object;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZLg9/p;)Ljava/util/List;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -22,11 +22,11 @@
 
 .field public final synthetic b:Ljava/lang/reflect/Field;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
 
 # direct methods
-.method public constructor <init>(LJAVARuntime/InspectorMemory;Ljava/lang/reflect/Field;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+.method public constructor <init>(LJAVARuntime/InspectorMemory;Ljava/lang/reflect/Field;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,7 +51,7 @@
 
     iput-object p2, p0, Lg9/f$f;->b:Ljava/lang/reflect/Field;
 
-    iput-object p3, p0, Lg9/f$f;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iput-object p3, p0, Lg9/f$f;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -85,7 +85,7 @@
 
     move-result-object v1
 
-    iget-object v2, p0, Lg9/f$f;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iget-object v2, p0, Lg9/f$f;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     invoke-virtual {v1, v2}, Lcom/google/gson/Gson;->toJson(Ljava/lang/Object;)Ljava/lang/String;
 

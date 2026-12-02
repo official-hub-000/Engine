@@ -100,11 +100,11 @@
 
     iget-object v2, p0, LMc/c$b;->b:LMc/c;
 
-    invoke-static {v2}, LMc/c;->a(LMc/c;)Lcom/engine/Engines/Engine/World/World;
+    invoke-static {v2}, LMc/c;->a(LMc/c;)Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/World/World;->r()Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/World/World;->r()Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
     move-result-object v2
 
@@ -147,7 +147,7 @@
 
     move-result-object v7
 
-    check-cast v7, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v7, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     check-cast v7, Lw9/a;
 
@@ -215,7 +215,7 @@
 
     iget-object v7, v7, LMc/c;->c:Lcom/jme3/bullet/PhysicsSpace;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;->c()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;->c()I
 
     move-result v2
 
@@ -321,7 +321,7 @@
 
     move-result-object v5
 
-    check-cast v5, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v5, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     check-cast v5, Lw9/a;
 
@@ -368,7 +368,7 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     check-cast v2, Lw9/a;
 

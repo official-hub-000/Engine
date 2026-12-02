@@ -90,9 +90,9 @@
     iput-object v0, p0, Lc8/c;->k:Lc8/c$b;
 
     .line 3
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -107,9 +107,9 @@
     iput-object v0, p0, Lc8/c;->o:LKc/b;
 
     .line 6
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -122,9 +122,9 @@
     iput-object v0, p0, Lc8/c;->r:LKc/b;
 
     .line 9
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -137,9 +137,9 @@
     iput-object v0, p0, Lc8/c;->u:LKc/b;
 
     .line 12
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -152,7 +152,7 @@
     iput-object v0, p0, Lc8/c;->x:LKc/b;
 
     .line 15
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -228,9 +228,9 @@
     iput-object v0, p0, Lc8/c;->k:Lc8/c$b;
 
     .line 25
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -245,9 +245,9 @@
     iput-object v0, p0, Lc8/c;->o:LKc/b;
 
     .line 28
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -260,9 +260,9 @@
     iput-object v0, p0, Lc8/c;->r:LKc/b;
 
     .line 31
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -275,9 +275,9 @@
     iput-object v0, p0, Lc8/c;->u:LKc/b;
 
     .line 34
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -290,7 +290,7 @@
     iput-object v0, p0, Lc8/c;->x:LKc/b;
 
     .line 37
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -369,9 +369,9 @@
     iput-object v0, p0, Lc8/c;->k:Lc8/c$b;
 
     .line 48
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -386,9 +386,9 @@
     iput-object v0, p0, Lc8/c;->o:LKc/b;
 
     .line 51
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -401,9 +401,9 @@
     iput-object v0, p0, Lc8/c;->r:LKc/b;
 
     .line 54
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -416,9 +416,9 @@
     iput-object v0, p0, Lc8/c;->u:LKc/b;
 
     .line 57
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -431,7 +431,7 @@
     iput-object v0, p0, Lc8/c;->x:LKc/b;
 
     .line 60
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -512,9 +512,9 @@
     iput-object v0, p0, Lc8/c;->k:Lc8/c$b;
 
     .line 71
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -529,9 +529,9 @@
     iput-object v0, p0, Lc8/c;->o:LKc/b;
 
     .line 74
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -544,9 +544,9 @@
     iput-object v0, p0, Lc8/c;->r:LKc/b;
 
     .line 77
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -559,9 +559,9 @@
     iput-object v0, p0, Lc8/c;->u:LKc/b;
 
     .line 80
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -574,7 +574,7 @@
     iput-object v0, p0, Lc8/c;->x:LKc/b;
 
     .line 83
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -972,7 +972,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p1
 
@@ -986,7 +986,7 @@
     return-object p0
 .end method
 
-.method public M(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+.method public M(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -997,7 +997,7 @@
         }
     .end annotation
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     iput p1, p0, Lc8/c;->s:I
 
@@ -1051,7 +1051,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p1
 
@@ -1065,7 +1065,7 @@
     return-object p0
 .end method
 
-.method public P(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+.method public P(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1078,7 +1078,7 @@
 
     if-eqz p1, :cond_0
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     iput p1, p0, Lc8/c;->y:I
 
@@ -1213,7 +1213,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p1
 
@@ -1229,7 +1229,7 @@
     return-object p0
 .end method
 
-.method public U(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+.method public U(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1240,7 +1240,7 @@
         }
     .end annotation
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     iput p1, p0, Lc8/c;->p:I
 
@@ -1568,11 +1568,11 @@
 
     iget-object p2, p0, Lc8/c;->l:Landroid/content/Context;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v1, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    invoke-static {v0, p2, v1}, Led/e;->y(Landroid/widget/ImageView;Landroid/content/Context;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-static {v0, p2, v1}, Led/e;->y(Landroid/widget/ImageView;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     goto :goto_0
 
@@ -1606,7 +1606,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p1
 
@@ -1622,7 +1622,7 @@
     return-object p0
 .end method
 
-.method public c0(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+.method public c0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1633,7 +1633,7 @@
         }
     .end annotation
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     iput p1, p0, Lc8/c;->m:I
 
@@ -1758,7 +1758,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p1
 
@@ -1774,7 +1774,7 @@
     return-object p0
 .end method
 
-.method public i0(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+.method public i0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1787,7 +1787,7 @@
 
     if-eqz p1, :cond_0
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     iput p1, p0, Lc8/c;->v:I
 
@@ -1830,7 +1830,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -1843,7 +1843,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -1856,7 +1856,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -1869,7 +1869,7 @@
 
     if-eqz v0, :cond_3
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -1882,7 +1882,7 @@
 
     if-eqz v0, :cond_4
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 

@@ -7,7 +7,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "<T:",
-        "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+        "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
         ">",
         "Lb9/f;"
     }
@@ -36,7 +36,7 @@
 
 
 # virtual methods
-.method public r(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public r(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -52,15 +52,15 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">(",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ")TT;"
         }
     .end annotation
 
-    invoke-static {p2}, Lrb/e;->G(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p2}, Lrb/e;->G(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -80,19 +80,19 @@
 
     iget-object v0, p0, Li9/a;->b:Li9/g;
 
-    invoke-virtual {v0}, Li9/g;->a()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Li9/g;->a()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    iget-object v2, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v2}, Lrb/e;->G(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v2}, Lrb/e;->G(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v2
 
     if-nez v2, :cond_0
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eq v0, p2, :cond_1
 
@@ -125,7 +125,7 @@
 
     iget-object p1, p0, Li9/a;->b:Li9/g;
 
-    invoke-virtual {p1}, Li9/g;->a()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1}, Li9/g;->a()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
@@ -136,7 +136,7 @@
 
     :cond_4
     :goto_0
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
@@ -144,7 +144,7 @@
 
     new-instance p2, Li9/g;
 
-    invoke-direct {p2, p1}, Li9/g;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p2, p1}, Li9/g;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     iput-object p2, p0, Li9/a;->b:Li9/g;
 
@@ -161,7 +161,7 @@
     throw p1
 .end method
 
-.method public s(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public s(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -177,15 +177,15 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">(",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ")TT;"
         }
     .end annotation
 
-    invoke-static {p2}, Lrb/e;->G(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p2}, Lrb/e;->G(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -213,19 +213,19 @@
 
     iget-object v0, p0, Li9/a;->b:Li9/g;
 
-    invoke-virtual {v0}, Li9/g;->a()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Li9/g;->a()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    iget-object v2, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v2}, Lrb/e;->G(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v2}, Lrb/e;->G(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v2
 
     if-nez v2, :cond_0
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eq v0, p2, :cond_1
 
@@ -258,7 +258,7 @@
 
     iget-object p1, p0, Li9/a;->b:Li9/g;
 
-    invoke-virtual {p1}, Li9/g;->a()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1}, Li9/g;->a()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
@@ -269,7 +269,7 @@
 
     :cond_4
     :goto_0
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->m0(Ljava/lang/String;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->m0(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
@@ -277,7 +277,7 @@
 
     new-instance p2, Li9/g;
 
-    invoke-direct {p2, p1}, Li9/g;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p2, p1}, Li9/g;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     iput-object p2, p0, Li9/a;->b:Li9/g;
 

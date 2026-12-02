@@ -61,9 +61,9 @@
 
     check-cast v1, Landroid/widget/TextView;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CONFIRM_EMAIL_WARNING:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CONFIRM_EMAIL_WARNING:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -73,7 +73,7 @@
 
     invoke-direct {v1, p0}, Lm7/b$a;-><init>(Lm7/b;)V
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Utils/p$f;->a(Lcom/engine/Activities/Editor/Utils/p$f$k;)V
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$f;->a(Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$k;)V
 
     const v1, 0x7f0903c2
 
@@ -85,9 +85,9 @@
 
     new-instance v2, Landroid/text/SpannableString;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TAP_HERE_TO_READ:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TAP_HERE_TO_READ:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -123,9 +123,9 @@
 
     iput-object v1, p0, Lm7/b;->c:Landroid/widget/CheckBox;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ACCEPT_THE_TERMS_OF_SERVICE:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ACCEPT_THE_TERMS_OF_SERVICE:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -179,7 +179,7 @@
 
     invoke-direct {v0, p0, p1}, Lm7/b$c;-><init>(Lm7/b;Ll7/b;)V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/p$f;->a(Lcom/engine/Activities/Editor/Utils/p$f$k;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$f;->a(Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$k;)V
 
     goto :goto_0
 

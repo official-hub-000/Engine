@@ -1041,7 +1041,7 @@
     return p0
 .end method
 
-.method public static h(Ljava/lang/String;Lcom/engine/Activities/Editor/Extensions/AIAgent/q;)Ljava/lang/String;
+.method public static h(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/q;)Ljava/lang/String;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1069,15 +1069,15 @@
     :cond_0
     if-eqz p1, :cond_1
 
-    new-instance v1, Lcom/engine/Activities/Editor/Extensions/AIAgent/m;
+    new-instance v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/AIAgent/n;->CONTEXT:Lcom/engine/Activities/Editor/Extensions/AIAgent/n;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;->CONTEXT:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;
 
     const/4 v3, 0x1
 
-    invoke-direct {v1, v2, v0, v3}, Lcom/engine/Activities/Editor/Extensions/AIAgent/m;-><init>(Lcom/engine/Activities/Editor/Extensions/AIAgent/n;Ljava/lang/String;I)V
+    invoke-direct {v1, v2, v0, v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;-><init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;Ljava/lang/String;I)V
 
-    invoke-interface {p1, v1}, Lcom/engine/Activities/Editor/Extensions/AIAgent/q;->a(Lcom/engine/Activities/Editor/Extensions/AIAgent/m;)V
+    invoke-interface {p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/q;->a(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;)V
 
     :cond_1
     return-object p0

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LJAVARuntime/PropertiesButton$1$1;->set(Lcom/engine/Engines/Utils/Variable;)V
+    value = LJAVARuntime/PropertiesButton$1$1;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

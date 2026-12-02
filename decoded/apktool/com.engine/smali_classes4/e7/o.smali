@@ -11,11 +11,11 @@
 
 .field public final synthetic c:I
 
-.field public final synthetic d:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+.field public final synthetic d:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
 
 # direct methods
-.method public synthetic constructor <init>(Le7/p;ILcom/engine/Engines/Graphics/ShaderGraph/C;)V
+.method public synthetic constructor <init>(Le7/p;ILcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -24,7 +24,7 @@
 
     iput p2, p0, Le7/o;->c:I
 
-    iput-object p3, p0, Le7/o;->d:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iput-object p3, p0, Le7/o;->d:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     return-void
 .end method
@@ -38,9 +38,9 @@
 
     iget v1, p0, Le7/o;->c:I
 
-    iget-object v2, p0, Le7/o;->d:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iget-object v2, p0, Le7/o;->d:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
-    invoke-static {v0, v1, v2, p1}, Le7/p;->c(Le7/p;ILcom/engine/Engines/Graphics/ShaderGraph/C;Landroid/view/View;)V
+    invoke-static {v0, v1, v2, p1}, Le7/p;->c(Le7/p;ILcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;Landroid/view/View;)V
 
     return-void
 .end method

@@ -9,18 +9,18 @@
 # instance fields
 .field public final synthetic b:LU5/a$c;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 
 # direct methods
-.method public synthetic constructor <init>(LU5/a$c;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public synthetic constructor <init>(LU5/a$c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, LU5/b;->b:LU5/a$c;
 
-    iput-object p2, p0, LU5/b;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p2, p0, LU5/b;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     return-void
 .end method
@@ -32,9 +32,9 @@
 
     iget-object v0, p0, LU5/b;->b:LU5/a$c;
 
-    iget-object v1, p0, LU5/b;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, LU5/b;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v0, v1}, LU5/a$c;->g(LU5/a$c;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {v0, v1}, LU5/a$c;->g(LU5/a$c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

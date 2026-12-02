@@ -56,7 +56,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -124,7 +124,7 @@
 
     const/4 v0, 0x0
 
-    invoke-static {v0, v10, v11}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {v0, v10, v11}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -164,7 +164,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -383,7 +383,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -423,12 +423,12 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
 
-.method public static H(Landroid/content/Context;Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;LQ5/l;)V
+.method public static H(Landroid/content/Context;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;LQ5/l;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -491,7 +491,7 @@
 
     move-object v7, p4
 
-    invoke-direct/range {v2 .. v7}, LQ5/c$k;-><init>(Landroid/widget/EditText;Landroid/content/Context;Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex$v;LQ5/l;)V
+    invoke-direct/range {v2 .. v7}, LQ5/c$k;-><init>(Landroid/widget/EditText;Landroid/content/Context;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;LQ5/l;)V
 
     invoke-virtual {v0, p3, v1}, LQ5/c$t0;->e(Ljava/lang/CharSequence;Landroid/content/DialogInterface$OnClickListener;)LQ5/c$t0;
 
@@ -552,7 +552,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -584,7 +584,7 @@
 
     const-string p1, ".world"
 
-    invoke-static {p0, p1, v1}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -624,7 +624,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -664,7 +664,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -1575,17 +1575,17 @@
 
     if-eqz p2, :cond_0
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ZIP_FOLDER:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ZIP_FOLDER:LKc/b;
 
     :goto_0
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
     goto :goto_1
 
     :cond_0
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ZIP_FILES:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ZIP_FILES:LKc/b;
 
     goto :goto_0
 
@@ -2452,7 +2452,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2569,7 +2569,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2652,7 +2652,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2769,7 +2769,7 @@
 
     move-result-object v0
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -3144,7 +3144,7 @@
 
     const-string p1, ".ar"
 
-    invoke-static {p0, p1, v1}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -3184,7 +3184,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -3224,7 +3224,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -3346,7 +3346,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -3386,7 +3386,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -3675,7 +3675,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method
@@ -3715,7 +3715,7 @@
 
     const/4 p0, 0x0
 
-    invoke-static {p0, v1, v2}, Lcom/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$i;)V
+    invoke-static {p0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->e(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$i;)V
 
     return-void
 .end method

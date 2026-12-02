@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LV5/d;->s(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    value = LV5/d;->s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 .field public final synthetic c:LV5/d;
 
 
 # direct methods
-.method public constructor <init>(LV5/d;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public constructor <init>(LV5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LV5/d$b;->c:LV5/d;
 
-    iput-object p2, p0, LV5/d$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p2, p0, LV5/d$b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -59,13 +59,13 @@
 
     iget-object v0, p0, LV5/d$b;->c:LV5/d;
 
-    invoke-static {v0}, LV5/d;->i(LV5/d;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0}, LV5/d;->i(LV5/d;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
-    iget-object v1, p0, LV5/d$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v1, p0, LV5/d$b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->a1(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)I
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->a1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)I
 
     move-result v0
 
@@ -73,9 +73,9 @@
 
     iget-object v1, p0, LV5/d$b;->c:LV5/d;
 
-    iget-object v2, p0, LV5/d$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v2, p0, LV5/d$b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-static {v1, v2}, LV5/d;->j(LV5/d;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)LW5/d;
+    invoke-static {v1, v2}, LV5/d;->j(LV5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)LW5/d;
 
     move-result-object v1
 

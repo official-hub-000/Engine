@@ -108,7 +108,7 @@
 
     invoke-static {}, LAc/a;->q()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/GC/SGC;->lpUpdate()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->lpUpdate()V
 
     invoke-static {}, Llb/c;->n()V
 
@@ -429,13 +429,13 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    iget-object v4, v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v4, v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v4, :cond_7
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->d1()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->d1()Z
 
     move-result v5
 
@@ -449,7 +449,7 @@
     move v5, v0
 
     :goto_a
-    invoke-virtual {v2, v4, v5}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->lowTaskUpdate(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
+    invoke-virtual {v2, v4, v5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->lowTaskUpdate(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
 
     add-int/lit8 v1, v1, 0x1
 

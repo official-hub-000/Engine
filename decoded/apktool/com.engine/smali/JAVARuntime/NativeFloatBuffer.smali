@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public transient buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public transient buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -46,14 +46,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;-><init>(I)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;-><init>(I)V
 
-    iput-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     return-void
 .end method
@@ -82,22 +82,22 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 12
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     invoke-virtual {p2}, Ljava/lang/Enum;->name()Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-static {p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer$b;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Native/Base/NativeFloatBuffer$b;
+    invoke-static {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer$b;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer$b;
 
     move-result-object p2
 
-    invoke-direct {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;-><init>(ILcom/engine/Engines/Native/Base/NativeFloatBuffer$b;)V
+    invoke-direct {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;-><init>(ILcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer$b;)V
 
-    iput-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     return-void
 .end method
@@ -120,12 +120,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -143,13 +143,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p1, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->K0(LJAVARuntime/NativeFloatBuffer;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->K0(LJAVARuntime/NativeFloatBuffer;)V
 
     return-void
 .end method
@@ -175,14 +175,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 14
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 15
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;-><init>([F)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;-><init>([F)V
 
-    iput-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     return-void
 .end method
@@ -211,22 +211,22 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 17
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 18
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     invoke-virtual {p2}, Ljava/lang/Enum;->name()Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-static {p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer$b;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Native/Base/NativeFloatBuffer$b;
+    invoke-static {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer$b;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer$b;
 
     move-result-object p2
 
-    invoke-direct {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;-><init>([FLcom/engine/Engines/Native/Base/NativeFloatBuffer$b;)V
+    invoke-direct {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;-><init>([FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer$b;)V
 
-    iput-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     return-void
 .end method
@@ -236,9 +236,9 @@
 .method public capacity()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v0
 
@@ -249,13 +249,13 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->Q()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->Q()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object v0
 
@@ -295,15 +295,15 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->R(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->R(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object p1
 
@@ -327,15 +327,15 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->S(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->S(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object p1
 
@@ -345,9 +345,9 @@
 .method public destroy()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->destroy()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->destroy()V
 
     return-void
 .end method
@@ -355,9 +355,9 @@
 .method public destroyImmediate()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->destroyImmediate()V
 
     return-void
 .end method
@@ -379,11 +379,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     goto :goto_0
 
@@ -391,7 +391,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->T(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->T(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)Z
 
     move-result p1
 
@@ -416,9 +416,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->U(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->U(F)V
 
     return-void
 .end method
@@ -447,9 +447,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->V(IFI)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->V(IFI)V
 
     return-void
 .end method
@@ -471,9 +471,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->W([F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->W([F)V
 
     return-void
 .end method
@@ -496,9 +496,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result p1
 
@@ -526,11 +526,11 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->Y(ILcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->Y(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -556,9 +556,9 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->Z(I[F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->Z(I[F)V
 
     return-void
 .end method
@@ -590,9 +590,9 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->a0(I[FII)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->a0(I[FII)V
 
     return-void
 .end method
@@ -615,9 +615,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->b0([F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->b0([F)V
 
     return-void
 .end method
@@ -643,9 +643,9 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->c0([FI)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->c0([FI)V
 
     return-void
 .end method
@@ -653,9 +653,9 @@
 .method public getCapacity()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->d0()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->d0()I
 
     move-result v0
 
@@ -665,9 +665,9 @@
 .method public getPosition()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->g0()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->g0()I
 
     move-result v0
 
@@ -677,9 +677,9 @@
 .method public getPrecision()LJAVARuntime/NativeFloatBuffer$Precision;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->h0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer$b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->h0()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer$b;
 
     move-result-object v0
 
@@ -697,9 +697,9 @@
 .method public hasNext()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i0()Z
 
     move-result v0
 
@@ -723,11 +723,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     mul-int/lit8 v1, p1, 0x3
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->j0(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->j0(I)V
 
     return p1
 .end method
@@ -750,9 +750,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
 
     return-void
 .end method
@@ -778,9 +778,9 @@
     .end annotation
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->l0(FF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->l0(FF)V
 
     return-void
 .end method
@@ -809,9 +809,9 @@
     .end annotation
 
     .line 8
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->m0(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->m0(FFF)V
 
     return-void
 .end method
@@ -834,11 +834,11 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->p0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->p0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     return-void
 .end method
@@ -864,11 +864,11 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->q0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->q0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
     return-void
 .end method
@@ -891,11 +891,11 @@
     .end annotation
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->n0(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->n0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -918,11 +918,11 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->o0(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->o0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -945,9 +945,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->t0([F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->t0([F)V
 
     return-void
 .end method
@@ -970,9 +970,9 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->u0([S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->u0([S)V
 
     return-void
 .end method
@@ -997,9 +997,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->v0(FI)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->v0(FI)V
 
     return-void
 .end method
@@ -1025,9 +1025,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
     return-void
 .end method
@@ -1056,9 +1056,9 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->x0(IFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->x0(IFF)V
 
     return-void
 .end method
@@ -1090,9 +1090,9 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->y0(IFFF)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->y0(IFFF)V
 
     return-void
 .end method
@@ -1127,7 +1127,7 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move v1, p1
 
@@ -1139,7 +1139,7 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->z0(IFFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->z0(IFFFF)V
 
     return-void
 .end method
@@ -1165,11 +1165,11 @@
     .end annotation
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p2, p2, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p2, p2, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->C0(ILcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->C0(ILcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     return-void
 .end method
@@ -1201,11 +1201,11 @@
     .end annotation
 
     .line 8
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p2, p2, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p2, p2, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->D0(ILcom/engine/Engines/Native/Base/NativeFloatBuffer;II)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->D0(ILcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;II)V
 
     return-void
 .end method
@@ -1231,11 +1231,11 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->A0(ILcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->A0(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -1261,11 +1261,11 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object p2, p2, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object p2, p2, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->B0(ILcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->B0(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     return-void
 .end method
@@ -1291,9 +1291,9 @@
     .end annotation
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->F0(I[F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->F0(I[F)V
 
     return-void
 .end method
@@ -1325,9 +1325,9 @@
     .end annotation
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->G0(I[FII)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->G0(I[FII)V
 
     return-void
 .end method
@@ -1350,9 +1350,9 @@
     .end annotation
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->H0([F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->H0([F)V
 
     return-void
 .end method
@@ -1378,9 +1378,9 @@
     .end annotation
 
     .line 10
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->I0([FI)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->I0([FI)V
 
     return-void
 .end method
@@ -1402,11 +1402,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     mul-int/lit8 p1, p1, 0x3
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->j0(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->j0(I)V
 
     return-void
 .end method
@@ -1414,9 +1414,9 @@
 .method public toArray()[F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->L0()[F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->L0()[F
 
     move-result-object v0
 
@@ -1426,9 +1426,9 @@
 .method public validate()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->O0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->O0()Z
 
     move-result v0
 

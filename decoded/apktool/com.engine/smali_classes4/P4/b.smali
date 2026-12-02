@@ -6,15 +6,15 @@
 # instance fields
 .field public a:I
 
-.field public b:Lcom/engine/Engines/Engine/Animation/Frame;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-.field public c:Lcom/engine/Engines/Engine/Animation/Timeline;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-.field public d:Lcom/engine/Engines/Engine/Animation/AnimationData;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
 
 
 # direct methods
-.method public constructor <init>(ILcom/engine/Engines/Engine/Animation/Frame;Lcom/engine/Engines/Engine/Animation/Timeline;Lcom/engine/Engines/Engine/Animation/AnimationData;)V
+.method public constructor <init>(ILcom/itsmagic/engine/Engines/Engine/Animation/Frame;Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,11 +35,11 @@
 
     iput p1, p0, LP4/b;->a:I
 
-    iput-object p2, p0, LP4/b;->b:Lcom/engine/Engines/Engine/Animation/Frame;
+    iput-object p2, p0, LP4/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    iput-object p3, p0, LP4/b;->c:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iput-object p3, p0, LP4/b;->c:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    iput-object p4, p0, LP4/b;->d:Lcom/engine/Engines/Engine/Animation/AnimationData;
+    iput-object p4, p0, LP4/b;->d:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
 
     return-void
 .end method

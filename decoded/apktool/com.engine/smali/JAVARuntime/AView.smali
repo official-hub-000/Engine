@@ -27,7 +27,7 @@
 
     invoke-direct {p0, v0}, Landroid/view/View;-><init>(Landroid/content/Context;)V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method

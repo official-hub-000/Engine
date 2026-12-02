@@ -9,20 +9,20 @@
 # instance fields
 .field public final synthetic b:Ly6/l;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
 .field public final synthetic d:Ljava/util/List;
 
 
 # direct methods
-.method public synthetic constructor <init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;)V
+.method public synthetic constructor <init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Ly6/j;->b:Ly6/l;
 
-    iput-object p2, p0, Ly6/j;->c:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+    iput-object p2, p0, Ly6/j;->c:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
     iput-object p3, p0, Ly6/j;->d:Ljava/util/List;
 
@@ -36,11 +36,11 @@
 
     iget-object v0, p0, Ly6/j;->b:Ly6/l;
 
-    iget-object v1, p0, Ly6/j;->c:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+    iget-object v1, p0, Ly6/j;->c:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
     iget-object v2, p0, Ly6/j;->d:Ljava/util/List;
 
-    invoke-static {v0, v1, v2, p1}, Ly6/l;->v1(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;Landroid/view/View;)V
+    invoke-static {v0, v1, v2, p1}, Ly6/l;->v1(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;Landroid/view/View;)V
 
     return-void
 .end method

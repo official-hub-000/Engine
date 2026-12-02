@@ -50,7 +50,7 @@
 
     invoke-direct {v1, p0}, Ls8/b$d$a;-><init>(Ls8/b$d;)V
 
-    invoke-static {v0, v2, v1}, Lcom/engine/Engines/Engine/World/a;->K(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/World/a;->K(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
 
     goto :goto_1
 
@@ -68,7 +68,7 @@
 
     invoke-direct {v4, p0}, Ls8/b$d$b;-><init>(Ls8/b$d;)V
 
-    invoke-static {v0, v3, v1, v4, v2}, Lcom/engine/Engines/Engine/World/a;->J(Ljava/lang/String;Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;Z)V
+    invoke-static {v0, v3, v1, v4, v2}, Lcom/itsmagic/engine/Engines/Engine/World/a;->J(Ljava/lang/String;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;Z)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

@@ -103,9 +103,9 @@
 
     iget-object v0, p0, LZ5/c$a;->b:Landroid/widget/ImageView;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -128,9 +128,9 @@
 
     iget-object v0, p0, LZ5/c$a;->b:Landroid/widget/ImageView;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 

@@ -69,11 +69,11 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;-><init>()V
 
-    iput-object v1, v0, Lgc/Y0;->b:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iput-object v1, v0, Lgc/Y0;->b:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     const/4 v1, 0x1
 

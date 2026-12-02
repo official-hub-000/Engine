@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public a(Lp7/g;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+.method public a(Lp7/g;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

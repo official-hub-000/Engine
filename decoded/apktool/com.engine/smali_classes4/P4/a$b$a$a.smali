@@ -103,9 +103,9 @@
 
     iget-object v2, v2, LP4/a$b;->b:LP4/b;
 
-    iget-object v2, v2, LP4/b;->b:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v2, v2, LP4/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Animation/Frame;->i()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->i()I
 
     move-result v2
 

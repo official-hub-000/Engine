@@ -20,7 +20,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ThreadLocal<",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             ">;"
         }
     .end annotation
@@ -103,7 +103,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;",
+            "Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;",
             ">;"
         }
     .end annotation
@@ -612,7 +612,7 @@
     return v0
 .end method
 
-.method public J(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FF)V
+.method public J(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FF)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -629,19 +629,19 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getTable()LO9/f;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getTable()LO9/f;
 
     move-result-object v0
 
     iput-object v0, p0, LK9/e;->D:LO9/f;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLeveledTable()LO9/f;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLeveledTable()LO9/f;
 
     move-result-object v0
 
     iput-object v0, p0, LK9/e;->E:LO9/f;
 
-    iget v6, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iget v6, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     move-object v1, p0
 
@@ -653,14 +653,14 @@
 
     move v5, p4
 
-    invoke-virtual/range {v1 .. v6}, LK9/e;->U(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
+    invoke-virtual/range {v1 .. v6}, LK9/e;->U(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
 
-    invoke-virtual {p0, p1}, LK9/e;->L(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {p0, p1}, LK9/e;->L(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     return-void
 .end method
 
-.method public K(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FF)V
+.method public K(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FF)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -677,19 +677,19 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getTable()LO9/f;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getTable()LO9/f;
 
     move-result-object v0
 
     iput-object v0, p0, LK9/e;->D:LO9/f;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLeveledTable()LO9/f;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLeveledTable()LO9/f;
 
     move-result-object v0
 
     iput-object v0, p0, LK9/e;->E:LO9/f;
 
-    iget v6, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iget v6, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     move-object v1, p0
 
@@ -701,14 +701,14 @@
 
     move v5, p4
 
-    invoke-virtual/range {v1 .. v6}, LK9/e;->U(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
+    invoke-virtual/range {v1 .. v6}, LK9/e;->U(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
 
-    invoke-virtual {p0, p1}, LK9/e;->L(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {p0, p1}, LK9/e;->L(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     return-void
 .end method
 
-.method public final L(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public final L(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -719,7 +719,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1}, LK9/e;->t(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {p0, p1}, LK9/e;->t(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     iget-boolean v0, p0, LK9/e;->t:Z
 
@@ -854,7 +854,7 @@
     iput-boolean v1, p0, LK9/e;->A:Z
 
     :cond_5
-    iget-boolean v0, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->enableCollision:Z
+    iget-boolean v0, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->enableCollision:Z
 
     if-eqz v0, :cond_9
 
@@ -877,7 +877,7 @@
     :try_start_1
     iget-object v1, p0, LK9/e;->D:LO9/f;
 
-    invoke-virtual {p0, v1, p1, v0}, LK9/e;->n(LO9/f;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;)V
+    invoke-virtual {p0, v1, p1, v0}, LK9/e;->n(LO9/f;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;)V
 
     iput-boolean v3, p0, LK9/e;->A:Z
     :try_end_1
@@ -933,7 +933,7 @@
 
     if-eqz v1, :cond_7
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->removeCollider(LK9/a;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->removeCollider(LK9/a;)V
 
     iput-object v2, p0, LK9/e;->m:LK9/a;
 
@@ -948,7 +948,7 @@
     :goto_6
     iget-object v1, p0, LK9/e;->n:LK9/a;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->addCollider(LK9/a;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->addCollider(LK9/a;)V
 
     iget-object p1, p0, LK9/e;->n:LK9/a;
 
@@ -1038,7 +1038,7 @@
     return v0
 .end method
 
-.method public O(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public O(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1072,7 +1072,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2, p1}, LK9/d;->m(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v2, p1}, LK9/d;->m(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     :cond_0
     iget-object v2, p0, LK9/e;->i:Ljava/util/List;
@@ -1098,7 +1098,7 @@
 
     check-cast v4, LK9/c;
 
-    invoke-virtual {v4, p1}, LK9/c;->u(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v4, p1}, LK9/c;->u(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     add-int/lit8 v3, v3, 0x1
 
@@ -1113,7 +1113,7 @@
     return-void
 .end method
 
-.method public P(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FF)V
+.method public P(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FF)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1130,19 +1130,19 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getTable()LO9/f;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getTable()LO9/f;
 
     move-result-object p3
 
     iput-object p3, p0, LK9/e;->D:LO9/f;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLeveledTable()LO9/f;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLeveledTable()LO9/f;
 
     move-result-object p3
 
     iput-object p3, p0, LK9/e;->E:LO9/f;
 
-    invoke-virtual {p0, p1}, LK9/e;->t(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {p0, p1}, LK9/e;->t(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     iget-boolean p3, p0, LK9/e;->B:Z
 
@@ -1226,7 +1226,7 @@
     return-void
 
     :cond_3
-    invoke-virtual {p0, p1, p3}, LK9/e;->R(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;I)I
+    invoke-virtual {p0, p1, p3}, LK9/e;->R(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;I)I
 
     move-result v0
 
@@ -1248,7 +1248,7 @@
 
     if-eq v1, v0, :cond_8
 
-    invoke-virtual {p0, p1, p2, v0}, LK9/e;->Q(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;I)V
+    invoke-virtual {p0, p1, p2, v0}, LK9/e;->Q(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;I)V
 
     invoke-virtual {p0, v0}, LK9/e;->H(I)Z
 
@@ -1272,7 +1272,7 @@
 
     if-eqz v1, :cond_6
 
-    invoke-virtual {v1, p1}, LK9/d;->j(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v1, p1}, LK9/d;->j(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     :cond_6
     iget-object v1, p0, LK9/e;->i:Ljava/util/List;
@@ -1300,7 +1300,7 @@
 
     check-cast v3, LK9/c;
 
-    invoke-virtual {v3, p1}, LK9/c;->p(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v3, p1}, LK9/c;->p(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     add-int/lit8 v2, v2, 0x1
 
@@ -1369,7 +1369,7 @@
 
     move-object v5, p0
 
-    invoke-virtual/range {v0 .. v6}, LK9/d;->o(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;Z)V
+    invoke-virtual/range {v0 .. v6}, LK9/d;->o(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;Z)V
 
     :cond_a
     const/4 v5, 0x1
@@ -1384,7 +1384,7 @@
 
     move-object v4, v8
 
-    invoke-virtual/range {v0 .. v5}, LK9/e;->T(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;Ljava/util/List;Z)V
+    invoke-virtual/range {v0 .. v5}, LK9/e;->T(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;Ljava/util/List;Z)V
 
     iget-boolean p1, p0, LK9/e;->u:Z
 
@@ -1400,7 +1400,7 @@
 
     if-eqz p1, :cond_d
 
-    invoke-virtual {p3}, LO9/e;->m()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {p3}, LO9/e;->m()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object p1
 
@@ -1420,7 +1420,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     iget-object v1, p0, LK9/e;->l:Ljava/util/List;
 
@@ -1478,7 +1478,7 @@
     return-void
 .end method
 
-.method public final Q(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;I)V
+.method public final Q(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;I)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1541,7 +1541,7 @@
 
     move-object v6, p0
 
-    invoke-virtual/range {v1 .. v7}, LK9/d;->o(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;Z)V
+    invoke-virtual/range {v1 .. v7}, LK9/d;->o(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;Z)V
 
     :cond_2
     iget-object v1, p0, LK9/e;->i:Ljava/util/List;
@@ -1564,14 +1564,14 @@
 
     move-object v4, v0
 
-    invoke-virtual/range {v1 .. v6}, LK9/e;->T(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;Ljava/util/List;Z)V
+    invoke-virtual/range {v1 .. v6}, LK9/e;->T(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;Ljava/util/List;Z)V
 
     :cond_3
     :goto_0
     return-void
 .end method
 
-.method public final R(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;I)I
+.method public final R(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;I)I
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1584,7 +1584,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodLevels()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodLevels()I
 
     move-result v0
 
@@ -1596,7 +1596,7 @@
 
     if-le p2, v0, :cond_5
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->hasLodReferencePosition()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->hasLodReferencePosition()Z
 
     move-result v2
 
@@ -1605,11 +1605,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodReferencePosition()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodReferencePosition()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionX()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionX()F
 
     move-result v3
 
@@ -1625,11 +1625,11 @@
 
     add-float/2addr v3, v4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionY()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionY()F
 
     move-result v4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionZ()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionZ()F
 
     move-result v6
 
@@ -1643,7 +1643,7 @@
 
     add-float/2addr v6, v7
 
-    invoke-virtual {v2, v3, v4, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;->p2(FFF)F
+    invoke-virtual {v2, v3, v4, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->p2(FFF)F
 
     move-result v2
 
@@ -1653,7 +1653,7 @@
 
     mul-float/2addr v3, v4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodMaxDistance()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodMaxDistance()F
 
     move-result p1
 
@@ -1724,7 +1724,7 @@
     return v1
 .end method
 
-.method public final S(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;)Z
+.method public final S(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;)Z
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1777,19 +1777,19 @@
 
     invoke-virtual {v0, v1}, LIc/a;->E(I)V
 
-    iget-object v4, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->m1:LO9/n;
+    iget-object v4, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->m1:LO9/n;
 
-    iget v5, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->width:F
+    iget v5, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->width:F
 
     iget v6, p0, LK9/e;->x:F
 
-    iget v7, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iget v7, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     move-object v2, p0
 
     move-object v3, p1
 
-    invoke-virtual/range {v2 .. v7}, LK9/e;->U(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
+    invoke-virtual/range {v2 .. v7}, LK9/e;->U(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
 
     sget-object p1, LK9/e;->G:Ljava/lang/ThreadLocal;
 
@@ -1818,7 +1818,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move v2, v1
 
@@ -1831,15 +1831,15 @@
 
     if-ge v2, v4, :cond_4
 
-    invoke-virtual {p2, v2, v0}, LO9/e;->n(ILcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, v2, v0}, LO9/e;->n(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1, v0, v0}, LMb/f;->B0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p1, v0, v0}, LMb/f;->B0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     iget-object v4, p0, LK9/e;->p:LIc/a;
 
-    invoke-virtual {v4, v0}, LIc/a;->L(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v4, v0}, LIc/a;->L(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -1851,7 +1851,7 @@
 
     if-lez v4, :cond_2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -1866,7 +1866,7 @@
     move v3, v5
 
     :cond_2
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -1876,7 +1876,7 @@
 
     if-gez v4, :cond_3
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -1913,7 +1913,7 @@
     throw p1
 .end method
 
-.method public final T(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;Ljava/util/List;Z)V
+.method public final T(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;Ljava/util/List;Z)V
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1935,7 +1935,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;",
             "LO9/n;",
             "LO9/e;",
             "Ljava/util/List<",
@@ -1955,27 +1955,27 @@
     move v1, v0
 
     :goto_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layersCount()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layersCount()I
 
     move-result v2
 
     if-ge v1, v2, :cond_1
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layerAt(I)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layerAt(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
     move-result-object v2
 
-    invoke-virtual {p1, v2}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layerDataFor(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LM9/a;
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layerDataFor(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LM9/a;
 
     move-result-object v3
 
-    invoke-virtual {p0, v11, v2}, LK9/e;->v(Ljava/util/List;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LK9/c;
+    invoke-virtual {p0, v11, v2}, LK9/e;->v(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LK9/c;
 
     move-result-object v4
 
     if-nez v4, :cond_0
 
-    invoke-virtual {p0, v11, v2, v3}, LK9/e;->g(Ljava/util/List;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;LM9/a;)V
+    invoke-virtual {p0, v11, v2, v3}, LK9/e;->g(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;LM9/a;)V
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -2001,17 +2001,17 @@
     move v3, v0
 
     :goto_2
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layersCount()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layersCount()I
 
     move-result v4
 
     if-ge v3, v4, :cond_3
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layerAt(I)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layerAt(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
     move-result-object v4
 
-    invoke-virtual {v2, v4}, LK9/c;->r(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)Z
+    invoke-virtual {v2, v4}, LK9/c;->r(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)Z
 
     move-result v4
 
@@ -2064,7 +2064,7 @@
 
     invoke-interface {v11, v2}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    invoke-virtual {v2, p1}, LK9/c;->q(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v2, p1}, LK9/c;->q(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     add-int/lit8 v1, v1, 0x1
 
@@ -2109,7 +2109,7 @@
 
     move/from16 v8, p5
 
-    invoke-virtual/range {v0 .. v8}, LK9/c;->x(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;ILjava/util/List;Z)V
+    invoke-virtual/range {v0 .. v8}, LK9/c;->x(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;ILjava/util/List;Z)V
 
     add-int/lit8 v12, v12, 0x1
 
@@ -2119,7 +2119,7 @@
     return-void
 .end method
 
-.method public final U(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
+.method public final U(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2185,7 +2185,7 @@
 
     iget-object p3, p0, LK9/e;->y:[F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionX()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionX()F
 
     move-result v1
 
@@ -2193,7 +2193,7 @@
 
     add-float/2addr v1, v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionZ()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getCachedGlobalPositionZ()F
 
     move-result p1
 
@@ -2261,7 +2261,7 @@
     return-void
 .end method
 
-.method public final g(Ljava/util/List;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;LM9/a;)V
+.method public final g(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;LM9/a;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2282,7 +2282,7 @@
             "Ljava/util/List<",
             "LK9/c;",
             ">;",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;",
             "LM9/a;",
             ")V"
         }
@@ -2294,7 +2294,7 @@
 
     iget v2, p0, LK9/e;->e:I
 
-    invoke-direct {v0, v1, v2, p2, p3}, LK9/c;-><init>(IILcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;LM9/a;)V
+    invoke-direct {v0, v1, v2, p2, p3}, LK9/c;-><init>(IILcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;LM9/a;)V
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -2355,7 +2355,7 @@
     return-void
 .end method
 
-.method public i(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2373,7 +2373,7 @@
     return-void
 .end method
 
-.method public j(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public j(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2388,12 +2388,12 @@
 
     iput-boolean v0, p0, LK9/e;->t:Z
 
-    invoke-virtual {p0, p1}, LK9/e;->i(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {p0, p1}, LK9/e;->i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     return-void
 .end method
 
-.method public k(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)V
+.method public k(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2423,7 +2423,7 @@
 
     check-cast v1, Ljava/util/List;
 
-    invoke-virtual {p0, v1, p1}, LK9/e;->v(Ljava/util/List;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LK9/c;
+    invoke-virtual {p0, v1, p1}, LK9/e;->v(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LK9/c;
 
     move-result-object v1
 
@@ -2448,7 +2448,7 @@
     return-void
 .end method
 
-.method public m(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public m(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2463,22 +2463,22 @@
 
     iput v4, p0, LK9/e;->x:F
 
-    iget-object v2, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->m1:LO9/n;
+    iget-object v2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->m1:LO9/n;
 
-    iget v3, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->width:F
+    iget v3, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->width:F
 
-    iget v5, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iget v5, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     move-object v0, p0
 
     move-object v1, p1
 
-    invoke-virtual/range {v0 .. v5}, LK9/e;->U(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
+    invoke-virtual/range {v0 .. v5}, LK9/e;->U(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;FFF)V
 
     return-void
 .end method
 
-.method public final n(LO9/f;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;)V
+.method public final n(LO9/f;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2503,7 +2503,7 @@
 
     iput p1, p0, LK9/e;->s:F
 
-    invoke-virtual {p0, p2, p3}, LK9/e;->S(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;)Z
+    invoke-virtual {p0, p2, p3}, LK9/e;->S(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/e;)Z
 
     invoke-virtual {p3}, LO9/e;->j()LIc/b;
 
@@ -2660,7 +2660,7 @@
     return p1
 .end method
 
-.method public q(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public q(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2707,7 +2707,7 @@
 
     check-cast v4, LK9/c;
 
-    invoke-virtual {v4, p1}, LK9/c;->q(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v4, p1}, LK9/c;->q(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     add-int/lit8 v3, v3, 0x1
 
@@ -2740,7 +2740,7 @@
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {v1, p1}, LK9/d;->k(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v1, p1}, LK9/d;->k(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     :cond_2
     add-int/lit8 v0, v0, 0x1
@@ -2752,7 +2752,7 @@
 
     if-eqz v0, :cond_4
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->removeCollider(LK9/a;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->removeCollider(LK9/a;)V
 
     const/4 p1, 0x0
 
@@ -2788,7 +2788,7 @@
     return-void
 .end method
 
-.method public s(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public s(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2822,7 +2822,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2, p1}, LK9/d;->j(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v2, p1}, LK9/d;->j(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     :cond_0
     iget-object v2, p0, LK9/e;->i:Ljava/util/List;
@@ -2848,7 +2848,7 @@
 
     check-cast v4, LK9/c;
 
-    invoke-virtual {v4, p1}, LK9/c;->p(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v4, p1}, LK9/c;->p(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     add-int/lit8 v3, v3, 0x1
 
@@ -2863,7 +2863,7 @@
     return-void
 .end method
 
-.method public final t(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public final t(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2874,7 +2874,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1}, LK9/e;->z(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)I
+    invoke-virtual {p0, p1}, LK9/e;->z(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)I
 
     move-result v0
 
@@ -2957,7 +2957,7 @@
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v3, p1}, LK9/d;->k(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v3, p1}, LK9/d;->k(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     :cond_1
     iget-object v3, p0, LK9/e;->i:Ljava/util/List;
@@ -2983,7 +2983,7 @@
 
     check-cast v5, LK9/c;
 
-    invoke-virtual {v5, p1}, LK9/c;->q(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-virtual {v5, p1}, LK9/c;->q(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     add-int/lit8 v4, v4, 0x1
 
@@ -3047,7 +3047,7 @@
     return v0
 .end method
 
-.method public final v(Ljava/util/List;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LK9/c;
+.method public final v(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LK9/c;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3066,7 +3066,7 @@
             "Ljava/util/List<",
             "LK9/c;",
             ">;",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;",
             ")",
             "LK9/c;"
         }
@@ -3087,7 +3087,7 @@
 
     check-cast v1, LK9/c;
 
-    invoke-virtual {v1, p2}, LK9/c;->r(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)Z
+    invoke-virtual {v1, p2}, LK9/c;->r(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)Z
 
     move-result v2
 
@@ -3172,7 +3172,7 @@
     return-object v0
 .end method
 
-.method public final z(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)I
+.method public final z(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)I
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3183,7 +3183,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodLevels()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodLevels()I
 
     move-result p1
 

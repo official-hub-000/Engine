@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Activities/Editor/EditorActivity;
+.field public final synthetic a:Lcom/itsmagic/engine/Activities/Editor/EditorActivity;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/engine/Activities/Editor/EditorActivity;)V
+.method public synthetic constructor <init>(Lcom/itsmagic/engine/Activities/Editor/EditorActivity;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LU3/g;->a:Lcom/engine/Activities/Editor/EditorActivity;
+    iput-object p1, p0, LU3/g;->a:Lcom/itsmagic/engine/Activities/Editor/EditorActivity;
 
     return-void
 .end method
@@ -26,9 +26,9 @@
 .method public final a(LQ1/k;)V
     .locals 1
 
-    iget-object v0, p0, LU3/g;->a:Lcom/engine/Activities/Editor/EditorActivity;
+    iget-object v0, p0, LU3/g;->a:Lcom/itsmagic/engine/Activities/Editor/EditorActivity;
 
-    invoke-static {v0, p1}, Lcom/engine/Activities/Editor/EditorActivity;->h(Lcom/engine/Activities/Editor/EditorActivity;LQ1/k;)V
+    invoke-static {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/EditorActivity;->h(Lcom/itsmagic/engine/Activities/Editor/EditorActivity;LQ1/k;)V
 
     return-void
 .end method

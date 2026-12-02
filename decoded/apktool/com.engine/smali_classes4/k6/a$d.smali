@@ -71,11 +71,11 @@
 
     iget-object p1, p0, Lk6/a$d;->b:Lk6/a;
 
-    invoke-static {p1}, Lk6/a;->A(Lk6/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {p1}, Lk6/a;->A(Lk6/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
 
     move-result-object p1
 
@@ -83,11 +83,11 @@
 
     iget-object p1, p0, Lk6/a$d;->b:Lk6/a;
 
-    invoke-static {p1}, Lk6/a;->A(Lk6/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {p1}, Lk6/a;->A(Lk6/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
 
     move-result-object p1
 

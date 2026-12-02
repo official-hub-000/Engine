@@ -46,11 +46,11 @@
 
 .field public M:Ljava/lang/String;
 
-.field public N:Lcom/engine/Engines/Engine/Animation/c;
+.field public N:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
-.field public O:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public O:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-.field public P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+.field public P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
 .field public Q:LW5/a;
 
@@ -2900,14 +2900,14 @@
     :cond_0
     iput-object v0, p0, LW5/b;->Q:LW5/a;
 
-    iput-object v0, p0, LW5/b;->O:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object v0, p0, LW5/b;->O:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    iput-object v0, p0, LW5/b;->P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iput-object v0, p0, LW5/b;->P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2924,19 +2924,19 @@
         }
     .end annotation
 
-    iput-object p2, p0, LW5/b;->O:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p2, p0, LW5/b;->O:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, LW5/b;->P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iput-object v0, p0, LW5/b;->P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object p1
 
@@ -2948,23 +2948,23 @@
     :goto_0
     if-eqz p2, :cond_1
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object v0
 
     :cond_1
-    invoke-virtual {p0, p1, v0, p3, p4}, LW5/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+    invoke-virtual {p0, p1, v0, p3, p4}, LW5/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;)LW5/b;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+.method public e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2983,17 +2983,17 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, LW5/b;->O:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object v0, p0, LW5/b;->O:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    iput-object p2, p0, LW5/b;->P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iput-object p2, p0, LW5/b;->P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object p1
 
@@ -3005,21 +3005,21 @@
     :goto_0
     if-eqz p2, :cond_1
 
-    sget-object p2, Lcom/engine/Engines/Engine/Animation/a;->a:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Engines/Engine/Animation/a;->a:LKc/b;
 
     invoke-virtual {p2}, LKc/b;->toString()Ljava/lang/String;
 
     move-result-object v0
 
     :cond_1
-    invoke-virtual {p0, p1, v0, p3, p4}, LW5/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+    invoke-virtual {p0, p1, v0, p3, p4}, LW5/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;)LW5/b;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public f(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+.method public f(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3036,31 +3036,31 @@
         }
     .end annotation
 
-    iput-object p2, p0, LW5/b;->O:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p2, p0, LW5/b;->O:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, LW5/b;->P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iput-object v0, p0, LW5/b;->P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object v0
 
     :cond_0
-    invoke-virtual {p0, p1, v0, p3, p4}, LW5/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+    invoke-virtual {p0, p1, v0, p3, p4}, LW5/b;->g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;)LW5/b;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public final g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+.method public final g(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;)LW5/b;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3083,7 +3083,7 @@
 
     iput-object p3, p0, LW5/b;->M:Ljava/lang/String;
 
-    iput-object p4, p0, LW5/b;->N:Lcom/engine/Engines/Engine/Animation/c;
+    iput-object p4, p0, LW5/b;->N:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     return-object p0
 .end method

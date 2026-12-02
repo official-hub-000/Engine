@@ -653,7 +653,7 @@
     return-object p0
 .end method
 
-.method public static j(Ljava/lang/Object;Ljava/lang/reflect/Field;)Lcom/engine/Engines/Utils/Variable;
+.method public static j(Ljava/lang/Object;Ljava/lang/reflect/Field;)Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 16
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -709,13 +709,13 @@
     if-nez v1, :cond_0
 
     :try_start_0
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
     move-result-object v15
 
-    invoke-direct {v0, v15, v14}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v0, v15, v14}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
     return-object v0
 
@@ -725,7 +725,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -735,7 +735,7 @@
 
     move-result v14
 
-    invoke-direct {v0, v15, v14}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v0, v15, v14}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
     :try_end_0
     .catch Ljava/lang/IllegalArgumentException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_0
@@ -748,7 +748,7 @@
     goto :goto_1
 
     :catch_1
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -762,7 +762,7 @@
 
     move-result v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
     return-object v0
 
@@ -773,7 +773,7 @@
     if-nez v1, :cond_2
 
     :try_start_1
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -781,7 +781,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
     return-object v0
 
@@ -797,7 +797,7 @@
 
     check-cast v0, Ljava/lang/Float;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -815,7 +815,7 @@
     const/4 v14, 0x0
 
     :goto_2
-    invoke-direct {v3, v4, v14}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v3, v4, v14}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
     :try_end_1
     .catch Ljava/lang/IllegalArgumentException; {:try_start_1 .. :try_end_1} :catch_3
     .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_2
@@ -828,7 +828,7 @@
     goto/16 :goto_2b
 
     :catch_3
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -842,7 +842,7 @@
 
     move-result v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
     return-object v0
 
@@ -854,7 +854,7 @@
     if-nez v1, :cond_5
 
     :try_start_2
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -862,7 +862,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -872,7 +872,7 @@
     goto :goto_4
 
     :cond_5
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -882,7 +882,7 @@
 
     move-result v4
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_2
     .catch Ljava/lang/IllegalArgumentException; {:try_start_2 .. :try_end_2} :catch_5
     .catch Ljava/lang/IllegalAccessException; {:try_start_2 .. :try_end_2} :catch_4
@@ -895,7 +895,7 @@
     goto/16 :goto_2b
 
     :catch_5
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -909,7 +909,7 @@
 
     move-result v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -919,7 +919,7 @@
     if-nez v1, :cond_7
 
     :try_start_3
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -927,7 +927,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -943,7 +943,7 @@
 
     check-cast v0, Ljava/lang/Integer;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -961,7 +961,7 @@
     const/4 v15, 0x0
 
     :goto_5
-    invoke-direct {v3, v4, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v4, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_3
     .catch Ljava/lang/IllegalArgumentException; {:try_start_3 .. :try_end_3} :catch_7
     .catch Ljava/lang/IllegalAccessException; {:try_start_3 .. :try_end_3} :catch_6
@@ -974,7 +974,7 @@
     goto/16 :goto_2b
 
     :catch_7
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -988,7 +988,7 @@
 
     move-result v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -998,13 +998,13 @@
     if-nez v1, :cond_a
 
     :try_start_4
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-direct {v0, v3, v13}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v3, v13}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 
@@ -1014,7 +1014,7 @@
     goto :goto_7
 
     :cond_a
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1036,7 +1036,7 @@
 
     move-result-object v4
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_4
     .catch Ljava/lang/IllegalArgumentException; {:try_start_4 .. :try_end_4} :catch_9
     .catch Ljava/lang/IllegalAccessException; {:try_start_4 .. :try_end_4} :catch_8
@@ -1049,7 +1049,7 @@
     goto/16 :goto_2b
 
     :catch_9
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1063,7 +1063,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 
@@ -1075,7 +1075,7 @@
     if-nez v1, :cond_c
 
     :try_start_5
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1083,7 +1083,7 @@
 
     sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
 
     return-object v0
 
@@ -1093,7 +1093,7 @@
     goto :goto_8
 
     :cond_c
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1107,7 +1107,7 @@
 
     move-result-object v4
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
     :try_end_5
     .catch Ljava/lang/IllegalArgumentException; {:try_start_5 .. :try_end_5} :catch_b
     .catch Ljava/lang/IllegalAccessException; {:try_start_5 .. :try_end_5} :catch_a
@@ -1120,7 +1120,7 @@
     goto/16 :goto_2b
 
     :catch_b
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1138,7 +1138,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
 
     return-object v0
 
@@ -1148,7 +1148,7 @@
     if-nez v1, :cond_e
 
     :try_start_6
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1156,7 +1156,7 @@
 
     sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
 
     return-object v0
 
@@ -1172,7 +1172,7 @@
 
     check-cast v0, Ljava/lang/Boolean;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1194,7 +1194,7 @@
 
     move-result-object v0
 
-    invoke-direct {v3, v4, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v3, v4, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
     :try_end_6
     .catch Ljava/lang/IllegalArgumentException; {:try_start_6 .. :try_end_6} :catch_d
     .catch Ljava/lang/IllegalAccessException; {:try_start_6 .. :try_end_6} :catch_c
@@ -1207,7 +1207,7 @@
     goto/16 :goto_2b
 
     :catch_d
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1225,7 +1225,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
 
     return-object v0
 
@@ -1237,7 +1237,7 @@
     if-nez v1, :cond_11
 
     :try_start_7
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1245,7 +1245,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -1255,7 +1255,7 @@
     goto :goto_b
 
     :cond_11
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1265,7 +1265,7 @@
 
     move-result v4
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_7
     .catch Ljava/lang/IllegalArgumentException; {:try_start_7 .. :try_end_7} :catch_f
     .catch Ljava/lang/IllegalAccessException; {:try_start_7 .. :try_end_7} :catch_e
@@ -1278,7 +1278,7 @@
     goto/16 :goto_2b
 
     :catch_f
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1292,9 +1292,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Char:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Char:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -1304,7 +1304,7 @@
     if-nez v1, :cond_13
 
     :try_start_8
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1312,7 +1312,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -1328,7 +1328,7 @@
 
     check-cast v0, Ljava/lang/Character;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1346,7 +1346,7 @@
     const/4 v15, 0x0
 
     :goto_c
-    invoke-direct {v3, v4, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v4, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_8
     .catch Ljava/lang/IllegalArgumentException; {:try_start_8 .. :try_end_8} :catch_11
     .catch Ljava/lang/IllegalAccessException; {:try_start_8 .. :try_end_8} :catch_10
@@ -1359,7 +1359,7 @@
     goto/16 :goto_2b
 
     :catch_11
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1373,9 +1373,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Char:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Char:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -1387,7 +1387,7 @@
     if-nez v1, :cond_16
 
     :try_start_9
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1395,7 +1395,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -1405,7 +1405,7 @@
     goto :goto_e
 
     :cond_16
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1415,7 +1415,7 @@
 
     move-result v4
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_9
     .catch Ljava/lang/IllegalArgumentException; {:try_start_9 .. :try_end_9} :catch_13
     .catch Ljava/lang/IllegalAccessException; {:try_start_9 .. :try_end_9} :catch_12
@@ -1428,7 +1428,7 @@
     goto/16 :goto_2b
 
     :catch_13
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1442,9 +1442,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Short:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Short:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -1454,7 +1454,7 @@
     if-nez v1, :cond_18
 
     :try_start_a
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1462,7 +1462,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -1478,7 +1478,7 @@
 
     check-cast v0, Ljava/lang/Short;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1496,7 +1496,7 @@
     const/4 v15, 0x0
 
     :goto_f
-    invoke-direct {v3, v4, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v4, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_a
     .catch Ljava/lang/IllegalArgumentException; {:try_start_a .. :try_end_a} :catch_15
     .catch Ljava/lang/IllegalAccessException; {:try_start_a .. :try_end_a} :catch_14
@@ -1509,7 +1509,7 @@
     goto/16 :goto_2b
 
     :catch_15
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1523,9 +1523,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Short:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Short:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -1537,7 +1537,7 @@
     if-nez v1, :cond_1b
 
     :try_start_b
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1545,7 +1545,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -1555,7 +1555,7 @@
     goto :goto_11
 
     :cond_1b
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1565,7 +1565,7 @@
 
     move-result v4
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_b
     .catch Ljava/lang/IllegalArgumentException; {:try_start_b .. :try_end_b} :catch_17
     .catch Ljava/lang/IllegalAccessException; {:try_start_b .. :try_end_b} :catch_16
@@ -1578,7 +1578,7 @@
     goto/16 :goto_2b
 
     :catch_17
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1592,9 +1592,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Byte:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Byte:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -1604,7 +1604,7 @@
     if-nez v1, :cond_1d
 
     :try_start_c
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1612,7 +1612,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -1628,7 +1628,7 @@
 
     check-cast v0, Ljava/lang/Byte;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1646,7 +1646,7 @@
     const/4 v15, 0x0
 
     :goto_12
-    invoke-direct {v3, v4, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v4, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_c
     .catch Ljava/lang/IllegalArgumentException; {:try_start_c .. :try_end_c} :catch_19
     .catch Ljava/lang/IllegalAccessException; {:try_start_c .. :try_end_c} :catch_18
@@ -1659,7 +1659,7 @@
     goto/16 :goto_2b
 
     :catch_19
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1673,9 +1673,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Byte:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Byte:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -1687,7 +1687,7 @@
     if-nez v1, :cond_20
 
     :try_start_d
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1695,7 +1695,7 @@
 
     const-wide/16 v4, 0x0
 
-    invoke-direct {v0, v3, v4, v5}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v0, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
 
     return-object v0
 
@@ -1705,7 +1705,7 @@
     goto :goto_14
 
     :cond_20
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1715,7 +1715,7 @@
 
     move-result-wide v4
 
-    invoke-direct {v0, v3, v4, v5}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v0, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
     :try_end_d
     .catch Ljava/lang/IllegalArgumentException; {:try_start_d .. :try_end_d} :catch_1b
     .catch Ljava/lang/IllegalAccessException; {:try_start_d .. :try_end_d} :catch_1a
@@ -1728,7 +1728,7 @@
     goto/16 :goto_2b
 
     :catch_1b
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1742,7 +1742,7 @@
 
     move-result-wide v1
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
 
     return-object v0
 
@@ -1752,7 +1752,7 @@
     if-nez v1, :cond_22
 
     :try_start_e
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1760,7 +1760,7 @@
 
     const-wide/16 v4, 0x0
 
-    invoke-direct {v0, v3, v4, v5}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v0, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
 
     return-object v0
 
@@ -1776,7 +1776,7 @@
 
     check-cast v0, Ljava/lang/Long;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1794,7 +1794,7 @@
     const-wide/16 v14, 0x0
 
     :goto_15
-    invoke-direct {v3, v4, v14, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v3, v4, v14, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
     :try_end_e
     .catch Ljava/lang/IllegalArgumentException; {:try_start_e .. :try_end_e} :catch_1d
     .catch Ljava/lang/IllegalAccessException; {:try_start_e .. :try_end_e} :catch_1c
@@ -1807,7 +1807,7 @@
     goto/16 :goto_2b
 
     :catch_1d
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1821,7 +1821,7 @@
 
     move-result-wide v1
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
 
     return-object v0
 
@@ -1833,7 +1833,7 @@
     if-nez v1, :cond_25
 
     :try_start_f
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1841,7 +1841,7 @@
 
     const-wide/16 v4, 0x0
 
-    invoke-direct {v0, v3, v4, v5}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v0, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
     return-object v0
 
@@ -1851,7 +1851,7 @@
     goto :goto_17
 
     :cond_25
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1861,7 +1861,7 @@
 
     move-result-wide v4
 
-    invoke-direct {v0, v3, v4, v5}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v0, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
     :try_end_f
     .catch Ljava/lang/IllegalArgumentException; {:try_start_f .. :try_end_f} :catch_1f
     .catch Ljava/lang/IllegalAccessException; {:try_start_f .. :try_end_f} :catch_1e
@@ -1874,7 +1874,7 @@
     goto/16 :goto_2b
 
     :catch_1f
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1888,7 +1888,7 @@
 
     move-result-wide v1
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
     return-object v0
 
@@ -1898,7 +1898,7 @@
     if-nez v1, :cond_27
 
     :try_start_10
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1906,7 +1906,7 @@
 
     const-wide/16 v4, 0x0
 
-    invoke-direct {v0, v3, v4, v5}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v0, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
     return-object v0
 
@@ -1922,7 +1922,7 @@
 
     check-cast v0, Ljava/lang/Double;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1940,7 +1940,7 @@
     const-wide/16 v14, 0x0
 
     :goto_18
-    invoke-direct {v3, v4, v14, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v3, v4, v14, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
     :try_end_10
     .catch Ljava/lang/IllegalArgumentException; {:try_start_10 .. :try_end_10} :catch_21
     .catch Ljava/lang/IllegalAccessException; {:try_start_10 .. :try_end_10} :catch_20
@@ -1953,7 +1953,7 @@
     goto/16 :goto_2b
 
     :catch_21
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1967,7 +1967,7 @@
 
     move-result-wide v1
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
     return-object v0
 
@@ -1977,7 +1977,7 @@
     if-nez v1, :cond_2a
 
     :try_start_11
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -1985,7 +1985,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
     return-object v0
 
@@ -2003,7 +2003,7 @@
 
     check-cast v0, Ljava/lang/Float;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2021,7 +2021,7 @@
     move v14, v4
 
     :goto_1a
-    invoke-direct {v3, v5, v14}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v3, v5, v14}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
     :try_end_11
     .catch Ljava/lang/IllegalArgumentException; {:try_start_11 .. :try_end_11} :catch_23
     .catch Ljava/lang/IllegalAccessException; {:try_start_11 .. :try_end_11} :catch_22
@@ -2034,7 +2034,7 @@
     goto/16 :goto_2b
 
     :catch_23
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2048,7 +2048,7 @@
 
     move-result v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
     return-object v0
 
@@ -2058,7 +2058,7 @@
     if-nez v1, :cond_2d
 
     :try_start_12
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2066,7 +2066,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -2082,7 +2082,7 @@
 
     check-cast v0, Ljava/lang/Integer;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2100,7 +2100,7 @@
     const/4 v15, 0x0
 
     :goto_1c
-    invoke-direct {v3, v4, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v4, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_12
     .catch Ljava/lang/IllegalArgumentException; {:try_start_12 .. :try_end_12} :catch_25
     .catch Ljava/lang/IllegalAccessException; {:try_start_12 .. :try_end_12} :catch_24
@@ -2113,7 +2113,7 @@
     goto/16 :goto_2b
 
     :catch_25
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2127,7 +2127,7 @@
 
     move-result v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -2137,7 +2137,7 @@
     if-nez v1, :cond_30
 
     :try_start_13
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2145,7 +2145,7 @@
 
     sget-object v4, Ljava/lang/Boolean;->FALSE:Ljava/lang/Boolean;
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
 
     return-object v0
 
@@ -2161,7 +2161,7 @@
 
     check-cast v0, Ljava/lang/Boolean;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2183,7 +2183,7 @@
 
     move-result-object v0
 
-    invoke-direct {v3, v4, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v3, v4, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
     :try_end_13
     .catch Ljava/lang/IllegalArgumentException; {:try_start_13 .. :try_end_13} :catch_27
     .catch Ljava/lang/IllegalAccessException; {:try_start_13 .. :try_end_13} :catch_26
@@ -2196,7 +2196,7 @@
     goto/16 :goto_2b
 
     :catch_27
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2214,7 +2214,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
 
     return-object v0
 
@@ -2224,7 +2224,7 @@
     if-nez v1, :cond_33
 
     :try_start_14
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2232,7 +2232,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -2248,7 +2248,7 @@
 
     check-cast v0, Ljava/lang/Character;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2266,7 +2266,7 @@
     const/4 v15, 0x0
 
     :goto_20
-    invoke-direct {v3, v4, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v4, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_14
     .catch Ljava/lang/IllegalArgumentException; {:try_start_14 .. :try_end_14} :catch_29
     .catch Ljava/lang/IllegalAccessException; {:try_start_14 .. :try_end_14} :catch_28
@@ -2279,7 +2279,7 @@
     goto/16 :goto_2b
 
     :catch_29
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2293,9 +2293,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Char:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Char:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -2305,7 +2305,7 @@
     if-nez v1, :cond_36
 
     :try_start_15
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2313,7 +2313,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -2329,7 +2329,7 @@
 
     check-cast v0, Ljava/lang/Short;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2347,7 +2347,7 @@
     const/4 v15, 0x0
 
     :goto_22
-    invoke-direct {v3, v4, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v4, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_15
     .catch Ljava/lang/IllegalArgumentException; {:try_start_15 .. :try_end_15} :catch_2b
     .catch Ljava/lang/IllegalAccessException; {:try_start_15 .. :try_end_15} :catch_2a
@@ -2360,7 +2360,7 @@
     goto/16 :goto_2b
 
     :catch_2b
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2374,9 +2374,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Short:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Short:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -2386,7 +2386,7 @@
     if-nez v1, :cond_39
 
     :try_start_16
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2394,7 +2394,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 
@@ -2412,7 +2412,7 @@
 
     check-cast v0, Ljava/lang/Byte;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2430,7 +2430,7 @@
     move v15, v4
 
     :goto_24
-    invoke-direct {v3, v5, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v3, v5, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
     :try_end_16
     .catch Ljava/lang/IllegalArgumentException; {:try_start_16 .. :try_end_16} :catch_2d
     .catch Ljava/lang/IllegalAccessException; {:try_start_16 .. :try_end_16} :catch_2c
@@ -2443,7 +2443,7 @@
     goto/16 :goto_2b
 
     :catch_2d
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2457,9 +2457,9 @@
 
     move-result v1
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->Byte:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Byte:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v0
 
@@ -2469,7 +2469,7 @@
     if-nez v1, :cond_3c
 
     :try_start_17
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2477,7 +2477,7 @@
 
     const-wide/16 v4, 0x0
 
-    invoke-direct {v0, v3, v4, v5}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v0, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
 
     return-object v0
 
@@ -2495,7 +2495,7 @@
 
     check-cast v0, Ljava/lang/Long;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2513,7 +2513,7 @@
     move-wide v14, v4
 
     :goto_26
-    invoke-direct {v3, v6, v14, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v3, v6, v14, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
     :try_end_17
     .catch Ljava/lang/IllegalArgumentException; {:try_start_17 .. :try_end_17} :catch_2f
     .catch Ljava/lang/IllegalAccessException; {:try_start_17 .. :try_end_17} :catch_2e
@@ -2526,7 +2526,7 @@
     goto/16 :goto_2b
 
     :catch_2f
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2540,7 +2540,7 @@
 
     move-result-wide v1
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;J)V
 
     return-object v0
 
@@ -2550,7 +2550,7 @@
     if-nez v1, :cond_3f
 
     :try_start_18
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2558,7 +2558,7 @@
 
     const-wide/16 v4, 0x0
 
-    invoke-direct {v0, v3, v4, v5}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v0, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
     return-object v0
 
@@ -2576,7 +2576,7 @@
 
     check-cast v0, Ljava/lang/Double;
 
-    new-instance v3, Lcom/engine/Engines/Utils/Variable;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2594,7 +2594,7 @@
     move-wide v14, v4
 
     :goto_28
-    invoke-direct {v3, v6, v14, v15}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v3, v6, v14, v15}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
     :try_end_18
     .catch Ljava/lang/IllegalArgumentException; {:try_start_18 .. :try_end_18} :catch_31
     .catch Ljava/lang/IllegalAccessException; {:try_start_18 .. :try_end_18} :catch_30
@@ -2607,7 +2607,7 @@
     goto :goto_2b
 
     :catch_31
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2621,7 +2621,7 @@
 
     move-result-wide v1
 
-    invoke-direct {v0, v3, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v0, v3, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
     return-object v0
 
@@ -2631,13 +2631,13 @@
     if-nez v1, :cond_42
 
     :try_start_19
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-direct {v0, v3, v13}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v3, v13}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 
@@ -2647,7 +2647,7 @@
     goto :goto_2a
 
     :cond_42
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2669,7 +2669,7 @@
 
     move-result-object v4
 
-    invoke-direct {v0, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_19
     .catch Ljava/lang/IllegalArgumentException; {:try_start_19 .. :try_end_19} :catch_33
     .catch Ljava/lang/IllegalAccessException; {:try_start_19 .. :try_end_19} :catch_32
@@ -2682,7 +2682,7 @@
     goto :goto_2b
 
     :catch_33
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual/range {p1 .. p1}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -2696,7 +2696,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v3, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 

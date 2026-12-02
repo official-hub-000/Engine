@@ -63,21 +63,21 @@
 
     invoke-virtual {v1}, LMb/f;->T()V
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    new-instance v3, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {v3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
-    new-instance v4, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v5, 0x3f800000    # 1.0f
 
-    invoke-direct {v4, v5}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
+    invoke-direct {v4, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
 
-    invoke-virtual {v1, v2, v3, v4}, LMb/f;->j1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v1, v2, v3, v4}, LMb/f;->j1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-virtual {v1, v0}, LMb/f;->B([F)[F
 
@@ -1117,7 +1117,7 @@
 
 
 # virtual methods
-.method public A0(FFFLcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public A0(FFFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1154,7 +1154,7 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p4, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v0, p0, LMb/f;->g:F
 
@@ -1176,7 +1176,7 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p4, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v0, p0, LMb/f;->l:F
 
@@ -1198,12 +1198,12 @@
 
     add-float/2addr v0, p1
 
-    invoke-virtual {p4, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-void
 .end method
 
-.method public A1(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public A1(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 11
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1309,7 +1309,7 @@
 
     move-object v1, p1
 
-    invoke-virtual/range {v1 .. v10}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->L(FFFFFFFFF)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual/range {v1 .. v10}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->L(FFFFFFFFF)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p1
 
@@ -1317,7 +1317,7 @@
 
     :cond_1
     :goto_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Q0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Q0()V
 
     return-object p1
 .end method
@@ -1432,7 +1432,7 @@
     return-object p1
 .end method
 
-.method public B0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public B0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1445,15 +1445,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -1477,7 +1477,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v2, p0, LMb/f;->g:F
 
@@ -1499,7 +1499,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v2, p0, LMb/f;->l:F
 
@@ -1521,7 +1521,7 @@
 
     add-float/2addr v2, p1
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-void
 .end method
@@ -1750,7 +1750,7 @@
     return-void
 .end method
 
-.method public C0(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public C0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1761,15 +1761,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v2
 
@@ -1789,7 +1789,7 @@
 
     add-float/2addr v3, v4
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v3, p0, LMb/f;->g:F
 
@@ -1807,7 +1807,7 @@
 
     add-float/2addr v3, v4
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v3, p0, LMb/f;->l:F
 
@@ -1825,24 +1825,24 @@
 
     add-float/2addr v0, v2
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-void
 .end method
 
-.method public C1()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public C1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    invoke-virtual {p0, v0}, LMb/f;->D1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0, v0}, LMb/f;->D1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object v0
 .end method
 
-.method public D(FLcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public D(FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1855,16 +1855,16 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->C1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->C1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p2
 
-    invoke-virtual {p0, p1, p2}, LMb/f;->E(FLcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p0, p1, p2}, LMb/f;->E(FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
 
-.method public D0(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public D0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1877,7 +1877,7 @@
 
     iget v0, p0, LMb/f;->b:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
@@ -1887,7 +1887,7 @@
 
     iget v0, p0, LMb/f;->g:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
@@ -1897,7 +1897,7 @@
 
     iget v0, p0, LMb/f;->l:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
@@ -1907,7 +1907,7 @@
 
     iget v0, p0, LMb/f;->p:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
@@ -1917,7 +1917,7 @@
 
     iget v0, p0, LMb/f;->c:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
@@ -1927,7 +1927,7 @@
 
     iget v0, p0, LMb/f;->i:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
@@ -1937,7 +1937,7 @@
 
     iget v0, p0, LMb/f;->m:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
@@ -1947,7 +1947,7 @@
 
     iget v0, p0, LMb/f;->q:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
@@ -1957,7 +1957,7 @@
 
     iget v0, p0, LMb/f;->d:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -1967,7 +1967,7 @@
 
     iget v0, p0, LMb/f;->j:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -1977,7 +1977,7 @@
 
     iget v0, p0, LMb/f;->n:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -1987,7 +1987,7 @@
 
     iget v0, p0, LMb/f;->r:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -1998,7 +1998,7 @@
     return-void
 .end method
 
-.method public D1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public D1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2081,12 +2081,12 @@
 
     double-to-float v2, v2
 
-    invoke-virtual {p1, v0, v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p1
 .end method
 
-.method public E(FLcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public E(FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2115,41 +2115,41 @@
 
     sub-float/2addr v0, v1
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
     mul-float/2addr v2, v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
     mul-float/2addr v3, v4
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v4
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v5
 
     mul-float/2addr v4, v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v6
 
@@ -2157,11 +2157,11 @@
 
     mul-float/2addr v5, v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v6
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v7
 
@@ -2169,11 +2169,11 @@
 
     mul-float/2addr v6, v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v7
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v8
 
@@ -2181,19 +2181,19 @@
 
     mul-float/2addr v7, v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v8
 
     mul-float/2addr v8, p1
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v9
 
     mul-float/2addr v9, p1
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p2
 
@@ -4002,10 +4002,10 @@
     return-void
 .end method
 
-.method public L1()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public L1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 4
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget v1, p0, LMb/f;->e:F
 
@@ -4013,12 +4013,12 @@
 
     iget v3, p0, LMb/f;->o:F
 
-    invoke-direct {v0, v1, v2, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v0, v1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     return-object v0
 .end method
 
-.method public M(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public M(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4029,15 +4029,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v2
 
@@ -4057,7 +4057,7 @@
 
     add-float/2addr v3, v4
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v3, p0, LMb/f;->c:F
 
@@ -4075,7 +4075,7 @@
 
     add-float/2addr v3, v4
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v3, p0, LMb/f;->d:F
 
@@ -4093,7 +4093,7 @@
 
     add-float/2addr v0, v2
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-void
 .end method
@@ -4225,7 +4225,7 @@
     return-void
 .end method
 
-.method public M1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public M1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4242,12 +4242,12 @@
 
     iget v2, p0, LMb/f;->o:F
 
-    invoke-virtual {p1, v0, v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p1
 .end method
 
-.method public N(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public N(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4258,7 +4258,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
@@ -4266,9 +4266,9 @@
 
     sub-float/2addr v0, v1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
@@ -4276,9 +4276,9 @@
 
     sub-float/2addr v0, v1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v0
 
@@ -4286,7 +4286,7 @@
 
     sub-float/2addr v0, v1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-void
 .end method
@@ -5108,7 +5108,7 @@
     throw v1
 .end method
 
-.method public Q0(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public Q0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5119,15 +5119,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -5752,7 +5752,7 @@
     return-void
 .end method
 
-.method public R1(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public R1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5763,7 +5763,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
@@ -5771,9 +5771,9 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
@@ -5781,9 +5781,9 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v0
 
@@ -5791,7 +5791,7 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-void
 .end method
@@ -5910,7 +5910,7 @@
     return v0
 .end method
 
-.method public S0(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public S0(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5921,12 +5921,12 @@
         }
     .end annotation
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->i1(LMb/f;)LMb/f;
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->i1(LMb/f;)LMb/f;
 
     return-void
 .end method
 
-.method public S1(Lcom/engine/Engines/Engine/Vector/Vector3;)F
+.method public S1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5943,7 +5943,7 @@
 
     iget v2, p0, LMb/f;->o:F
 
-    invoke-virtual {p1, v0, v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->g0(FFF)F
+    invoke-virtual {p1, v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->g0(FFF)F
 
     move-result p1
 
@@ -6014,7 +6014,7 @@
     return-void
 .end method
 
-.method public T1(Lcom/engine/Engines/Engine/Vector/Vector3;)F
+.method public T1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -6031,7 +6031,7 @@
 
     iget v2, p0, LMb/f;->o:F
 
-    invoke-virtual {p1, v0, v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->p2(FFF)F
+    invoke-virtual {p1, v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->p2(FFF)F
 
     move-result p1
 
@@ -7009,7 +7009,7 @@
     return-object v1
 .end method
 
-.method public X0(FFFFFFLcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public X0(FFFFFFLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7034,7 +7034,7 @@
 
     move-object v0, p0
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
 
     move-result v1
 
@@ -7063,73 +7063,73 @@
     move v4, v5
 
     :goto_0
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
     mul-float/2addr v1, v4
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v3
 
     mul-float/2addr v3, v4
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v6
 
     mul-float/2addr v6, v4
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v4
 
     mul-float/2addr v4, v1
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v7
 
     mul-float/2addr v7, v3
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v8
 
     mul-float/2addr v8, v6
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v9
 
     mul-float/2addr v9, v1
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v1
 
     mul-float/2addr v1, v3
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v10
 
     mul-float/2addr v10, v6
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v11
 
     mul-float/2addr v11, v3
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v3
 
     mul-float/2addr v3, v6
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v12
 
@@ -7218,7 +7218,7 @@
     return-void
 .end method
 
-.method public Y(Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public Y(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7240,14 +7240,14 @@
     :cond_0
     if-nez p2, :cond_1
 
-    new-instance p2, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
     :cond_1
     iget v0, p0, LMb/f;->b:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
@@ -7255,7 +7255,7 @@
 
     iget v1, p0, LMb/f;->g:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v2
 
@@ -7265,7 +7265,7 @@
 
     iget v1, p0, LMb/f;->l:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v2
 
@@ -7275,7 +7275,7 @@
 
     iget v1, p0, LMb/f;->p:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v2
 
@@ -7285,7 +7285,7 @@
 
     iget v1, p0, LMb/f;->c:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v2
 
@@ -7293,7 +7293,7 @@
 
     iget v2, p0, LMb/f;->i:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v3
 
@@ -7303,7 +7303,7 @@
 
     iget v2, p0, LMb/f;->m:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v3
 
@@ -7313,7 +7313,7 @@
 
     iget v2, p0, LMb/f;->q:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v3
 
@@ -7323,7 +7323,7 @@
 
     iget v2, p0, LMb/f;->d:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v3
 
@@ -7331,7 +7331,7 @@
 
     iget v3, p0, LMb/f;->j:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v4
 
@@ -7341,7 +7341,7 @@
 
     iget v3, p0, LMb/f;->n:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v4
 
@@ -7351,7 +7351,7 @@
 
     iget v3, p0, LMb/f;->r:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v4
 
@@ -7361,7 +7361,7 @@
 
     iget v3, p0, LMb/f;->e:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v4
 
@@ -7369,7 +7369,7 @@
 
     iget v4, p0, LMb/f;->k:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v5
 
@@ -7379,7 +7379,7 @@
 
     iget v4, p0, LMb/f;->o:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v5
 
@@ -7389,7 +7389,7 @@
 
     iget v4, p0, LMb/f;->s:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result p1
 
@@ -7397,18 +7397,18 @@
 
     add-float/2addr v3, v4
 
-    invoke-virtual {p2, v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->U0(F)F
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->U0(F)F
 
-    invoke-virtual {p2, v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V0(F)F
+    invoke-virtual {p2, v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V0(F)F
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W0(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W0(F)F
 
-    invoke-virtual {p2, v3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->T0(F)F
+    invoke-virtual {p2, v3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->T0(F)F
 
     return-object p2
 .end method
 
-.method public Y0(FFFLcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public Y0(FFFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7425,15 +7425,15 @@
         }
     .end annotation
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p4
 
@@ -7494,7 +7494,7 @@
     return-void
 .end method
 
-.method public Z(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public Z(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7511,14 +7511,14 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, p2, p3, v0}, LMb/f;->a0(FFFLcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0, p1, p2, p3, v0}, LMb/f;->a0(FFFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public Z0(FFFLcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public Z0(FFFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7539,7 +7539,7 @@
 
     move-object v0, p0
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
 
     move-result v1
 
@@ -7568,73 +7568,73 @@
     move v4, v5
 
     :goto_0
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
     mul-float/2addr v1, v4
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v3
 
     mul-float/2addr v3, v4
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v6
 
     mul-float/2addr v6, v4
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v4
 
     mul-float/2addr v4, v1
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v7
 
     mul-float/2addr v7, v3
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v8
 
     mul-float/2addr v8, v6
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v9
 
     mul-float/2addr v9, v1
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v1
 
     mul-float/2addr v1, v3
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v10
 
     mul-float/2addr v10, v6
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v11
 
     mul-float/2addr v11, v3
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v3
 
     mul-float/2addr v3, v6
 
-    invoke-virtual/range {p5 .. p5}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p5 .. p5}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v12
 
@@ -7664,7 +7664,7 @@
 
     sub-float v1, v2, v4
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -7672,7 +7672,7 @@
 
     iput v4, v0, LMb/f;->b:F
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -7680,7 +7680,7 @@
 
     iput v4, v0, LMb/f;->c:F
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v4
 
@@ -7692,7 +7692,7 @@
 
     iput v4, v0, LMb/f;->e:F
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -7700,7 +7700,7 @@
 
     iput v4, v0, LMb/f;->g:F
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -7708,7 +7708,7 @@
 
     iput v4, v0, LMb/f;->i:F
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -7720,7 +7720,7 @@
 
     iput v3, v0, LMb/f;->k:F
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
@@ -7728,7 +7728,7 @@
 
     iput v3, v0, LMb/f;->l:F
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -7736,7 +7736,7 @@
 
     iput v3, v0, LMb/f;->m:F
 
-    invoke-virtual/range {p4 .. p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p4 .. p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -7759,7 +7759,7 @@
     return-void
 .end method
 
-.method public a0(FFFLcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public a0(FFFLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7778,9 +7778,9 @@
 
     if-nez p4, :cond_0
 
-    new-instance p4, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     :cond_0
     iget v0, p0, LMb/f;->b:F
@@ -7803,7 +7803,7 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p4, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v0, p0, LMb/f;->g:F
 
@@ -7825,7 +7825,7 @@
 
     add-float/2addr v0, v1
 
-    invoke-virtual {p4, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v0, p0, LMb/f;->l:F
 
@@ -7847,12 +7847,12 @@
 
     add-float/2addr v0, p1
 
-    invoke-virtual {p4, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-object p4
 .end method
 
-.method public a1(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+.method public a1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
     .locals 11
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7863,43 +7863,43 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->K0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->K0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->L0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->L0()F
 
     move-result v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->M0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->M0()F
 
     move-result v3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S0()F
 
     move-result v8
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->T0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->T0()F
 
     move-result v9
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->U0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->U0()F
 
     move-result v10
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R0()F
 
     move-result v7
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Z0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Z0()F
 
     move-result v4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->a1()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->a1()F
 
     move-result v5
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->b1()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->b1()F
 
     move-result v6
 
@@ -7910,7 +7910,7 @@
     return-void
 .end method
 
-.method public b0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public b0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7923,14 +7923,14 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, p1, v0}, LMb/f;->c0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0, p1, v0}, LMb/f;->c0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public b1(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;FFFZZ)V
+.method public b1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;FFFZZ)V
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7955,19 +7955,19 @@
 
     if-eqz p5, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->T0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->T0()F
 
     move-result v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->U0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->U0()F
 
     move-result v3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R0()F
 
     move-result v4
 
@@ -7995,15 +7995,15 @@
     :goto_0
     if-eqz p6, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Z0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Z0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->a1()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->a1()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->b1()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->b1()F
 
     move-result v2
 
@@ -8036,7 +8036,7 @@
     return-void
 .end method
 
-.method public c0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public c0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -8051,20 +8051,20 @@
 
     if-nez p2, :cond_0
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -8088,7 +8088,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v2, p0, LMb/f;->g:F
 
@@ -8110,7 +8110,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v2, p0, LMb/f;->l:F
 
@@ -8132,12 +8132,12 @@
 
     add-float/2addr v2, p1
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-object p2
 .end method
 
-.method public c1(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;ZZZ)V
+.method public c1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;ZZZ)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -8158,15 +8158,15 @@
 
     if-eqz p2, :cond_0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->K0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->K0()F
 
     move-result v1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->L0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->L0()F
 
     move-result v2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->M0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->M0()F
 
     move-result v3
 
@@ -8190,19 +8190,19 @@
 
     if-eqz p3, :cond_1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S0()F
 
     move-result v0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->T0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->T0()F
 
     move-result v2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->U0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->U0()F
 
     move-result v3
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R0()F
 
     move-result v4
 
@@ -8228,15 +8228,15 @@
     :goto_1
     if-eqz p4, :cond_2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Z0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Z0()F
 
     move-result v0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->a1()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->a1()F
 
     move-result v1
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->b1()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->b1()F
 
     move-result v2
 
@@ -8278,7 +8278,7 @@
     return-object v0
 .end method
 
-.method public d0(Lcom/engine/Engines/Engine/Vector/Vector4;Lcom/engine/Engines/Engine/Vector/Vector4;)Lcom/engine/Engines/Engine/Vector/Vector4;
+.method public d0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -8295,18 +8295,18 @@
 
     if-nez p2, :cond_0
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>()V
 
     :cond_0
-    iget v0, p1, Lcom/engine/Engines/Engine/Vector/Vector4;->x:F
+    iget v0, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->x:F
 
-    iget v1, p1, Lcom/engine/Engines/Engine/Vector/Vector4;->y:F
+    iget v1, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->y:F
 
-    iget v2, p1, Lcom/engine/Engines/Engine/Vector/Vector4;->z:F
+    iget v2, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->z:F
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Vector/Vector4;->w:F
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->w:F
 
     iget v3, p0, LMb/f;->b:F
 
@@ -8330,7 +8330,7 @@
 
     add-float/2addr v3, v4
 
-    iput v3, p2, Lcom/engine/Engines/Engine/Vector/Vector4;->x:F
+    iput v3, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->x:F
 
     iget v3, p0, LMb/f;->g:F
 
@@ -8354,7 +8354,7 @@
 
     add-float/2addr v3, v4
 
-    iput v3, p2, Lcom/engine/Engines/Engine/Vector/Vector4;->y:F
+    iput v3, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->y:F
 
     iget v3, p0, LMb/f;->l:F
 
@@ -8378,7 +8378,7 @@
 
     add-float/2addr v3, v4
 
-    iput v3, p2, Lcom/engine/Engines/Engine/Vector/Vector4;->z:F
+    iput v3, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->z:F
 
     iget v3, p0, LMb/f;->p:F
 
@@ -8402,7 +8402,7 @@
 
     add-float/2addr v3, v0
 
-    iput v3, p2, Lcom/engine/Engines/Engine/Vector/Vector4;->w:F
+    iput v3, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->w:F
 
     return-object p2
 
@@ -8416,7 +8416,7 @@
     throw p1
 .end method
 
-.method public d1(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public d1(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -8427,19 +8427,19 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result p1
 
@@ -8678,7 +8678,7 @@
     return-object p2
 .end method
 
-.method public e1(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public e1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -8689,15 +8689,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -9012,7 +9012,7 @@
     return-object p1
 .end method
 
-.method public f1(Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+.method public f1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -9025,15 +9025,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -9188,7 +9188,7 @@
     throw p1
 .end method
 
-.method public g1(Lcom/engine/Engines/Engine/Vector/Vector3;FLcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public g1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -9205,7 +9205,7 @@
 
     move-object v0, p0
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
 
     move-result v1
 
@@ -9234,73 +9234,73 @@
     move v4, v5
 
     :goto_0
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
     mul-float/2addr v1, v4
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v3
 
     mul-float/2addr v3, v4
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v6
 
     mul-float/2addr v6, v4
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v4
 
     mul-float/2addr v4, v1
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v7
 
     mul-float/2addr v7, v3
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v8
 
     mul-float/2addr v8, v6
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v9
 
     mul-float/2addr v9, v1
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v1
 
     mul-float/2addr v1, v3
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v10
 
     mul-float/2addr v10, v6
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v11
 
     mul-float/2addr v11, v3
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v3
 
     mul-float/2addr v3, v6
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v12
 
@@ -9342,7 +9342,7 @@
 
     iput v4, v0, LMb/f;->d:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -9360,7 +9360,7 @@
 
     iput v3, v0, LMb/f;->j:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -9378,7 +9378,7 @@
 
     iput v1, v0, LMb/f;->n:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -9538,7 +9538,7 @@
     return-object p1
 .end method
 
-.method public h1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public h1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -9551,7 +9551,7 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
 
     move-result v0
 
@@ -9580,73 +9580,73 @@
     move v3, v4
 
     :goto_0
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v0
 
     mul-float/2addr v0, v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v2
 
     mul-float/2addr v2, v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v5
 
     mul-float/2addr v5, v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v3
 
     mul-float/2addr v3, v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v6
 
     mul-float/2addr v6, v2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v7
 
     mul-float/2addr v7, v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v8
 
     mul-float/2addr v8, v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v0
 
     mul-float/2addr v0, v2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v9
 
     mul-float/2addr v9, v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v10
 
     mul-float/2addr v10, v2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v2
 
     mul-float/2addr v2, v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result p2
 
@@ -9688,7 +9688,7 @@
 
     iput v12, p0, LMb/f;->d:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
@@ -9706,7 +9706,7 @@
 
     iput v2, p0, LMb/f;->j:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p2
 
@@ -9724,7 +9724,7 @@
 
     iput v0, p0, LMb/f;->n:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -9907,7 +9907,7 @@
     return v1
 .end method
 
-.method public i0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public i0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -9929,20 +9929,20 @@
     :cond_0
     if-nez p2, :cond_1
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     :cond_1
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -9970,7 +9970,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v2, p0, LMb/f;->c:F
 
@@ -9994,7 +9994,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v2, p0, LMb/f;->d:F
 
@@ -10018,12 +10018,12 @@
 
     add-float/2addr v2, p1
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-object p2
 .end method
 
-.method public i1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;F)V
+.method public i1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;F)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -10040,7 +10040,7 @@
 
     move-object v0, p0
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
 
     move-result v1
 
@@ -10069,73 +10069,73 @@
     move v4, v5
 
     :goto_0
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
     mul-float/2addr v1, v4
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v3
 
     mul-float/2addr v3, v4
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v6
 
     mul-float/2addr v6, v4
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v4
 
     mul-float/2addr v4, v1
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v7
 
     mul-float/2addr v7, v3
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v8
 
     mul-float/2addr v8, v6
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v9
 
     mul-float/2addr v9, v1
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v1
 
     mul-float/2addr v1, v3
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v10
 
     mul-float/2addr v10, v6
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v11
 
     mul-float/2addr v11, v3
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v3
 
     mul-float/2addr v3, v6
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v12
 
@@ -10177,7 +10177,7 @@
 
     iput v4, v0, LMb/f;->d:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -10195,7 +10195,7 @@
 
     iput v3, v0, LMb/f;->j:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -10213,7 +10213,7 @@
 
     iput v1, v0, LMb/f;->n:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -10373,7 +10373,7 @@
     return-object p1
 .end method
 
-.method public j1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public j1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -10390,7 +10390,7 @@
 
     move-object v0, p0
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
 
     move-result v1
 
@@ -10419,73 +10419,73 @@
     move v4, v5
 
     :goto_0
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
     mul-float/2addr v1, v4
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v3
 
     mul-float/2addr v3, v4
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v6
 
     mul-float/2addr v6, v4
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v4
 
     mul-float/2addr v4, v1
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v7
 
     mul-float/2addr v7, v3
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v8
 
     mul-float/2addr v8, v6
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v9
 
     mul-float/2addr v9, v1
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v1
 
     mul-float/2addr v1, v3
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v10
 
     mul-float/2addr v10, v6
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v11
 
     mul-float/2addr v11, v3
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v3
 
     mul-float/2addr v3, v6
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v12
 
@@ -10515,7 +10515,7 @@
 
     sub-float v1, v2, v4
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -10523,7 +10523,7 @@
 
     iput v4, v0, LMb/f;->b:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -10531,7 +10531,7 @@
 
     iput v4, v0, LMb/f;->c:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v4
 
@@ -10539,13 +10539,13 @@
 
     iput v4, v0, LMb/f;->d:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
     iput v4, v0, LMb/f;->e:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -10553,7 +10553,7 @@
 
     iput v4, v0, LMb/f;->g:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -10561,7 +10561,7 @@
 
     iput v4, v0, LMb/f;->i:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -10569,13 +10569,13 @@
 
     iput v3, v0, LMb/f;->j:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
     iput v3, v0, LMb/f;->k:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
@@ -10583,7 +10583,7 @@
 
     iput v3, v0, LMb/f;->l:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -10591,7 +10591,7 @@
 
     iput v3, v0, LMb/f;->m:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -10599,7 +10599,7 @@
 
     iput v3, v0, LMb/f;->n:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -11022,7 +11022,7 @@
     return-void
 .end method
 
-.method public k1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public k1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -11035,27 +11035,27 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v6
 
@@ -11444,7 +11444,7 @@
     return-void
 .end method
 
-.method public l1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;LMb/e;)V
+.method public l1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LMb/e;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -11459,7 +11459,7 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
@@ -11469,7 +11469,7 @@
 
     iput v0, p0, LMb/f;->b:F
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
@@ -11479,7 +11479,7 @@
 
     iput v0, p0, LMb/f;->c:F
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v0
 
@@ -11489,13 +11489,13 @@
 
     iput v0, p0, LMb/f;->d:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
     iput v0, p0, LMb/f;->e:F
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
@@ -11505,7 +11505,7 @@
 
     iput v0, p0, LMb/f;->g:F
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
@@ -11515,7 +11515,7 @@
 
     iput v0, p0, LMb/f;->i:F
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v0
 
@@ -11525,13 +11525,13 @@
 
     iput v0, p0, LMb/f;->j:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
     iput v0, p0, LMb/f;->k:F
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
@@ -11541,7 +11541,7 @@
 
     iput v0, p0, LMb/f;->l:F
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
@@ -11551,7 +11551,7 @@
 
     iput v0, p0, LMb/f;->m:F
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p2
 
@@ -11561,7 +11561,7 @@
 
     iput p2, p0, LMb/f;->n:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -11582,7 +11582,7 @@
     return-void
 .end method
 
-.method public m1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public m1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -11599,7 +11599,7 @@
 
     move-object v0, p0
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
 
     move-result v1
 
@@ -11628,73 +11628,73 @@
     move v4, v5
 
     :goto_0
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v1
 
     mul-float/2addr v1, v4
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v3
 
     mul-float/2addr v3, v4
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v6
 
     mul-float/2addr v6, v4
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v4
 
     mul-float/2addr v4, v1
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v7
 
     mul-float/2addr v7, v3
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v8
 
     mul-float/2addr v8, v6
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v9
 
     mul-float/2addr v9, v1
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v1
 
     mul-float/2addr v1, v3
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v10
 
     mul-float/2addr v10, v6
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v11
 
     mul-float/2addr v11, v3
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v3
 
     mul-float/2addr v3, v6
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v12
 
@@ -11724,7 +11724,7 @@
 
     sub-float v1, v2, v4
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -11732,7 +11732,7 @@
 
     iput v4, v0, LMb/f;->b:F
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -11740,7 +11740,7 @@
 
     iput v4, v0, LMb/f;->c:F
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v4
 
@@ -11748,13 +11748,13 @@
 
     iput v4, v0, LMb/f;->d:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
     iput v4, v0, LMb/f;->e:F
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -11762,7 +11762,7 @@
 
     iput v4, v0, LMb/f;->g:F
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -11770,7 +11770,7 @@
 
     iput v4, v0, LMb/f;->i:F
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -11778,13 +11778,13 @@
 
     iput v3, v0, LMb/f;->j:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
     iput v3, v0, LMb/f;->k:F
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
@@ -11792,7 +11792,7 @@
 
     iput v3, v0, LMb/f;->l:F
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -11800,7 +11800,7 @@
 
     iput v3, v0, LMb/f;->m:F
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -11808,7 +11808,7 @@
 
     iput v3, v0, LMb/f;->n:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -12229,7 +12229,7 @@
     return-void
 .end method
 
-.method public n1(Lcom/jme3/math/Vector3f;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public n1(Lcom/jme3/math/Vector3f;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -12242,7 +12242,7 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w0()F
 
     move-result v0
 
@@ -12271,73 +12271,73 @@
     move v3, v4
 
     :goto_0
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v0
 
     mul-float/2addr v0, v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v2
 
     mul-float/2addr v2, v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v5
 
     mul-float/2addr v5, v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v3
 
     mul-float/2addr v3, v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v6
 
     mul-float/2addr v6, v2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result v7
 
     mul-float/2addr v7, v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v8
 
     mul-float/2addr v8, v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v0
 
     mul-float/2addr v0, v2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v9
 
     mul-float/2addr v9, v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result v10
 
     mul-float/2addr v10, v2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v2
 
     mul-float/2addr v2, v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result p2
 
@@ -13037,7 +13037,7 @@
     return-object p1
 .end method
 
-.method public p1(Lcom/jme3/math/Vector3f;Lcom/jme3/math/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public p1(Lcom/jme3/math/Vector3f;Lcom/jme3/math/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -13179,7 +13179,7 @@
 
     sub-float v1, v2, v4
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -13187,7 +13187,7 @@
 
     iput v4, v0, LMb/f;->b:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -13195,7 +13195,7 @@
 
     iput v4, v0, LMb/f;->c:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v4
 
@@ -13209,7 +13209,7 @@
 
     iput v4, v0, LMb/f;->e:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v4
 
@@ -13217,7 +13217,7 @@
 
     iput v4, v0, LMb/f;->g:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -13225,7 +13225,7 @@
 
     iput v4, v0, LMb/f;->i:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -13239,7 +13239,7 @@
 
     iput v3, v0, LMb/f;->k:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
@@ -13247,7 +13247,7 @@
 
     iput v3, v0, LMb/f;->l:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -13255,7 +13255,7 @@
 
     iput v3, v0, LMb/f;->m:F
 
-    invoke-virtual/range {p3 .. p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p3 .. p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -13580,7 +13580,7 @@
     return-object v0
 .end method
 
-.method public r0(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public r0(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -13591,11 +13591,11 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->b1(Lcom/engine/Engines/Engine/Vector/Vector3;)F
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->b1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
 
     move-result p1
 
@@ -13603,7 +13603,7 @@
 
     invoke-direct {v1}, LMb/f;-><init>()V
 
-    invoke-virtual {v1, p1, v0}, LMb/f;->D(FLcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v1, p1, v0}, LMb/f;->D(FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-virtual {p0, v1}, LMb/f;->p0(LMb/f;)LMb/f;
 
@@ -13824,7 +13824,7 @@
     return-void
 .end method
 
-.method public s0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public s0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -13839,20 +13839,20 @@
 
     if-nez p2, :cond_0
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -13872,7 +13872,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v2, p0, LMb/f;->g:F
 
@@ -13890,7 +13890,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v2, p0, LMb/f;->l:F
 
@@ -13908,12 +13908,12 @@
 
     add-float/2addr v2, v0
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-object p2
 .end method
 
-.method public s1(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public s1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -13924,15 +13924,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -14189,7 +14189,7 @@
     return-void
 .end method
 
-.method public setScale(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public setScale(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -14201,15 +14201,15 @@
     .end annotation
 
     .line 16
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -14835,7 +14835,7 @@
     return-object v1
 .end method
 
-.method public u0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public u0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -14850,20 +14850,20 @@
 
     if-nez p2, :cond_0
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -14883,7 +14883,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v2, p0, LMb/f;->c:F
 
@@ -14901,7 +14901,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v2, p0, LMb/f;->d:F
 
@@ -14919,12 +14919,12 @@
 
     add-float/2addr v2, v0
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-object p2
 .end method
 
-.method public u1(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public u1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -14935,19 +14935,19 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
     iput v0, p0, LMb/f;->e:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
     iput v0, p0, LMb/f;->k:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -14956,7 +14956,7 @@
     return-void
 .end method
 
-.method public v(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public v(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -14967,7 +14967,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v0
 
@@ -14983,7 +14983,7 @@
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
@@ -14997,7 +14997,7 @@
 
     move-result v3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p1
 
@@ -15082,7 +15082,7 @@
     return-void
 .end method
 
-.method public v0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public v0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -15095,15 +15095,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -15123,7 +15123,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v2, p0, LMb/f;->g:F
 
@@ -15141,7 +15141,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v2, p0, LMb/f;->l:F
 
@@ -15159,7 +15159,7 @@
 
     add-float/2addr v2, v0
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     return-void
 .end method
@@ -15314,7 +15314,7 @@
     return-object v0
 .end method
 
-.method public x(Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+.method public x(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -15331,7 +15331,7 @@
 
     iget v2, p0, LMb/f;->o:F
 
-    invoke-static {p1, v0, v1, v2}, LMb/i;->f(Lcom/engine/Engines/Engine/Vector/Vector3;FFF)Z
+    invoke-static {p1, v0, v1, v2}, LMb/i;->f(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFF)Z
 
     move-result p1
 
@@ -15347,7 +15347,7 @@
     return p1
 .end method
 
-.method public x0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)F
+.method public x0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -15360,15 +15360,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -15392,7 +15392,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     iget v2, p0, LMb/f;->g:F
 
@@ -15414,7 +15414,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     iget v2, p0, LMb/f;->l:F
 
@@ -15436,7 +15436,7 @@
 
     add-float/2addr v2, v3
 
-    invoke-virtual {p2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {p2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     iget p2, p0, LMb/f;->p:F
 
@@ -16287,12 +16287,12 @@
     return-object p2
 .end method
 
-.method public z1()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public z1()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 11
 
-    new-instance v10, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v10}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {v10}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
     iget v0, p0, LMb/f;->b:F
 
@@ -16389,13 +16389,13 @@
 
     move-object v0, v10
 
-    invoke-virtual/range {v0 .. v9}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->L(FFFFFFFFF)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual/range {v0 .. v9}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->L(FFFFFFFFF)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     return-object v10
 
     :cond_1
     :goto_0
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Q0()V
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Q0()V
 
     return-object v10
 .end method

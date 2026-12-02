@@ -89,9 +89,9 @@
 
     iget-object v2, v2, Lx7/e;->d:LD7/f;
 
-    iget-object v1, v1, Lx7/e$c;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, v1, Lx7/e$c;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     float-to-int v1, v1
 
@@ -107,9 +107,9 @@
 
     iget-object v4, v4, Lx7/e$c$a;->a:Lx7/e$c;
 
-    iget-object v4, v4, Lx7/e$c;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v4, v4, Lx7/e$c;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     float-to-int v4, v4
 

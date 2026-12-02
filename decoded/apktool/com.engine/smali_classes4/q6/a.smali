@@ -1,5 +1,5 @@
 .class public Lq6/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -23,30 +23,30 @@
         }
     .end annotation
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>()V
 
     iput-object p1, p0, Lq6/a;->W:Landroid/graphics/Bitmap;
 
     const/4 v0, 0x0
 
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
     return-void
 .end method
 
-.method public static synthetic m1(Lq6/a;Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static synthetic m1(Lq6/a;Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 0
 
-    invoke-static {p0, p1, p2}, Lq6/a;->n1(Lq6/a;Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, p1, p2}, Lq6/a;->n1(Lq6/a;Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static n1(Lq6/a;Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static n1(Lq6/a;Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,19 +63,19 @@
 
     const/high16 p1, 0x3f800000    # 1.0f
 
-    invoke-static {p0, p1, p1}, LL4/a;->m(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, p1, p1}, LL4/a;->m(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->d1()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->d1()V
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->K0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->K0()V
 
     return-object p0
 .end method
@@ -291,7 +291,7 @@
 .method public A0()Landroid/view/View;
     .locals 3
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0111
 
@@ -359,7 +359,7 @@
 .method public E0()V
     .locals 0
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
 
     invoke-static {p0}, Ld8/c;->e0(Ljava/lang/Object;)V
 

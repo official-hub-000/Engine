@@ -65,27 +65,27 @@
 
     sget-object v0, Lcom/google/android/filament/Texture$f;->RGBA8:Lcom/google/android/filament/Texture$f;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     const/4 v2, 0x1
 
-    iput-boolean v2, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean v2, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     iget v3, p0, LHb/h$b;->b:I
 
-    iput v3, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->mipmapLevels:I
+    iput v3, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->mipmapLevels:I
 
-    sget-object v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Clamp:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Clamp:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
-    invoke-virtual {v1, v3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->E0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v1, v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->E0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-static {v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;->t(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)Lcom/google/android/filament/TextureSampler;
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;->t(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)Lcom/google/android/filament/TextureSampler;
 
     move-result-object v10
 
-    new-instance v1, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
 
     iget v6, p0, LHb/h$b;->c:I
 
@@ -111,11 +111,11 @@
 
     move v5, v6
 
-    invoke-direct/range {v4 .. v13}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;-><init>(IILcom/google/android/filament/Texture$e;Lcom/google/android/filament/Texture$k;Lcom/google/android/filament/Texture$b;Lcom/google/android/filament/TextureSampler;IILcom/google/android/filament/Texture$i;)V
+    invoke-direct/range {v4 .. v13}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;-><init>(IILcom/google/android/filament/Texture$e;Lcom/google/android/filament/Texture$k;Lcom/google/android/filament/Texture$b;Lcom/google/android/filament/TextureSampler;IILcom/google/android/filament/Texture$i;)V
 
     iget-object v0, p0, LHb/h$b;->d:LHb/h;
 
-    invoke-virtual {v0, v1}, LHb/b;->b(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;)V
+    invoke-virtual {v0, v1}, LHb/b;->b(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;)V
 
     const/4 v0, 0x0
 

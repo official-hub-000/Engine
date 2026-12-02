@@ -79,7 +79,7 @@
 
     invoke-direct {v1, p0}, LQ5/j$e$a;-><init>(LQ5/j$e;)V
 
-    invoke-static {p1, v0, v1}, Lcom/engine/Activities/Editor/Panels/Files/Utils/a;->d(Landroid/view/View;Ljava/io/File;Lcom/engine/Activities/Editor/Panels/Files/Utils/a$c;)V
+    invoke-static {p1, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/a;->d(Landroid/view/View;Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/a$c;)V
 
     return-void
 .end method

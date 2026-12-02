@@ -42,10 +42,10 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 5
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -83,12 +83,12 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -103,7 +103,7 @@
 
     iget-object v0, p0, Lp7/e$d;->a:Lp7/e;
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     invoke-static {v0, p1}, Lp7/e;->p1(Lp7/e;F)F
 

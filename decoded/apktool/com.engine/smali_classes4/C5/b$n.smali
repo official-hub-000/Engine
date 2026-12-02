@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LC5/b;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LC5/b;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -59,7 +59,7 @@
 
     iget-object v0, p0, LC5/b$n;->a:LC5/b;
 
-    invoke-static {v0}, LC5/b;->I(LC5/b;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v0}, LC5/b;->I(LC5/b;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
@@ -69,7 +69,7 @@
 
     invoke-direct {v2, p0, p3}, LC5/b$n$a;-><init>(LC5/b$n;Lc8/c;)V
 
-    invoke-static {v0, p1, p2, v1, v2}, LN5/f;->I1(Lcom/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
+    invoke-static {v0, p1, p2, v1, v2}, LN5/f;->I1(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
 
     return-void
 .end method

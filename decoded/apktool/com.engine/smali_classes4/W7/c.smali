@@ -48,9 +48,9 @@
     iput v0, p0, LW7/c;->a:I
 
     .line 14
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     const/4 v0, 0x2
 
@@ -91,9 +91,9 @@
     iput v0, p0, LW7/c;->a:I
 
     .line 8
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -133,9 +133,9 @@
     iput v0, p0, LW7/c;->a:I
 
     .line 3
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 

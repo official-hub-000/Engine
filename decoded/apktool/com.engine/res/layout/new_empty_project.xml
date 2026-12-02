@@ -9,9 +9,9 @@
     <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
         <EditText android:textSize="16.0sp" android:textColor="@color/theme_high_text_color" android:textColorHint="@color/theme_mid_text_color" android:id="@id/project_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:hint="nome do projeto..." android:maxLines="1" android:maxEms="64" android:inputType="textPersonName" android:imeOptions="flagNoFullscreen|flagNoExtractUi" android:fontFamily="@font/base_bold" android:backgroundTint="@color/theme_high_icon_tint" />
         <FrameLayout android:id="@id/ad_layout" android:layout_width="match_parent" android:layout_height="100.0dp" android:layout_margin="8.0dp">
-            <com.engine.Activities.Editor.Utils.MaskView.MaskableFrameLayout android:background="@color/theme_card" android:layout_width="match_parent" android:layout_height="match_parent" app:anti_aliasing="false" app:mask="@drawable/editor3d_v2_projects_panel_project_mask" app:porterduffxfermode="DST_IN">
+            <com.itsmagic.engine.Activities.Editor.Utils.MaskView.MaskableFrameLayout android:background="@color/theme_card" android:layout_width="match_parent" android:layout_height="match_parent" app:anti_aliasing="false" app:mask="@drawable/editor3d_v2_projects_panel_project_mask" app:porterduffxfermode="DST_IN">
                 <LinearLayout android:orientation="vertical" android:id="@id/toucharea" android:background="@color/theme_semi_card" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
-            </com.engine.Activities.Editor.Utils.MaskView.MaskableFrameLayout>
+            </com.itsmagic.engine.Activities.Editor.Utils.MaskView.MaskableFrameLayout>
         </FrameLayout>
         <LinearLayout android:gravity="bottom" android:layout_gravity="bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
             <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">

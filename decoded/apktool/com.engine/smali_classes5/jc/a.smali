@@ -25,11 +25,11 @@
 
     new-instance v0, Llc/d;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Unlit/UnlitSimpleBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Unlit/UnlitSimpleBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Unlit/UnlitSimpleBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Unlit/UnlitSimpleBinder;-><init>()V
 
-    invoke-direct {v0, p0, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
+    invoke-direct {v0, p0, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
 
     const/4 p0, 0x0
 

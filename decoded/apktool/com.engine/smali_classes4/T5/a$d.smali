@@ -47,7 +47,7 @@
 
     iget-object v0, p0, LT5/a$d;->a:LT5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->O()LI4/f;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->O()LI4/f;
 
     move-result-object v0
 
@@ -59,7 +59,7 @@
 
     iget-object v0, p0, LT5/a$d;->a:LT5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
 
     move-result v0
 

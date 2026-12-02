@@ -65,7 +65,7 @@
 
     invoke-direct {v1, p0}, LO5/e$i$a;-><init>(LO5/e$i;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->S0(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->S0(Ljava/lang/Runnable;)V
 
     return-void
 .end method

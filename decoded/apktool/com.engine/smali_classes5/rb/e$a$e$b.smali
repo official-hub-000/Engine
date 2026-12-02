@@ -57,13 +57,13 @@
 
     iget-object p1, p1, Lrb/e$a$e;->b:Lrb/e$a;
 
-    iget-object p1, p1, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Panels/Objects/ObjectsPanel;->L1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Objects/ObjectsPanel;->L1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

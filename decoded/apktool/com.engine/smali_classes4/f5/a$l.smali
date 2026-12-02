@@ -26,7 +26,7 @@
 .method static constructor <clinit>()V
     .locals 5
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->values()[Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->values()[Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
     move-result-object v0
 
@@ -39,7 +39,7 @@
     const/4 v1, 0x1
 
     :try_start_0
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Clamp:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Clamp:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
     invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
 
@@ -55,7 +55,7 @@
     :try_start_1
     sget-object v2, Lf5/a$l;->c:[I
 
-    sget-object v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Repeat:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Repeat:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
     invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
 
@@ -69,7 +69,7 @@
     :try_start_2
     sget-object v2, Lf5/a$l;->c:[I
 
-    sget-object v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->MirrorRepeat:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->MirrorRepeat:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
     invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
 
@@ -82,7 +82,7 @@
     .catch Ljava/lang/NoSuchFieldError; {:try_start_2 .. :try_end_2} :catch_2
 
     :catch_2
-    invoke-static {}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->values()[Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->values()[Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     move-result-object v2
 
@@ -93,7 +93,7 @@
     sput-object v2, Lf5/a$l;->b:[I
 
     :try_start_3
-    sget-object v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
 
@@ -107,7 +107,7 @@
     :try_start_4
     sget-object v2, Lf5/a$l;->b:[I
 
-    sget-object v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Linear:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Linear:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
 
@@ -118,7 +118,7 @@
     .catch Ljava/lang/NoSuchFieldError; {:try_start_4 .. :try_end_4} :catch_4
 
     :catch_4
-    invoke-static {}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->values()[Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->values()[Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     move-result-object v2
 
@@ -129,7 +129,7 @@
     sput-object v2, Lf5/a$l;->a:[I
 
     :try_start_5
-    sget-object v3, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->PANORAMA:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->PANORAMA:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     invoke-virtual {v3}, Ljava/lang/Enum;->ordinal()I
 
@@ -143,7 +143,7 @@
     :try_start_6
     sget-object v1, Lf5/a$l;->a:[I
 
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->SIX_FACES:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->SIX_FACES:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
 

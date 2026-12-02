@@ -101,43 +101,43 @@
 
     sget-object v1, Lwa/H;->FLOAT2:Lwa/H;
 
-    const-class v2, Lcom/engine/Engines/Engine/Vector/Vector2;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     sget-object v2, Lwa/H;->FLOAT3:Lwa/H;
 
-    const-class v3, Lcom/engine/Engines/Engine/Vector/Vector3;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     invoke-interface {v0, v3, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     sget-object v3, Lwa/H;->FLOAT4:Lwa/H;
 
-    const-class v4, Lcom/engine/Engines/Engine/Vector/Vector4;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     invoke-interface {v0, v4, v3}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     sget-object v4, Lwa/H;->QUATERNION:Lwa/H;
 
-    const-class v5, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    const-class v5, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     invoke-interface {v0, v5, v4}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     sget-object v5, Lwa/H;->COLOR:Lwa/H;
 
-    const-class v6, Lcom/engine/Engines/Engine/Color/ColorINT;
+    const-class v6, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-interface {v0, v6, v5}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     sget-object v6, Lwa/H;->COLOR_GRADIENT:Lwa/H;
 
-    const-class v7, Lcom/engine/Engines/Engine/Gradient/Gradient;
+    const-class v7, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     invoke-interface {v0, v7, v6}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     sget-object v7, Lwa/H;->MATERIAL:Lwa/H;
 
-    const-class v8, Lcom/engine/Engines/Engine/Material/Material;
+    const-class v8, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     invoke-interface {v0, v8, v7}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -149,7 +149,7 @@
 
     sget-object v9, Lwa/H;->GAME_OBJECT:Lwa/H;
 
-    const-class v10, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    const-class v10, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-interface {v0, v10, v9}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -694,7 +694,7 @@
     return-object p0
 
     :cond_2
-    const-class v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-virtual {v1, p0}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
@@ -713,7 +713,7 @@
     goto/16 :goto_5
 
     :cond_3
-    const-class v1, Lcom/engine/Engines/Engine/Material/Material;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     invoke-virtual {v1, p0}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
@@ -751,7 +751,7 @@
     goto :goto_3
 
     :cond_5
-    const-class v1, Lcom/engine/Engines/Engine/Gradient/Gradient;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     invoke-virtual {v1, p0}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
@@ -1756,77 +1756,77 @@
     goto/16 :goto_1
 
     :cond_b
-    const-class v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-ne p1, v0, :cond_c
 
-    invoke-static {p0}, Lwa/m;->c0(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {p0}, Lwa/m;->c0(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
     return-object p0
 
     :cond_c
-    const-class v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-ne p1, v0, :cond_d
 
-    invoke-static {p0}, Lwa/m;->e0(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p0}, Lwa/m;->e0(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
     return-object p0
 
     :cond_d
-    const-class v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     if-ne p1, v0, :cond_e
 
-    invoke-static {p0}, Lwa/m;->g0(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Vector/Vector4;
+    invoke-static {p0}, Lwa/m;->g0(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     move-result-object p0
 
     return-object p0
 
     :cond_e
-    const-class v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     if-ne p1, v0, :cond_f
 
-    invoke-static {p0}, Lwa/m;->W(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p0}, Lwa/m;->W(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
     return-object p0
 
     :cond_f
-    const-class v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-ne p1, v0, :cond_10
 
-    invoke-static {p0}, Lwa/m;->K(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p0}, Lwa/m;->K(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
     return-object p0
 
     :cond_10
-    const-class v0, Lcom/engine/Engines/Engine/Gradient/Gradient;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     if-ne p1, v0, :cond_11
 
-    invoke-static {p0}, Lwa/m;->P(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-static {p0}, Lwa/m;->P(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object p0
 
     return-object p0
 
     :cond_11
-    const-class v0, Lcom/engine/Engines/Engine/Material/Material;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-ne p1, v0, :cond_12
 
-    invoke-static {p0}, Lwa/m;->T(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {p0}, Lwa/m;->T(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object p0
 
@@ -1844,11 +1844,11 @@
     return-object p0
 
     :cond_13
-    const-class v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-ne p1, v0, :cond_14
 
-    invoke-static {p0}, Lwa/d;->A(Ljava/lang/Object;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p0}, Lwa/d;->A(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
@@ -1861,13 +1861,13 @@
 
     if-ne p1, v0, :cond_16
 
-    invoke-static {p0}, Lwa/m;->c0(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {p0}, Lwa/m;->c0(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
     if-eqz p0, :cond_15
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v1
 
@@ -1879,13 +1879,13 @@
 
     if-ne p1, v0, :cond_18
 
-    invoke-static {p0}, Lwa/m;->e0(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p0}, Lwa/m;->e0(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
     if-eqz p0, :cond_17
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v1
 
@@ -1897,13 +1897,13 @@
 
     if-ne p1, v0, :cond_1a
 
-    invoke-static {p0}, Lwa/m;->g0(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Vector/Vector4;
+    invoke-static {p0}, Lwa/m;->g0(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     move-result-object p0
 
     if-eqz p0, :cond_19
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector4;->G()LJAVARuntime/Vector4;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->G()LJAVARuntime/Vector4;
 
     move-result-object v1
 
@@ -1915,13 +1915,13 @@
 
     if-ne p1, v0, :cond_1c
 
-    invoke-static {p0}, Lwa/m;->W(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p0}, Lwa/m;->W(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
     if-eqz p0, :cond_1b
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
 
     move-result-object v1
 
@@ -1933,13 +1933,13 @@
 
     if-ne p1, v0, :cond_1e
 
-    invoke-static {p0}, Lwa/m;->K(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p0}, Lwa/m;->K(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
     if-eqz p0, :cond_1d
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v1
 
@@ -1951,13 +1951,13 @@
 
     if-ne p1, v0, :cond_20
 
-    invoke-static {p0}, Lwa/m;->P(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-static {p0}, Lwa/m;->P(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object p0
 
     if-eqz p0, :cond_1f
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
 
     move-result-object v1
 
@@ -1969,13 +1969,13 @@
 
     if-ne p1, v0, :cond_22
 
-    invoke-static {p0}, Lwa/m;->T(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {p0}, Lwa/m;->T(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object p0
 
     if-eqz p0, :cond_21
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
 
     move-result-object v1
 
@@ -2074,13 +2074,13 @@
 
     if-ne p1, v0, :cond_2d
 
-    invoke-static {p0}, Lwa/d;->A(Ljava/lang/Object;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p0}, Lwa/d;->A(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
     if-eqz p0, :cond_2c
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v1
 
@@ -2312,20 +2312,20 @@
 
     check-cast p0, LJAVARuntime/Vector2;
 
-    iget-object p0, p0, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p0, p0, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-eqz p0, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector2;->K()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->K()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
     goto :goto_0
 
     :cond_3
-    new-instance p0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
     :goto_0
     return-object p0
@@ -2337,20 +2337,20 @@
 
     check-cast p0, LJAVARuntime/Vector3;
 
-    iget-object p0, p0, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p0, p0, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eqz p0, :cond_5
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->T()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
     goto :goto_1
 
     :cond_5
-    new-instance p0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     :goto_1
     return-object p0
@@ -2362,20 +2362,20 @@
 
     check-cast p0, LJAVARuntime/Vector4;
 
-    iget-object p0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object p0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     if-eqz p0, :cond_7
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector4;->s()Lcom/engine/Engines/Engine/Vector/Vector4;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->s()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     move-result-object p0
 
     goto :goto_2
 
     :cond_7
-    new-instance p0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>()V
 
     :goto_2
     return-object p0
@@ -2387,20 +2387,20 @@
 
     check-cast p0, LJAVARuntime/Quaternion;
 
-    iget-object p0, p0, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object p0, p0, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     if-eqz p0, :cond_9
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->w()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->w()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
     goto :goto_3
 
     :cond_9
-    new-instance p0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
     :goto_3
     return-object p0
@@ -2412,20 +2412,20 @@
 
     check-cast p0, LJAVARuntime/Color;
 
-    iget-object p0, p0, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p0, p0, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz p0, :cond_b
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
     goto :goto_4
 
     :cond_b
-    new-instance p0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     :goto_4
     return-object p0
@@ -2437,14 +2437,14 @@
 
     check-cast p0, LJAVARuntime/ColorGradient;
 
-    iget-object p0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object p0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     if-eqz p0, :cond_d
 
     goto :goto_5
 
     :cond_d
-    invoke-static {v0}, Lwa/m;->P(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-static {v0}, Lwa/m;->P(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object p0
 
@@ -2458,7 +2458,7 @@
 
     check-cast p0, LJAVARuntime/Material;
 
-    iget-object p0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object p0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-object p0
 

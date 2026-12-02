@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.field public a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
 
 # direct methods
@@ -35,15 +35,15 @@
     return-void
 .end method
 
-.method public c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
     .locals 1
 
-    iget-object v0, p0, Lwc/a;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v0, p0, Lwc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     return-object v0
 .end method
 
-.method public d(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+.method public d(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -54,7 +54,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lwc/a;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object p1, p0, Lwc/a;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     return-void
 .end method

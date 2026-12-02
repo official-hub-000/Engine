@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+.field public final synthetic a:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
 .field public final synthetic b:Landroid/content/Context;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lt7/a$v;Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;Landroid/content/Context;)V
+.method public constructor <init>(Lt7/a$v;Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;Landroid/content/Context;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,7 +49,7 @@
 
     iput-object p1, p0, Lt7/a$v$a;->c:Lt7/a$v;
 
-    iput-object p2, p0, Lt7/a$v$a;->a:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    iput-object p2, p0, Lt7/a$v$a;->a:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
     iput-object p3, p0, Lt7/a$v$a;->b:Landroid/content/Context;
 
@@ -75,11 +75,11 @@
 
     iput-boolean v0, p1, La5/e;->a0:Z
 
-    iget-object v0, p0, Lt7/a$v$a;->a:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    iget-object v0, p0, Lt7/a$v$a;->a:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
     iget-object v1, p0, Lt7/a$v$a;->b:Landroid/content/Context;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object v0
 
@@ -99,11 +99,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lt7/a$v$a;->a:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    iget-object v0, p0, Lt7/a$v$a;->a:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
     iget-object v1, p0, Lt7/a$v$a;->b:Landroid/content/Context;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object v0
 
@@ -123,11 +123,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lt7/a$v$a;->a:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    iget-object v0, p0, Lt7/a$v$a;->a:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
     iget-object v1, p0, Lt7/a$v$a;->b:Landroid/content/Context;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object v0
 

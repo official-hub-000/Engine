@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Engines/Graphics/ShaderGraph/C;->values()[Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->values()[Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, Le7/p$r;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, Le7/p$r;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->FLOAT2:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->FLOAT2:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, Le7/p$r;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->FLOAT3:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->FLOAT3:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -81,7 +81,7 @@
     :try_start_3
     sget-object v0, Le7/p$r;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->FLOAT4:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->FLOAT4:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -97,7 +97,7 @@
     :try_start_4
     sget-object v0, Le7/p$r;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->COLOR:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->COLOR:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -113,7 +113,7 @@
     :try_start_5
     sget-object v0, Le7/p$r;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->TEXTURE:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->TEXTURE:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -129,7 +129,7 @@
     :try_start_6
     sget-object v0, Le7/p$r;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->CUBEMAP:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->CUBEMAP:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

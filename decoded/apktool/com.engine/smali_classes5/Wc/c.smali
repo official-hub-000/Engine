@@ -264,7 +264,7 @@
     return-void
 .end method
 
-.method public static g([FLcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public static g([FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -287,14 +287,14 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p1, v0, v1}, LWc/b;->Z(Lcom/engine/Engines/Engine/Quaternion/Quaternion;[FZ)V
+    invoke-static {p1, v0, v1}, LWc/b;->Z(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;[FZ)V
 
     invoke-static {p0, p0, v0}, LWc/c;->f([F[F[F)V
 
     return-void
 .end method
 
-.method public static h([FLcom/engine/Engines/Engine/Quaternion/Quaternion;Z)V
+.method public static h([FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Z)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -317,7 +317,7 @@
 
     check-cast v0, [F
 
-    invoke-static {p1, v0, p2}, LWc/b;->Z(Lcom/engine/Engines/Engine/Quaternion/Quaternion;[FZ)V
+    invoke-static {p1, v0, p2}, LWc/b;->Z(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;[FZ)V
 
     invoke-static {p0, p0, v0}, LWc/c;->f([F[F[F)V
 
@@ -384,7 +384,7 @@
     return-void
 .end method
 
-.method public static k([F[FLcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public static k([F[FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -401,14 +401,14 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p2, p1, v0}, LWc/b;->Z(Lcom/engine/Engines/Engine/Quaternion/Quaternion;[FZ)V
+    invoke-static {p2, p1, v0}, LWc/b;->Z(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;[FZ)V
 
     invoke-static {p0, p0, p1}, LWc/c;->f([F[F[F)V
 
     return-void
 .end method
 
-.method public static l([F[FLcom/engine/Engines/Engine/Quaternion/Quaternion;Z)V
+.method public static l([F[FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Z)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -425,7 +425,7 @@
         }
     .end annotation
 
-    invoke-static {p2, p1, p3}, LWc/b;->Z(Lcom/engine/Engines/Engine/Quaternion/Quaternion;[FZ)V
+    invoke-static {p2, p1, p3}, LWc/b;->Z(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;[FZ)V
 
     invoke-static {p0, p0, p1}, LWc/c;->f([F[F[F)V
 
@@ -524,7 +524,7 @@
     return-void
 .end method
 
-.method public static q([FLcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public static q([FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -537,15 +537,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -571,11 +571,11 @@
 
     invoke-static {p0, v0}, Landroid/opengl/Matrix;->setIdentityM([FI)V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->m1()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->m1()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object v0
 
-    invoke-static {p0, v0}, LWc/c;->g([FLcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-static {p0, v0}, LWc/c;->g([FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     const/high16 v0, 0x3f800000    # 1.0f
 
@@ -719,7 +719,7 @@
     return-void
 .end method
 
-.method public static w([FLcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public static w([FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -732,15 +732,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 

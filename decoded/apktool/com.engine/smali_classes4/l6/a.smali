@@ -169,9 +169,9 @@
     :cond_2
     iget-object v0, p0, Ll6/a;->f:Landroid/widget/EditText;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVALID_EMAIL_WARNING:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVALID_EMAIL_WARNING:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -180,9 +180,9 @@
     goto :goto_1
 
     :cond_3
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->REGISTER_TERMS_AND_CONDITIONS_REJECTED:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->REGISTER_TERMS_AND_CONDITIONS_REJECTED:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -195,9 +195,9 @@
 .method public m()Ljava/lang/String;
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->REGISTER_NEW_ACCOUNT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->REGISTER_NEW_ACCOUNT:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -245,9 +245,9 @@
 
     iput-object v2, p0, Ll6/a;->f:Landroid/widget/EditText;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->VALID_EMAIL_FOR_CONFIRMATION:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->VALID_EMAIL_FOR_CONFIRMATION:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -255,9 +255,9 @@
 
     iget-object v1, p0, Ll6/a;->e:Landroid/widget/CheckBox;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ACCEPT_THE_TERMS_OF_SERVICE:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ACCEPT_THE_TERMS_OF_SERVICE:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -339,9 +339,9 @@
 
     new-instance v2, Landroid/text/SpannableString;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TAP_HERE_TO_READ:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->TAP_HERE_TO_READ:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 

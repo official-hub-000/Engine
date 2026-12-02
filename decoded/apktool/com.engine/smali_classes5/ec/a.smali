@@ -99,7 +99,7 @@
 
     invoke-static {}, Lb9/a;->F()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isAnyEditorCameraRendering()Z
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isAnyEditorCameraRendering()Z
 
     move-result v0
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LGa/J;->l(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;
+    value = LGa/J;->l(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -27,11 +27,11 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Material/Material;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,7 +48,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LGa/J$h;->a:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, LGa/J$h;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -68,9 +68,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGa/J$h;->a:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LGa/J$h;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->E(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->E(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

@@ -47,7 +47,7 @@
 
     iget-object v0, p0, LGb/i$a;->b:LGb/i;
 
-    invoke-static {v0}, LGb/i;->C0(LGb/i;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;
+    invoke-static {v0}, LGb/i;->C0(LGb/i;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;
 
     move-result-object v0
 
@@ -56,11 +56,11 @@
     :try_start_0
     iget-object v0, p0, LGb/i$a;->b:LGb/i;
 
-    invoke-static {v0}, LGb/i;->C0(LGb/i;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;
+    invoke-static {v0}, LGb/i;->C0(LGb/i;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;->destroyImmediate()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -76,7 +76,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, LGb/i;->D0(LGb/i;Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;
+    invoke-static {v0, v1}, LGb/i;->D0(LGb/i;Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;
 
     :cond_0
     return-void

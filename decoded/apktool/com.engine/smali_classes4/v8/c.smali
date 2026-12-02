@@ -19,7 +19,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/Class;)V
+.method public a(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/Class;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -32,7 +32,7 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     const-string v1, "R"
 
@@ -45,7 +45,7 @@
     return-void
 
     :cond_0
-    iget-object p1, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     const-string v0, "_I"
 

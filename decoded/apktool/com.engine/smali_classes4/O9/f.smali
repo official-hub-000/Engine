@@ -209,7 +209,7 @@
     return-void
 .end method
 
-.method public c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.method public c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
     .locals 5
 
     new-instance v0, LO9/j;
@@ -250,7 +250,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v0}, LO9/j;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LO9/j;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 

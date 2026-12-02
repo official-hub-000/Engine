@@ -12,17 +12,17 @@
     return-void
 .end method
 
-.method public static synthetic a(Ljava/lang/Class;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public static synthetic a(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .locals 0
 
-    invoke-static {p0}, LGa/K;->b(Ljava/lang/Class;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {p0}, LGa/K;->b(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static b(Ljava/lang/Class;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public static b(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -38,9 +38,9 @@
             "(",
             "Ljava/lang/Class<",
             "+",
-            "Lcom/engine/Engines/Engine/NoCode/NoCodeNode;",
+            "Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;",
             ">;)",
-            "Lcom/engine/Engines/Engine/NoCode/NoCodeNode;"
+            "Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;"
         }
     .end annotation
 
@@ -59,7 +59,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -97,7 +97,7 @@
             "(",
             "Ljava/lang/Class<",
             "+",
-            "Lcom/engine/Engines/Engine/NoCode/NoCodeNode;",
+            "Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;",
             ">;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",

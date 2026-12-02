@@ -508,7 +508,7 @@
     return v0
 .end method
 
-.method public static e(Ljava/lang/String;JLcom/engine/Activities/Editor/Extensions/AIAgent/q;)Ljava/lang/String;
+.method public static e(Ljava/lang/String;JLcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/q;)Ljava/lang/String;
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -539,17 +539,17 @@
 
     if-lez v1, :cond_0
 
-    new-instance p1, Lcom/engine/Activities/Editor/Extensions/AIAgent/m;
+    new-instance p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/AIAgent/n;->CONTEXT:Lcom/engine/Activities/Editor/Extensions/AIAgent/n;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;->CONTEXT:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;
 
     invoke-virtual {v0}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-direct {p1, p2, v0, v2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/m;-><init>(Lcom/engine/Activities/Editor/Extensions/AIAgent/n;Ljava/lang/String;I)V
+    invoke-direct {p1, p2, v0, v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;-><init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;Ljava/lang/String;I)V
 
-    invoke-interface {p3, p1}, Lcom/engine/Activities/Editor/Extensions/AIAgent/q;->a(Lcom/engine/Activities/Editor/Extensions/AIAgent/m;)V
+    invoke-interface {p3, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/q;->a(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;)V
 
     return-object p0
 
@@ -588,7 +588,7 @@
 
     invoke-direct {v6}, LX3/d;-><init>()V
 
-    new-array v7, v2, [Lcom/engine/Activities/Editor/Extensions/AIAgent/v;
+    new-array v7, v2, [Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;
 
     const/4 v8, 0x0
 
@@ -596,7 +596,7 @@
 
     const-string v6, "Find project file references in the user prompt.\nReturn only a JSON object: {\"mentionedName\":\"project/path/File.ext\"}.\nDo not use placeholder keys like FileName.\nIf the prompt has a script, file, class, or asset name without a full path, call io.find with that name.\nIf no project file is mentioned, return {}."
 
-    invoke-static {v6, v4, v5, v7}, Lcom/engine/Activities/Editor/Extensions/AIAgent/d;->u(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Activities/Editor/Extensions/AIAgent/h;[Lcom/engine/Activities/Editor/Extensions/AIAgent/v;)V
+    invoke-static {v6, v4, v5, v7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/d;->u(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/h;[Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;)V
 
     :try_start_0
     sget-object v4, Ljava/util/concurrent/TimeUnit;->MILLISECONDS:Ljava/util/concurrent/TimeUnit;
@@ -642,22 +642,22 @@
     return-object p0
 
     :cond_1
-    new-instance p2, Lcom/engine/Activities/Editor/Extensions/AIAgent/m;
+    new-instance p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/AIAgent/n;->CONTEXT:Lcom/engine/Activities/Editor/Extensions/AIAgent/n;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;->CONTEXT:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;
 
     invoke-virtual {p1}, Lorg/json/JSONObject;->toString()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-direct {p2, v0, p1, v2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/m;-><init>(Lcom/engine/Activities/Editor/Extensions/AIAgent/n;Ljava/lang/String;I)V
+    invoke-direct {p2, v0, p1, v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;-><init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/n;Ljava/lang/String;I)V
 
-    invoke-interface {p3, p2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/q;->a(Lcom/engine/Activities/Editor/Extensions/AIAgent/m;)V
+    invoke-interface {p3, p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/q;->a(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/m;)V
 
     return-object p0
 
     :cond_2
-    new-instance p0, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
+    new-instance p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
 
     invoke-virtual {v3}, Ljava/util/concurrent/atomic/AtomicReference;->get()Ljava/lang/Object;
 
@@ -665,17 +665,17 @@
 
     check-cast p1, Ljava/lang/String;
 
-    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_3
     :try_start_1
-    new-instance p0, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
+    new-instance p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
 
     const-string p1, "Failed to inspect prompt files: timeout."
 
-    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_1
@@ -688,11 +688,11 @@
 
     invoke-virtual {p0}, Ljava/lang/Thread;->interrupt()V
 
-    new-instance p0, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
+    new-instance p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
 
     const-string p1, "Failed to inspect prompt files: interrupted."
 
-    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
 
     throw p0
 .end method
@@ -1128,20 +1128,20 @@
     return-object v0
 
     :catch_0
-    new-instance p0, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
+    new-instance p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
 
     const-string v0, "Failed to inspect prompt files: invalid response."
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_0
-    new-instance p0, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
+    new-instance p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
 
     const-string v0, "Failed to inspect prompt files: empty response."
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
 
     throw p0
 .end method

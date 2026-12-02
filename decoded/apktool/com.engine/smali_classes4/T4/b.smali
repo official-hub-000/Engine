@@ -1,5 +1,5 @@
 .class public LT4/b;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -27,7 +27,7 @@
 
     const-string v1, "Backups"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 v0, 0x3
 
@@ -39,7 +39,7 @@
 
     iput v0, p0, LT4/b;->a0:I
 
-    invoke-super {p0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     return-void
 .end method
@@ -97,7 +97,7 @@
 
     const v2, 0x3f4ccccd    # 0.8f
 
-    invoke-static {p0, v0, p1, v1, v2}, LL4/a;->h(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)V
+    invoke-static {p0, v0, p1, v1, v2}, LL4/a;->h(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)V
 
     return-void
 .end method
@@ -107,7 +107,7 @@
 .method public A0()Landroid/view/View;
     .locals 6
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c003b
 
@@ -135,7 +135,7 @@
 
     new-instance v1, LT4/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -153,7 +153,7 @@
 
     new-instance v1, LE7/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -184,10 +184,10 @@
     return-object v0
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 1
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v0
 
@@ -197,7 +197,7 @@
 .method public k1()V
     .locals 1
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
 
     iget-object v0, p0, LT4/b;->X:LE7/a;
 
@@ -212,7 +212,7 @@
 .method public l1()V
     .locals 0
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->l1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->l1()V
 
     invoke-virtual {p0}, LT4/b;->q1()V
 
@@ -236,7 +236,7 @@
 
     iget-object v2, v2, LT8/a;->a:LU8/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v3
 

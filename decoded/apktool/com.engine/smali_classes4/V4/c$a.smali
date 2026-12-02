@@ -160,7 +160,7 @@
     return-void
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -171,7 +171,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->S1()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->S1()V
 
     new-instance p1, LV4/c$a$b;
 

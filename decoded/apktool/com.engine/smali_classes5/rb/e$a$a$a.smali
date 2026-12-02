@@ -64,9 +64,9 @@
 
     iget-object p3, p3, Lrb/e$a$a;->b:Lrb/e$a;
 
-    iget-object p3, p3, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p3, p3, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p2
     :try_end_0
@@ -114,19 +114,19 @@
 
     iget-object p3, p3, Lrb/e$a$a;->b:Lrb/e$a;
 
-    iget-object p3, p3, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p3, p3, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v0, p3, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Z0(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)I
+    invoke-virtual {v0, p3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Z0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)I
 
     move-result p3
 
     add-int/lit8 p3, p3, 0x1
 
-    iput-object p1, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     new-instance p1, LXb/a;
 
@@ -134,30 +134,30 @@
 
     iget-object v0, v0, Lrb/e$a$a;->b:Lrb/e$a;
 
-    iget-object v0, v0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {p1, p2, v0, p3}, LXb/a;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
+    invoke-direct {p1, p2, v0, p3}, LXb/a;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/World/b;->d(LXb/a;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/World/b;->d(LXb/a;)V
 
     sget-object p1, Lm8/b;->h:Lr8/f;
 
-    invoke-virtual {p1, p2}, Lr8/f;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, p2}, Lr8/f;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_1
 
     :cond_0
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-virtual {v0, p3}, Lcom/engine/Engines/Engine/World/World;->s(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)I
+    invoke-virtual {v0, p3}, Lcom/itsmagic/engine/Engines/Engine/World/World;->s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)I
 
     move-result p3
 
     add-int/lit8 p3, p3, 0x1
 
-    iput-object p1, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     new-instance p1, LXb/a;
 
@@ -165,21 +165,21 @@
 
     iget-object v0, v0, Lrb/e$a$a;->b:Lrb/e$a;
 
-    iget-object v0, v0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {p1, p2, v0, p3}, LXb/a;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
+    invoke-direct {p1, p2, v0, p3}, LXb/a;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/World/b;->d(LXb/a;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/World/b;->d(LXb/a;)V
 
     sget-object p1, Lm8/b;->h:Lr8/f;
 
-    invoke-virtual {p1, p2}, Lr8/f;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, p2}, Lr8/f;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     :cond_1
     :goto_1
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
@@ -187,7 +187,7 @@
 
     invoke-direct {p2}, LH4/a;-><init>()V
 
-    invoke-virtual {p1, p2}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     return-void
 .end method

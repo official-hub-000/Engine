@@ -247,9 +247,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->setEnabled(Z)V
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->setEnabled(Z)V
 
     add-int/lit8 v1, v1, 0x1
 
@@ -271,7 +271,7 @@
 
     iget-object v0, v0, Lorg/ITsMagic/Atlas/g$a;->d:Lorg/ITsMagic/Atlas/g;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget-object v2, v7, Lorg/ITsMagic/Atlas/g$a$a;->b:Lorg/ITsMagic/Atlas/g$a;
 
@@ -281,9 +281,9 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v1}, Lorg/ITsMagic/Atlas/g;->h(Lorg/ITsMagic/Atlas/g;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0, v1}, Lorg/ITsMagic/Atlas/g;->h(Lorg/ITsMagic/Atlas/g;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget-object v0, v7, Lorg/ITsMagic/Atlas/g$a$a;->b:Lorg/ITsMagic/Atlas/g$a;
 
@@ -313,7 +313,7 @@
 
     check-cast v4, Lch/k;
 
-    invoke-virtual {v4}, Lch/k;->d()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v4}, Lch/k;->d()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
@@ -424,7 +424,7 @@
 
     move-object/from16 v18, v2
 
-    invoke-virtual/range {v9 .. v18}, Lorg/ITsMagic/Atlas/c;->e(LGb/p;Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLorg/ITsMagic/Atlas/c$b;)V
+    invoke-virtual/range {v9 .. v18}, Lorg/ITsMagic/Atlas/c;->e(LGb/p;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLorg/ITsMagic/Atlas/c$b;)V
 
     goto :goto_2
 
@@ -477,7 +477,7 @@
 
     invoke-direct {v10}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v11
 
@@ -541,11 +541,11 @@
     goto :goto_4
 
     :cond_4
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->J()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->J()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->E()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->E()Ljava/lang/String;
 
     move-result-object v10
 
@@ -566,11 +566,11 @@
     goto :goto_3
 
     :goto_4
-    invoke-static {v10}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {v10}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
 
     move-result-object v2
 
-    invoke-static {v2, v0}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->q(Ljava/io/File;Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-static {v2, v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->q(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
 
     iget-object v0, v7, Lorg/ITsMagic/Atlas/g$a$a;->b:Lorg/ITsMagic/Atlas/g$a;
 
@@ -618,7 +618,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v5
 
@@ -682,11 +682,11 @@
     goto :goto_6
 
     :cond_5
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->J()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->J()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->B()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->B()Ljava/lang/String;
 
     move-result-object v2
 
@@ -696,7 +696,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v11
 
@@ -750,7 +750,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v5
 
@@ -796,19 +796,19 @@
 
     :cond_7
     :goto_7
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     const/16 v5, 0x10
 
-    iput v5, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iput v5, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
-    sget-object v5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->RGBA8:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    sget-object v5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->RGBA8:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
-    invoke-virtual {v0, v5}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v0, v5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-static {v1, v3, v0}, LLb/b;->b(LGb/p;Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-static {v1, v3, v0}, LLb/b;->b(LGb/p;Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     move-object v3, v2
 

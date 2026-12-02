@@ -45,11 +45,11 @@
 .method public run()V
     .locals 2
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maximizeGameViewWhenPlay:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->maximizeGameViewWhenPlay:Z
 
     if-eqz v0, :cond_0
 

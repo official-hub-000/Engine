@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIBloom;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIBloom;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,18 +73,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iput-object p1, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;)LJAVARuntime/UIBloom$Quality;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;)LJAVARuntime/UIBloom$Quality;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -107,7 +107,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/UIBloom$Quality;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;
+.method private static ENUMCONVERT(LJAVARuntime/UIBloom$Quality;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -123,7 +123,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;
 
     move-result-object p0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->getBlurRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->getBlurRadius()F
 
     move-result v0
 
@@ -155,9 +155,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->getIntensity()F
 
     move-result v0
 
@@ -171,13 +171,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->getQuality()Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->getQuality()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIBloom;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;)LJAVARuntime/UIBloom$Quality;
+    invoke-static {v0}, LJAVARuntime/UIBloom;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;)LJAVARuntime/UIBloom$Quality;
 
     move-result-object v0
 
@@ -191,9 +191,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->getThreshold()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->getThreshold()F
 
     move-result v0
 
@@ -222,9 +222,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setBlurRadius(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setBlurRadius(F)V
 
     return-void
 .end method
@@ -251,9 +251,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setIntensity(F)V
 
     return-void
 .end method
@@ -280,13 +280,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-static {p1}, LJAVARuntime/UIBloom;->ENUMCONVERT(LJAVARuntime/UIBloom$Quality;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;
+    invoke-static {p1}, LJAVARuntime/UIBloom;->ENUMCONVERT(LJAVARuntime/UIBloom$Quality;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setQuality(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setQuality(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom$f;)V
 
     return-void
 .end method
@@ -313,9 +313,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
+    iget-object v0, p0, LJAVARuntime/UIBloom;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setThreshold(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBloom;->setThreshold(F)V
 
     return-void
 .end method

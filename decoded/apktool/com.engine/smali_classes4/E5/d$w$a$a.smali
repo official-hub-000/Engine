@@ -54,15 +54,15 @@
 
     iget-object p1, p0, LE5/d$w$a$a;->a:LE5/d$w$a;
 
-    iget-object p1, p1, LE5/d$w$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, LE5/d$w$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->destroy()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->destroy()V
 
     sget-object p1, Lm8/b;->h:Lr8/f;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lr8/f;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v0}, Lr8/f;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

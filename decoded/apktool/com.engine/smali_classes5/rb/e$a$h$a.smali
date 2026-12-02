@@ -39,7 +39,7 @@
 
 
 # virtual methods
-.method public b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -52,14 +52,14 @@
 
     new-instance v0, Lrb/e$a$h$a$a;
 
-    invoke-direct {v0, p0, p1}, Lrb/e$a$h$a$a;-><init>(Lrb/e$a$h$a;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v0, p0, p1}, Lrb/e$a$h$a$a;-><init>(Lrb/e$a$h$a;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-static {v0}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -74,7 +74,7 @@
 
     iget-object v0, v0, Lrb/e$a$h;->a:Lrb/e$a;
 
-    iget-object v0, v0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eq p1, v0, :cond_0
 

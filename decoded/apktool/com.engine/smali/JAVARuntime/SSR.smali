@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/SSR;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;)V
+    invoke-direct {p0, v0}, LJAVARuntime/SSR;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iput-object p1, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->getBias()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->getBias()F
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->getMaxDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->getMaxDistance()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->getStride()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->getStride()F
 
     move-result v0
 
@@ -135,9 +135,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->getThickness()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->getThickness()F
 
     move-result v0
 
@@ -166,9 +166,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setBias(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setBias(F)V
 
     return-void
 .end method
@@ -195,9 +195,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setMaxDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setMaxDistance(F)V
 
     return-void
 .end method
@@ -224,9 +224,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setStride(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setStride(F)V
 
     return-void
 .end method
@@ -253,9 +253,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
+    iget-object v0, p0, LJAVARuntime/SSR;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setThickness(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSR;->setThickness(F)V
 
     return-void
 .end method

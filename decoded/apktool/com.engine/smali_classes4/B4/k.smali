@@ -70,7 +70,7 @@
 
 .field public final h:LB4/m;
 
-.field public final i:Lcom/engine/Engines/Engine/Modules/UpdateModule;
+.field public final i:Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
 
 
 # direct methods
@@ -137,7 +137,7 @@
 
     invoke-direct {v0, p0}, LB4/k$d;-><init>(LB4/k;)V
 
-    iput-object v0, p0, LB4/k;->i:Lcom/engine/Engines/Engine/Modules/UpdateModule;
+    iput-object v0, p0, LB4/k;->i:Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
 
     iput-object p1, p0, LB4/k;->b:Ljava/lang/String;
 
@@ -275,7 +275,7 @@
 .method public static K()V
     .locals 1
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->b0()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->b0()Z
 
     move-result v0
 
@@ -288,7 +288,7 @@
 
     invoke-direct {v0}, LB4/k$b;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     return-void
 .end method
@@ -335,10 +335,10 @@
     return-void
 .end method
 
-.method public static synthetic f(LB4/k;)Lcom/engine/Engines/Engine/Modules/UpdateModule;
+.method public static synthetic f(LB4/k;)Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
     .locals 0
 
-    iget-object p0, p0, LB4/k;->i:Lcom/engine/Engines/Engine/Modules/UpdateModule;
+    iget-object p0, p0, LB4/k;->i:Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
 
     return-object p0
 .end method
@@ -453,7 +453,7 @@
     return-object v0
 
     :cond_0
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v0
 
@@ -558,7 +558,7 @@
 
     iget-object v1, p0, LB4/k;->b:Ljava/lang/String;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -615,21 +615,21 @@
 
     move-object/from16 v0, p3
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v1
 
     if-eqz v1, :cond_3
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/engine/Engines/Engine/Settings/VCSSettings;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;
 
     move-result-object v1
 
-    iget-boolean v1, v1, Lcom/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
+    iget-boolean v1, v1, Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
 
     if-eqz v1, :cond_3
 
-    invoke-static {}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
 
     move-result v1
 
@@ -639,7 +639,7 @@
 
     iget-object v2, v1, LB4/k;->b:Ljava/lang/String;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     invoke-virtual/range {p0 .. p0}, LB4/k;->B()Ljava/util/List;
 
@@ -729,7 +729,7 @@
 
     move-result v2
 
-    const-class v14, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    const-class v14, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
     if-eqz v2, :cond_1
 
@@ -747,7 +747,7 @@
 
     move-object v5, v2
 
-    check-cast v5, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    check-cast v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
     if-eqz v5, :cond_1
 
@@ -763,7 +763,7 @@
 
     move-object v7, v11
 
-    invoke-direct/range {v2 .. v7}, LB4/k$g;-><init>(LB4/k;Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;Ljava/io/File;Ljava/lang/String;)V
+    invoke-direct/range {v2 .. v7}, LB4/k$g;-><init>(LB4/k;Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;Ljava/io/File;Ljava/lang/String;)V
 
     invoke-interface {v0, v15}, LB4/k$j;->a(LB4/d;)V
 
@@ -864,7 +864,7 @@
 
     move-object v5, v3
 
-    check-cast v5, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    check-cast v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
     if-eqz v5, :cond_2
 
@@ -884,7 +884,7 @@
 
     move-object/from16 v8, p1
 
-    invoke-direct/range {v2 .. v8}, LB4/k$h;-><init>(LB4/k;Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;Ljava/io/File;Ljava/lang/String;Ljava/io/File;)V
+    invoke-direct/range {v2 .. v8}, LB4/k$h;-><init>(LB4/k;Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;Ljava/io/File;Ljava/lang/String;Ljava/io/File;)V
 
     invoke-interface {v0, v12}, LB4/k$j;->a(LB4/d;)V
 
@@ -913,7 +913,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
 
     move-result-object v0
 
@@ -961,21 +961,21 @@
         }
     .end annotation
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
     if-eqz v0, :cond_5
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/engine/Engines/Engine/Settings/VCSSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
 
     if-eqz v0, :cond_5
 
-    invoke-static {}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
 
     move-result v0
 
@@ -991,7 +991,7 @@
 
     iget-object v2, p0, LB4/k;->b:Ljava/lang/String;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1147,25 +1147,25 @@
 
     invoke-direct {v3, v4}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    new-instance v4, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    new-instance v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-direct {v4}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;-><init>()V
 
-    invoke-virtual {v4, p3}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->h(Ljava/lang/String;)V
+    invoke-virtual {v4, p3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->h(Ljava/lang/String;)V
 
-    invoke-virtual {v4, v2}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->g(Ljava/lang/String;)V
+    invoke-virtual {v4, v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->g(Ljava/lang/String;)V
 
-    invoke-virtual {v4, v0}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->i(Ljava/lang/String;)V
+    invoke-virtual {v4, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->i(Ljava/lang/String;)V
 
     invoke-virtual {p1}, Ljava/io/File;->length()J
 
     move-result-wide v5
 
-    invoke-virtual {v4, v5, v6}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->l(J)V
+    invoke-virtual {v4, v5, v6}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->l(J)V
 
-    invoke-virtual {v4, p2}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->j(I)V
+    invoke-virtual {v4, p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->j(I)V
 
-    invoke-virtual {v4, p4}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->k(Ljava/lang/String;)V
+    invoke-virtual {v4, p4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->k(Ljava/lang/String;)V
 
     invoke-static {}, Ln8/a;->m()Lcom/google/gson/Gson;
 
@@ -1243,7 +1243,7 @@
 
     iget-object v0, p0, LB4/k;->b:Ljava/lang/String;
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1323,7 +1323,7 @@
 
     const/4 v0, 0x3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
 
     move-result-object v1
 
@@ -1352,31 +1352,31 @@
 
     iput v0, p0, LB4/k;->g:F
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v1
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/engine/Engines/Engine/Settings/VCSSettings;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;
 
     move-result-object v2
 
-    iget-boolean v2, v2, Lcom/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
+    iget-boolean v2, v2, Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
 
     if-eqz v2, :cond_2
 
-    invoke-static {}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
 
     move-result v2
 
     if-nez v2, :cond_2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/engine/Engines/Engine/Settings/VCSSettings;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Settings/VCSSettings;->maximumVCSDiskUsage:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;->maximumVCSDiskUsage:I
 
     int-to-float v1, v1
 
@@ -1458,13 +1458,13 @@
 
     move-result-object v8
 
-    const-class v9, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    const-class v9, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
     invoke-virtual {v7, v8, v9}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v7
 
-    check-cast v7, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    check-cast v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
     if-eqz v7, :cond_0
 
@@ -1476,7 +1476,7 @@
 
     new-instance v9, Ljava/io/File;
 
-    invoke-virtual {v7}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
 
     move-result-object v7
 
@@ -1646,7 +1646,7 @@
 
     iget-object v2, p0, LB4/k;->b:Ljava/lang/String;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1806,9 +1806,9 @@
 .method public w()V
     .locals 1
 
-    iget-object v0, p0, LB4/k;->i:Lcom/engine/Engines/Engine/Modules/UpdateModule;
+    iget-object v0, p0, LB4/k;->i:Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Modules/UpdateModule;->b()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;->b()V
 
     return-void
 .end method
@@ -1816,21 +1816,21 @@
 .method public final x()V
     .locals 2
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/engine/Engines/Engine/Settings/VCSSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
 
     move-result v0
 

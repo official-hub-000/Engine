@@ -9,7 +9,7 @@
         value = {
             "Ljava/util/Map<",
             "LKc/b;",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;"
         }
     .end annotation
@@ -19,10 +19,10 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             "Ljava/util/Map<",
             "LKc/b;",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;>;"
         }
     .end annotation
@@ -52,7 +52,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LKc/b;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LKc/b;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -90,7 +90,7 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eqz v1, :cond_1
 
@@ -100,21 +100,21 @@
     const/4 v1, 0x0
 
     :goto_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v2
 
     if-ge v1, v2, :cond_3
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object v3
 
-    invoke-virtual {v3, p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->s(LKc/b;)Z
+    invoke-virtual {v3, p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->s(LKc/b;)Z
 
     move-result v3
 
@@ -144,7 +144,7 @@
     throw p1
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LKc/b;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LKc/b;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -165,14 +165,14 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
     return-object v0
 
     :cond_0
-    invoke-static {p1, p2}, Lrb/e;->l(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LKc/b;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p1, p2}, Lrb/e;->l(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LKc/b;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 

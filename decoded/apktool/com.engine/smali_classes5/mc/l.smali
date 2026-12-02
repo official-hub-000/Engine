@@ -7,7 +7,7 @@
 .method public abstract a()V
 .end method
 
-.method public abstract b(Lcom/engine/Engines/Engine/Material/Material;Ljava/util/List;)V
+.method public abstract b(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/util/List;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,
@@ -22,9 +22,9 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;",
             ">;)V"
         }
     .end annotation
@@ -44,7 +44,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;",
             ">;)V"
         }
     .end annotation
@@ -53,7 +53,7 @@
 .method public abstract copy()Lmc/l;
 .end method
 
-.method public abstract d()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public abstract d()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 .end method
 
 .method public abstract e()Ljava/lang/String;
@@ -79,11 +79,11 @@
     .end annotation
 .end method
 
-.method public abstract j()Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+.method public abstract j()Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;",
             ">()TT;"
         }
     .end annotation

@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;Lcom/engine/Engines/Engine/NoCode/NoCodeData;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Z
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -27,11 +27,11 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LOa/b;->b(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;Lcom/engine/Engines/Engine/NoCode/NoCodeData;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p0, p1, p2}, LOa/b;->b(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
-    invoke-static {p0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result p1
 
@@ -42,17 +42,17 @@
     return p2
 
     :cond_0
-    const-class p1, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Characterbody;
+    const-class p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Characterbody;
 
-    invoke-virtual {p0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->l0(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->l0(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Characterbody;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Characterbody;
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Characterbody;->isGrounded()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Characterbody;->isGrounded()Z
 
     move-result p0
 

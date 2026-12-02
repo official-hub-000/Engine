@@ -51,7 +51,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -87,19 +87,19 @@
 
     iget-object v2, v2, LQ5/j$f;->a:Ljava/lang/String;
 
-    new-instance v3, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-direct {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;-><init>()V
+    invoke-direct {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;-><init>()V
 
-    iput-object v2, v3, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->file:Ljava/lang/String;
+    iput-object v2, v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->file:Ljava/lang/String;
 
-    invoke-virtual {v3, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setDestroyOnFinish(Z)V
+    invoke-virtual {v3, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setDestroyOnFinish(Z)V
 
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v1, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     iget-object v2, p0, LQ5/j$f$a;->b:LQ5/j$f;
 
@@ -123,7 +123,7 @@
 
     move-result-object v0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->A1()Lcom/google/gson/JsonElement;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->A1()Lcom/google/gson/JsonElement;
 
     move-result-object v1
 

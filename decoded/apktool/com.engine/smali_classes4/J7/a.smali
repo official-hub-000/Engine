@@ -40,7 +40,7 @@
     return-void
 .end method
 
-.method public static B1()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static B1()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 6
 
     new-instance v0, LJ7/a;
@@ -71,11 +71,11 @@
 
     sub-float/2addr v5, v3
 
-    invoke-static {v0, v4, v5, v1, v2}, LL4/a;->n(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FFFF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, v4, v5, v1, v2}, LL4/a;->n(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;FFFF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     return-object v0
 .end method

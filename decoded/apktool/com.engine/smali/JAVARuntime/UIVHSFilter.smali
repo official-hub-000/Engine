@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 7
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIVHSFilter;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIVHSFilter;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;)V
 
     return-void
 .end method
@@ -50,12 +50,12 @@
     invoke-direct {p0}, LJAVARuntime/Component;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -70,16 +70,16 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iput-object p1, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -93,9 +93,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getColorBleed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getColorBleed()F
 
     move-result v0
 
@@ -109,9 +109,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getDesaturation()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getDesaturation()F
 
     move-result v0
 
@@ -125,9 +125,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getDistortion()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getDistortion()F
 
     move-result v0
 
@@ -141,9 +141,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getIntensity()F
 
     move-result v0
 
@@ -157,9 +157,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getNoiseStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getNoiseStrength()F
 
     move-result v0
 
@@ -173,9 +173,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getScanlineStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getScanlineStrength()F
 
     move-result v0
 
@@ -189,9 +189,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTime()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTime()F
 
     move-result v0
 
@@ -205,9 +205,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTrackingBandHeight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTrackingBandHeight()F
 
     move-result v0
 
@@ -221,9 +221,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTrackingNoise()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTrackingNoise()F
 
     move-result v0
 
@@ -237,9 +237,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTrackingSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTrackingSpeed()F
 
     move-result v0
 
@@ -253,9 +253,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTrackingStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->getTrackingStrength()F
 
     move-result v0
 
@@ -284,9 +284,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setColorBleed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setColorBleed(F)V
 
     return-void
 .end method
@@ -313,9 +313,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setDesaturation(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setDesaturation(F)V
 
     return-void
 .end method
@@ -342,9 +342,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setDistortion(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setDistortion(F)V
 
     return-void
 .end method
@@ -371,9 +371,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setIntensity(F)V
 
     return-void
 .end method
@@ -400,9 +400,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setNoiseStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setNoiseStrength(F)V
 
     return-void
 .end method
@@ -429,9 +429,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setScanlineStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setScanlineStrength(F)V
 
     return-void
 .end method
@@ -458,9 +458,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTime(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTime(F)V
 
     return-void
 .end method
@@ -487,9 +487,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTrackingBandHeight(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTrackingBandHeight(F)V
 
     return-void
 .end method
@@ -516,9 +516,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTrackingNoise(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTrackingNoise(F)V
 
     return-void
 .end method
@@ -545,9 +545,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTrackingSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTrackingSpeed(F)V
 
     return-void
 .end method
@@ -574,9 +574,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
+    iget-object v0, p0, LJAVARuntime/UIVHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTrackingStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIVHSFilter;->setTrackingStrength(F)V
 
     return-void
 .end method

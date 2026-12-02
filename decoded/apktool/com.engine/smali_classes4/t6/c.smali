@@ -4,11 +4,11 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+.field public a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -21,17 +21,17 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lt6/c;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object p1, p0, Lt6/c;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+.method public a()Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
     .locals 1
 
-    iget-object v0, p0, Lt6/c;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iget-object v0, p0, Lt6/c;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     return-object v0
 .end method

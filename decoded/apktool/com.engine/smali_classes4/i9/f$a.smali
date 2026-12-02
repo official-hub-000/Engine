@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Li9/f;->u(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    value = Li9/f;->u(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Li9/f$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p1, p0, Li9/f$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -55,7 +55,7 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Li9/f$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v1, p0, Li9/f$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-virtual {v0, v1}, Lea/a;->remove(Ljava/lang/Object;)Z
 

@@ -282,7 +282,7 @@
     throw v0
 .end method
 
-.method public static c(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/String;ILjava/io/File;LB8/c;)Z
+.method public static c(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/String;ILjava/io/File;LB8/c;)Z
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -332,11 +332,11 @@
     const/4 p3, 0x0
 
     :try_start_0
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->d()Lcom/engine/Engines/Engine/Settings/JavaSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->d()Lcom/itsmagic/engine/Engines/Engine/Settings/JavaSettings;
 
     move-result-object v0
 
@@ -344,7 +344,7 @@
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/JavaSettings;->d()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/JavaSettings;->d()Z
 
     move-result v2
 
@@ -371,7 +371,7 @@
 
     invoke-interface {v1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/JavaSettings;->f()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/JavaSettings;->f()Z
 
     move-result v2
 
@@ -384,7 +384,7 @@
     invoke-interface {v1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_1
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/JavaSettings;->e()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/JavaSettings;->e()Z
 
     move-result v2
 
@@ -397,7 +397,7 @@
     invoke-interface {v1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_2
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/JavaSettings;->c()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/JavaSettings;->c()Z
 
     move-result v0
 
@@ -474,7 +474,7 @@
 
     if-eqz p0, :cond_5
 
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v4
 
@@ -493,7 +493,7 @@
 
     new-instance v5, LB8/b$a;
 
-    invoke-direct {v5, p0, p4, p2, p1}, LB8/b$a;-><init>(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v5, p0, p4, p2, p1}, LB8/b$a;-><init>(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/io/File;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v3, p5, v4, v5}, LC8/h;->a(LB8/c;Ljava/util/List;LB8/a;)Z
 
@@ -506,7 +506,7 @@
     :cond_6
     if-eqz p0, :cond_7
 
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v3
 
@@ -936,7 +936,7 @@
     return-void
 .end method
 
-.method public static f(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/String;)V
+.method public static f(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/String;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -980,7 +980,7 @@
 
     invoke-direct {v7, v1}, LB8/c;-><init>(Ljava/lang/String;)V
 
-    iput-object p0, v7, LB8/c;->d:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object p0, v7, LB8/c;->d:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     invoke-static {v6}, LRc/o;->c(Ljava/io/File;)Ljava/lang/String;
 
@@ -1000,7 +1000,7 @@
     if-eqz p0, :cond_0
 
     :try_start_1
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v0
 
@@ -1031,13 +1031,13 @@
 
     move-object v5, v7
 
-    invoke-static/range {v0 .. v5}, LB8/b;->c(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/String;ILjava/io/File;LB8/c;)Z
+    invoke-static/range {v0 .. v5}, LB8/b;->c(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/String;ILjava/io/File;LB8/c;)Z
 
     move-result v0
 
     if-eqz p0, :cond_1
 
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v1
     :try_end_1

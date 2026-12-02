@@ -154,13 +154,13 @@
 
     sget-object v0, LAc/a;->v:LAc/a$e;
 
-    invoke-virtual {v0}, LAc/a$e;->e()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, LAc/a$e;->e()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -184,13 +184,13 @@
 
     sget-object v0, LAc/a;->v:LAc/a$e;
 
-    invoke-virtual {v0}, LAc/a$e;->f()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, LAc/a$e;->f()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 

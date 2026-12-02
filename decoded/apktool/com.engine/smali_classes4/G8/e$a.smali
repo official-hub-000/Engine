@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LG8/e;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lmd/b;
+    value = LG8/e;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lmd/b;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public final synthetic b:LG8/e;
 
 
 # direct methods
-.method public constructor <init>(LG8/e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public constructor <init>(LG8/e;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LG8/e$a;->b:LG8/e;
 
-    iput-object p2, p0, LG8/e$a;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p2, p0, LG8/e$a;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -71,9 +71,9 @@
 
     move-result-object p1
 
-    iget-object v0, p0, LG8/e$a;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, LG8/e$a;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 

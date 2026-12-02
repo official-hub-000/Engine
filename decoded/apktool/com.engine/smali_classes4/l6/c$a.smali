@@ -77,11 +77,11 @@
 
     iget-object p2, p0, Ll6/c$a;->c:Ll6/c;
 
-    invoke-static {p2}, Ll6/c;->z(Ll6/c;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {p2}, Ll6/c;->z(Ll6/c;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
 
     move-result-object p2
 

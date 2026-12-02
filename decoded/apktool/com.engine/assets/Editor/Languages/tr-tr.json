@@ -94,7 +94,7 @@
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_TITTLE": "Uygulama paket kimliğini seçin",
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_TEXT": "Bu alan kurulum sırasında kullanılan Android app id değerini belirler. Farklı paket kimlikleri, dışa aktarılan birden fazla APK'nin aynı cihazda birlikte bulunmasına izin verir.",
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_LABEL": "Paket kimliği",
-    "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_HINT": "com.engine.myproject",
+    "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_HINT": "com.itsmagic.myproject",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_TITTLE": "Gelişmiş dışa aktarma ayarları",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_TEXT": "APK oluşturmadan önce isteğe bağlı dışa aktarma adımlarını ayarlayın.",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_VULKAN_SHADER_PRECACHE": "Vulkan shader pre-cache oluştur",

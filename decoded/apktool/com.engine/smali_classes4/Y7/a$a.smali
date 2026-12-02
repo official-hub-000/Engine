@@ -55,11 +55,11 @@
 
     iget-object p1, p0, LY7/a$a;->b:LY7/a;
 
-    invoke-static {p1}, LY7/a;->a(LY7/a;)Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    invoke-static {p1}, LY7/a;->a(LY7/a;)Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->d()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->d()Ljava/lang/String;
 
     move-result-object p1
 

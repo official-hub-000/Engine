@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIHorizontalScrollView;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIHorizontalScrollView;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
+    iput-object p1, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
+    iget-object v0, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->getScroll()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->getScroll()I
 
     move-result v0
 
@@ -104,9 +104,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
+    iget-object v0, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->getSensitivity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->getSensitivity()F
 
     move-result v0
 
@@ -135,9 +135,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
+    iget-object v0, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->setScroll(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->setScroll(I)V
 
     return-void
 .end method
@@ -164,9 +164,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
+    iget-object v0, p0, LJAVARuntime/UIHorizontalScrollView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->setSensitivity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHorizontalScrollView;->setSensitivity(F)V
 
     return-void
 .end method

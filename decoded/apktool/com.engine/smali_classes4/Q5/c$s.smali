@@ -111,7 +111,7 @@
 
     iget-object v0, p0, LQ5/c$s;->c:Landroid/content/Context;
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -181,7 +181,7 @@
 
     const-string p1, "NEW_FOLDER"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     iget-object p1, p0, LQ5/c$s;->e:LQ5/l;
 

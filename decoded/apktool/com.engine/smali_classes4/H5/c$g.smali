@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LH5/c;->k(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+    value = LH5/c;->k(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

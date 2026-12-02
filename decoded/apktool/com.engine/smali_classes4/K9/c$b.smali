@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LK9/c;->x(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;ILjava/util/List;Z)V
+    value = LK9/c;->x(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;LO9/n;LO9/e;[FLK9/e;ILjava/util/List;Z)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

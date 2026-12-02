@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/CustomAmbientLight;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;)V
+    invoke-direct {p0, v0}, LJAVARuntime/CustomAmbientLight;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+    iput-object p1, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->getAmbientLightResolutionID()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->getAmbientLightResolutionID()I
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->getLux()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->getLux()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->isAmbientLight()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->isAmbientLight()Z
 
     move-result v0
 
@@ -150,9 +150,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->setAmbientLight(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->setAmbientLight(Z)V
 
     return-void
 .end method
@@ -179,9 +179,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->setAmbientLightResolutionID(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->setAmbientLightResolutionID(I)V
 
     return-void
 .end method
@@ -208,9 +208,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
+    iget-object v0, p0, LJAVARuntime/CustomAmbientLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->setLux(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomAmbientLight;->setLux(F)V
 
     return-void
 .end method

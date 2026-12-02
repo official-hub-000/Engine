@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lla/m;->b(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;)LW5/b;
+    value = Lla/m;->b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)LW5/b;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public final synthetic b:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -43,9 +43,9 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lla/m$a;->a:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, Lla/m$a;->a:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iput-object p2, p0, Lla/m$a;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p2, p0, Lla/m$a;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

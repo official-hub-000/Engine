@@ -21,7 +21,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -33,12 +33,12 @@
     .end annotation
 
     .line 2
-    invoke-direct {p0, p1}, LX7/a;-><init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)V
+    invoke-direct {p0, p1}, LX7/a;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -50,7 +50,7 @@
     .end annotation
 
     .line 3
-    invoke-direct {p0, p1}, LX7/a;-><init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    invoke-direct {p0, p1}, LX7/a;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 
     return-void
 .end method

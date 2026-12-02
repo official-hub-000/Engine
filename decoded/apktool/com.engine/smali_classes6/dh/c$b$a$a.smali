@@ -103,13 +103,13 @@
 
     iget-object v1, v1, Ldh/c$b;->a:Ldh/c$e;
 
-    iget-object v0, v0, Ldh/c$b$a;->a:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v0, v0, Ldh/c$b$a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
-    invoke-interface {v1, v0}, Ldh/c$e;->b(Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
+    invoke-interface {v1, v0}, Ldh/c$e;->b(Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
 
     iget-object v0, v8, Ldh/c$b$a$a;->a:Ldh/c$b$a;
 
-    iget-object v13, v0, Ldh/c$b$a;->a:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v13, v0, Ldh/c$b$a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
     iget-object v0, v0, Ldh/c$b$a;->b:Ldh/c$b;
 
@@ -131,7 +131,7 @@
 
     invoke-direct/range {v0 .. v7}, Ldh/c$b$a$a$b;-><init>(Ldh/c$b$a$a;Ljava/util/concurrent/atomic/AtomicBoolean;LG7/a;LRc/N;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicInteger;LJAVARuntime/AtomicFloat;)V
 
-    invoke-static {v13, v14, v15}, Lorg/ITsMagic/ModelImporter/NativeModelImporter;->startImportOf(Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;Ljava/io/File;Ldh/a;)V
+    invoke-static {v13, v14, v15}, Lorg/ITsMagic/ModelImporter/NativeModelImporter;->startImportOf(Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;Ljava/io/File;Ldh/a;)V
 
     return-void
 .end method

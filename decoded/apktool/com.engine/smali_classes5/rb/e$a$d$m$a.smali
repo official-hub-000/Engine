@@ -69,9 +69,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {p1}, Lrb/e;->j(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {p1}, Lrb/e;->j(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

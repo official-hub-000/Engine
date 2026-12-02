@@ -25,7 +25,7 @@
 
 .field public b:Ljava/lang/String;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
 .field public d:Lcom/google/android/filament/filamat/MaterialBuilder;
 
@@ -354,7 +354,7 @@
 
     invoke-virtual {p1}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    new-instance v0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance v1, Lcom/google/android/filament/Material$b;
 
@@ -368,9 +368,9 @@
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
-    iput-object v0, p0, Lnc/e$a;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iput-object v0, p0, Lnc/e$a;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     const/4 p1, 0x1
 
@@ -432,13 +432,13 @@
 
     new-instance v0, Lnc/e;
 
-    iget-object v1, p0, Lnc/e$a;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iget-object v1, p0, Lnc/e$a;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     iget-object v2, p0, Lnc/e$a;->e:Ljava/util/List;
 
     iget-object v3, p0, Lnc/e$a;->f:Ljava/util/List;
 
-    invoke-direct {v0, v1, v2, v3}, Lnc/e;-><init>(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;Ljava/util/List;Ljava/util/List;)V
+    invoke-direct {v0, v1, v2, v3}, Lnc/e;-><init>(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;Ljava/util/List;Ljava/util/List;)V
 
     return-object v0
 .end method
@@ -1093,7 +1093,7 @@
 
     invoke-virtual {p1}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    new-instance p2, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance v0, Lcom/google/android/filament/Material$b;
 
@@ -1107,9 +1107,9 @@
 
     move-result-object p1
 
-    invoke-direct {p2, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {p2, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
-    iput-object p2, p0, Lnc/e$a;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iput-object p2, p0, Lnc/e$a;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     const/4 p1, 0x1
 

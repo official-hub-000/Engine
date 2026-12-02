@@ -1,5 +1,5 @@
 .class public LK6/e;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -92,7 +92,7 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {p0, v2, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 9
     iput-object v2, p0, LK6/e;->b0:LV7/l;
@@ -120,7 +120,7 @@
     const/4 v0, 0x0
 
     .line 14
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     return-void
 .end method
@@ -137,7 +137,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Lb9/a;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Lb9/a;)V
 
     const/4 p1, 0x0
 
@@ -167,7 +167,7 @@
     const/4 p1, 0x0
 
     .line 7
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     return-void
 .end method
@@ -258,7 +258,7 @@
 
     invoke-direct {v2}, LK6/e;-><init>()V
 
-    invoke-static {v2, v0, v1}, LL4/a;->m(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v2, v0, v1}, LL4/a;->m(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method
@@ -735,7 +735,7 @@
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v4}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
 
     move-result v2
 
@@ -767,7 +767,7 @@
 .method public A0()Landroid/view/View;
     .locals 6
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c017d
 
@@ -854,7 +854,7 @@
 
     new-instance v1, Landroid/graphics/drawable/BitmapDrawable;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
@@ -1035,12 +1035,12 @@
 
     iput-object v0, p0, LK6/e;->i0:Landroid/graphics/Bitmap;
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
 
     return-void
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 1
 
     new-instance v0, LK6/e;
@@ -1053,7 +1053,7 @@
 .method public k1()V
     .locals 3
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
 
     iget-object v0, p0, LK6/e;->h0:LK6/c;
 
@@ -1092,7 +1092,7 @@
 
     new-instance v0, Landroid/graphics/drawable/BitmapDrawable;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 

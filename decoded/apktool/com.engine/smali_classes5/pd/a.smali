@@ -1095,19 +1095,19 @@
 
     sget-object v0, Lm8/b;->f:LT8/a;
 
-    iget-object v1, v0, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object v1, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
 
     move-result-object v1
 
     if-eqz v1, :cond_0
 
-    iget-object v0, v0, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object v0, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
 
     move-result-object v0
 

@@ -18,7 +18,7 @@
 .method public abstract a()V
 .end method
 
-.method public abstract b(Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
+.method public abstract b(Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

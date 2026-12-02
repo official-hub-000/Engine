@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -55,9 +55,9 @@
 
     iget-object v0, p0, LN5/j$d$a;->a:LN5/j$d;
 
-    iget-object v0, v0, LN5/j$d;->b:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object v0, v0, LN5/j$d;->b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Gradient/Entry;->e(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->e(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object p1, p0, LN5/j$d$a;->a:LN5/j$d;
 
@@ -69,13 +69,13 @@
 
     iget-object v0, p0, LN5/j$d$a;->a:LN5/j$d;
 
-    iget-object v0, v0, LN5/j$d;->b:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object v0, v0, LN5/j$d;->b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Entry;->c()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->c()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setBackgroundColor(I)V
 

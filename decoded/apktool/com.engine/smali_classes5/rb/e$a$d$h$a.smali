@@ -60,13 +60,13 @@
 
     iget-object v0, v0, Lrb/e$a$d;->b:Lrb/e$a;
 
-    iget-object v0, v0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-virtual {p1}, Lsd/b;->f()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-static {v0, p1}, Lrb/e;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;)V
+    invoke-static {v0, p1}, Lrb/e;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

@@ -12,7 +12,7 @@
 
 
 # static fields
-.field public static final a:Ljava/lang/String; = "com.engine.vision"
+.field public static final a:Ljava/lang/String; = "com.itsmagic.vision"
 
 .field public static b:Landroid/os/Vibrator;
 
@@ -409,7 +409,7 @@
 .method public static j()V
     .locals 1
 
-    const-string v0, "com.engine2"
+    const-string v0, "com.itsmagic.engine2"
 
     invoke-static {v0}, LRc/i;->l(Ljava/lang/String;)V
 

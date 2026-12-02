@@ -106,7 +106,7 @@
     return-void
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -117,67 +117,67 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1, v1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
+    invoke-virtual {v0, v1, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S3()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S3()V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     move-result-object v0
 
     const/high16 v2, 0x3f800000    # 1.0f
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(F)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(F)V
 
     iget-object v0, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a$a;->b:Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a;
 
     iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a;->b:Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;
 
-    iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     move-result-object v0
 
-    invoke-virtual {v0, v1, v1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
+    invoke-virtual {v0, v1, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
 
     iget-object v0, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a$a;->b:Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a;
 
     iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a;->b:Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;
 
-    iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S3()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->S3()V
 
     iget-object v0, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a$a;->b:Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a;
 
     iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a;->b:Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;
 
-    iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     move-result-object v0
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(F)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(F)V
 
     new-instance v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a$a$a;
 
-    invoke-direct {v0, p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a$a$a;-><init>(Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a$a;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v0, p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a$a$a;-><init>(Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a$a;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     const/4 p1, 0x2
 

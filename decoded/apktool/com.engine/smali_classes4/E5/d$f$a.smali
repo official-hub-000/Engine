@@ -47,19 +47,19 @@
 
     iget-object v0, p0, LE5/d$f$a;->b:LE5/d$f;
 
-    iget-object v0, v0, LE5/d$f;->b:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, v0, LE5/d$f;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    sget-object v1, Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;->Unfixed:Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;->Unfixed:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopAnchor(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopAnchor(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
 
     iget-object v0, p0, LE5/d$f$a;->b:LE5/d$f;
 
-    iget-object v0, v0, LE5/d$f;->b:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, v0, LE5/d$f;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

@@ -6,7 +6,7 @@
 # static fields
 .field public static final a:Ljava/lang/Object;
 
-.field public static b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+.field public static b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
 .field public static final c:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -31,7 +31,7 @@
 
     invoke-direct {v0}, LAb/a$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     return-void
 .end method
@@ -44,7 +44,7 @@
     return-void
 .end method
 
-.method public static A(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+.method public static A(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -61,7 +61,7 @@
 
     move-result-object v0
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->L(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->L(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
@@ -76,7 +76,7 @@
     return-void
 .end method
 
-.method public static B(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public static B(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -93,7 +93,7 @@
 
     move-result-object v0
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->U(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
@@ -203,7 +203,7 @@
     return p0
 .end method
 
-.method public static F(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static F(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -222,9 +222,9 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->x(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
@@ -301,7 +301,7 @@
     return p0
 .end method
 
-.method public static I(Ljava/lang/String;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public static I(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -320,9 +320,9 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->x(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->x(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
@@ -353,7 +353,7 @@
     return-object p0
 .end method
 
-.method public static K(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public static K(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -372,16 +372,16 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Vector/Vector2;->L(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->L(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static L(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public static L(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -400,9 +400,9 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->U(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
@@ -438,10 +438,10 @@
     return-object v0
 .end method
 
-.method public static synthetic b(Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;)Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+.method public static synthetic b(Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;)Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
     .locals 0
 
-    sput-object p0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sput-object p0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
     return-object p0
 .end method
@@ -451,9 +451,9 @@
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->a()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->a()V
 
     return-void
 .end method
@@ -680,9 +680,9 @@
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->b()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->b()Ljava/util/Map;
 
     move-result-object v0
 
@@ -696,16 +696,16 @@
             "()",
             "Ljava/util/Map<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Color/ColorINT;",
+            "Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;",
             ">;"
         }
     .end annotation
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->c()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->c()Ljava/util/Map;
 
     move-result-object v0
 
@@ -726,9 +726,9 @@
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->d()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->d()Ljava/util/Map;
 
     move-result-object v0
 
@@ -749,9 +749,9 @@
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->e()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->e()Ljava/util/Map;
 
     move-result-object v0
 
@@ -765,28 +765,28 @@
             "()",
             "Ljava/util/Map<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Quaternion/Quaternion;",
+            "Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;",
             ">;"
         }
     .end annotation
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->f()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->f()Ljava/util/Map;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public static q()Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+.method public static q()Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
     .locals 1
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
     return-object v0
 .end method
@@ -805,9 +805,9 @@
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->g()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->g()Ljava/util/Map;
 
     move-result-object v0
 
@@ -821,16 +821,16 @@
             "()",
             "Ljava/util/Map<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;"
         }
     .end annotation
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->h()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->h()Ljava/util/Map;
 
     move-result-object v0
 
@@ -844,16 +844,16 @@
             "()",
             "Ljava/util/Map<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             ">;"
         }
     .end annotation
 
     invoke-static {}, LAb/a;->u()V
 
-    sget-object v0, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v0, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->i()Ljava/util/Map;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->i()Ljava/util/Map;
 
     move-result-object v0
 
@@ -868,7 +868,7 @@
     monitor-enter v0
 
     :try_start_0
-    sget-object v1, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v1, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -899,15 +899,15 @@
 
     move-result-object v2
 
-    const-class v3, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
     invoke-virtual {v2, v1, v3}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    sput-object v1, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sput-object v1, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -927,20 +927,20 @@
 
     :cond_0
     :goto_0
-    sget-object v1, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sget-object v1, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
     if-nez v1, :cond_1
 
-    new-instance v1, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;-><init>()V
 
-    sput-object v1, LAb/a;->b:Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    sput-object v1, LAb/a;->b:Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;->j()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;->j()V
 
     :cond_2
     :goto_1
@@ -963,7 +963,7 @@
 
     move-result-object v0
 
-    invoke-static {}, LAb/a;->q()Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    invoke-static {}, LAb/a;->q()Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
     move-result-object v1
 
@@ -1044,7 +1044,7 @@
     return-void
 .end method
 
-.method public static y(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public static y(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1061,7 +1061,7 @@
 
     move-result-object v0
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->x(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
@@ -1076,7 +1076,7 @@
     return-void
 .end method
 
-.method public static z(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public static z(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1093,7 +1093,7 @@
 
     move-result-object v0
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->x(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->x(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p1
 

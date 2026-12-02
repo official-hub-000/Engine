@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
 .field public b:Z
 
@@ -17,11 +17,11 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LCc/b;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LCc/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     const/4 v0, 0x0
 
@@ -34,10 +34,10 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
 
-    iget-object v0, p0, LCc/b;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LCc/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-object v0
 .end method
@@ -87,11 +87,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LCc/b;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LCc/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
-    iput p2, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iput p2, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     return-void
 .end method

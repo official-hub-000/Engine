@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public final b:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
@@ -44,7 +44,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Vertex/Vertex;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)LTb/b$a;
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)LTb/b$a;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,52 +57,52 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->C0()LMb/f;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->C0()LMb/f;
 
     move-result-object p2
 
     new-instance v0, LTb/b$a;
 
-    invoke-direct {v0, p1, p2}, LTb/b$a;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
+    invoke-direct {v0, p1, p2}, LTb/b$a;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
 
-    iget-object v1, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v1
 
     invoke-static {v0, v1}, LTb/b$a;->b(LTb/b$a;I)I
 
-    iget-object v1, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I0()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I0()I
 
     move-result v1
 
     invoke-static {v0, v1}, LTb/b$a;->d(LTb/b$a;I)I
 
-    iget-object v1, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->Q0()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->Q0()I
 
     move-result v1
 
     invoke-static {v0, v1}, LTb/b$a;->f(LTb/b$a;I)I
 
-    iget-object v1, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v1, p1, p2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->L(Lcom/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
+    invoke-virtual {v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->L(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->i0()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->i0()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
-    iput-object p1, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     :goto_0
     iget-object p1, p0, LTb/b;->b:Ljava/util/List;
@@ -112,7 +112,7 @@
     return-object v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 2
 
     iget-object v0, p0, LTb/b;->b:Ljava/util/List;
@@ -123,7 +123,7 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 
@@ -142,7 +142,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v0, p0, LTb/b;->b:Ljava/util/List;
 
@@ -167,20 +167,20 @@
 
     move-result-object v1
 
-    iget-object v2, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v2, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2, v2, v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->L(Lcom/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
+    invoke-virtual {v2, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->L(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->i0()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->i0()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v1
 
-    iput-object v1, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v1, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     goto :goto_0
 
@@ -199,11 +199,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LTb/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LTb/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_0
 
-    invoke-static {p1}, LTb/b$a;->g(LTb/b$a;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p1}, LTb/b$a;->g(LTb/b$a;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v1
 
@@ -223,7 +223,7 @@
 
     move-result v5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Vertex/Vertex;->O1(Lcom/engine/Engines/Engine/Vertex/Vertex;LMb/f;III)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->O1(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LMb/f;III)V
 
     :cond_0
     return-void

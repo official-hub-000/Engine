@@ -1,22 +1,22 @@
 .class public Ly6/l;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
 # instance fields
 .field public final W:Ly6/T;
 
-.field public final X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+.field public final X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
 .field public final Y:Z
 
-.field public Z:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.field public Z:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
 .field public a0:Landroid/widget/LinearLayout;
 
 .field public b0:Landroid/widget/ImageView;
 
-.field public c0:Lcom/engine/Activities/Editor/Utils/DragPanelView;
+.field public c0:Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;
 
 .field public d0:Landroid/widget/ImageView;
 
@@ -24,7 +24,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ly6/T;Lcom/engine/Engines/Engine/NoCode/NoCodeData;Z)V
+.method public constructor <init>(Ly6/T;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;Z)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -41,37 +41,37 @@
 
     if-eqz p3, :cond_0
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GLOBAL_ATTRIBUTES:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GLOBAL_ATTRIBUTES:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_0
 
     :cond_0
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTRIBUTES:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTRIBUTES:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     :goto_0
     const/4 v1, 0x0
 
-    invoke-direct {p0, v1, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     iput-object p1, p0, Ly6/l;->W:Ly6/T;
 
-    iput-object p2, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iput-object p2, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     iput-boolean p3, p0, Ly6/l;->Y:Z
 
     const/4 p1, 0x0
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Y0(Z)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->Y0(Z)V
 
     return-void
 .end method
@@ -92,7 +92,7 @@
     return p0
 .end method
 
-.method public static R1(Landroid/view/View;LL4/a$e;Ly6/T;Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static R1(Landroid/view/View;LL4/a$e;Ly6/T;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -113,7 +113,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p2, p3, v1}, Ly6/l;-><init>(Ly6/T;Lcom/engine/Engines/Engine/NoCode/NoCodeData;Z)V
+    invoke-direct {v0, p2, p3, v1}, Ly6/l;-><init>(Ly6/T;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;Z)V
 
     const/16 p2, 0x118
 
@@ -127,18 +127,18 @@
 
     move-result p3
 
-    invoke-static {p0, v0, p1, p2, p3}, LL4/a;->k(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, v0, p1, p2, p3}, LL4/a;->k(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
-    invoke-virtual {v0, p0}, Ly6/l;->Q1(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-virtual {v0, p0}, Ly6/l;->Q1(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     return-object p0
 .end method
 
-.method public static T1(Landroid/view/View;LL4/a$e;Ly6/T;Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static T1(Landroid/view/View;LL4/a$e;Ly6/T;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -159,7 +159,7 @@
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, p2, p3, v1}, Ly6/l;-><init>(Ly6/T;Lcom/engine/Engines/Engine/NoCode/NoCodeData;Z)V
+    invoke-direct {v0, p2, p3, v1}, Ly6/l;-><init>(Ly6/T;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;Z)V
 
     const/16 p2, 0xfa
 
@@ -173,13 +173,13 @@
 
     move-result p3
 
-    invoke-static {p0, v0, p1, p2, p3}, LL4/a;->k(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, v0, p1, p2, p3}, LL4/a;->k(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
-    invoke-virtual {v0, p0}, Ly6/l;->Q1(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-virtual {v0, p0}, Ly6/l;->Q1(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     return-object p0
 .end method
@@ -192,34 +192,34 @@
     return-void
 .end method
 
-.method public static synthetic n1(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+.method public static synthetic n1(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Ly6/l;->F1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Ly6/l;->F1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
 
     return-void
 .end method
 
-.method public static synthetic o1(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Lwa/H;Lwa/H;)V
+.method public static synthetic o1(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Lwa/H;Lwa/H;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2, p3}, Ly6/l;->L1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Lwa/H;Lwa/H;)V
+    invoke-virtual {p0, p1, p2, p3}, Ly6/l;->L1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Lwa/H;Lwa/H;)V
 
     return-void
 .end method
 
-.method public static synthetic p1(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+.method public static synthetic p1(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Ly6/l;->J1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Ly6/l;->J1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
 
     return-void
 .end method
 
-.method public static synthetic q1(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+.method public static synthetic q1(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Ly6/l;->I1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Ly6/l;->I1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
 
     return-void
 .end method
@@ -242,26 +242,26 @@
     return-void
 .end method
 
-.method public static synthetic t1(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/widget/CompoundButton;Z)V
+.method public static synthetic t1(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/widget/CompoundButton;Z)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2, p3}, Ly6/l;->G1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/widget/CompoundButton;Z)V
+    invoke-virtual {p0, p1, p2, p3}, Ly6/l;->G1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/widget/CompoundButton;Z)V
 
     return-void
 .end method
 
-.method public static synthetic u1(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+.method public static synthetic u1(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Ly6/l;->E1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Ly6/l;->E1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
 
     return-void
 .end method
 
-.method public static synthetic v1(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;Landroid/view/View;)V
+.method public static synthetic v1(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2, p3}, Ly6/l;->H1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2, p3}, Ly6/l;->H1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;Landroid/view/View;)V
 
     return-void
 .end method
@@ -312,7 +312,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
@@ -359,9 +359,9 @@
 
     invoke-direct {v4}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v5
 
@@ -390,9 +390,9 @@
 
     invoke-direct {v4}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v5
 
@@ -467,9 +467,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Utils/DragPanelView;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;
 
-    iput-object v0, p0, Ly6/l;->c0:Lcom/engine/Activities/Editor/Utils/DragPanelView;
+    iput-object v0, p0, Ly6/l;->c0:Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;
 
     const v0, 0x7f0900b8
 
@@ -497,18 +497,18 @@
 
     if-eqz v1, :cond_3
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GLOBAL_ATTRIBUTES:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GLOBAL_ATTRIBUTES:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
     goto :goto_0
 
     :cond_3
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTRIBUTES:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTRIBUTES:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -527,15 +527,15 @@
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     :cond_5
-    iget-object v0, p0, Ly6/l;->Z:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iget-object v0, p0, Ly6/l;->Z:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     if-eqz v0, :cond_6
 
-    iget-object v1, p0, Ly6/l;->c0:Lcom/engine/Activities/Editor/Utils/DragPanelView;
+    iget-object v1, p0, Ly6/l;->c0:Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;
 
     if-eqz v1, :cond_6
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->F1(Lcom/engine/Activities/Editor/Utils/DragPanelView;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->F1(Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;)V
 
     :cond_6
     iget-object v0, p0, Ly6/l;->d0:Landroid/widget/ImageView;
@@ -560,12 +560,12 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;",
+            "Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;",
             ">;"
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     if-nez v0, :cond_0
 
@@ -578,18 +578,18 @@
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->e0()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->e0()Ljava/util/List;
 
     move-result-object v0
 
     return-object v0
 
     :cond_1
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->H()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->H()V
 
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->attributes:Ljava/util/List;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->attributes:Ljava/util/List;
 
     return-object v0
 .end method
@@ -597,31 +597,31 @@
 .method public final synthetic D1(Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     return-void
 .end method
 
-.method public final synthetic E1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+.method public final synthetic E1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p2, p1}, Ly6/l;->P1(Landroid/view/View;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-virtual {p0, p2, p1}, Ly6/l;->P1(Landroid/view/View;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     return-void
 .end method
 
-.method public final synthetic F1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+.method public final synthetic F1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p2, p1}, Ly6/l;->U1(Landroid/view/View;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-virtual {p0, p2, p1}, Ly6/l;->U1(Landroid/view/View;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     return-void
 .end method
 
-.method public final synthetic G1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/widget/CompoundButton;Z)V
+.method public final synthetic G1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/widget/CompoundButton;Z)V
     .locals 0
 
-    iput-boolean p3, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
+    iput-boolean p3, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
 
     const/4 p1, 0x0
 
@@ -630,7 +630,7 @@
     return-void
 .end method
 
-.method public final synthetic H1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;Landroid/view/View;)V
+.method public final synthetic H1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;Landroid/view/View;)V
     .locals 1
 
     new-instance p3, Ljava/lang/StringBuilder;
@@ -641,7 +641,7 @@
 
     invoke-virtual {p3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
 
     invoke-virtual {p3, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -655,7 +655,7 @@
 
     new-instance v0, Ly6/l$b;
 
-    invoke-direct {v0, p0, p2, p1}, Ly6/l$b;-><init>(Ly6/l;Ljava/util/List;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-direct {v0, p0, p2, p1}, Ly6/l$b;-><init>(Ly6/l;Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     const-string p1, "Delete"
 
@@ -664,31 +664,31 @@
     return-void
 .end method
 
-.method public final synthetic I1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+.method public final synthetic I1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
     .locals 0
 
     iget-object p2, p0, Ly6/l;->W:Ly6/T;
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {p2, p1}, Ly6/T;->r(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-virtual {p2, p1}, Ly6/T;->r(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :cond_0
     return-void
 .end method
 
-.method public final synthetic J1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
+.method public final synthetic J1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Landroid/view/View;)V
     .locals 0
 
     iget-object p2, p0, Ly6/l;->W:Ly6/T;
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {p2, p1}, Ly6/T;->u(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-virtual {p2, p1}, Ly6/T;->u(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :cond_0
     return-void
@@ -702,16 +702,16 @@
     return-void
 .end method
 
-.method public final synthetic L1(Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Lwa/H;Lwa/H;)V
+.method public final synthetic L1(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Lwa/H;Lwa/H;)V
     .locals 3
 
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -721,16 +721,16 @@
     move-object v0, v1
 
     :goto_0
-    iget-object v2, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v2, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v1
 
     :cond_1
-    invoke-virtual {p1, p2, p3, v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeStoredValue;->a(Lwa/H;Lwa/H;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p1, p2, p3, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeStoredValue;->a(Lwa/H;Lwa/H;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     iget-boolean p2, p0, Ly6/l;->Y:Z
 
@@ -738,7 +738,7 @@
 
     const/4 p2, 0x0
 
-    iput-boolean p2, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
+    iput-boolean p2, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
 
     :cond_2
     const/4 p1, 0x1
@@ -765,29 +765,29 @@
 
     if-eqz v0, :cond_3
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->j()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->j()V
 
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->reloadInspector()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->reloadInspector()V
 
     :cond_0
     iget-object v0, p0, Ly6/l;->W:Ly6/T;
@@ -808,51 +808,51 @@
     return-void
 
     :cond_3
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     if-nez v0, :cond_4
 
     return-void
 
     :cond_4
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->y0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->y0()V
 
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
     if-eqz v0, :cond_5
 
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->reloadInspector()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->reloadInspector()V
 
     :cond_5
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    instance-of v0, v0, Lcom/engine/Engines/Engine/NoCode/Components/NoCodeFileExecutor;
+    instance-of v0, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeFileExecutor;
 
     if-eqz v0, :cond_6
 
-    iget-object v0, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/NoCode/Components/NoCodeFileExecutor;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeFileExecutor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/Components/NoCodeFileExecutor;->storeRuntimeAttributeValues()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeFileExecutor;->storeRuntimeAttributeValues()V
 
     :cond_6
     iget-object v0, p0, Ly6/l;->W:Ly6/T;
@@ -861,9 +861,9 @@
 
     if-eqz p1, :cond_7
 
-    iget-object p1, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object p1, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->C0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->C0()V
 
     goto :goto_1
 
@@ -892,9 +892,9 @@
 
     sget-object v0, LL4/a$e;->Below:LL4/a$e;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTRIBUTE:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTRIBUTE:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -927,7 +927,7 @@
     :cond_0
     invoke-virtual {v1}, Landroid/view/ViewGroup;->removeAllViews()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
@@ -950,7 +950,7 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
     if-nez v3, :cond_1
 
@@ -1019,22 +1019,22 @@
 
     if-eqz v5, :cond_2
 
-    iget-object v13, v3, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
+    iget-object v13, v3, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
 
     invoke-virtual {v5, v13}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     new-instance v13, Ly6/g;
 
-    invoke-direct {v13, p0, v3}, Ly6/g;-><init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-direct {v13, p0, v3}, Ly6/g;-><init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     invoke-virtual {v5, v13}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     :cond_2
     if-eqz v7, :cond_3
 
-    iget-object v5, v3, Lcom/engine/Engines/Engine/NoCode/NoCodeStoredValue;->type:Lwa/H;
+    iget-object v5, v3, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeStoredValue;->type:Lwa/H;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeStoredValue;->g()Lwa/H;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeStoredValue;->g()Lwa/H;
 
     move-result-object v13
 
@@ -1046,7 +1046,7 @@
 
     new-instance v5, Ly6/h;
 
-    invoke-direct {v5, p0, v3}, Ly6/h;-><init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-direct {v5, p0, v3}, Ly6/h;-><init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     invoke-virtual {v7, v5}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1055,7 +1055,7 @@
 
     if-eqz v5, :cond_5
 
-    iput-boolean v6, v3, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
+    iput-boolean v6, v3, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
 
     const/16 v5, 0x8
 
@@ -1075,13 +1075,13 @@
     :cond_5
     if-eqz v8, :cond_6
 
-    iget-boolean v5, v3, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
+    iget-boolean v5, v3, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
 
     invoke-virtual {v8, v5}, Landroid/widget/CompoundButton;->setChecked(Z)V
 
     new-instance v5, Ly6/i;
 
-    invoke-direct {v5, p0, v3}, Ly6/i;-><init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-direct {v5, p0, v3}, Ly6/i;-><init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     invoke-virtual {v8, v5}, Landroid/widget/CompoundButton;->setOnCheckedChangeListener(Landroid/widget/CompoundButton$OnCheckedChangeListener;)V
 
@@ -1091,7 +1091,7 @@
 
     new-instance v5, Ly6/j;
 
-    invoke-direct {v5, p0, v3, v0}, Ly6/j;-><init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;)V
+    invoke-direct {v5, p0, v3, v0}, Ly6/j;-><init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;Ljava/util/List;)V
 
     invoke-virtual {v10, v5}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1100,7 +1100,7 @@
 
     new-instance v5, Ly6/k;
 
-    invoke-direct {v5, p0, v3}, Ly6/k;-><init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-direct {v5, p0, v3}, Ly6/k;-><init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     invoke-virtual {v11, v5}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1109,7 +1109,7 @@
 
     new-instance v5, Ly6/b;
 
-    invoke-direct {v5, p0, v3}, Ly6/b;-><init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-direct {v5, p0, v3}, Ly6/b;-><init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     invoke-virtual {v12, v5}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -1133,7 +1133,7 @@
     return-void
 .end method
 
-.method public final P1(Landroid/view/View;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+.method public final P1(Landroid/view/View;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1150,21 +1150,21 @@
 
     if-eqz p2, :cond_0
 
-    iget-object v1, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
+    iget-object v1, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
 
     goto :goto_0
 
     :cond_0
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTRIBUTE:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTRIBUTE:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
     :goto_0
     new-instance v2, Ly6/l$c;
 
-    invoke-direct {v2, p0, p2}, Ly6/l$c;-><init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-direct {v2, p0, p2}, Ly6/l$c;-><init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     const-string p2, "Attribute name"
 
@@ -1173,7 +1173,7 @@
     return-void
 .end method
 
-.method public final Q1(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+.method public final Q1(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1184,7 +1184,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Ly6/l;->Z:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iput-object p1, p0, Ly6/l;->Z:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method
@@ -1224,7 +1224,7 @@
     return-void
 .end method
 
-.method public final U1(Landroid/view/View;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+.method public final U1(Landroid/view/View;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1246,7 +1246,7 @@
 
     new-instance v1, Ly6/e;
 
-    invoke-direct {v1, p0, p2}, Ly6/e;-><init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    invoke-direct {v1, p0, p2}, Ly6/e;-><init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 
     invoke-static {v1}, Lwa/a;->b(Lwa/a$d;)Ljava/util/List;
 
@@ -1257,18 +1257,18 @@
     return-void
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 4
 
     new-instance v0, Ly6/l;
 
     iget-object v1, p0, Ly6/l;->W:Ly6/T;
 
-    iget-object v2, p0, Ly6/l;->X:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v2, p0, Ly6/l;->X:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     iget-boolean v3, p0, Ly6/l;->Y:Z
 
-    invoke-direct {v0, v1, v2, v3}, Ly6/l;-><init>(Ly6/T;Lcom/engine/Engines/Engine/NoCode/NoCodeData;Z)V
+    invoke-direct {v0, v1, v2, v3}, Ly6/l;-><init>(Ly6/T;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;Z)V
 
     return-object v0
 .end method

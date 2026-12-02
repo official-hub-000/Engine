@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LA6/a;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZZZ)V
+    value = LA6/a;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZZZ)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -55,13 +55,13 @@
 
     iget-object v0, p0, LA6/a$a;->a:LA6/a;
 
-    invoke-virtual {v0}, LA6/a;->v()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, LA6/a;->v()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q1(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q1(Z)V
 
     :cond_0
     return-void
@@ -72,13 +72,13 @@
 
     iget-object v0, p0, LA6/a$a;->a:LA6/a;
 
-    invoke-virtual {v0}, LA6/a;->v()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, LA6/a;->v()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->p1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->p1()Z
 
     move-result v0
 

@@ -26,7 +26,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 7
     new-instance v0, Lqa/a;
@@ -56,7 +56,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
@@ -87,7 +87,7 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->r()Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    invoke-virtual {v0}, Lqa/a;->r()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     move-result-object v0
 
@@ -100,11 +100,11 @@
     :cond_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->r()Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    invoke-virtual {v0}, Lqa/a;->r()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v0
 
@@ -131,7 +131,7 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->s()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lqa/a;->s()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -144,11 +144,11 @@
     :cond_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->s()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lqa/a;->s()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -207,7 +207,7 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->t()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lqa/a;->t()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
@@ -220,11 +220,11 @@
     :cond_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->t()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lqa/a;->t()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -246,7 +246,7 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->u()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lqa/a;->u()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
@@ -259,11 +259,11 @@
     :cond_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->u()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lqa/a;->u()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -285,7 +285,7 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->getGameObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lqa/a;->getGameObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -298,11 +298,11 @@
     :cond_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->getGameObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lqa/a;->getGameObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -324,7 +324,7 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->v()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lqa/a;->v()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
@@ -337,11 +337,11 @@
     :cond_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->v()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lqa/a;->v()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -358,7 +358,7 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->w()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-virtual {v0}, Lqa/a;->w()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v0
 
@@ -371,11 +371,11 @@
     :cond_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->w()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-virtual {v0}, Lqa/a;->w()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v0
 
@@ -394,7 +394,7 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->x()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v0}, Lqa/a;->x()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object v0
 
@@ -407,11 +407,11 @@
     :cond_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->x()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v0}, Lqa/a;->x()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
 
     move-result-object v0
 
@@ -440,7 +440,7 @@
 
     if-nez v1, :cond_1
 
-    invoke-virtual {v0}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
@@ -461,7 +461,7 @@
     :goto_0
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
@@ -474,11 +474,11 @@
     :cond_2
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    invoke-virtual {v0}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -520,9 +520,9 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    iget-object p1, p1, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object p1, p1, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v0, p1}, Lqa/a;->D(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;)V
+    invoke-virtual {v0, p1}, Lqa/a;->D(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;)V
 
     goto :goto_0
 
@@ -531,7 +531,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->D(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;)V
+    invoke-virtual {p1, v0}, Lqa/a;->D(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;)V
 
     :goto_0
     return-void
@@ -580,9 +580,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p1}, Lqa/a;->E(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lqa/a;->E(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_0
 
@@ -591,7 +591,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->E(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v0}, Lqa/a;->E(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     :goto_0
     return-void
@@ -664,9 +664,9 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lqa/a;->F(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lqa/a;->F(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_0
 
@@ -675,7 +675,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->F(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p1, v0}, Lqa/a;->F(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     :goto_0
     return-void
@@ -713,9 +713,9 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lqa/a;->G(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lqa/a;->G(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_0
 
@@ -724,7 +724,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->G(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p1, v0}, Lqa/a;->G(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     :goto_0
     return-void
@@ -770,9 +770,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p1}, Lqa/a;->setGameObject(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lqa/a;->setGameObject(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_0
 
@@ -781,7 +781,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->setGameObject(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v0}, Lqa/a;->setGameObject(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     :goto_0
     return-void
@@ -819,9 +819,9 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lqa/a;->H(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lqa/a;->H(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_0
 
@@ -830,7 +830,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->H(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p1, v0}, Lqa/a;->H(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     :goto_0
     return-void
@@ -860,9 +860,9 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    iget-object p1, p1, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object p1, p1, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0, p1}, Lqa/a;->I(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
+    invoke-virtual {v0, p1}, Lqa/a;->I(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
 
     goto :goto_0
 
@@ -871,7 +871,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->I(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
+    invoke-virtual {p1, v0}, Lqa/a;->I(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
 
     :goto_0
     return-void
@@ -901,9 +901,9 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    iget-object p1, p1, LJAVARuntime/PooledObject;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object p1, p1, LJAVARuntime/PooledObject;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v0, p1}, Lqa/a;->J(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
+    invoke-virtual {v0, p1}, Lqa/a;->J(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
 
     goto :goto_0
 
@@ -912,7 +912,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->J(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
+    invoke-virtual {p1, v0}, Lqa/a;->J(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
 
     :goto_0
     return-void
@@ -953,9 +953,9 @@
 
     iget-object v0, p0, LJAVARuntime/LaserHit;->laserHit:Lqa/a;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lqa/a;->P(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lqa/a;->P(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     goto :goto_0
 
@@ -964,7 +964,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lqa/a;->P(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {p1, v0}, Lqa/a;->P(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     :goto_0
     return-void

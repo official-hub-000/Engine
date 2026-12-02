@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LE5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LE5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -62,9 +62,9 @@
 
     iget-object p3, p1, Lq8/a;->a:Lq8/b;
 
-    iget-object p3, p3, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p3, p3, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {p3}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p3}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result p3
 
@@ -72,9 +72,9 @@
 
     iget-object p3, p1, Lq8/a;->a:Lq8/b;
 
-    iget-object p3, p3, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p3, p3, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {p3}, Lcom/engine/Activities/Editor/Utils/q;->b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p3}, Lcom/itsmagic/engine/Activities/Editor/Utils/q;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result p3
     :try_end_0
@@ -87,9 +87,9 @@
     :try_start_1
     iget-object p1, p1, Lq8/a;->a:Lq8/b;
 
-    iget-object p1, p1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
     :try_end_1
@@ -138,35 +138,35 @@
 
     iget-object v0, p2, Lq8/a;->a:Lq8/b;
 
-    iget-object v0, v0, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Z0(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)I
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Z0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)I
 
     move-result v0
 
     add-int/lit8 v0, v0, 0x1
 
-    iput-object p3, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p3, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     new-instance p3, LXb/a;
 
     iget-object p2, p2, Lq8/a;->a:Lq8/b;
 
-    iget-object p2, p2, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p2, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {p3, p1, p2, v0}, LXb/a;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
+    invoke-direct {p3, p1, p2, v0}, LXb/a;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
 
-    invoke-static {p3}, Lcom/engine/Engines/Engine/World/b;->d(LXb/a;)V
+    invoke-static {p3}, Lcom/itsmagic/engine/Engines/Engine/World/b;->d(LXb/a;)V
 
     sget-object p2, Lm8/b;->h:Lr8/f;
 
-    invoke-virtual {p2, p1}, Lr8/f;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p2, p1}, Lr8/f;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_2
 
@@ -176,31 +176,31 @@
     goto :goto_1
 
     :cond_0
-    sget-object v1, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/World/World;->s(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)I
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/World/World;->s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)I
 
     move-result v0
 
     add-int/lit8 v0, v0, 0x1
 
-    iput-object p3, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p3, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     new-instance p3, LXb/a;
 
     iget-object p2, p2, Lq8/a;->a:Lq8/b;
 
-    iget-object p2, p2, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p2, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {p3, p1, p2, v0}, LXb/a;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
+    invoke-direct {p3, p1, p2, v0}, LXb/a;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
 
-    invoke-static {p3}, Lcom/engine/Engines/Engine/World/b;->d(LXb/a;)V
+    invoke-static {p3}, Lcom/itsmagic/engine/Engines/Engine/World/b;->d(LXb/a;)V
 
     sget-object p2, Lm8/b;->h:Lr8/f;
 
-    invoke-virtual {p2, p1}, Lr8/f;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p2, p1}, Lr8/f;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
 

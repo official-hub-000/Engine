@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public b:I
 
@@ -15,11 +15,11 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Ltb/d;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Ltb/d;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v0, -0x1
 

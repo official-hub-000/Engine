@@ -41,7 +41,7 @@
 
     invoke-direct {v0}, Llb/c$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     const/4 v0, -0x1
 
@@ -142,13 +142,13 @@
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     const/4 v2, 0x1
 
-    iput-boolean v2, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean v2, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
     new-instance v2, LGb/g;
 
@@ -156,7 +156,7 @@
 
     move-result-object v3
 
-    invoke-direct {v2, v3, v0, v1}, LGb/g;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
+    invoke-direct {v2, v3, v0, v1}, LGb/g;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
 
     goto :goto_0
 
@@ -186,19 +186,19 @@
     :goto_2
     if-ge v7, v0, :cond_1
 
-    invoke-virtual {v2, v7, v6}, LGb/g;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v2, v7, v6}, LGb/g;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v8
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v9
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v10
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v8
 
@@ -441,7 +441,7 @@
     :goto_1
     if-ge v6, v0, :cond_0
 
-    new-instance v7, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v7, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-object/from16 v8, p0
 
@@ -449,17 +449,17 @@
 
     move-result v9
 
-    invoke-direct {v7, v9}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v7, v9}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v9
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v10
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v7
 
@@ -848,7 +848,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -932,7 +932,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1115,7 +1115,7 @@
 
     move-result-object v5
 
-    invoke-static {v5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 

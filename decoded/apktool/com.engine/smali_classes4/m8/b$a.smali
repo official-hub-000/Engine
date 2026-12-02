@@ -37,7 +37,7 @@
 
     invoke-direct {v0, v1}, Ljava/lang/RuntimeException;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     return-void
 .end method

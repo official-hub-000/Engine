@@ -49,15 +49,15 @@
 
     iget-object v1, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u$a;->b:Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;
 
-    iget-object v2, v1, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, v1, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget-object v1, v1, Lorg/ITsMagic/ModelImporter/NativeModelImporter$u;->d:Ldh/b;
 
-    iget-object v1, v1, Ldh/b;->c:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v1, v1, Ldh/b;->c:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->bakeOptions:Lorg/ITsMagic/Atlas/BakeOptions;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->bakeOptions:Lorg/ITsMagic/Atlas/BakeOptions;
 
-    invoke-direct {v0, v2, v1}, Lorg/ITsMagic/Atlas/g;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lorg/ITsMagic/Atlas/BakeOptions;)V
+    invoke-direct {v0, v2, v1}, Lorg/ITsMagic/Atlas/g;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lorg/ITsMagic/Atlas/BakeOptions;)V
 
     const/4 v1, 0x0
 

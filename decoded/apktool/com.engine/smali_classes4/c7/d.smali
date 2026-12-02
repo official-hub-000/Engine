@@ -231,7 +231,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
 
     move-result-object v1
 
@@ -294,7 +294,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
 
     move-result-object v1
 
@@ -2132,7 +2132,7 @@
     return-void
 .end method
 
-.method public m(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
+.method public m(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
     .locals 18
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2164,7 +2164,7 @@
             "Ljava/util/List<",
             "Lt8/r;",
             ">;",
-            "Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;",
             "Ljava/lang/String;",
             ")V"
         }
@@ -2341,7 +2341,7 @@
     :cond_3
     invoke-virtual {v0, v8, v7}, Lc7/d;->r(Ljava/util/List;Ljava/lang/String;)V
 
-    invoke-virtual {v4, v8}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->showSuggestions(Ljava/util/List;)V
+    invoke-virtual {v4, v8}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->showSuggestions(Ljava/util/List;)V
 
     return-void
 
@@ -2545,12 +2545,12 @@
     :cond_d
     invoke-virtual {v0, v7, v10}, Lc7/d;->r(Ljava/util/List;Ljava/lang/String;)V
 
-    invoke-virtual {v4, v7}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->showSuggestions(Ljava/util/List;)V
+    invoke-virtual {v4, v7}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->showSuggestions(Ljava/util/List;)V
 
     return-void
 
     :cond_e
-    invoke-virtual/range {p6 .. p6}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->clearSuggestions()V
+    invoke-virtual/range {p6 .. p6}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->clearSuggestions()V
 
     return-void
 .end method
@@ -2734,7 +2734,7 @@
     return v0
 .end method
 
-.method public t(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
+.method public t(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2766,7 +2766,7 @@
             "Ljava/util/List<",
             "Lt8/r;",
             ">;",
-            "Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;",
             "Ljava/lang/String;",
             ")V"
         }
@@ -2792,7 +2792,7 @@
 
     move-object/from16 v8, p7
 
-    invoke-direct/range {v0 .. v8}, Lc7/d$c;-><init>(Lc7/d;Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
+    invoke-direct/range {v0 .. v8}, Lc7/d$c;-><init>(Lc7/d;Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
 
     invoke-static {v9}, Lea/b;->d(Ljava/lang/Runnable;)V
 

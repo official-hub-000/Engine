@@ -1,5 +1,5 @@
 .class public Lp7/j;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -21,11 +21,11 @@
 # instance fields
 .field public final W:Lp7/j$i;
 
-.field public X:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.field public X:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
 .field public Y:Z
 
-.field public Z:Lcom/engine/Activities/Editor/Utils/D;
+.field public Z:Lcom/itsmagic/engine/Activities/Editor/Utils/D;
 
 
 # direct methods
@@ -45,7 +45,7 @@
     .line 2
     const-string v1, "Confirm"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 3
     iput-object p1, p0, Lp7/j;->W:Lp7/j$i;
@@ -74,18 +74,18 @@
     return-void
 .end method
 
-.method public static synthetic m1(Lp7/j;Lcom/engine/Activities/Editor/Utils/D;)Lcom/engine/Activities/Editor/Utils/D;
+.method public static synthetic m1(Lp7/j;Lcom/itsmagic/engine/Activities/Editor/Utils/D;)Lcom/itsmagic/engine/Activities/Editor/Utils/D;
     .locals 0
 
-    iput-object p1, p0, Lp7/j;->Z:Lcom/engine/Activities/Editor/Utils/D;
+    iput-object p1, p0, Lp7/j;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/D;
 
     return-object p1
 .end method
 
-.method public static synthetic n1(Lp7/j;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static synthetic n1(Lp7/j;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 0
 
-    iput-object p1, p0, Lp7/j;->X:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iput-object p1, p0, Lp7/j;->X:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-object p1
 .end method
@@ -193,7 +193,7 @@
 
     invoke-direct/range {v1 .. v7}, Lp7/j$a;-><init>(Lp7/j$i;Landroid/view/View;LL4/a$e;FFLp7/j$j;)V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/D;->p1(Lcom/engine/Activities/Editor/Utils/D$e;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/D;->p1(Lcom/itsmagic/engine/Activities/Editor/Utils/D$e;)V
 
     return-void
 
@@ -273,7 +273,7 @@
 
     invoke-direct {v2, p0, v0, v1, p1}, Lp7/j$b;-><init>(Lp7/j$i;FFLp7/j$j;)V
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Utils/D;->p1(Lcom/engine/Activities/Editor/Utils/D$e;)V
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/D;->p1(Lcom/itsmagic/engine/Activities/Editor/Utils/D$e;)V
 
     return-void
 
@@ -292,7 +292,7 @@
 .method public A0()Landroid/view/View;
     .locals 4
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0197
 
@@ -338,17 +338,17 @@
 .method public E0()V
     .locals 2
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
 
-    iget-object v0, p0, Lp7/j;->Z:Lcom/engine/Activities/Editor/Utils/D;
+    iget-object v0, p0, Lp7/j;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/D;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lp7/j;->Z:Lcom/engine/Activities/Editor/Utils/D;
+    iput-object v0, p0, Lp7/j;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/D;
 
     :cond_0
     iget-boolean v0, p0, Lp7/j;->Y:Z

@@ -23,9 +23,9 @@
 
     invoke-virtual {p0, v0}, Lf6/b;->o(Ljava/lang/String;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CHECKING_JAVA_FILES:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CHECKING_JAVA_FILES:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -39,9 +39,9 @@
 .method public final q()V
     .locals 2
 
-    iget-object v0, p0, Lf6/b;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, Lf6/b;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    iget v0, v0, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionCode:I
+    iget v0, v0, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionCode:I
 
     const/16 v1, 0x2cd
 

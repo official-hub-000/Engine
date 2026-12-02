@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract a(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
+.method public abstract a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/ITsMagic/Atlas/LightDrawer;->l(LGb/p;LGb/p;LGb/p;LGb/p;FILcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;FZZFFFLcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/io/File;Lorg/ITsMagic/Atlas/LightDrawer$e;)V
+    value = Lorg/ITsMagic/Atlas/LightDrawer;->l(LGb/p;LGb/p;LGb/p;LGb/p;FILcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;FZZFFFLcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;Ljava/util/List;ILjava/io/File;Lorg/ITsMagic/Atlas/LightDrawer$e;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

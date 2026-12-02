@@ -21,7 +21,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/function/Consumer<",
         "LRc/s$a<",
-        "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+        "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
         ">;>;"
     }
 .end annotation
@@ -73,7 +73,7 @@
         value = {
             "(",
             "LRc/s$a<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             ">;)V"
         }
     .end annotation
@@ -84,7 +84,7 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/Vertex/Vertex;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 

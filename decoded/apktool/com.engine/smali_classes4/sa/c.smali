@@ -54,7 +54,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation

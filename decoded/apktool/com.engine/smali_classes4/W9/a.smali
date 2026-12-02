@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:[Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+.field public a:[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
 .field public b:I
 
@@ -23,9 +23,9 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-array v0, p1, [Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    new-array v0, p1, [Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
-    iput-object v0, p0, LW9/a;->a:[Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iput-object v0, p0, LW9/a;->a:[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     iput p1, p0, LW9/a;->b:I
 
@@ -49,13 +49,13 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1, p2, p3}, LW9/a;->c(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-virtual {p0, p1, p2, p3}, LW9/a;->c(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getBlock(III)I
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getBlock(III)I
 
     move-result p1
 
@@ -103,7 +103,7 @@
     return p1
 .end method
 
-.method public c(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+.method public c(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -129,21 +129,21 @@
 
     if-ge v1, v2, :cond_3
 
-    iget-object v2, p0, LW9/a;->a:[Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object v2, p0, LW9/a;->a:[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     aget-object v2, v2, v1
 
     if-eqz v2, :cond_2
 
-    iget-object v4, v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v4, v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v4}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v4}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v4
 
     if-eqz v4, :cond_1
 
-    invoke-virtual {v2, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->containsBlock(III)Z
+    invoke-virtual {v2, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->containsBlock(III)Z
 
     move-result v3
 
@@ -151,7 +151,7 @@
 
     if-lez v1, :cond_0
 
-    iget-object p1, p0, LW9/a;->a:[Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object p1, p0, LW9/a;->a:[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     aget-object p2, p1, v0
 
@@ -163,7 +163,7 @@
     return-object v2
 
     :cond_1
-    iget-object v2, p0, LW9/a;->a:[Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object v2, p0, LW9/a;->a:[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     aput-object v3, v2, v1
 
@@ -174,7 +174,7 @@
 
     :cond_3
     :try_start_0
-    invoke-static {p1, p2, p3}, LS9/a;->h(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-static {p1, p2, p3}, LS9/a;->h(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object p1
 
@@ -189,7 +189,7 @@
 
     if-ge p2, p3, :cond_4
 
-    iget-object p3, p0, LW9/a;->a:[Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object p3, p0, LW9/a;->a:[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     aget-object v1, p3, p2
 
@@ -205,7 +205,7 @@
     goto :goto_2
 
     :cond_4
-    iget-object p2, p0, LW9/a;->a:[Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object p2, p0, LW9/a;->a:[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     aput-object p1, p2, v0
     :try_end_0

@@ -87,9 +87,9 @@
 
     iget-object v0, v0, LL5/e$a;->c:LL5/e;
 
-    iget-object v0, v0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, v0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iput-object p1, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     goto :goto_0
 
@@ -98,9 +98,9 @@
 
     iget-object p1, p1, LL5/e$a;->c:LL5/e;
 
-    iget-object p1, p1, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p1, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iput-object v0, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iput-object v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     goto :goto_0
 
@@ -109,9 +109,9 @@
 
     iget-object p1, p1, LL5/e$a;->c:LL5/e;
 
-    iget-object p1, p1, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p1, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iput-object v0, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iput-object v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     :cond_2
     :goto_0

@@ -59,7 +59,7 @@
 
     const-string v0, "EDITOR_TOP_BAR_RELOAD_PROJECT_BUTTON"
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     sget-object v0, Lm8/b;->h:Lr8/f;
 

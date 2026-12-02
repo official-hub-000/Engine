@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field private entry:Lcom/engine/Engines/Engine/Gradient/Entry;
+.field private entry:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
 
 # direct methods
@@ -26,16 +26,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/Gradient/Entry;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Gradient/Entry;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iput-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Gradient/Entry;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -50,7 +50,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iput-object p1, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
     return-void
 .end method
@@ -60,13 +60,13 @@
 .method public getColor()LJAVARuntime/Color;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Entry;->c()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->c()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -76,9 +76,9 @@
 .method public getLocation()F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Entry;->d()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->d()F
 
     move-result v0
 
@@ -104,11 +104,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Gradient/Entry;->e(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->e(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -139,9 +139,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object v0, p0, LJAVARuntime/ColorGradient$Point;->entry:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Gradient/Entry;->f(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->f(F)V
 
     return-void
 .end method

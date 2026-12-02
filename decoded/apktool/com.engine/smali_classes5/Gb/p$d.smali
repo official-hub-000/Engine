@@ -154,7 +154,7 @@
     .end annotation
 .end method
 
-.method public abstract k(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public abstract k(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,
@@ -169,7 +169,7 @@
     .end annotation
 .end method
 
-.method public abstract l(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public abstract l(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

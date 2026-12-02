@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public a(ZLjava/lang/String;[Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+.method public a(ZLjava/lang/String;[Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

@@ -99,7 +99,7 @@
 
     iget-object v0, v12, Ldh/c$a$a$a;->a:Ldh/c$a$a;
 
-    iget-object v13, v0, Ldh/c$a$a;->a:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v13, v0, Ldh/c$a$a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
     iget-object v0, v0, Ldh/c$a$a;->b:Ldh/c$a;
 
@@ -119,7 +119,7 @@
 
     invoke-direct/range {v0 .. v7}, Ldh/c$a$a$a$b;-><init>(Ldh/c$a$a$a;Ljava/util/concurrent/atomic/AtomicBoolean;LG7/a;LRc/N;Ljava/util/concurrent/atomic/AtomicInteger;Ljava/util/concurrent/atomic/AtomicInteger;LJAVARuntime/AtomicFloat;)V
 
-    invoke-static {v13, v14, v15}, Lorg/ITsMagic/ModelImporter/NativeModelImporter;->startImportOf(Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;Ljava/io/File;Ldh/a;)V
+    invoke-static {v13, v14, v15}, Lorg/ITsMagic/ModelImporter/NativeModelImporter;->startImportOf(Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;Ljava/io/File;Ldh/a;)V
 
     return-void
 .end method

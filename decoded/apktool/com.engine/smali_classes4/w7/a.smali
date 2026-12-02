@@ -180,7 +180,7 @@
     return-object v0
 .end method
 
-.method public static c(Landroid/view/View;LL4/a$e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public static c(Landroid/view/View;LL4/a$e;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -197,14 +197,14 @@
 
     new-instance v0, Lw7/a$a;
 
-    invoke-direct {v0, p2, p0, p1}, Lw7/a$a;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/view/View;LL4/a$e;)V
+    invoke-direct {v0, p2, p0, p1}, Lw7/a$a;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/view/View;LL4/a$e;)V
 
     invoke-static {v0}, Ld8/c;->h0(Ljava/lang/Runnable;)V
 
     return-void
 .end method
 
-.method public static d(Landroid/view/View;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public static d(Landroid/view/View;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -219,7 +219,7 @@
 
     sget-object v0, LL4/a$e;->Right:LL4/a$e;
 
-    invoke-static {p0, v0, p1}, Lw7/a;->c(Landroid/view/View;LL4/a$e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {p0, v0, p1}, Lw7/a;->c(Landroid/view/View;LL4/a$e;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

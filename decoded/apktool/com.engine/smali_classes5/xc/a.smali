@@ -25,7 +25,7 @@
         value = {
             "LUc/f<",
             "LVc/d<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
             ">;>;"
         }
     .end annotation
@@ -149,7 +149,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;Lnc/f;)V
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;Lnc/f;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -162,7 +162,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v0
 
@@ -333,7 +333,7 @@
     return p0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)I
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)I
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -344,11 +344,11 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lxc/a;->e(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)I
+    invoke-static {p0}, Lxc/a;->e(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)I
 
     move-result v0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->getMaxSimultaneousEmitters()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->getMaxSimultaneousEmitters()I
 
     move-result p0
 
@@ -363,7 +363,7 @@
     return p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)I
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)I
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -376,7 +376,7 @@
 
     sget-object v0, Lxc/a;->e:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 
@@ -400,7 +400,7 @@
     return p0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -414,7 +414,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
             ")",
             "Ljava/util/List<",
             "Lzc/a;",
@@ -424,7 +424,7 @@
 
     sget-object v0, Lxc/a;->f:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 
@@ -437,7 +437,7 @@
     return-object p0
 .end method
 
-.method public static g(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
+.method public static g(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -451,7 +451,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
             ")",
             "Ljava/util/List<",
             "Lzc/b;",
@@ -461,7 +461,7 @@
 
     sget-object v0, Lxc/a;->g:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 
@@ -474,7 +474,7 @@
     return-object p0
 .end method
 
-.method public static h(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
+.method public static h(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -488,7 +488,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
             ")",
             "Ljava/util/List<",
             "Lzc/c;",
@@ -498,7 +498,7 @@
 
     sget-object v0, Lxc/a;->h:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 
@@ -511,7 +511,7 @@
     return-object p0
 .end method
 
-.method public static i(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
+.method public static i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -525,7 +525,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;",
             ")",
             "Ljava/util/List<",
             "Lzc/d;",
@@ -535,7 +535,7 @@
 
     sget-object v0, Lxc/a;->i:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 
@@ -629,7 +629,7 @@
     return-void
 .end method
 
-.method public static n(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)V
+.method public static n(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -645,7 +645,7 @@
     return-void
 .end method
 
-.method public static o(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)V
+.method public static o(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -673,7 +673,7 @@
     return-void
 .end method
 
-.method public static q(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)V
+.method public static q(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -686,7 +686,7 @@
 
     sget-object v0, Lxc/a;->f:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 
@@ -694,7 +694,7 @@
 
     sget-object v0, Lxc/a;->g:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 
@@ -702,7 +702,7 @@
 
     sget-object v0, Lxc/a;->h:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 
@@ -710,7 +710,7 @@
 
     sget-object v0, Lxc/a;->i:LUc/f;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v1
 

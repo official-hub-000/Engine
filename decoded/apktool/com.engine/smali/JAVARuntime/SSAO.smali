@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/SSAO;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;)V
+    invoke-direct {p0, v0}, LJAVARuntime/SSAO;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,13 +73,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iput-object p1, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getBias()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getBias()F
 
     move-result v0
 
@@ -155,9 +155,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getBilateralThreshold()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getBilateralThreshold()F
 
     move-result v0
 
@@ -171,9 +171,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getIntensity()F
 
     move-result v0
 
@@ -187,9 +187,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getLowPassFilter()Lcom/google/android/filament/View$n;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getLowPassFilter()Lcom/google/android/filament/View$n;
 
     move-result-object v0
 
@@ -207,9 +207,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getMinHorizonAngleRad()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getMinHorizonAngleRad()F
 
     move-result v0
 
@@ -223,9 +223,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getPower()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getPower()F
 
     move-result v0
 
@@ -239,9 +239,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getQuality()Lcom/google/android/filament/View$n;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getQuality()Lcom/google/android/filament/View$n;
 
     move-result-object v0
 
@@ -259,9 +259,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getRadius()F
 
     move-result v0
 
@@ -275,9 +275,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getUpsampling()Lcom/google/android/filament/View$n;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->getUpsampling()Lcom/google/android/filament/View$n;
 
     move-result-object v0
 
@@ -310,9 +310,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setBias(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setBias(F)V
 
     return-void
 .end method
@@ -339,9 +339,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setBilateralThreshold(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setBilateralThreshold(F)V
 
     return-void
 .end method
@@ -368,9 +368,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setIntensity(F)V
 
     return-void
 .end method
@@ -397,13 +397,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
     invoke-static {p1}, LJAVARuntime/SSAO;->ENUMCONVERT(LJAVARuntime/SSAO$QualityLevel;)Lcom/google/android/filament/View$n;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setLowPassFilter(Lcom/google/android/filament/View$n;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setLowPassFilter(Lcom/google/android/filament/View$n;)V
 
     return-void
 .end method
@@ -430,9 +430,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setMinHorizonAngleRad(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setMinHorizonAngleRad(F)V
 
     return-void
 .end method
@@ -459,9 +459,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setPower(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setPower(F)V
 
     return-void
 .end method
@@ -488,13 +488,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
     invoke-static {p1}, LJAVARuntime/SSAO;->ENUMCONVERT(LJAVARuntime/SSAO$QualityLevel;)Lcom/google/android/filament/View$n;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setQuality(Lcom/google/android/filament/View$n;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setQuality(Lcom/google/android/filament/View$n;)V
 
     return-void
 .end method
@@ -521,9 +521,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setRadius(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setRadius(F)V
 
     return-void
 .end method
@@ -550,13 +550,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
+    iget-object v0, p0, LJAVARuntime/SSAO;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;
 
     invoke-static {p1}, LJAVARuntime/SSAO;->ENUMCONVERT(LJAVARuntime/SSAO$QualityLevel;)Lcom/google/android/filament/View$n;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setUpsampling(Lcom/google/android/filament/View$n;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/SSAO;->setUpsampling(Lcom/google/android/filament/View$n;)V
 
     return-void
 .end method

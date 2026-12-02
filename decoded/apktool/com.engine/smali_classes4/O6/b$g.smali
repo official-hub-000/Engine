@@ -76,9 +76,9 @@
         }
     .end annotation
 
-    iget-object p1, p1, LP6/c;->c:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object p1, p1, LP6/c;->c:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    iget-object p1, p1, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
 
     iget-object v0, p0, LO6/b$g;->b:Ljava/time/format/DateTimeFormatter;
 
@@ -86,9 +86,9 @@
 
     move-result-object p1
 
-    iget-object p2, p2, LP6/c;->c:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object p2, p2, LP6/c;->c:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    iget-object p2, p2, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
+    iget-object p2, p2, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
 
     iget-object v0, p0, LO6/b$g;->b:Ljava/time/format/DateTimeFormatter;
 

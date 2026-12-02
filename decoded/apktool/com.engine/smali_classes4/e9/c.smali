@@ -14,9 +14,9 @@
     .end annotation
 .end field
 
-.field public c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
-.field public d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public final e:I
 
@@ -48,7 +48,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
             "Le9/f;",
             ">;"
         }
@@ -113,7 +113,7 @@
 
 
 # virtual methods
-.method public A(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
+.method public A(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -177,9 +177,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Le9/c;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, Le9/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iput-object v0, p0, Le9/c;->c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    iput-object v0, p0, Le9/c;->c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
     iput-boolean p1, p0, Le9/c;->n:Z
 
@@ -192,11 +192,11 @@
     return p1
 
     :cond_3
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer can\'t be null"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -212,26 +212,26 @@
         }
     .end annotation
 
-    iget-object v0, p0, Le9/c;->c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    iget-object v0, p0, Le9/c;->c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Batching/BakeBuilder;->e()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;->e()Z
 
     move-result v0
 
     if-eq v0, p1, :cond_1
 
-    iget-object v0, p0, Le9/c;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Le9/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->j0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->j0()V
 
     :cond_0
-    iput-object v1, p0, Le9/c;->c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    iput-object v1, p0, Le9/c;->c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
     :cond_1
     iget-boolean v0, p0, Le9/c;->n:Z
@@ -275,7 +275,7 @@
 
     if-nez v3, :cond_9
 
-    iget-object v3, p0, Le9/c;->c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    iget-object v3, p0, Le9/c;->c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
     if-nez v3, :cond_4
 
@@ -334,9 +334,9 @@
 
     if-eqz v8, :cond_7
 
-    iget-object v6, p0, Le9/c;->c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    iget-object v6, p0, Le9/c;->c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
-    invoke-virtual {v6, v7}, Lcom/engine/Engines/Engine/Batching/BakeBuilder;->r(Le9/f;)V
+    invoke-virtual {v6, v7}, Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;->r(Le9/f;)V
 
     move v6, v4
 
@@ -432,26 +432,26 @@
 
     if-eqz v5, :cond_e
 
-    iget-object v0, p0, Le9/c;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Le9/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_d
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->j0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->j0()V
 
     :cond_d
-    new-instance v0, Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
     iget-object v5, p0, Le9/c;->o:Ljava/util/List;
 
-    invoke-direct {v0, v5, p1}, Lcom/engine/Engines/Engine/Batching/BakeBuilder;-><init>(Ljava/util/List;Z)V
+    invoke-direct {v0, v5, p1}, Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;-><init>(Ljava/util/List;Z)V
 
-    iput-object v0, p0, Le9/c;->c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    iput-object v0, p0, Le9/c;->c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Batching/BakeBuilder;->d()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;->d()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
-    iput-object p1, p0, Le9/c;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Le9/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iput-boolean v2, p0, Le9/c;->k:Z
 
@@ -475,9 +475,9 @@
     :cond_f
     if-eqz v6, :cond_10
 
-    iget-object p1, p0, Le9/c;->c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    iget-object p1, p0, Le9/c;->c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Batching/BakeBuilder;->m()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;->m()V
 
     :cond_10
     invoke-static {v1}, LI6/d;->G1(LI6/g;)V
@@ -539,7 +539,7 @@
     return-void
 .end method
 
-.method public s(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
+.method public s(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -562,19 +562,19 @@
 
     if-nez v0, :cond_6
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
     if-eqz v0, :cond_5
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v2
 
     if-eqz v2, :cond_4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v2
 
@@ -582,7 +582,7 @@
 
     iget v2, p0, Le9/c;->i:I
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v3
 
@@ -596,7 +596,7 @@
 
     iget v2, p0, Le9/c;->j:I
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e1()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e1()I
 
     move-result v3
 
@@ -632,29 +632,29 @@
     invoke-direct {v1}, Le9/f;-><init>()V
 
     :goto_0
-    iput-object p1, v1, Le9/f;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iput-object p1, v1, Le9/f;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    iput-object v0, v1, Le9/f;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, v1, Le9/f;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    move-result-object v2
-
-    iput-object v2, v1, Le9/f;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v2
 
-    iput-object v2, v1, Le9/f;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object v2, v1, Le9/f;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
+
+    move-result-object v2
+
+    iput-object v2, v1, Le9/f;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v2
 
     iput v2, v1, Le9/f;->j:I
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e1()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e1()I
 
     move-result v2
 
@@ -672,7 +672,7 @@
 
     iput v4, v1, Le9/f;->p:I
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v4
 
@@ -682,7 +682,7 @@
 
     iget v3, p0, Le9/c;->j:I
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e1()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e1()I
 
     move-result v0
 
@@ -703,43 +703,43 @@
     return v2
 
     :cond_1
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/LimitReachedBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/LimitReachedBatcherException;
 
-    invoke-direct {p1, v4}, Lcom/engine/Engines/Engine/Batching/Exceptions/LimitReachedBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v4}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/LimitReachedBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
     :cond_2
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/LimitReachedBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/LimitReachedBatcherException;
 
-    invoke-direct {p1, v4}, Lcom/engine/Engines/Engine/Batching/Exceptions/LimitReachedBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v4}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/LimitReachedBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
     :cond_3
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer should have a vertex with triangles"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
     :cond_4
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer should have a vertex with vertices"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
     :cond_5
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer should have a vertex"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
@@ -747,16 +747,16 @@
     return v1
 
     :cond_7
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer can\'t be null"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
 
-.method public t(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
+.method public t(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -769,19 +769,19 @@
 
     if-eqz p1, :cond_5
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v0
 
@@ -789,7 +789,7 @@
 
     iget v0, p0, Le9/c;->i:I
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v1
 
@@ -806,7 +806,7 @@
     :cond_0
     iget v0, p0, Le9/c;->j:I
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e1()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e1()I
 
     move-result p1
 
@@ -824,38 +824,38 @@
     return p1
 
     :cond_2
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer should have a vertex with triangles"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
     :cond_3
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer should have a vertex with vertices"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
     :cond_4
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer should have a vertex"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
     :cond_5
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer can\'t be null"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -865,14 +865,14 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Le9/c;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, Le9/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iput-object v0, p0, Le9/c;->c:Lcom/engine/Engines/Engine/Batching/BakeBuilder;
+    iput-object v0, p0, Le9/c;->c:Lcom/itsmagic/engine/Engines/Engine/Batching/BakeBuilder;
 
     return-void
 .end method
 
-.method public v(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
+.method public v(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -894,24 +894,24 @@
     return p1
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer can\'t be null"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
 
-.method public w()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public w()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Le9/c;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Le9/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
 
-.method public x(I)Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.method public x(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -930,7 +930,7 @@
 
     check-cast p1, Le9/f;
 
-    iget-object p1, p1, Le9/f;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object p1, p1, Le9/f;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     return-object p1
 .end method
@@ -947,7 +947,7 @@
     return v0
 .end method
 
-.method public z(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+.method public z(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -977,17 +977,17 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0, p1}, Le9/c;->s(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
+    invoke-virtual {p0, p1}, Le9/c;->s(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
 
     :goto_0
     return-void
 
     :cond_1
-    new-instance p1, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;
 
     const-string v0, "ModelRenderer can\'t be null"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Batching/Exceptions/NullPointerBatcherException;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method

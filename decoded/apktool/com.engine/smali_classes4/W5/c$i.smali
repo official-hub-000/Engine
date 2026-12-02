@@ -23,7 +23,7 @@
 
 .field public d:Landroid/widget/LinearLayout;
 
-.field public e:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+.field public e:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
 .field public f:Landroid/view/View;
 
@@ -92,9 +92,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
-    iput-object v0, p0, LW5/c$i;->e:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iput-object v0, p0, LW5/c$i;->e:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     const v0, 0x7f09052d
 

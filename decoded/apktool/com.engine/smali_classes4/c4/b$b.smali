@@ -51,7 +51,7 @@
 .method public run()Ljava/lang/String;
     .locals 4
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-nez v0, :cond_0
 
@@ -66,7 +66,7 @@
 
     move-result-object v1
 
-    invoke-static {v1, v0}, LWb/k;->h(Ljava/lang/String;Lcom/engine/Engines/Engine/World/World;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v1, v0}, LWb/k;->h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/World/World;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -84,17 +84,17 @@
     const/4 v2, 0x0
 
     :goto_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v3
 
     if-ge v2, v3, :cond_2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
-    invoke-static {v1, v3}, Lc4/b;->b(Lcom/google/gson/JsonArray;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {v1, v3}, Lc4/b;->b(Lcom/google/gson/JsonArray;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     add-int/lit8 v2, v2, 0x1
 

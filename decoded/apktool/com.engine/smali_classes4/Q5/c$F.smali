@@ -114,7 +114,7 @@
 
     iget-object v1, p0, LQ5/c$F;->c:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -148,21 +148,21 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;-><init>()V
 
-    invoke-static {}, Lwa/E;->c()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-static {}, Lwa/E;->c()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->I()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->I()V
 
-    invoke-static {v1}, Lwa/E;->e(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-static {v1}, Lwa/E;->e(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->e1()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->e1()V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;->j(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;->j(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -176,7 +176,7 @@
 
     iget-object v4, p0, LQ5/c$F;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -204,7 +204,7 @@
 
     iget-object v1, p0, LQ5/c$F;->c:Landroid/content/Context;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeGraph;->i(Landroid/content/Context;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeGraph;->i(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -212,7 +212,7 @@
 
     const-string p1, "NEW_NC_GRAPH"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     iget-object p1, p0, LQ5/c$F;->e:LQ5/l;
 

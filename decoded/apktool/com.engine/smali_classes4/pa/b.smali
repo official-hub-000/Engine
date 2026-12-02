@@ -20,9 +20,9 @@
 .method public final get()Ljava/lang/Object;
     .locals 1
 
-    new-instance v0, Lcom/engine/Engines/Engine/JavaPool/FloatArrayJP$InnerJP;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/JavaPool/FloatArrayJP$InnerJP;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/JavaPool/FloatArrayJP$InnerJP;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/FloatArrayJP$InnerJP;-><init>()V
 
     return-object v0
 .end method

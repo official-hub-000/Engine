@@ -1,5 +1,5 @@
 .class public La6/a$e;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -44,7 +44,7 @@
 
     iput-object p3, p0, La6/a$e;->c:Landroid/content/Context;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -99,7 +99,7 @@
 
     move-result-object p1
 
-    invoke-interface {p1}, La6/a$k;->h()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-interface {p1}, La6/a$k;->h()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
@@ -113,7 +113,7 @@
 
     invoke-direct {v3, p0}, La6/a$e$b;-><init>(La6/a$e;)V
 
-    invoke-static {p1, v0, v1, v2, v3}, LN5/f;->I1(Lcom/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
+    invoke-static {p1, v0, v1, v2, v3}, LN5/f;->I1(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
 
     :cond_1
     :goto_0

@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 4
 
     iget-object v0, p0, LJAVARuntime/Vector2$2$4;->val$finalVar:LJAVARuntime/Vector2;
@@ -63,7 +63,7 @@
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -83,21 +83,21 @@
 
     move-result-object v2
 
-    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, "0"
 
-    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -112,7 +112,7 @@
 
     iget-object v0, p0, LJAVARuntime/Vector2$2$4;->val$finalVar:LJAVARuntime/Vector2;
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     invoke-virtual {v0, p1}, LJAVARuntime/Vector2;->setY(F)V
 

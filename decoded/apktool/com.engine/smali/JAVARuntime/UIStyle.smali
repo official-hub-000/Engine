@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIStyle;-><init>(Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIStyle;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -71,10 +71,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iput-object p1, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->g1(LJAVARuntime/UIStyle;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->g1(LJAVARuntime/UIStyle;)V
 
     return-void
 .end method
@@ -226,9 +226,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S()Lka/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S()Lka/b;
 
     move-result-object v0
 
@@ -246,9 +246,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T()Lka/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T()Lka/b;
 
     move-result-object v0
 
@@ -266,15 +266,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -293,15 +293,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V()Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V()Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
 
     move-result-object v0
 
@@ -320,9 +320,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W()F
 
     move-result v0
 
@@ -336,9 +336,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X()F
 
     move-result v0
 
@@ -352,9 +352,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Y()Lka/d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Y()Lka/d;
 
     move-result-object v0
 
@@ -372,9 +372,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z()F
 
     move-result v0
 
@@ -388,15 +388,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -415,9 +415,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b0()F
 
     move-result v0
 
@@ -431,9 +431,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c0()F
 
     move-result v0
 
@@ -447,9 +447,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d0()F
 
     move-result v0
 
@@ -463,15 +463,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -490,9 +490,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f0()F
 
     move-result v0
 
@@ -506,9 +506,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->g0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->g0()F
 
     move-result v0
 
@@ -522,9 +522,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i0()F
 
     move-result v0
 
@@ -538,9 +538,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j0()Lka/e;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j0()Lka/e;
 
     move-result-object v0
 
@@ -558,9 +558,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k0()F
 
     move-result v0
 
@@ -574,15 +574,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->m0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->m0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -601,9 +601,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->n0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->n0()F
 
     move-result v0
 
@@ -617,9 +617,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->o0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->o0()F
 
     move-result v0
 
@@ -633,9 +633,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->p0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->p0()F
 
     move-result v0
 
@@ -649,15 +649,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->q0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->q0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -676,9 +676,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->r0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->r0()F
 
     move-result v0
 
@@ -692,9 +692,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->s0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->s0()F
 
     move-result v0
 
@@ -708,9 +708,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->t0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->t0()F
 
     move-result v0
 
@@ -724,15 +724,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->u0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->u0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -751,9 +751,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->v0()Lka/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->v0()Lka/b;
 
     move-result-object v0
 
@@ -771,9 +771,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->w0()Lka/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->w0()Lka/b;
 
     move-result-object v0
 
@@ -789,9 +789,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->A0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->A0()V
 
     return-void
 .end method
@@ -818,13 +818,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     invoke-static {p1}, LJAVARuntime/UIStyle;->ENUMCONVERT(LJAVARuntime/StyleCornerType;)Lka/b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->G0(Lka/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->G0(Lka/b;)V
 
     return-void
 .end method
@@ -851,13 +851,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     invoke-static {p1}, LJAVARuntime/UIStyle;->ENUMCONVERT(LJAVARuntime/StyleCornerType;)Lka/b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->H0(Lka/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->H0(Lka/b;)V
 
     return-void
 .end method
@@ -886,11 +886,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->I0(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->I0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -928,11 +928,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    iget-object p1, p1, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object p1, p1, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->J0(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->J0(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)V
 
     return-void
 
@@ -968,9 +968,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->K0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->K0(F)V
 
     return-void
 .end method
@@ -997,9 +997,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->L0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->L0(F)V
 
     return-void
 .end method
@@ -1026,13 +1026,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     invoke-static {p1}, LJAVARuntime/UIStyle;->ENUMCONVERT(LJAVARuntime/StyleGradientMode;)Lka/d;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->M0(Lka/d;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->M0(Lka/d;)V
 
     return-void
 .end method
@@ -1059,9 +1059,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->N0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->N0(F)V
 
     return-void
 .end method
@@ -1090,11 +1090,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->O0(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->O0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1130,9 +1130,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->P0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->P0(F)V
 
     return-void
 .end method
@@ -1159,9 +1159,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Q0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Q0(F)V
 
     return-void
 .end method
@@ -1188,9 +1188,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->R0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->R0(F)V
 
     return-void
 .end method
@@ -1219,11 +1219,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S0(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1259,9 +1259,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T0(F)V
 
     return-void
 .end method
@@ -1288,9 +1288,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U0(F)V
 
     return-void
 .end method
@@ -1317,9 +1317,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V0(F)V
 
     return-void
 .end method
@@ -1346,13 +1346,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     invoke-static {p1}, LJAVARuntime/UIStyle;->ENUMCONVERT(LJAVARuntime/StyleMaskMode;)Lka/e;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W0(Lka/e;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W0(Lka/e;)V
 
     return-void
 .end method
@@ -1379,9 +1379,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X0(F)V
 
     return-void
 .end method
@@ -1410,11 +1410,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z0(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1450,9 +1450,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a1(F)V
 
     return-void
 .end method
@@ -1479,9 +1479,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b1(F)V
 
     return-void
 .end method
@@ -1508,9 +1508,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c1(F)V
 
     return-void
 .end method
@@ -1539,11 +1539,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d1(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d1(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1579,9 +1579,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e1(F)V
 
     return-void
 .end method
@@ -1608,9 +1608,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f1(F)V
 
     return-void
 .end method
@@ -1637,9 +1637,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->h1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->h1(F)V
 
     return-void
 .end method
@@ -1668,11 +1668,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i1(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i1(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1708,13 +1708,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     invoke-static {p1}, LJAVARuntime/UIStyle;->ENUMCONVERT(LJAVARuntime/StyleCornerType;)Lka/b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j1(Lka/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j1(Lka/b;)V
 
     return-void
 .end method
@@ -1741,13 +1741,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, LJAVARuntime/UIStyle;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     invoke-static {p1}, LJAVARuntime/UIStyle;->ENUMCONVERT(LJAVARuntime/StyleCornerType;)Lka/b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k1(Lka/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k1(Lka/b;)V
 
     return-void
 .end method

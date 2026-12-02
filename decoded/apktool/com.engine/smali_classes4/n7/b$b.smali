@@ -1,5 +1,5 @@
 .class public Ln7/b$b;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, Ln7/b$b;->b:Ln7/b;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -58,11 +58,11 @@
 
     const/4 v0, 0x0
 
-    invoke-interface {p1, v0}, Ln7/b$f;->b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-interface {p1, v0}, Ln7/b$f;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     iget-object p1, p0, Ln7/b$b;->b:Ln7/b;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     return-void
 .end method

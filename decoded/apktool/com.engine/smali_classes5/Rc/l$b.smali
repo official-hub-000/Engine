@@ -71,7 +71,7 @@
 
     iget-object v1, p0, LRc/l$b;->c:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -97,7 +97,7 @@
 
     iget-object v1, p0, LRc/l$b;->c:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -152,7 +152,7 @@
 
     iget-object v4, p0, LRc/l$b;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -211,13 +211,13 @@
 
     move-result-object v2
 
-    const-class v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     invoke-virtual {v1, v2, v3}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -233,9 +233,9 @@
     :goto_0
     if-nez v1, :cond_3
 
-    new-instance v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     :cond_3
     new-instance v2, LT/h;
@@ -258,7 +258,7 @@
 
     new-instance v3, LRc/l$b$a;
 
-    invoke-direct {v3, p0, v0, v2, v1}, LRc/l$b$a;-><init>(LRc/l$b;Ljava/lang/String;LT/h;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {v3, p0, v0, v2, v1}, LRc/l$b$a;-><init>(LRc/l$b;Ljava/lang/String;LT/h;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     invoke-static {v3}, LRc/l;->e(Ljava/lang/Runnable;)V
 

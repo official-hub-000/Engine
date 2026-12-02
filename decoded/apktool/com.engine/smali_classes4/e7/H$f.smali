@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Graphics/ShaderGraph/q;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/q;
 
 .field public final synthetic b:Le7/H;
 
 
 # direct methods
-.method public constructor <init>(Le7/H;Lcom/engine/Engines/Graphics/ShaderGraph/q;)V
+.method public constructor <init>(Le7/H;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/q;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Le7/H$f;->b:Le7/H;
 
-    iput-object p2, p0, Le7/H$f;->a:Lcom/engine/Engines/Graphics/ShaderGraph/q;
+    iput-object p2, p0, Le7/H$f;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/q;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -67,9 +67,9 @@
 
     iget-object p1, p0, Le7/H$f;->b:Le7/H;
 
-    iget-object v0, p0, Le7/H$f;->a:Lcom/engine/Engines/Graphics/ShaderGraph/q;
+    iget-object v0, p0, Le7/H$f;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/q;
 
-    invoke-static {p1, v0}, Le7/H;->o(Le7/H;Lcom/engine/Engines/Graphics/ShaderGraph/q;)V
+    invoke-static {p1, v0}, Le7/H;->o(Le7/H;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/q;)V
 
     return-void
 .end method

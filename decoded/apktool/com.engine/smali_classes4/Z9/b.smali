@@ -24,7 +24,7 @@
 
     check-cast p2, Landroid/graphics/PointF;
 
-    invoke-static {p1, p2}, Lcom/engine/Engines/Engine/Curve/Curve;->r(Landroid/graphics/PointF;Landroid/graphics/PointF;)I
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->r(Landroid/graphics/PointF;Landroid/graphics/PointF;)I
 
     move-result p1
 

@@ -69,15 +69,15 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget-object p2, p0, Lrb/e$b$a;->a:Lrb/e$b;
 
-    iget-object v0, p2, Lrb/e$b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p2, Lrb/e$b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget-object p2, p2, Lrb/e$b;->b:Landroid/content/Context;
 
-    invoke-static {p1, v0, p2}, Lrb/e;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/content/Context;)V
+    invoke-static {p1, v0, p2}, Lrb/e;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/content/Context;)V
 
     return-void
 .end method

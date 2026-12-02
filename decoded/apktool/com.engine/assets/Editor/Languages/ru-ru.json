@@ -94,7 +94,7 @@
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_TITTLE": "Выберите идентификатор пакета приложения",
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_TEXT": "Это управляет Android app id, используемым при установке. Разные идентификаторы пакета позволяют нескольким экспортированным APK сосуществовать на одном устройстве.",
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_LABEL": "Идентификатор пакета",
-    "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_HINT": "com.engine.myproject",
+    "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_HINT": "com.itsmagic.myproject",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_TITTLE": "Расширенные настройки экспортера",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_TEXT": "Настройте необязательные этапы экспорта перед созданием APK.",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_VULKAN_SHADER_PRECACHE": "Создавать pre-cache шейдеров Vulkan",

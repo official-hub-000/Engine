@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lf7/b;->f(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    value = Lf7/b;->f(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

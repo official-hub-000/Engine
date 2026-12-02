@@ -32,7 +32,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
     new-instance v0, Ly9/a;
@@ -68,7 +68,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/Collision;->instance:Ly9/a;
@@ -185,11 +185,11 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object v0, v0, Ly9/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, v0, Ly9/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v0
 
@@ -221,7 +221,7 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object v0, v0, Ly9/a;->i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Ly9/a;->i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     const/4 v1, 0x0
 
@@ -230,7 +230,7 @@
     return-object v1
 
     :cond_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -532,11 +532,11 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object v0, v0, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -572,13 +572,13 @@
 
     if-eqz v0, :cond_0
 
-    instance-of v1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    instance-of v1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
     if-eqz v1, :cond_0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v0
 
@@ -602,7 +602,7 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object v0, v0, Ly9/a;->j:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, v0, Ly9/a;->j:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     if-nez v0, :cond_0
 
@@ -611,7 +611,7 @@
     return-object v0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v0
 
@@ -630,7 +630,7 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object v0, v0, Ly9/a;->k:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v0, v0, Ly9/a;->k:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     if-nez v0, :cond_0
 
@@ -639,7 +639,7 @@
     return-object v0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
 
     move-result-object v0
 
@@ -683,9 +683,9 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object p1, p1, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object p1, p1, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    iput-object p1, v0, Ly9/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object p1, v0, Ly9/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     goto :goto_0
 
@@ -694,7 +694,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Ly9/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v0, p1, Ly9/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     :goto_0
     return-void
@@ -743,9 +743,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iput-object p1, v0, Ly9/a;->i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, v0, Ly9/a;->i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     goto :goto_0
 
@@ -754,7 +754,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Ly9/a;->i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p1, Ly9/a;->i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     :goto_0
     return-void
@@ -1003,9 +1003,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iput-object p1, v0, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, v0, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     goto :goto_0
 
@@ -1014,7 +1014,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p1, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     :goto_0
     return-void
@@ -1057,9 +1057,9 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object p1, p1, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object p1, p1, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast p1, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
     iput-object p1, v0, Ly9/a;->c:Lw9/a;
 
@@ -1100,9 +1100,9 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object p1, p1, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object p1, p1, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iput-object p1, v0, Ly9/a;->j:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object p1, v0, Ly9/a;->j:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     goto :goto_0
 
@@ -1111,7 +1111,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Ly9/a;->j:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object v0, p1, Ly9/a;->j:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     :goto_0
     return-void
@@ -1141,9 +1141,9 @@
 
     iget-object v0, p0, LJAVARuntime/Collision;->instance:Ly9/a;
 
-    iget-object p1, p1, LJAVARuntime/PooledObject;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object p1, p1, LJAVARuntime/PooledObject;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    iput-object p1, v0, Ly9/a;->k:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object p1, v0, Ly9/a;->k:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     goto :goto_0
 
@@ -1152,7 +1152,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Ly9/a;->k:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v0, p1, Ly9/a;->k:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     :goto_0
     return-void

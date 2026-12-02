@@ -90,7 +90,7 @@
 
     move-result-object v1
 
-    const-string v2, "com.engine"
+    const-string v2, "com.itsmagic.engine"
 
     const/4 v3, 0x1
 

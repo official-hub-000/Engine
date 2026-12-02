@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lo4/a$e;->a(Lp7/g;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    value = Lo4/a$e;->a(Lp7/g;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

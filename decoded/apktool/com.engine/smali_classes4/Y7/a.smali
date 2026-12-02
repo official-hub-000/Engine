@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+.field public a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
 .field public b:Landroid/view/LayoutInflater;
 
@@ -12,7 +12,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;Landroid/content/Context;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;Landroid/content/Context;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -27,7 +27,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LY7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    iput-object p1, p0, LY7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
     invoke-static {p2}, Landroid/view/LayoutInflater;->from(Landroid/content/Context;)Landroid/view/LayoutInflater;
 
@@ -40,10 +40,10 @@
     return-void
 .end method
 
-.method public static synthetic a(LY7/a;)Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+.method public static synthetic a(LY7/a;)Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
     .locals 0
 
-    iget-object p0, p0, LY7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    iget-object p0, p0, LY7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
     return-object p0
 .end method
@@ -67,9 +67,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LY7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    iget-object v0, p0, LY7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->e()J
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->e()J
 
     move-result-wide v2
 
@@ -81,9 +81,9 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iget-object v1, p0, LY7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    iget-object v1, p0, LY7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->d()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->d()Ljava/lang/String;
 
     move-result-object v1
 
@@ -103,13 +103,13 @@
 
     check-cast v0, Landroid/widget/TextView;
 
-    iget-object v1, p0, LY7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    iget-object v1, p0, LY7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->b()Ljava/util/Date;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->b()Ljava/util/Date;
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Utils/d;->b(Ljava/util/Date;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/d;->b(Ljava/util/Date;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -133,15 +133,15 @@
 
     new-instance v8, Lb8/a;
 
-    iget-object v1, p0, LY7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    iget-object v1, p0, LY7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->f()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->f()Ljava/lang/String;
 
     move-result-object v4
 
-    iget-object v1, p0, LY7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    iget-object v1, p0, LY7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->g()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->g()Z
 
     move-result v5
 
@@ -189,9 +189,9 @@
 
     invoke-virtual {v1, v0}, LZ7/a;->i(Z)V
 
-    iget-object v0, p0, LY7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
+    iget-object v0, p0, LY7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->c()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product$UserReview;->c()I
 
     move-result v0
 

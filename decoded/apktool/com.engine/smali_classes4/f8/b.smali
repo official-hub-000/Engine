@@ -41,7 +41,7 @@
 
 .field public final h:I
 
-.field public final i:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final i:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public final j:Landroid/content/Context;
 
@@ -63,7 +63,7 @@
 
 .field public s:Landroid/view/View;
 
-.field public t:Lcom/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;
+.field public t:Lcom/itsmagic/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;
 
 .field public u:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -275,7 +275,7 @@
     iput v0, p0, Lf8/b;->h:I
 
     .line 25
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p1}, Landroid/content/Context;->getResources()Landroid/content/res/Resources;
 
@@ -287,9 +287,9 @@
 
     move-result p1
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    iput-object v0, p0, Lf8/b;->i:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lf8/b;->i:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 26
     iput-object p2, p0, Lf8/b;->m:Ll8/d;
@@ -736,15 +736,15 @@
 
     invoke-virtual {v1, v3}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
 
-    new-instance v1, Lcom/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;
+    new-instance v1, Lcom/itsmagic/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;
 
     iget-object v3, p0, Lf8/b;->k:Landroid/app/Activity;
 
     iget v4, p0, Lf8/b;->a:I
 
-    invoke-direct {v1, v3, v4}, Lcom/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v1, v3, v4}, Lcom/itsmagic/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;-><init>(Landroid/content/Context;I)V
 
-    iput-object v1, p0, Lf8/b;->t:Lcom/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;
+    iput-object v1, p0, Lf8/b;->t:Lcom/itsmagic/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;
 
     iget-object v3, p0, Lf8/b;->u:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -762,9 +762,9 @@
 
     iput-object v1, p0, Lf8/b;->v:Lg8/a;
 
-    iget-object v3, p0, Lf8/b;->i:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v3, p0, Lf8/b;->i:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v1, v3}, Lg8/a;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v1, v3}, Lg8/a;->x(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object v1, p0, Lf8/b;->u:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -1439,11 +1439,11 @@
 
     iput p1, p0, Lf8/b;->a:I
 
-    iget-object v0, p0, Lf8/b;->t:Lcom/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;
+    iget-object v0, p0, Lf8/b;->t:Lcom/itsmagic/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;->l(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Share/FileExplorer/Utils/GridAutofitLayoutManager;->l(I)V
 
     :cond_0
     invoke-virtual {p0}, Lf8/b;->B()V

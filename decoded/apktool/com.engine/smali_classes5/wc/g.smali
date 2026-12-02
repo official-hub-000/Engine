@@ -62,10 +62,10 @@
     return-void
 .end method
 
-.method public static synthetic i(Lwc/g;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public static synthetic i(Lwc/g;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, Lwc/g;->p(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p0, p1}, Lwc/g;->p(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -141,7 +141,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -168,13 +168,13 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     const-string v1, "gsp_windVerticality"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     goto :goto_0
 
@@ -218,17 +218,17 @@
 
     check-cast p1, LY9/a;
 
-    invoke-virtual {p1}, LY9/a;->a()Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+    invoke-virtual {p1}, LY9/a;->a()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lwc/g;->v(Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
+    invoke-virtual {p0, p1}, Lwc/g;->v(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
 
     :cond_0
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+.method public d(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -239,7 +239,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, Lwc/a;->d(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+    invoke-super {p0, p1}, Lwc/a;->d(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
 
     invoke-virtual {p0}, Lwc/g;->x()V
 
@@ -299,27 +299,27 @@
 .method public final synthetic o(I)V
     .locals 2
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     const-string v1, "gsp_materialID"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->T(Ljava/lang/String;I)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->T(Ljava/lang/String;I)V
 
     return-void
 .end method
 
-.method public final synthetic p(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public final synthetic p(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     const-string v1, "gsp_windDirection"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -327,13 +327,13 @@
 .method public final synthetic q(F)V
     .locals 2
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     const-string v1, "gsp_windIntensity"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     return-void
 .end method
@@ -341,13 +341,13 @@
 .method public final synthetic r(F)V
     .locals 2
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     const-string v1, "gsp_windVerticality"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     return-void
 .end method
@@ -481,7 +481,7 @@
     return-void
 .end method
 
-.method public final v(Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
+.method public final v(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -492,24 +492,24 @@
         }
     .end annotation
 
-    const-class v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eqz p1, :cond_0
 
     :try_start_0
-    iget-object v1, p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->o0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->o0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->getIntensity()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->getIntensity()F
 
     move-result p1
 
@@ -523,21 +523,21 @@
     :cond_0
     const/4 p1, 0x0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_0
-    invoke-virtual {p0, v0}, Lwc/g;->y(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p0, v0}, Lwc/g;->y(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-virtual {p0, p1}, Lwc/g;->z(F)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
     return-void
 
     :goto_1
-    invoke-static {v0}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
     throw p1
 .end method
@@ -553,7 +553,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -568,13 +568,13 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     const-string v1, "gsp_materialID"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->T(Ljava/lang/String;I)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->T(Ljava/lang/String;I)V
 
     goto :goto_0
 
@@ -592,11 +592,11 @@
 .method public final x()V
     .locals 1
 
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->getFirst()Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->getFirst()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lwc/g;->v(Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
+    invoke-virtual {p0, v0}, Lwc/g;->v(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
 
     iget v0, p0, Lwc/g;->b:F
 
@@ -609,7 +609,7 @@
     return-void
 .end method
 
-.method public final y(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public final y(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -620,7 +620,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -635,20 +635,20 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     const-string v1, "gsp_windDirection"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_0
 
     :cond_1
     new-instance v0, Lwc/e;
 
-    invoke-direct {v0, p0, p1}, Lwc/e;-><init>(Lwc/g;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v0, p0, p1}, Lwc/e;-><init>(Lwc/g;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-static {v0}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
@@ -667,7 +667,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -688,13 +688,13 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     const-string v1, "gsp_windIntensity"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     goto :goto_0
 

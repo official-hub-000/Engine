@@ -53,7 +53,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v2, "package JAVARuntime;\n\n//<REMOVE-BRIDGE>\nimport com.engine.Activities.Editor.Panels.Scripting.Interfaces.Utils.IgnoreAutoComplete;\nimport com.engine.Core.Components.JCompiler.Interfaces.BuildClassConstructor;\nimport com.engine.Engines.Engine.Engine;\n//>REMOVE-BRIDGE<\n/**\n * @Author Lucas Leandro (ITsMagic Founder)\n */\n\n@ClassCategory(cat ={\"TODO\"})\npublic class "
+    const-string v2, "package JAVARuntime;\n\n//<REMOVE-BRIDGE>\nimport com.itsmagic.engine.Activities.Editor.Panels.Scripting.Interfaces.Utils.IgnoreAutoComplete;\nimport com.itsmagic.engine.Core.Components.JCompiler.Interfaces.BuildClassConstructor;\nimport com.itsmagic.engine.Engines.Engine.Engine;\n//>REMOVE-BRIDGE<\n/**\n * @Author Lucas Leandro (ITsMagic Founder)\n */\n\n@ClassCategory(cat ={\"TODO\"})\npublic class "
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -67,7 +67,7 @@
 
     iget-object v2, v0, LJ8/f;->a:Ljava/lang/Class;
 
-    const-class v3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-virtual {v3, v2}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
@@ -1912,7 +1912,7 @@
         }
     .end annotation
 
-    const-class v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-ne p1, v0, :cond_0
 

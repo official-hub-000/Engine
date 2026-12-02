@@ -15,13 +15,13 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Graphics/ShaderGraph/n;
+.field public final a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/n;
 
 .field public final b:J
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Graphics/ShaderGraph/n;J)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/n;J)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,7 +36,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Le7/v$d;->a:Lcom/engine/Engines/Graphics/ShaderGraph/n;
+    iput-object p1, p0, Le7/v$d;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/n;
 
     iput-wide p2, p0, Le7/v$d;->b:J
 

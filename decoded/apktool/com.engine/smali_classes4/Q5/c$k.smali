@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LQ5/c;->H(Landroid/content/Context;Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;LQ5/l;)V
+    value = LQ5/c;->H(Landroid/content/Context;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;LQ5/l;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -24,13 +24,13 @@
 
 .field public final synthetic d:Ljava/lang/String;
 
-.field public final synthetic e:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+.field public final synthetic e:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
 .field public final synthetic f:LQ5/l;
 
 
 # direct methods
-.method public constructor <init>(Landroid/widget/EditText;Landroid/content/Context;Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex$v;LQ5/l;)V
+.method public constructor <init>(Landroid/widget/EditText;Landroid/content/Context;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;LQ5/l;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -61,7 +61,7 @@
 
     iput-object p3, p0, LQ5/c$k;->d:Ljava/lang/String;
 
-    iput-object p4, p0, LQ5/c$k;->e:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    iput-object p4, p0, LQ5/c$k;->e:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     iput-object p5, p0, LQ5/c$k;->f:LQ5/l;
 
@@ -120,7 +120,7 @@
 
     iget-object v1, p0, LQ5/c$k;->c:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -154,9 +154,9 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, LQ5/c$k;->e:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    iget-object v0, p0, LQ5/c$k;->e:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
@@ -166,7 +166,7 @@
 
     iget-object v2, p0, LQ5/c$k;->c:Landroid/content/Context;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -191,13 +191,13 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_1
 
     :try_start_1
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->m(Ljava/lang/String;)Ljava/io/File;
 
     move-result-object p1
 
     const/4 p2, 0x1
 
-    invoke-static {p1, v0, p2}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->r(Ljava/io/File;Lcom/engine/Engines/Engine/Vertex/Vertex;Z)Z
+    invoke-static {p1, v0, p2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->r(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)Z
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 

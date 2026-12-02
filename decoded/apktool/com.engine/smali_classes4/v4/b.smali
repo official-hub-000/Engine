@@ -1,5 +1,5 @@
 .class public Lv4/b;
-.super Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 .source "SourceFile"
 
 
@@ -14,13 +14,13 @@
 
     const-string v0, "Scripting"
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
 
     new-instance v0, Lv4/a;
 
     invoke-direct {v0}, Lv4/a;-><init>()V
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->v(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->v(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
     return-void
 .end method

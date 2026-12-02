@@ -24,9 +24,9 @@
 
 .field public j:I
 
-.field public k:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public k:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-.field public l:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+.field public l:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
 
 # direct methods

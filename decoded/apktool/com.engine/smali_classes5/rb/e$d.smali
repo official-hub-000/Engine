@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lrb/e;->L(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    value = Lrb/e;->L(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lrb/e$d;->a:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    iput-object p1, p0, Lrb/e$d;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -75,11 +75,11 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p2, p0, Lrb/e$d;->a:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    iget-object p2, p0, Lrb/e$d;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
-    invoke-static {p1, p2}, Lrb/e;->L(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-static {p1, p2}, Lrb/e;->L(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
     return-void
 .end method

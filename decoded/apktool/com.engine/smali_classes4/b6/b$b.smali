@@ -130,13 +130,13 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
     double-to-float p1, p1
 
-    iput p1, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotE:F
+    iput p1, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotE:F
 
     iget-object p2, p0, Lb6/b$b;->d:Lb6/b;
 
@@ -329,13 +329,13 @@
 
     invoke-static {v0, v1}, Lb6/b;->n1(Lb6/b;F)F
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
     double-to-float p1, p1
 
-    iput p1, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotS:F
+    iput p1, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->entryEditorRotS:F
 
     iget-object p2, p0, Lb6/b$b;->d:Lb6/b;
 

@@ -121,7 +121,7 @@
 
     iget-object v3, v3, LW5/h$L;->c:Landroid/content/Context;
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -176,13 +176,13 @@
 
     iget-object p2, p2, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, "temp"
 
-    invoke-direct {v1, v2, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v2, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {p2, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p2, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     new-instance p2, Ljava/lang/StringBuilder;
 

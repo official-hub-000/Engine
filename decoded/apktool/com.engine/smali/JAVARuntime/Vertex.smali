@@ -105,7 +105,7 @@
 
 .field private transient setWeightsRunnable:LJAVARuntime/Runnable;
 
-.field public transient vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public transient vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -119,7 +119,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 19
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 20
     new-instance v0, Ljava/lang/Object;
@@ -164,20 +164,20 @@
     iput-object v0, p0, LJAVARuntime/Vertex;->setWeightsBlock:Ljava/lang/Object;
 
     .line 26
-    new-instance v0, Lcom/engine/Engines/Engine/Vertex/Vertex;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 27
     invoke-static {}, Lcd/b;->L()Ljava/lang/String;
 
     move-result-object v0
 
-    iget-object v1, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0, v1}, LQb/c;->d(Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0, v1}, LQb/c;->d(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
@@ -200,7 +200,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 12
     new-instance p1, Ljava/lang/Object;
@@ -247,7 +247,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
@@ -265,7 +265,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     new-instance v0, Ljava/lang/Object;
@@ -310,7 +310,7 @@
     iput-object v0, p0, LJAVARuntime/Vertex;->setWeightsBlock:Ljava/lang/Object;
 
     .line 9
-    iput-object p1, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
@@ -417,14 +417,14 @@
 
     invoke-direct {p0}, LJAVARuntime/Vertex$27;-><init>()V
 
-    invoke-static {v0, p0}, LQb/c;->l(Ljava/io/File;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0, p0}, LQb/c;->l(Ljava/io/File;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
     .line 9
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object p0
 
@@ -470,14 +470,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->G1(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->G1(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
     .line 2
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object p0
 
@@ -547,14 +547,14 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p0, v1, v0}, LQb/c;->q(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, v1, v0}, LQb/c;->q(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
     .line 16
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object p0
 
@@ -649,11 +649,11 @@
 
     move-result-object v7
 
-    invoke-static {v7}, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    invoke-static {v7}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     move-result-object v7
 
-    invoke-static {v7}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v7}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v6
     :try_end_0
@@ -675,7 +675,7 @@
     :cond_1
     if-eqz v6, :cond_2
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object p0
 
@@ -775,9 +775,9 @@
 .method public apply()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->apply()V
 
     return-void
 .end method
@@ -785,9 +785,9 @@
 .method public applyAsync()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->U()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->U()V
 
     return-void
 .end method
@@ -795,13 +795,13 @@
 .method public getBoundingBox()LJAVARuntime/AABB;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m0()Lcom/engine/Engines/Engine/Vector/AABB;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m0()Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->n0()LJAVARuntime/AABB;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->n0()LJAVARuntime/AABB;
 
     move-result-object v0
 
@@ -819,9 +819,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->h(Lcom/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
+    invoke-static {v0}, LTb/i;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
 
     move-result-object v0
 
@@ -831,9 +831,9 @@
 .method public getJointsArray()[F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->g(Lcom/engine/Engines/Engine/Vertex/Vertex;)[F
+    invoke-static {v0}, LTb/i;->g(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)[F
 
     move-result-object v0
 
@@ -843,13 +843,13 @@
 .method public getJointsBuffer()LJAVARuntime/NativeFloatBuffer;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->w0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->w0()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object v0
 
@@ -867,9 +867,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->k(Lcom/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
+    invoke-static {v0}, LTb/i;->k(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
 
     move-result-object v0
 
@@ -879,9 +879,9 @@
 .method public getNormalsArray()[F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->j(Lcom/engine/Engines/Engine/Vertex/Vertex;)[F
+    invoke-static {v0}, LTb/i;->j(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)[F
 
     move-result-object v0
 
@@ -891,13 +891,13 @@
 .method public getNormalsBuffer()LJAVARuntime/NativeFloatBuffer;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object v0
 
@@ -915,9 +915,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->m(Lcom/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
+    invoke-static {v0}, LTb/i;->m(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
 
     move-result-object v0
 
@@ -927,9 +927,9 @@
 .method public getTrianglesArray()[I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->f(Lcom/engine/Engines/Engine/Vertex/Vertex;)[I
+    invoke-static {v0}, LTb/i;->f(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)[I
 
     move-result-object v0
 
@@ -939,13 +939,13 @@
 .method public getTrianglesBuffer()LJAVARuntime/NativeIntBuffer;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->q0()LJAVARuntime/NativeIntBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->q0()LJAVARuntime/NativeIntBuffer;
 
     move-result-object v0
 
@@ -963,9 +963,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->o(Lcom/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
+    invoke-static {v0}, LTb/i;->o(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
 
     move-result-object v0
 
@@ -975,9 +975,9 @@
 .method public getUVsArray()[F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->n(Lcom/engine/Engines/Engine/Vertex/Vertex;)[F
+    invoke-static {v0}, LTb/i;->n(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)[F
 
     move-result-object v0
 
@@ -987,13 +987,13 @@
 .method public getUVsBuffer()LJAVARuntime/NativeFloatBuffer;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->i1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->i1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object v0
 
@@ -1011,9 +1011,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->r(Lcom/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
+    invoke-static {v0}, LTb/i;->r(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
 
     move-result-object v0
 
@@ -1023,9 +1023,9 @@
 .method public getVerticesArray()[F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->q(Lcom/engine/Engines/Engine/Vertex/Vertex;)[F
+    invoke-static {v0}, LTb/i;->q(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)[F
 
     move-result-object v0
 
@@ -1035,13 +1035,13 @@
 .method public getVerticesBuffer()LJAVARuntime/NativeFloatBuffer;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object v0
 
@@ -1059,9 +1059,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->t(Lcom/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
+    invoke-static {v0}, LTb/i;->t(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Ljava/util/List;
 
     move-result-object v0
 
@@ -1071,9 +1071,9 @@
 .method public getWeightsArray()[F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/i;->s(Lcom/engine/Engines/Engine/Vertex/Vertex;)[F
+    invoke-static {v0}, LTb/i;->s(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)[F
 
     move-result-object v0
 
@@ -1083,13 +1083,13 @@
 .method public getWeightsBuffer()LJAVARuntime/NativeFloatBuffer;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->s1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->s1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->N0()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object v0
 
@@ -1099,17 +1099,17 @@
 .method public recalculateBoundingBox()LJAVARuntime/AABB;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->N1()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->N1()V
 
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m0()Lcom/engine/Engines/Engine/Vector/AABB;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m0()Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->n0()LJAVARuntime/AABB;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->n0()LJAVARuntime/AABB;
 
     move-result-object v0
 
@@ -1150,11 +1150,11 @@
     if-eqz v0, :cond_0
 
     .line 23
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->Y1(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->Y1(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_1
 
@@ -1241,11 +1241,11 @@
     .line 32
     iget-object v0, p1, LJAVARuntime/Vector3Buffer;->buffer:LEc/q;
 
-    invoke-virtual {v0}, LEc/q;->k()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LEc/q;->k()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v0
 
@@ -1281,15 +1281,15 @@
     if-eqz v0, :cond_2
 
     .line 35
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3Buffer;->getFloatBuffer()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object p1
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->Y1(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->Y1(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_2
 
@@ -1380,9 +1380,9 @@
     if-eqz v0, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->w(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->w(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -1471,9 +1471,9 @@
     if-eqz v0, :cond_0
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->v([FLcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->v([FLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -1574,11 +1574,11 @@
     if-eqz v0, :cond_0
 
     .line 23
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_1
 
@@ -1665,11 +1665,11 @@
     .line 32
     iget-object v0, p1, LJAVARuntime/Vector3Buffer;->buffer:LEc/q;
 
-    invoke-virtual {v0}, LEc/q;->k()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LEc/q;->k()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v0
 
@@ -1705,15 +1705,15 @@
     if-eqz v0, :cond_2
 
     .line 35
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3Buffer;->getFloatBuffer()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object p1
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_2
 
@@ -1804,9 +1804,9 @@
     if-eqz v0, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->y(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->y(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -1895,9 +1895,9 @@
     if-eqz v0, :cond_0
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->x([FLcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->x([FLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -1998,11 +1998,11 @@
     if-eqz v0, :cond_0
 
     .line 23
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/NativeIntBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeIntBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o2(Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->o2(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     goto :goto_1
 
@@ -2089,9 +2089,9 @@
     .line 32
     iget-object v0, p1, LJAVARuntime/Point3Buffer;->buffer:LEc/n;
 
-    iget-object v0, v0, LEc/n;->a:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v0, LEc/n;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->i()I
 
     move-result v0
 
@@ -2127,11 +2127,11 @@
     if-eqz v0, :cond_2
 
     .line 35
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object p1, p1, LJAVARuntime/Point3Buffer;->buffer:LEc/n;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->n2(LEc/n;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->n2(LEc/n;)V
 
     goto :goto_2
 
@@ -2222,9 +2222,9 @@
     if-eqz v0, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->B(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->B(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -2313,9 +2313,9 @@
     if-eqz v0, :cond_0
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->A([ILcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->A([ILcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -2416,11 +2416,11 @@
     if-eqz v0, :cond_0
 
     .line 23
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->s2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->s2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_1
 
@@ -2507,11 +2507,11 @@
     .line 32
     iget-object v0, p1, LJAVARuntime/Vector2Buffer;->buffer:LEc/p;
 
-    invoke-virtual {v0}, LEc/p;->h()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LEc/p;->h()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v0
 
@@ -2547,15 +2547,15 @@
     if-eqz v0, :cond_2
 
     .line 35
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-virtual {p1}, LJAVARuntime/Vector2Buffer;->getFloatBuffer()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object p1
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->s2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->s2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_2
 
@@ -2646,9 +2646,9 @@
     if-eqz v0, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->G(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->G(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -2737,9 +2737,9 @@
     if-eqz v0, :cond_0
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->F([FLcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->F([FLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -2840,11 +2840,11 @@
     if-eqz v0, :cond_0
 
     .line 23
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->w2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->w2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_1
 
@@ -2931,11 +2931,11 @@
     .line 32
     iget-object v0, p1, LJAVARuntime/Vector3Buffer;->buffer:LEc/q;
 
-    invoke-virtual {v0}, LEc/q;->k()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LEc/q;->k()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v0
 
@@ -2971,15 +2971,15 @@
     if-eqz v0, :cond_2
 
     .line 35
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3Buffer;->getFloatBuffer()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object p1
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->w2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->w2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_2
 
@@ -3070,9 +3070,9 @@
     if-eqz v0, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->J(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->J(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -3161,9 +3161,9 @@
     if-eqz v0, :cond_0
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->I([FLcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->I([FLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -3264,11 +3264,11 @@
     if-eqz v0, :cond_0
 
     .line 23
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->y2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->y2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_1
 
@@ -3355,11 +3355,11 @@
     .line 32
     iget-object v0, p1, LJAVARuntime/Vector3Buffer;->buffer:LEc/q;
 
-    invoke-virtual {v0}, LEc/q;->k()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LEc/q;->k()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v0
 
@@ -3395,15 +3395,15 @@
     if-eqz v0, :cond_2
 
     .line 35
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3Buffer;->getFloatBuffer()LJAVARuntime/NativeFloatBuffer;
 
     move-result-object p1
 
-    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->y2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->y2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     goto :goto_2
 
@@ -3494,9 +3494,9 @@
     if-eqz v0, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->N(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->N(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -3585,9 +3585,9 @@
     if-eqz v0, :cond_0
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {p1, v0}, LTb/i;->M([FLcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1, v0}, LTb/i;->M([FLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_1
 
@@ -3708,13 +3708,13 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/Transform;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p1, LJAVARuntime/Transform;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     iget-object p2, p2, LJAVARuntime/Ray;->ray:Lqa/c;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I2(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;Lqa/c;LJAVARuntime/Vertex$RayMode;)Lqa/a;
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I2(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;Lqa/c;LJAVARuntime/Vertex$RayMode;)Lqa/a;
 
     move-result-object p1
 
@@ -3760,13 +3760,13 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p1, p1, LJAVARuntime/Transform;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p1, LJAVARuntime/Transform;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     iget-object p2, p2, LJAVARuntime/Ray;->ray:Lqa/c;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vertex/Vertex;->J2(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->J2(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
 
     move-result-object p1
 

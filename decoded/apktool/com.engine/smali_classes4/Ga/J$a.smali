@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LGa/J;->d(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    value = LGa/J;->d(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,18 +20,18 @@
     value = {
         "Ljava/lang/Object;",
         "LGa/J$k<",
-        "Lcom/engine/Engines/Engine/Color/ColorINT;",
+        "Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;",
         ">;"
     }
 .end annotation
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Material/Material;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,7 +48,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LGa/J$a;->a:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, LGa/J$a;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -57,7 +57,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public a(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -68,9 +68,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGa/J$a;->a:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LGa/J$a;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->C(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->C(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
@@ -88,7 +88,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1}, LGa/J$a;->a(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0, p1}, LGa/J$a;->a(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 

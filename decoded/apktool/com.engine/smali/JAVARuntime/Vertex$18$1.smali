@@ -51,9 +51,9 @@
 
     iget-object v0, v0, LJAVARuntime/Vertex$18;->this$0:LJAVARuntime/Vertex;
 
-    iget-object v0, v0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, v0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v1, v0}, LTb/i;->v([FLcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {v1, v0}, LTb/i;->v([FLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     iget-object v0, p0, LJAVARuntime/Vertex$18$1;->this$1:LJAVARuntime/Vertex$18;
 

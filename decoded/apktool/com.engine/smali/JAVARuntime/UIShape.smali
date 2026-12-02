@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIShape;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIShape;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iput-object p1, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -226,9 +226,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getBottomLeftCorner()Lka/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getBottomLeftCorner()Lka/b;
 
     move-result-object v0
 
@@ -246,9 +246,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getBottomRightCorner()Lka/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getBottomRightCorner()Lka/b;
 
     move-result-object v0
 
@@ -266,15 +266,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -293,15 +293,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getColorGradient()Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getColorGradient()Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
 
     move-result-object v0
 
@@ -320,9 +320,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getCorner()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getCorner()F
 
     move-result v0
 
@@ -336,9 +336,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getGradientAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getGradientAngle()F
 
     move-result v0
 
@@ -352,9 +352,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getGradientMode()Lka/d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getGradientMode()Lka/d;
 
     move-result-object v0
 
@@ -372,9 +372,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getHole()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getHole()F
 
     move-result v0
 
@@ -388,15 +388,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerGlowColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerGlowColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -415,9 +415,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerGlowSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerGlowSize()F
 
     move-result v0
 
@@ -431,9 +431,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerGlowSmooth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerGlowSmooth()F
 
     move-result v0
 
@@ -447,9 +447,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerShadowAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerShadowAngle()F
 
     move-result v0
 
@@ -463,15 +463,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerShadowColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerShadowColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -490,9 +490,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerShadowSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerShadowSize()F
 
     move-result v0
 
@@ -506,9 +506,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerShadowSmooth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getInnerShadowSmooth()F
 
     move-result v0
 
@@ -522,9 +522,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getMaskAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getMaskAngle()F
 
     move-result v0
 
@@ -538,9 +538,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getMaskMode()Lka/e;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getMaskMode()Lka/e;
 
     move-result-object v0
 
@@ -558,9 +558,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getMaskValue()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getMaskValue()F
 
     move-result v0
 
@@ -574,15 +574,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterGlowColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterGlowColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -601,9 +601,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterGlowSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterGlowSize()F
 
     move-result v0
 
@@ -617,9 +617,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterGlowSmooth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterGlowSmooth()F
 
     move-result v0
 
@@ -633,9 +633,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterShadowAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterShadowAngle()F
 
     move-result v0
 
@@ -649,15 +649,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterShadowColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterShadowColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -676,9 +676,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterShadowSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterShadowSize()F
 
     move-result v0
 
@@ -692,9 +692,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterShadowSmooth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getOuterShadowSmooth()F
 
     move-result v0
 
@@ -708,9 +708,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getQuality()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getQuality()F
 
     move-result v0
 
@@ -724,9 +724,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getStroke()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getStroke()F
 
     move-result v0
 
@@ -740,15 +740,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getStrokeColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getStrokeColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -767,9 +767,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getTopLeftCorner()Lka/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getTopLeftCorner()Lka/b;
 
     move-result-object v0
 
@@ -787,9 +787,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getTopRightCorner()Lka/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->getTopRightCorner()Lka/b;
 
     move-result-object v0
 
@@ -805,9 +805,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->requestDraw()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->requestDraw()V
 
     return-void
 .end method
@@ -834,13 +834,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
     invoke-static {p1}, LJAVARuntime/UIShape;->ENUMCONVERT(LJAVARuntime/StyleCornerType;)Lka/b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setBottomLeftCorner(Lka/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setBottomLeftCorner(Lka/b;)V
 
     return-void
 .end method
@@ -867,13 +867,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
     invoke-static {p1}, LJAVARuntime/UIShape;->ENUMCONVERT(LJAVARuntime/StyleCornerType;)Lka/b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setBottomRightCorner(Lka/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setBottomRightCorner(Lka/b;)V
 
     return-void
 .end method
@@ -902,11 +902,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -944,11 +944,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    iget-object p1, p1, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object p1, p1, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setColorGradient(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setColorGradient(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)V
 
     return-void
 
@@ -984,9 +984,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setCorner(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setCorner(F)V
 
     return-void
 .end method
@@ -1013,9 +1013,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setGradientAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setGradientAngle(F)V
 
     return-void
 .end method
@@ -1042,13 +1042,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
     invoke-static {p1}, LJAVARuntime/UIShape;->ENUMCONVERT(LJAVARuntime/StyleGradientMode;)Lka/d;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setGradientMode(Lka/d;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setGradientMode(Lka/d;)V
 
     return-void
 .end method
@@ -1075,9 +1075,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setHole(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setHole(F)V
 
     return-void
 .end method
@@ -1106,11 +1106,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerGlowColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerGlowColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1146,9 +1146,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerGlowSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerGlowSize(F)V
 
     return-void
 .end method
@@ -1175,9 +1175,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerGlowSmooth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerGlowSmooth(F)V
 
     return-void
 .end method
@@ -1204,9 +1204,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerShadowAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerShadowAngle(F)V
 
     return-void
 .end method
@@ -1235,11 +1235,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerShadowColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerShadowColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1275,9 +1275,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerShadowSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerShadowSize(F)V
 
     return-void
 .end method
@@ -1304,9 +1304,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerShadowSmooth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setInnerShadowSmooth(F)V
 
     return-void
 .end method
@@ -1333,9 +1333,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setMaskAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setMaskAngle(F)V
 
     return-void
 .end method
@@ -1362,13 +1362,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
     invoke-static {p1}, LJAVARuntime/UIShape;->ENUMCONVERT(LJAVARuntime/StyleMaskMode;)Lka/e;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setMaskMode(Lka/e;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setMaskMode(Lka/e;)V
 
     return-void
 .end method
@@ -1395,9 +1395,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setMaskValue(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setMaskValue(F)V
 
     return-void
 .end method
@@ -1426,11 +1426,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterGlowColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterGlowColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1466,9 +1466,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterGlowSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterGlowSize(F)V
 
     return-void
 .end method
@@ -1495,9 +1495,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterGlowSmooth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterGlowSmooth(F)V
 
     return-void
 .end method
@@ -1524,9 +1524,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterShadowAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterShadowAngle(F)V
 
     return-void
 .end method
@@ -1555,11 +1555,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterShadowColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterShadowColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1595,9 +1595,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterShadowSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterShadowSize(F)V
 
     return-void
 .end method
@@ -1624,9 +1624,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterShadowSmooth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setOuterShadowSmooth(F)V
 
     return-void
 .end method
@@ -1653,9 +1653,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setQuality(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setQuality(F)V
 
     return-void
 .end method
@@ -1682,9 +1682,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setStroke(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setStroke(F)V
 
     return-void
 .end method
@@ -1713,11 +1713,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setStrokeColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setStrokeColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1753,13 +1753,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
     invoke-static {p1}, LJAVARuntime/UIShape;->ENUMCONVERT(LJAVARuntime/StyleCornerType;)Lka/b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setTopLeftCorner(Lka/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setTopLeftCorner(Lka/b;)V
 
     return-void
 .end method
@@ -1786,13 +1786,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+    iget-object v0, p0, LJAVARuntime/UIShape;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;
 
     invoke-static {p1}, LJAVARuntime/UIShape;->ENUMCONVERT(LJAVARuntime/StyleCornerType;)Lka/b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setTopRightCorner(Lka/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIShape;->setTopRightCorner(Lka/b;)V
 
     return-void
 .end method

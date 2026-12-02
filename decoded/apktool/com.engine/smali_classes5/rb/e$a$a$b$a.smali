@@ -59,13 +59,13 @@
 
     iget-object v0, v0, Lrb/e$a$a;->b:Lrb/e$a;
 
-    iget-object v0, v0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v0}, Lrb/e;->j(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {v0}, Lrb/e;->j(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-interface {p1}, Lp7/c$g;->dismiss()V
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
@@ -73,7 +73,7 @@
 
     invoke-direct {v0}, LH4/a;-><init>()V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     return-void
 .end method

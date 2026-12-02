@@ -26,7 +26,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
     new-instance v0, Ld5/b;
@@ -56,7 +56,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/Log;->log:Ld5/b;
@@ -85,7 +85,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
     new-instance v0, Ld5/b;
@@ -125,7 +125,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 12
     new-instance v0, Ld5/b;
@@ -166,7 +166,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 14
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 15
     new-instance v0, Ld5/b;
@@ -210,14 +210,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 17
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 18
     new-instance v6, Ld5/b;
 
     const-string v4, ""
 
-    iget-object v5, p4, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v5, p4, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-object v0, v6
 
@@ -227,7 +227,7 @@
 
     move-object v3, p3
 
-    invoke-direct/range {v0 .. v5}, Ld5/b;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct/range {v0 .. v5}, Ld5/b;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iput-object v6, p0, LJAVARuntime/Log;->log:Ld5/b;
 
@@ -243,9 +243,9 @@
 
     iget-object v0, p0, LJAVARuntime/Log;->log:Ld5/b;
 
-    iget-object v0, v0, Ld5/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, v0, Ld5/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -371,9 +371,9 @@
 
     iget-object v0, p0, LJAVARuntime/Log;->log:Ld5/b;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iput-object p1, v0, Ld5/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, v0, Ld5/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method

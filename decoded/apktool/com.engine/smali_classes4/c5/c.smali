@@ -1,5 +1,5 @@
 .class public Lc5/c;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -56,7 +56,7 @@
 
     const-string v1, "Cloud sync"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     iput-object p1, p0, Lc5/c;->W:Lc5/d;
 
@@ -66,7 +66,7 @@
 
     const/4 p1, 0x0
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     return-void
 .end method
@@ -95,7 +95,7 @@
     return-void
 .end method
 
-.method public static q1(Lc5/d;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static q1(Lc5/d;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -130,21 +130,21 @@
 
     move-result p1
 
-    invoke-static {p3, p0, p1}, LL4/a;->m(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p3, p0, p1}, LL4/a;->m(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
 
     const/4 p1, 0x1
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->C1(Z)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->C1(Z)V
 
     return-object p0
 .end method
@@ -154,7 +154,7 @@
 .method public A0()Landroid/view/View;
     .locals 5
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c004b
 
@@ -206,7 +206,7 @@
 
     new-instance v3, Landroidx/recyclerview/widget/LinearLayoutManager;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
@@ -220,7 +220,7 @@
 
     new-instance v1, Lu7/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -236,7 +236,7 @@
 
     invoke-virtual {v2, v1}, Landroidx/recyclerview/widget/RecyclerView;->setAdapter(Landroidx/recyclerview/widget/RecyclerView$Adapter;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
@@ -244,7 +244,7 @@
 
     invoke-direct {v2, p0}, Lc5/c$d;-><init>(Lc5/c;)V
 
-    invoke-static {v1, v2}, Lcom/engine/Core/Components/GIAP/GIAP;->z(Landroid/content/Context;Lcom/engine/Core/Components/GIAP/a;)V
+    invoke-static {v1, v2}, Lcom/itsmagic/engine/Core/Components/GIAP/GIAP;->z(Landroid/content/Context;Lcom/itsmagic/engine/Core/Components/GIAP/a;)V
 
     return-object v0
 .end method
@@ -262,7 +262,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Core/Components/GIAP/GIAP;->E()Ljava/util/List;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/GIAP/GIAP;->E()Ljava/util/List;
 
     move-result-object v0
 
@@ -281,21 +281,21 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Core/Components/GIAP/b;
+    check-cast v1, Lcom/itsmagic/engine/Core/Components/GIAP/b;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Core/Components/GIAP/b;->d()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/GIAP/b;->d()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/GIAP/c;->a(Ljava/lang/String;)Lcom/engine/Core/Components/GIAP/d;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/GIAP/c;->a(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/GIAP/d;
 
     move-result-object v2
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2}, Lcom/engine/Core/Components/GIAP/d;->d()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Core/Components/GIAP/d;->d()Ljava/lang/String;
 
     move-result-object v3
 
@@ -307,7 +307,7 @@
 
     if-eqz v3, :cond_0
 
-    invoke-virtual {v2}, Lcom/engine/Core/Components/GIAP/d;->a()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Core/Components/GIAP/d;->a()Ljava/lang/String;
 
     move-result-object v2
 
@@ -319,7 +319,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Core/Components/GIAP/b;->g()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/GIAP/b;->g()Ljava/util/List;
 
     move-result-object v2
 
@@ -338,9 +338,9 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Core/Components/GIAP/b$a;
+    check-cast v3, Lcom/itsmagic/engine/Core/Components/GIAP/b$a;
 
-    invoke-virtual {v3}, Lcom/engine/Core/Components/GIAP/b$a;->e()Ljava/util/List;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Core/Components/GIAP/b$a;->e()Ljava/util/List;
 
     move-result-object v4
 
@@ -350,7 +350,7 @@
 
     if-nez v4, :cond_1
 
-    invoke-virtual {v3}, Lcom/engine/Core/Components/GIAP/b$a;->e()Ljava/util/List;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Core/Components/GIAP/b$a;->e()Ljava/util/List;
 
     move-result-object v4
 
@@ -360,9 +360,9 @@
 
     move-result-object v4
 
-    check-cast v4, Lcom/engine/Core/Components/GIAP/b$b;
+    check-cast v4, Lcom/itsmagic/engine/Core/Components/GIAP/b$b;
 
-    invoke-virtual {v4}, Lcom/engine/Core/Components/GIAP/b$b;->h()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Core/Components/GIAP/b$b;->h()Ljava/lang/String;
 
     move-result-object v5
 
@@ -372,11 +372,11 @@
 
     if-eqz v5, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Core/Components/GIAP/b;->h()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/GIAP/b;->h()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-interface {p2, p1, v4, v1, v3}, Lc5/c$e;->a(Ljava/lang/String;Lcom/engine/Core/Components/GIAP/b$b;Lcom/engine/Core/Components/GIAP/b;Lcom/engine/Core/Components/GIAP/b$a;)V
+    invoke-interface {p2, p1, v4, v1, v3}, Lc5/c$e;->a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/GIAP/b$b;Lcom/itsmagic/engine/Core/Components/GIAP/b;Lcom/itsmagic/engine/Core/Components/GIAP/b$a;)V
 
     :cond_2
     return-void

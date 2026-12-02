@@ -1,5 +1,5 @@
 .class public Ly4/b;
-.super Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 .source "SourceFile"
 
 
@@ -9,7 +9,7 @@
 
     const-string v0, "Physics"
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -42,32 +42,32 @@
 
     invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-nez v0, :cond_0
 
     return-object p1
 
     :cond_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/World/World;->r()Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/World/World;->r()Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;->b()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;->b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v1
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const v3, -0x3ee30a3d    # -9.81f
 
     const/4 v4, 0x0
 
-    invoke-direct {v2, v4, v3, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v4, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     const-string v3, "Gravity"
 
-    invoke-static {v3, v1, v2}, LZ5/c;->I(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+    invoke-static {v3, v1, v2}, LZ5/c;->I(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
 
     move-result-object v1
 
@@ -77,7 +77,7 @@
 
     new-instance v2, Ly4/b$a;
 
-    invoke-direct {v2, p0, v0}, Ly4/b$a;-><init>(Ly4/b;Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;)V
+    invoke-direct {v2, p0, v0}, Ly4/b$a;-><init>(Ly4/b;Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;)V
 
     const-string v0, "Max num iterations"
 

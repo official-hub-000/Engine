@@ -42,10 +42,10 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     iget-object v1, p0, Ldb/j$b;->a:Ldb/j;
 
@@ -53,12 +53,12 @@
 
     const-string v2, ""
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -75,7 +75,7 @@
 
     if-eqz p1, :cond_0
 
-    iget v0, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     const/4 v1, 0x1
 
@@ -85,7 +85,7 @@
 
     if-gtz v0, :cond_0
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz p1, :cond_0
 

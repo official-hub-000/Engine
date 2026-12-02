@@ -4,7 +4,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Activities/Editor/Extensions/AIAgent/q;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/q;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -15,7 +15,7 @@
         }
     .end annotation
 
-    invoke-direct {p0, p1}, LW3/a;-><init>(Lcom/engine/Activities/Editor/Extensions/AIAgent/q;)V
+    invoke-direct {p0, p1}, LW3/a;-><init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/q;)V
 
     return-void
 .end method

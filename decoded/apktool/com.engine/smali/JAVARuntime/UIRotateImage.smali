@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIRotateImage;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIRotateImage;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iput-object p1, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->getAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->getAngle()F
 
     move-result v0
 
@@ -112,15 +112,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->getOffset()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->getOffset()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->getTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->getTexture()LGb/p;
 
     move-result-object v0
 
@@ -174,15 +174,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->getTilling()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->getTilling()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -209,9 +209,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->isFlipX()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->isFlipX()Z
 
     move-result v0
 
@@ -233,9 +233,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->isFlipY()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->isFlipY()Z
 
     move-result v0
 
@@ -264,9 +264,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setAngle(F)V
 
     return-void
 .end method
@@ -301,9 +301,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setFlipX(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setFlipX(Z)V
 
     return-void
 .end method
@@ -338,9 +338,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setFlipY(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setFlipY(Z)V
 
     return-void
 .end method
@@ -377,11 +377,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setOffset(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setOffset(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 
@@ -419,11 +419,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setTexture(LGb/p;)V
 
     return-void
 
@@ -469,11 +469,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
+    iget-object v0, p0, LJAVARuntime/UIRotateImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setTilling(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRotateImage;->setTilling(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIAxisEventListener;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIAxisEventListener;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+    iput-object p1, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->getAxisName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->getAxisName()Ljava/lang/String;
 
     move-result-object v0
 
@@ -104,15 +104,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->getValue()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->getValue()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -154,9 +154,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setAxisName(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setAxisName(Ljava/lang/String;)V
 
     return-void
 
@@ -194,9 +194,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setValue(FF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setValue(FF)V
 
     return-void
 .end method
@@ -227,11 +227,11 @@
     if-eqz p1, :cond_0
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+    iget-object v0, p0, LJAVARuntime/UIAxisEventListener;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setValue(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setValue(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 

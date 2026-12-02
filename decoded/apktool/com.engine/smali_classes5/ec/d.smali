@@ -21,43 +21,43 @@
 
 .field public static final j:I = 0x7
 
-.field public static k:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static k:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static l:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static l:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static m:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static m:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static n:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static n:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static o:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static o:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static q:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static q:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static r:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static r:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static s:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static s:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static t:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static t:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static u:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static u:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static v:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static v:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static w:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static w:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static x:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static x:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static y:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static y:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-.field public static z:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static z:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final b:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public final c:LJAVARuntime/Color;
 
@@ -95,21 +95,21 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lec/d;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lec/d;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v1, 0xff
 
     const/4 v2, 0x0
 
-    invoke-direct {v0, v2, v1, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v0, v2, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    iput-object v0, p0, Lec/d;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lec/d;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     new-instance v0, LJAVARuntime/Color;
 
@@ -159,7 +159,7 @@
         }
     .end annotation
 
-    sget-object v0, Lec/d;->k:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->k:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     const-string v1, "Invalid material"
 
@@ -167,11 +167,11 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {v2}, Lec/b;->a(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->a(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->k:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->k:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_0
 
@@ -197,15 +197,15 @@
     throw p0
 
     :cond_1
-    sget-object v0, Lec/d;->l:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->l:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_3
 
-    invoke-static {v2}, Lec/b;->n(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->n(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->l:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->l:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_2
 
@@ -231,15 +231,15 @@
     throw p0
 
     :cond_3
-    sget-object v0, Lec/d;->m:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->m:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_5
 
-    invoke-static {v2}, Lec/b;->c(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->c(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->m:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->m:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_4
 
@@ -265,15 +265,15 @@
     throw p0
 
     :cond_5
-    sget-object v0, Lec/d;->n:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->n:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_7
 
-    invoke-static {v2}, Lec/b;->o(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->o(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->n:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->n:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_6
 
@@ -299,15 +299,15 @@
     throw p0
 
     :cond_7
-    sget-object v0, Lec/d;->o:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->o:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_9
 
-    invoke-static {v2}, Lec/b;->f(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->f(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->o:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->o:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_8
 
@@ -333,15 +333,15 @@
     throw p0
 
     :cond_9
-    sget-object v0, Lec/d;->p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_b
 
-    invoke-static {v2}, Lec/b;->i(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->i(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_a
 
@@ -367,15 +367,15 @@
     throw p0
 
     :cond_b
-    sget-object v0, Lec/d;->q:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->q:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_d
 
-    invoke-static {v2}, Lec/b;->g(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->g(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->q:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->q:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_c
 
@@ -401,15 +401,15 @@
     throw p0
 
     :cond_d
-    sget-object v0, Lec/d;->r:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->r:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_f
 
-    invoke-static {v2}, Lec/b;->j(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->j(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->r:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->r:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_e
 
@@ -435,15 +435,15 @@
     throw p0
 
     :cond_f
-    sget-object v0, Lec/d;->s:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->s:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_11
 
-    invoke-static {v2}, Lec/b;->b(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->b(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->s:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->s:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_10
 
@@ -469,15 +469,15 @@
     throw p0
 
     :cond_11
-    sget-object v0, Lec/d;->t:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->t:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_13
 
-    invoke-static {v2}, Lec/b;->q(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->q(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->t:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->t:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_12
 
@@ -503,15 +503,15 @@
     throw p0
 
     :cond_13
-    sget-object v0, Lec/d;->u:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->u:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_15
 
-    invoke-static {v2}, Lec/b;->d(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->d(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->u:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->u:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_14
 
@@ -537,15 +537,15 @@
     throw p0
 
     :cond_15
-    sget-object v0, Lec/d;->v:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->v:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_17
 
-    invoke-static {v2}, Lec/b;->p(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->p(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->v:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->v:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_16
 
@@ -571,15 +571,15 @@
     throw p0
 
     :cond_17
-    sget-object v0, Lec/d;->w:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->w:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_19
 
-    invoke-static {v2}, Lec/b;->m(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->m(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->w:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->w:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_18
 
@@ -605,15 +605,15 @@
     throw p0
 
     :cond_19
-    sget-object v0, Lec/d;->x:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->x:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_1b
 
-    invoke-static {v2}, Lec/b;->l(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->l(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->x:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->x:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_1a
 
@@ -639,15 +639,15 @@
     throw p0
 
     :cond_1b
-    sget-object v0, Lec/d;->y:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->y:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_1d
 
-    invoke-static {v2}, Lec/b;->h(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->h(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->y:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->y:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_1c
 
@@ -673,15 +673,15 @@
     throw p0
 
     :cond_1d
-    sget-object v0, Lec/d;->z:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lec/d;->z:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-nez v0, :cond_1f
 
-    invoke-static {v2}, Lec/b;->k(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v2}, Lec/b;->k(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v0
 
-    sput-object v0, Lec/d;->z:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lec/d;->z:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_1e
 
@@ -725,67 +725,67 @@
 
     const/4 v0, 0x1
 
-    invoke-static {v0}, Lec/b;->a(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->a(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->n(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->n(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->c(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->c(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->o(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->o(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->f(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->f(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->i(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->i(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->g(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->g(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->j(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->j(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->b(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->b(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->q(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->q(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->d(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->d(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->p(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->p(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->m(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->m(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->l(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->l(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->h(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->h(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
-    invoke-static {v0}, Lec/b;->k(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static {v0}, Lec/b;->k(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     invoke-interface {p0}, Lec/d$c;->a()V
 
@@ -810,13 +810,13 @@
     if-nez v0, :cond_0
 
     :try_start_0
-    invoke-static {}, Lac/a;->h()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-static {}, Lac/a;->h()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object v0
 
     iget-object v1, p1, Lec/d$b;->a:Lbc/c;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
 
     const/4 v0, 0x1
 
@@ -836,7 +836,7 @@
     return-void
 .end method
 
-.method public final d(ZZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public final d(ZZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -861,12 +861,12 @@
 
     if-eqz p4, :cond_0
 
-    sget-object p1, Lec/d;->r:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->r:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     goto :goto_0
 
     :cond_0
-    sget-object p1, Lec/d;->z:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->z:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     :goto_0
     return-object p1
@@ -876,12 +876,12 @@
 
     if-eqz p4, :cond_2
 
-    sget-object p1, Lec/d;->n:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->n:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     goto :goto_1
 
     :cond_2
-    sget-object p1, Lec/d;->v:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->v:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     :goto_1
     return-object p1
@@ -891,12 +891,12 @@
 
     if-eqz p4, :cond_4
 
-    sget-object p1, Lec/d;->p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     goto :goto_2
 
     :cond_4
-    sget-object p1, Lec/d;->x:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->x:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     :goto_2
     return-object p1
@@ -904,12 +904,12 @@
     :cond_5
     if-eqz p4, :cond_6
 
-    sget-object p1, Lec/d;->l:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->l:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     goto :goto_3
 
     :cond_6
-    sget-object p1, Lec/d;->t:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->t:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     :goto_3
     return-object p1
@@ -921,12 +921,12 @@
 
     if-eqz p4, :cond_8
 
-    sget-object p1, Lec/d;->q:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->q:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     goto :goto_4
 
     :cond_8
-    sget-object p1, Lec/d;->y:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->y:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     :goto_4
     return-object p1
@@ -936,12 +936,12 @@
 
     if-eqz p4, :cond_a
 
-    sget-object p1, Lec/d;->m:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->m:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     goto :goto_5
 
     :cond_a
-    sget-object p1, Lec/d;->u:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->u:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     :goto_5
     return-object p1
@@ -951,12 +951,12 @@
 
     if-eqz p4, :cond_c
 
-    sget-object p1, Lec/d;->o:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->o:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     goto :goto_6
 
     :cond_c
-    sget-object p1, Lec/d;->w:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->w:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     :goto_6
     return-object p1
@@ -964,12 +964,12 @@
     :cond_d
     if-eqz p4, :cond_e
 
-    sget-object p1, Lec/d;->k:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->k:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     goto :goto_7
 
     :cond_e
-    sget-object p1, Lec/d;->s:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object p1, Lec/d;->s:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     :goto_7
     return-object p1
@@ -1032,7 +1032,7 @@
     return-void
 .end method
 
-.method public final g(LJAVARuntime/GizmoElement;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public final g(LJAVARuntime/GizmoElement;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1049,19 +1049,19 @@
 
     if-nez p1, :cond_0
 
-    iget-object p1, p0, Lec/d;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p0, Lec/d;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object p1
 
     :cond_0
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz p1, :cond_1
 
     goto :goto_0
 
     :cond_1
-    iget-object p1, p0, Lec/d;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p0, Lec/d;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     :goto_0
     return-object p1
@@ -1092,7 +1092,7 @@
 
     move-result-object v0
 
-    iget-object v4, v0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v4, v0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-virtual/range {p1 .. p1}, LJAVARuntime/GizmoElement;->getTexture()LJAVARuntime/Texture;
 
@@ -1148,17 +1148,17 @@
 
     move-result v10
 
-    invoke-virtual {v1, v5, v6, v9, v10}, Lec/d;->d(ZZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-virtual {v1, v5, v6, v9, v10}, Lec/d;->d(ZZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v11
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;->s()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;->s()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v11
 
-    iput-object v11, v3, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object v11, v3, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual/range {p0 .. p1}, Lec/d;->g(LJAVARuntime/GizmoElement;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {p0 .. p1}, Lec/d;->g(LJAVARuntime/GizmoElement;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v11
 
@@ -1170,7 +1170,7 @@
 
     if-eqz v12, :cond_2
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v12
 
@@ -1185,23 +1185,23 @@
     goto :goto_2
 
     :goto_3
-    iget-object v13, v3, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v13, v3, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v15
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v16
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v17
 
     const-string v14, "baseColor"
 
-    invoke-virtual/range {v13 .. v18}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
+    invoke-virtual/range {v13 .. v18}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
 
     if-nez v5, :cond_4
 
@@ -1212,9 +1212,9 @@
 
     if-eqz v5, :cond_3
 
-    iget-object v5, v3, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v5, v3, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0, v5, v2}, LGb/p;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, v5, v2}, LGb/p;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
 
     goto :goto_5
 
@@ -1226,9 +1226,9 @@
     :cond_3
     sget-object v0, LJb/b;->g:LGb/p;
 
-    iget-object v5, v3, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v5, v3, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0, v5, v2}, LGb/p;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, v5, v2}, LGb/p;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1240,9 +1240,9 @@
     :try_start_1
     sget-object v0, LJb/b;->g:LGb/p;
 
-    iget-object v5, v3, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v5, v3, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0, v5, v2}, LGb/p;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, v5, v2}, LGb/p;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -1256,9 +1256,9 @@
     goto :goto_5
 
     :cond_4
-    iget-object v0, v3, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v0, v3, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->x()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->x()V
 
     :goto_5
     new-instance v0, Lbc/c;
@@ -1283,7 +1283,7 @@
     move v2, v7
 
     :goto_6
-    new-instance v5, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     new-instance v11, Lcom/google/android/filament/RenderableManager$a;
 
@@ -1317,15 +1317,15 @@
 
     move-result-object v12
 
-    iget-object v13, v3, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v13, v3, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     iget-object v14, v3, Lec/d$b;->a:Lbc/c;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v15
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v16
 
@@ -1333,11 +1333,11 @@
 
     move-object v11, v5
 
-    invoke-direct/range {v11 .. v18}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
+    invoke-direct/range {v11 .. v18}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
 
-    iput-object v5, v3, Lec/d$b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object v5, v3, Lec/d$b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v5, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setAllLayersOffExceptFor(I)V
+    invoke-virtual {v5, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setAllLayersOffExceptFor(I)V
 
     invoke-static {}, Lac/a;->i()Lcom/google/android/filament/TransformManager;
 
@@ -1367,15 +1367,15 @@
 
     invoke-virtual {v0, v2, v5}, Lcom/google/android/filament/TransformManager;->u(I[F)V
 
-    iput-object v4, v3, Lec/d$b;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v4, v3, Lec/d$b;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v0
 
     iput-object v0, v3, Lec/d$b;->e:Ljava/lang/Object;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v0
 
@@ -1434,40 +1434,40 @@
     :cond_0
     invoke-virtual {p0, p1}, Lec/d;->o(Lec/d$b;)V
 
-    iget-object v0, p1, Lec/d$b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, p1, Lec/d$b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_1
 
     :try_start_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :catchall_0
-    iput-object v1, p1, Lec/d$b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object v1, p1, Lec/d$b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     :cond_1
-    iget-object v0, p1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v0, p1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     if-eqz v0, :cond_2
 
     :try_start_1
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->x()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->x()V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
     :catchall_1
     :try_start_2
-    iget-object v0, p1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v0, p1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/GC/SGC;->destroyImmediate(Ljava/lang/Object;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->destroyImmediate(Ljava/lang/Object;)V
     :try_end_2
     .catchall {:try_start_2 .. :try_end_2} :catchall_2
 
     :catchall_2
-    iput-object v1, p1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object v1, p1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     :cond_2
     iget-object v0, p1, Lec/d$b;->a:Lbc/c;
@@ -1488,11 +1488,11 @@
     if-eqz v0, :cond_4
 
     :try_start_4
-    iget-object p1, p1, Lec/d$b;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, Lec/d$b;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->j0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->j0()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_4
 
@@ -1637,7 +1637,7 @@
     return-object v0
 
     :cond_0
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     move-result-object v1
 
@@ -1646,7 +1646,7 @@
     return-object v0
 
     :cond_1
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraPosition()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraPosition()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v1
 
@@ -1659,7 +1659,7 @@
 
     aget v2, v0, v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
@@ -1669,7 +1669,7 @@
 
     aget v3, v0, v3
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v4
 
@@ -1679,7 +1679,7 @@
 
     aget v4, v0, v4
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -1942,7 +1942,7 @@
 
     move-result-object v4
 
-    iget-object v4, v4, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v4, v4, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-nez v4, :cond_2
 
@@ -1953,9 +1953,9 @@
 
     move-result-object v4
 
-    iget-object v4, v4, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v4, v4, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result v4
 
@@ -1974,7 +1974,7 @@
 
     if-eqz v4, :cond_5
 
-    iget-object v5, v4, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v5, v4, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     if-eqz v5, :cond_5
 
@@ -2128,13 +2128,13 @@
     if-eqz v0, :cond_0
 
     :try_start_0
-    invoke-static {}, Lac/a;->h()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-static {}, Lac/a;->h()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object v0
 
     iget-object v1, p1, Lec/d$b;->a:Lbc/c;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -2166,13 +2166,13 @@
 
     move-result-object v0
 
-    iget-object v2, v0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v2, v0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v3
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v4
 
@@ -2216,7 +2216,7 @@
 
     move-result v10
 
-    iget-object v11, v1, Lec/d$b;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v11, v1, Lec/d$b;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-ne v11, v2, :cond_2
 
@@ -2292,7 +2292,7 @@
 
     if-nez v14, :cond_7
 
-    iget-object v13, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v13, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     if-nez v13, :cond_6
 
@@ -2305,7 +2305,7 @@
 
     :cond_7
     :goto_6
-    iget-object v13, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v13, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     if-eqz v13, :cond_8
 
@@ -2314,18 +2314,18 @@
     :cond_8
     move-object/from16 v13, p0
 
-    invoke-virtual {v13, v0, v6, v9, v10}, Lec/d;->d(ZZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-virtual {v13, v0, v6, v9, v10}, Lec/d;->d(ZZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object v14
 
-    invoke-virtual {v14}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;->s()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;->s()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v14
 
-    iput-object v14, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object v14, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     :goto_7
-    invoke-virtual/range {p0 .. p1}, Lec/d;->g(LJAVARuntime/GizmoElement;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {p0 .. p1}, Lec/d;->g(LJAVARuntime/GizmoElement;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v14
 
@@ -2337,7 +2337,7 @@
 
     if-eqz v15, :cond_9
 
-    invoke-virtual {v14}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v15
 
@@ -2352,17 +2352,17 @@
     goto :goto_8
 
     :goto_9
-    iget-object v15, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v15, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v14}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v19
 
-    invoke-virtual {v14}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v20
 
-    invoke-virtual {v14}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v21
 
@@ -2370,13 +2370,13 @@
 
     move-object/from16 v17, v15
 
-    invoke-virtual/range {v17 .. v22}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
+    invoke-virtual/range {v17 .. v22}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
 
     if-eqz v0, :cond_a
 
-    iget-object v0, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v0, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->x()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->x()V
 
     goto :goto_b
 
@@ -2412,9 +2412,9 @@
     if-eqz v14, :cond_c
 
     :try_start_0
-    iget-object v14, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v14, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0, v14, v15}, LGb/p;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, v14, v15}, LGb/p;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -2428,9 +2428,9 @@
     :try_start_1
     sget-object v0, LJb/b;->g:LGb/p;
 
-    iget-object v14, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v14, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0, v14, v15}, LGb/p;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, v14, v15}, LGb/p;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -2447,9 +2447,9 @@
     :try_start_2
     sget-object v0, LJb/b;->g:LGb/p;
 
-    iget-object v14, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v14, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0, v14, v15}, LGb/p;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, v14, v15}, LGb/p;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -2470,13 +2470,13 @@
     :cond_d
     if-eqz v16, :cond_11
 
-    iget-object v0, v1, Lec/d$b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, v1, Lec/d$b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v0, :cond_11
 
-    iget-object v2, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v2, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-    invoke-virtual {v0, v8, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setMaterialInstanceAt(ILcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+    invoke-virtual {v0, v8, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setMaterialInstanceAt(ILcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
 
     goto :goto_e
 
@@ -2498,18 +2498,18 @@
     move v11, v7
 
     :goto_d
-    iget-object v12, v1, Lec/d$b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v12, v1, Lec/d$b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v12, :cond_10
 
     :try_start_3
-    invoke-virtual {v12}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
     :try_end_3
     .catchall {:try_start_3 .. :try_end_3} :catchall_0
 
     :catchall_0
     :cond_10
-    new-instance v12, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    new-instance v12, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     new-instance v14, Lcom/google/android/filament/RenderableManager$a;
 
@@ -2531,15 +2531,15 @@
 
     move-result-object v18
 
-    iget-object v7, v1, Lec/d$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v7, v1, Lec/d$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     iget-object v8, v1, Lec/d$b;->a:Lbc/c;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v21
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v22
 
@@ -2551,13 +2551,13 @@
 
     move-object/from16 v20, v8
 
-    invoke-direct/range {v17 .. v24}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
+    invoke-direct/range {v17 .. v24}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
 
-    iput-object v12, v1, Lec/d$b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object v12, v1, Lec/d$b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v12, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setAllLayersOffExceptFor(I)V
+    invoke-virtual {v12, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->setAllLayersOffExceptFor(I)V
 
-    iput-object v2, v1, Lec/d$b;->d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v2, v1, Lec/d$b;->d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iput-object v3, v1, Lec/d$b;->e:Ljava/lang/Object;
 
@@ -2570,13 +2570,13 @@
     if-eqz v16, :cond_12
 
     :try_start_4
-    invoke-virtual/range {v16 .. v16}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->x()V
+    invoke-virtual/range {v16 .. v16}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->x()V
     :try_end_4
     .catchall {:try_start_4 .. :try_end_4} :catchall_1
 
     :catchall_1
     :try_start_5
-    invoke-virtual/range {v16 .. v16}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->destroyImmediate()V
+    invoke-virtual/range {v16 .. v16}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->destroyImmediate()V
     :try_end_5
     .catchall {:try_start_5 .. :try_end_5} :catchall_2
 

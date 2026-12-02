@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LD5/d;->o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LD5/d;->o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -65,23 +65,23 @@
 
     iget-object p1, p0, LD5/d$f;->a:LD5/d;
 
-    invoke-static {p1}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {p1}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object p1
 
     const/4 p2, 0x1
 
-    iput-boolean p2, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->I:Z
+    iput-boolean p2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->I:Z
 
     iget-object p1, p0, LD5/d$f;->a:LD5/d;
 
-    invoke-static {p1}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {p1}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object p1
 
     const/4 p2, 0x0
 
-    iput-boolean p2, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->J:Z
+    iput-boolean p2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->J:Z
 
     iget-object p1, p0, LD5/d$f;->a:LD5/d;
 

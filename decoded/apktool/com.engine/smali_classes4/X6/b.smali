@@ -29,7 +29,7 @@
     .end annotation
 .end method
 
-.method public d()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.method public d()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
     .locals 1
 
     const/4 v0, 0x0
@@ -37,7 +37,7 @@
     return-object v0
 .end method
 
-.method public abstract e()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public abstract e()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 .end method
 
 .method public abstract f()Landroid/widget/EditText;

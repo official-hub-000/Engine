@@ -42,10 +42,10 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     iget-object v1, p0, Lf5/a$g;->a:Lf5/a;
 
@@ -55,12 +55,12 @@
 
     const-string v2, ""
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -73,23 +73,23 @@
 
     if-eqz p1, :cond_1
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     if-nez p1, :cond_0
 
     iget-object p1, p0, Lf5/a$g;->a:Lf5/a;
 
-    invoke-static {p1}, Lf5/a;->o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {p1}, Lf5/a;->o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object p1
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     goto :goto_0
 
@@ -100,17 +100,17 @@
 
     iget-object p1, p0, Lf5/a$g;->a:Lf5/a;
 
-    invoke-static {p1}, Lf5/a;->o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {p1}, Lf5/a;->o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object p1
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Linear:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Linear:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_1
     :goto_0

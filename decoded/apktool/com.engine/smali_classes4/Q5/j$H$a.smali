@@ -96,7 +96,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -158,7 +158,7 @@
 
     iget-object v2, v2, LQ5/j$H;->a:Ljava/lang/String;
 
-    invoke-static {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->G1(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->G1(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v2
 
@@ -200,7 +200,7 @@
 
     invoke-virtual {p0, v3, v1}, LQ5/j$H$a;->a(Ljava/io/BufferedWriter;Ljava/lang/String;)V
 
-    const-string v1, "# https://play.google.com/store/apps/details?id=com.engine.vision"
+    const-string v1, "# https://play.google.com/store/apps/details?id=com.itsmagic.vision"
 
     invoke-virtual {p0, v3, v1}, LQ5/j$H$a;->a(Ljava/io/BufferedWriter;Ljava/lang/String;)V
 
@@ -226,7 +226,7 @@
 
     invoke-virtual {v3, v1}, Ljava/io/Writer;->write(Ljava/lang/String;)V
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v1
 
@@ -236,11 +236,11 @@
 
     new-instance v1, LEc/q;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v6
 
-    invoke-direct {v1, v6}, LEc/q;-><init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-direct {v1, v6}, LEc/q;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     move v6, v4
 
@@ -251,13 +251,13 @@
 
     if-ge v6, v7, :cond_1
 
-    invoke-virtual {v1, v6}, LEc/q;->h(I)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, v6}, LEc/q;->h(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v7
 
     const-string v8, "v %.6f %.6f %.6f%n"
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v9
 
@@ -265,7 +265,7 @@
 
     move-result-object v9
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v10
 
@@ -273,7 +273,7 @@
 
     move-result-object v10
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v7
 
@@ -301,7 +301,7 @@
     goto/16 :goto_6
 
     :cond_1
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->i1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->i1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v1
 
@@ -309,11 +309,11 @@
 
     new-instance v1, LEc/p;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->i1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->i1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v6
 
-    invoke-direct {v1, v6}, LEc/p;-><init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-direct {v1, v6}, LEc/p;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     move v6, v4
 
@@ -324,13 +324,13 @@
 
     if-ge v6, v7, :cond_2
 
-    invoke-virtual {v1, v6}, LEc/p;->f(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, v6}, LEc/p;->f(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v7
 
     const-string v8, "vt %.6f %.6f%n"
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v9
 
@@ -338,7 +338,7 @@
 
     move-result-object v9
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result v7
 
@@ -361,7 +361,7 @@
     goto :goto_2
 
     :cond_2
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v1
 
@@ -369,11 +369,11 @@
 
     new-instance v1, LEc/q;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v6
 
-    invoke-direct {v1, v6}, LEc/q;-><init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-direct {v1, v6}, LEc/q;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     move v6, v4
 
@@ -384,13 +384,13 @@
 
     if-ge v6, v7, :cond_3
 
-    invoke-virtual {v1, v6}, LEc/q;->h(I)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, v6}, LEc/q;->h(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v7
 
     const-string v8, "vn %.6f %.6f %.6f%n"
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v9
 
@@ -398,7 +398,7 @@
 
     move-result-object v9
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v10
 
@@ -406,7 +406,7 @@
 
     move-result-object v10
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v7
 
@@ -433,7 +433,7 @@
 
     invoke-virtual {p0, v3, v1}, LQ5/j$H$a;->a(Ljava/io/BufferedWriter;Ljava/lang/String;)V
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v1
 
@@ -441,11 +441,11 @@
 
     new-instance v1, LEc/n;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, LEc/n;-><init>(Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-direct {v1, v2}, LEc/n;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     :goto_4
     invoke-virtual {v1}, LEc/n;->b()I
@@ -562,9 +562,9 @@
     :try_start_2
     invoke-virtual {v3}, Ljava/io/BufferedWriter;->close()V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUCCESS:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUCCESS:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -608,9 +608,9 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FAILED_PREFIX:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FAILED_PREFIX:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 

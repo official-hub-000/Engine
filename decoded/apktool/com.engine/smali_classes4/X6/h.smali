@@ -30,7 +30,7 @@
 
     check-cast p1, Lorg/blacksquircle/ui/editorkit/plugin/autocomplete/AutoCompletePlugin;
 
-    invoke-static {v0, p1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a$a;->b(Landroid/content/Context;Lorg/blacksquircle/ui/editorkit/plugin/autocomplete/AutoCompletePlugin;)Lvf/P0;
+    invoke-static {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a$a;->b(Landroid/content/Context;Lorg/blacksquircle/ui/editorkit/plugin/autocomplete/AutoCompletePlugin;)Lvf/P0;
 
     move-result-object p1
 

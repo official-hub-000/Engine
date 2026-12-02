@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # direct methods
@@ -17,7 +17,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -32,7 +32,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 3
-    iput-object p1, p0, Ls9/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Ls9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
@@ -44,17 +44,17 @@
 
     new-instance v0, Ls9/a;
 
-    iget-object v1, p0, Ls9/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, Ls9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-direct {v0, v1}, Ls9/a;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-direct {v0, v1}, Ls9/a;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     return-object v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Ls9/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Ls9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
@@ -62,7 +62,7 @@
 .method public c()Z
     .locals 1
 
-    iget-object v0, p0, Ls9/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Ls9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_0
 
@@ -77,7 +77,7 @@
     return v0
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -88,7 +88,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Ls9/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Ls9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method

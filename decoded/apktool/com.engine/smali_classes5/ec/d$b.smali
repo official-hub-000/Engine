@@ -17,11 +17,11 @@
 # instance fields
 .field public a:Lbc/c;
 
-.field public b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.field public b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
-.field public d:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public e:Ljava/lang/Object;
 

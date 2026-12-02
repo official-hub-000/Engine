@@ -157,7 +157,7 @@
     return-object v0
 
     :cond_0
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->b0()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->b0()Z
 
     move-result v0
 
@@ -167,7 +167,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v1
 

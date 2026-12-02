@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lw5/a;->t(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;Lcom/engine/Engines/Engine/Vector/Vector2;LCc/h;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = Lw5/a;->t(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LCc/h;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,15 +18,15 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public final synthetic d:Lw5/a;
 
 
 # direct methods
-.method public constructor <init>(Lw5/a;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public constructor <init>(Lw5/a;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,9 +49,9 @@
 
     iput-object p1, p0, Lw5/a$a;->d:Lw5/a;
 
-    iput-object p2, p0, Lw5/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p2, p0, Lw5/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iput-object p3, p0, Lw5/a$a;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p3, p0, Lw5/a$a;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -63,23 +63,23 @@
 .method public run()V
     .locals 2
 
-    iget-object v0, p0, Lw5/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Lw5/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    iget-object v1, p0, Lw5/a$a;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lw5/a$a;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->s3(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->s3(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    iget-object v0, p0, Lw5/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Lw5/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R2()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R2()V
 
-    iget-object v0, p0, Lw5/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Lw5/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->P2(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->P2(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

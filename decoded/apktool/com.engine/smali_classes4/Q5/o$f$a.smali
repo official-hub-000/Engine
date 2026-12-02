@@ -133,7 +133,7 @@
 
     move-result-object v3
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v2
 

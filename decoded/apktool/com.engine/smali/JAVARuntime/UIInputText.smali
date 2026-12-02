@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIInputText;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIInputText;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iput-object p1, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,15 +87,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -114,9 +114,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->getExtractUITitle()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->getExtractUITitle()Ljava/lang/String;
 
     move-result-object v0
 
@@ -130,9 +130,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->getText()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->getText()Ljava/lang/String;
 
     move-result-object v0
 
@@ -146,9 +146,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->getTextSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->getTextSize()F
 
     move-result v0
 
@@ -160,9 +160,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->isEditing()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->isEditing()Z
 
     move-result v0
 
@@ -174,9 +174,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->isExtractUI()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->isExtractUI()Z
 
     move-result v0
 
@@ -207,11 +207,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -247,9 +247,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setEditing(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setEditing(Z)V
 
     return-void
 .end method
@@ -276,9 +276,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setExtractUI(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setExtractUI(Z)V
 
     return-void
 .end method
@@ -310,9 +310,9 @@
     const-string p1, ""
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setExtractUITitle(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setExtractUITitle(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -347,9 +347,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setText(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setText(Ljava/lang/String;)V
 
     return-void
 
@@ -385,9 +385,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
+    iget-object v0, p0, LJAVARuntime/UIInputText;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setTextSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIInputText;->setTextSize(F)V
 
     return-void
 .end method

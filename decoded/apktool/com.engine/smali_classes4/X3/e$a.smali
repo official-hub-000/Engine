@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Extensions/AIAgent/u;
+.implements Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/u;
 
 
 # annotations
@@ -40,7 +40,7 @@
     .end annotation
 
     :try_start_0
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v0
 

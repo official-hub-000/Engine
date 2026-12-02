@@ -57,15 +57,15 @@
 
     iget-object p1, p1, Lq8/a;->a:Lq8/b;
 
-    iget-object p1, p1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz p1, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;-><init>()V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     goto :goto_0
 

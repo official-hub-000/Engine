@@ -6,7 +6,7 @@
 # instance fields
 .field public a:LGb/p;
 
-.field public final b:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public c:I
 
@@ -27,11 +27,11 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p0, Loc/b;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Loc/b;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/4 v0, 0x1
 
@@ -71,11 +71,11 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p0, Loc/b;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Loc/b;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/4 v0, 0x0
 
@@ -102,10 +102,10 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    iget-object v0, p0, Loc/b;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Loc/b;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object v0
 .end method
@@ -158,7 +158,7 @@
     return v0
 .end method
 
-.method public h(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public h(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -169,9 +169,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Loc/b;->b:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Loc/b;->b:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method

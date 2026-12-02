@@ -63,7 +63,7 @@
 
     iget-object v0, p0, LU6/c$g;->c:LU6/c;
 
-    iget-object v1, v0, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->context:Landroid/content/Context;
+    iget-object v1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->context:Landroid/content/Context;
 
     invoke-virtual {v0, v1}, LU6/c;->saveScript(Landroid/content/Context;)Z
 
@@ -84,7 +84,7 @@
     :cond_1
     iget-object v0, p0, LU6/c$g;->c:LU6/c;
 
-    invoke-virtual {v0}, LU6/c;->q()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-virtual {v0}, LU6/c;->q()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v0
 
@@ -92,7 +92,7 @@
 
     sget-object v1, Lm8/b;->j:Lt8/j;
 
-    invoke-static {v0}, Lt8/j;->r0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+    invoke-static {v0}, Lt8/j;->r0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
 
     :cond_2
     return-void

@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/FilmGrainScratch;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;)V
+    invoke-direct {p0, v0}, LJAVARuntime/FilmGrainScratch;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iput-object p1, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getFlickerStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getFlickerStrength()F
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getGrainSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getGrainSize()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getGrainStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getGrainStrength()F
 
     move-result v0
 
@@ -135,9 +135,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getIntensity()F
 
     move-result v0
 
@@ -151,9 +151,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getScratchDensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getScratchDensity()F
 
     move-result v0
 
@@ -167,9 +167,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getScratchStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getScratchStrength()F
 
     move-result v0
 
@@ -183,9 +183,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getScratchWidth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getScratchWidth()F
 
     move-result v0
 
@@ -199,9 +199,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getTime()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->getTime()F
 
     move-result v0
 
@@ -230,9 +230,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setFlickerStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setFlickerStrength(F)V
 
     return-void
 .end method
@@ -259,9 +259,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setGrainSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setGrainSize(F)V
 
     return-void
 .end method
@@ -288,9 +288,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setGrainStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setGrainStrength(F)V
 
     return-void
 .end method
@@ -317,9 +317,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setIntensity(F)V
 
     return-void
 .end method
@@ -346,9 +346,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setScratchDensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setScratchDensity(F)V
 
     return-void
 .end method
@@ -375,9 +375,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setScratchStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setScratchStrength(F)V
 
     return-void
 .end method
@@ -404,9 +404,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setScratchWidth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setScratchWidth(F)V
 
     return-void
 .end method
@@ -433,9 +433,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
+    iget-object v0, p0, LJAVARuntime/FilmGrainScratch;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setTime(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/FilmGrainScratch;->setTime(F)V
 
     return-void
 .end method

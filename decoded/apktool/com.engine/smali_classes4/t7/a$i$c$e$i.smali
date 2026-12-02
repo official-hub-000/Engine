@@ -55,7 +55,7 @@
 
     const-string p1, "EDITOR_TOP_BAR_NATIVE_MEMORY_PROFILER_BUTTON"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     invoke-static {}, LK6/e;->F1()V
 

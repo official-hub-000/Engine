@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public b:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
@@ -16,7 +16,7 @@
     .end annotation
 .end field
 
-.field public c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # direct methods
@@ -30,10 +30,10 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, LPb/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LPb/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
@@ -54,28 +54,28 @@
     return-object v0
 .end method
 
-.method public c()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public c()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, LPb/a;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LPb/a;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LPb/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LPb/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0}, LTb/l;->j(Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, LTb/l;->j(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    iput-object v0, p0, LPb/a;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LPb/a;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     :cond_0
-    iget-object v0, p0, LPb/a;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LPb/a;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -86,7 +86,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LPb/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, LPb/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method

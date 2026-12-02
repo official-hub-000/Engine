@@ -30,7 +30,7 @@
 .method public abstract f()Ljava/lang/String;
 .end method
 
-.method public abstract g()Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+.method public abstract g()Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 .end method
 
 .method public abstract getMode()I

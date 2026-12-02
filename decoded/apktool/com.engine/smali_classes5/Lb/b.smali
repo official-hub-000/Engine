@@ -67,7 +67,7 @@
     return v1
 .end method
 
-.method public static b(LGb/p;Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+.method public static b(LGb/p;Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -96,9 +96,9 @@
 
     move-result-object v3
 
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     const/4 v4, 0x0
 
@@ -112,9 +112,9 @@
     :goto_1
     if-ge v6, v1, :cond_0
 
-    invoke-virtual {p0, v5, v6, v2}, LGb/p;->w(IILcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0, v5, v6, v2}, LGb/p;->w(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget v7, v2, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v7, v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-virtual {v3, v5, v6, v7}, Landroid/graphics/Bitmap;->setPixel(III)V
 
@@ -164,7 +164,7 @@
 
     move-object v7, p2
 
-    invoke-static/range {v3 .. v8}, LLb/b;->q(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)Landroid/graphics/Bitmap;
+    invoke-static/range {v3 .. v8}, LLb/b;->q(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)Landroid/graphics/Bitmap;
 
     move-result-object p0
 
@@ -322,7 +322,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -346,7 +346,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
@@ -387,7 +387,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -405,12 +405,12 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_2
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -428,12 +428,12 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_3
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -494,7 +494,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -578,7 +578,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -592,7 +592,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
@@ -647,7 +647,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -667,12 +667,12 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_6
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -692,7 +692,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
@@ -716,7 +716,7 @@
     move-result-object p1
 
     :cond_8
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -792,7 +792,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -806,7 +806,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
@@ -861,7 +861,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -881,12 +881,12 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_a
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -906,7 +906,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
@@ -919,7 +919,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -947,7 +947,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1007,7 +1007,7 @@
 
     invoke-virtual {p2, p0, v0, p1}, LLb/b$a;->a(Ljava/lang/String;ZLjava/lang/String;)V
 
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureNeedsImport;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureNeedsImport;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1023,7 +1023,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureNeedsImport;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureNeedsImport;-><init>(Ljava/lang/String;)V
 
     throw p0
 
@@ -1057,7 +1057,7 @@
     return-object p2
 
     :cond_10
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1073,7 +1073,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException;-><init>(Ljava/lang/String;)V
 
     throw p0
 
@@ -1403,7 +1403,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1429,7 +1429,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1504,7 +1504,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1530,7 +1530,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1731,7 +1731,7 @@
     return-object p0
 
     :cond_5
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1794,7 +1794,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v10
 
@@ -1948,7 +1948,7 @@
     move-result-object p2
 
     :cond_b
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2083,7 +2083,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2111,7 +2111,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2139,7 +2139,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -2215,7 +2215,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2241,7 +2241,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2277,7 +2277,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -2305,7 +2305,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2718,7 +2718,7 @@
     return-object p0
 .end method
 
-.method public static n(Ljava/lang/String;Landroid/content/Context;Z)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.method public static n(Ljava/lang/String;Landroid/content/Context;Z)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2746,7 +2746,7 @@
     return-object v1
 
     :cond_0
-    const-class v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     const-string v2, ".config"
 
@@ -2777,7 +2777,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -2816,7 +2816,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -2878,13 +2878,13 @@
 
     move-result-object v0
 
-    const-class v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     invoke-virtual {v1, v0, v2}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -2896,23 +2896,23 @@
     :goto_0
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->gammaCorrection:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->gammaCorrection:Z
 
     :cond_0
-    invoke-static {p0, p1, p2, p3, v0}, LLb/b;->p(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)Landroid/graphics/Bitmap;
+    invoke-static {p0, p1, p2, p3, v0}, LLb/b;->p(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)Landroid/graphics/Bitmap;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static p(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)Landroid/graphics/Bitmap;
+.method public static p(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)Landroid/graphics/Bitmap;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2943,14 +2943,14 @@
 
     move-object v4, p4
 
-    invoke-static/range {v0 .. v5}, LLb/b;->q(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)Landroid/graphics/Bitmap;
+    invoke-static/range {v0 .. v5}, LLb/b;->q(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)Landroid/graphics/Bitmap;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static q(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)Landroid/graphics/Bitmap;
+.method public static q(Landroid/graphics/Bitmap;Ljava/io/File;Ljava/io/File;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)Landroid/graphics/Bitmap;
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2979,9 +2979,9 @@
 
     move-result v0
 
-    iput p3, p4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
+    iput p3, p4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
 
-    iput v0, p4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
+    iput v0, p4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
 
     const/4 v1, 0x1
 
@@ -2995,9 +2995,9 @@
 
     div-float/2addr v3, v4
 
-    sget-object v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget v5, p4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v5, p4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v4, v4, v5
 
@@ -3046,9 +3046,9 @@
 
     div-float/2addr v3, v4
 
-    sget-object v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget v5, p4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v5, p4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v4, v4, v5
 
@@ -3078,13 +3078,13 @@
     move v4, v2
 
     :goto_1
-    iput p3, p4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iput p3, p4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
-    iput v0, p4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
+    iput v0, p4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
 
-    new-instance p3, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {p3}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     move v0, v2
 
@@ -3110,9 +3110,9 @@
 
     move-result v7
 
-    invoke-virtual {p3, v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p3, v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v7
 
@@ -3146,7 +3146,7 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
 
     move-result p1
 
@@ -3156,7 +3156,7 @@
 
     sget-object p1, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result v0
 
@@ -3172,7 +3172,7 @@
     :cond_6
     sget-object p1, Landroid/graphics/Bitmap$CompressFormat;->JPEG:Landroid/graphics/Bitmap$CompressFormat;
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result v0
 
@@ -3226,7 +3226,7 @@
     .catch Ljava/io/IOException; {:try_start_5 .. :try_end_5} :catch_1
 
     :try_start_6
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
 
     move-result p3
 
@@ -3236,7 +3236,7 @@
 
     sget-object p3, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result p5
 
@@ -3252,7 +3252,7 @@
     :cond_7
     sget-object p3, Landroid/graphics/Bitmap$CompressFormat;->JPEG:Landroid/graphics/Bitmap$CompressFormat;
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result p5
 
@@ -3361,7 +3361,7 @@
     :try_start_0
     invoke-static {p0, p1, p2, v0}, LLb/b;->c(Landroid/content/Context;Ljava/lang/String;LLb/b$a;Z)LLb/b$a;
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException; {:try_start_0 .. :try_end_0} :catch_0
 
     const/4 p0, 0x1
 

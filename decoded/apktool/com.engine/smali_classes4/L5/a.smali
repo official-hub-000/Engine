@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public g:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+.field public g:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
 
 # direct methods
@@ -16,10 +16,10 @@
     return-void
 .end method
 
-.method public static synthetic i(LL5/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+.method public static synthetic i(LL5/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
     .locals 0
 
-    iget-object p0, p0, LL5/a;->g:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object p0, p0, LL5/a;->g:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     return-object p0
 .end method
@@ -75,43 +75,43 @@
 
     move-result-object v5
 
-    check-cast v5, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    check-cast v5, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
-    iput-object v5, p0, LL5/a;->g:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iput-object v5, p0, LL5/a;->g:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE_ADVANCED_TITTLE:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE_ADVANCED_TITTLE:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
     invoke-virtual {v1, v5}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE_ADVANCED_TEXT:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE_ADVANCED_TEXT:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
     invoke-virtual {v2, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE_ADVANCED_VULKAN_SHADER_PRECACHE:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE_ADVANCED_VULKAN_SHADER_PRECACHE:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
     invoke-virtual {v3, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v1, p0, LL5/a;->g:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object v1, p0, LL5/a;->g:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
-    iget-object v2, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v2, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->e()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->e()Z
 
     move-result v2
 
-    invoke-virtual {v1, v2}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
 
     new-instance v1, LL5/a$a;
 
@@ -127,13 +127,13 @@
 .method public d()Z
     .locals 2
 
-    iget-object v0, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, p0, LL5/a;->g:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object v1, p0, LL5/a;->g:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->c()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->c()Z
 
     move-result v1
 
@@ -151,7 +151,7 @@
 
     move-result-object v1
 
-    iput-object v1, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->generateVulkanShadersPreCache:Ljava/lang/Boolean;
+    iput-object v1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->generateVulkanShadersPreCache:Ljava/lang/Boolean;
 
     invoke-super {p0}, LK5/a;->d()Z
 

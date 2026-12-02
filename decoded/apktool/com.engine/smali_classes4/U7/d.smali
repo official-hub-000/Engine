@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,23 +35,23 @@
     move v2, v0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v3
 
     if-ge v2, v3, :cond_2
 
-    invoke-virtual {p0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v3
 
-    instance-of v4, v3, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    instance-of v4, v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     if-eqz v4, :cond_1
 
-    check-cast v3, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-static {v3}, LU7/d;->b(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
+    invoke-static {v3}, LU7/d;->b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
 
     move-result v3
 
@@ -68,17 +68,17 @@
     move v2, v0
 
     :goto_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v3
 
     if-ge v2, v3, :cond_4
 
-    invoke-virtual {p0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
-    invoke-static {v3}, LU7/d;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v3}, LU7/d;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v3
 
@@ -95,7 +95,7 @@
     return v1
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -110,7 +110,7 @@
 
     if-eqz p0, :cond_6
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v1
 
@@ -119,51 +119,51 @@
     goto :goto_1
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v1
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result v2
 
     if-nez v2, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->A1()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->A1()Z
 
     move-result v2
 
     if-nez v2, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->apply()V
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMaterial()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMaterial()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v2
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Material/Material;->R()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->R()Z
 
     move-result v3
 
     if-nez v3, :cond_2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Material/Material;->Z()V
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->Z()V
 
     :cond_2
     if-nez v1, :cond_4
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMeshFile()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMeshFile()Ljava/lang/String;
 
     move-result-object v3
 
     if-eqz v3, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMeshFile()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMeshFile()Ljava/lang/String;
 
     move-result-object p0
 
@@ -182,7 +182,7 @@
     :goto_0
     if-eqz v1, :cond_5
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result p0
 
@@ -190,7 +190,7 @@
 
     if-eqz v2, :cond_5
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Material/Material;->R()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->R()Z
 
     move-result p0
 

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/SkinJoint;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;)V
+    invoke-direct {p0, v0}, LJAVARuntime/SkinJoint;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/SkinJoint;->instance:Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;
+    iput-object p1, p0, LJAVARuntime/SkinJoint;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SkinJoint;->instance:Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;
+    iget-object v0, p0, LJAVARuntime/SkinJoint;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;->getIndex()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkeletonBone/SkinJoint;->getIndex()I
 
     move-result v0
 

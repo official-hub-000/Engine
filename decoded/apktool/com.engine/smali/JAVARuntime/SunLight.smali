@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/SunLight;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;)V
+    invoke-direct {p0, v0}, LJAVARuntime/SunLight;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iput-object p1, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getCascadeFarHint()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getCascadeFarHint()F
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getCascadeNearHint()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getCascadeNearHint()F
 
     move-result v0
 
@@ -119,15 +119,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -146,9 +146,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getLux()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getLux()F
 
     move-result v0
 
@@ -162,9 +162,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowBias()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowBias()F
 
     move-result v0
 
@@ -178,9 +178,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowCascades()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowCascades()I
 
     move-result v0
 
@@ -194,9 +194,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowFarDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowFarDistance()F
 
     move-result v0
 
@@ -210,9 +210,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowNormalBias()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowNormalBias()F
 
     move-result v0
 
@@ -226,9 +226,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowResolutionID()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getShadowResolutionID()I
 
     move-result v0
 
@@ -242,9 +242,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->isAllowShadow()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->isAllowShadow()Z
 
     move-result v0
 
@@ -258,9 +258,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->isStableCascades()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->isStableCascades()Z
 
     move-result v0
 
@@ -289,9 +289,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setAllowShadow(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setAllowShadow(Z)V
 
     return-void
 .end method
@@ -318,9 +318,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setCascadeFarHint(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setCascadeFarHint(F)V
 
     return-void
 .end method
@@ -347,9 +347,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setCascadeNearHint(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setCascadeNearHint(F)V
 
     return-void
 .end method
@@ -378,11 +378,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -418,9 +418,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setLux(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setLux(F)V
 
     return-void
 .end method
@@ -447,9 +447,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowBias(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowBias(F)V
 
     return-void
 .end method
@@ -476,9 +476,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowCascades(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowCascades(I)V
 
     return-void
 .end method
@@ -505,9 +505,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowFarDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowFarDistance(F)V
 
     return-void
 .end method
@@ -534,9 +534,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowNormalBias(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowNormalBias(F)V
 
     return-void
 .end method
@@ -563,9 +563,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowResolutionID(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setShadowResolutionID(I)V
 
     return-void
 .end method
@@ -592,9 +592,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    iget-object v0, p0, LJAVARuntime/SunLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setStableCascades(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->setStableCascades(Z)V
 
     return-void
 .end method

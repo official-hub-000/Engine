@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/ITsMagic/Atlas/f;->a(Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    value = Lorg/ITsMagic/Atlas/f;->a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

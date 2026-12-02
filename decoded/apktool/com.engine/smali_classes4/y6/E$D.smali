@@ -74,28 +74,28 @@
     return v0
 .end method
 
-.method public get()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 2
 
     iget-object v0, p0, Ly6/E$D;->d:Ly6/E;
 
-    invoke-static {v0}, Ly6/E;->r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {v0}, Ly6/E;->r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object v0
 
     iget v1, p0, Ly6/E$D;->a:I
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v0
 
     iget-object v1, p0, Ly6/E$D;->d:Ly6/E;
 
-    invoke-static {v1, v0}, Ly6/E;->B(Ly6/E;Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v1, v0}, Ly6/E;->B(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
-    invoke-static {v0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -110,13 +110,13 @@
 
     move-result-object v0
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -137,7 +137,7 @@
     return-object v0
 .end method
 
-.method public getParent()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public getParent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 1
 
     const/4 v0, 0x0
@@ -145,7 +145,7 @@
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public set(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -156,7 +156,7 @@
         }
     .end annotation
 
-    invoke-static {p1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p1}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -164,34 +164,34 @@
 
     iget-object v0, p0, Ly6/E$D;->d:Ly6/E;
 
-    invoke-static {v0, p1}, Ly6/E;->A(Ly6/E;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+    invoke-static {v0, p1}, Ly6/E;->A(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
 
     move-result-object v0
 
     iget-object v1, p0, Ly6/E$D;->d:Ly6/E;
 
-    invoke-static {v1}, Ly6/E;->r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {v1}, Ly6/E;->r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object v1
 
     iget v2, p0, Ly6/E$D;->a:I
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-static {v2, v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->m(ILjava/lang/String;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {v2, v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->m(ILjava/lang/String;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     goto :goto_0
 
     :cond_0
     iget-object p1, p0, Ly6/E$D;->d:Ly6/E;
 
-    invoke-static {p1}, Ly6/E;->r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {p1}, Ly6/E;->r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object p1
 
@@ -201,11 +201,11 @@
 
     const-string v2, "owner"
 
-    invoke-static {v0, v1, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->m(ILjava/lang/String;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->m(ILjava/lang/String;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     :goto_0
     iget-object p1, p0, Ly6/E$D;->d:Ly6/E;

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lt8/j;->r0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+    value = Lt8/j;->r0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,11 +20,11 @@
 # instance fields
 .field public final synthetic a:Ljava/lang/String;
 
-.field public final synthetic b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.field public final synthetic b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Lt8/j$q;->a:Ljava/lang/String;
 
-    iput-object p2, p0, Lt8/j$q;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object p2, p0, Lt8/j$q;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -59,7 +59,7 @@
 
     iget-object v0, p0, Lt8/j$q;->a:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v1
 
@@ -84,9 +84,9 @@
 
     if-nez v0, :cond_1
 
-    iget-object v0, p0, Lt8/j$q;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Lt8/j$q;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    invoke-static {v0}, Lt8/j;->r0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+    invoke-static {v0}, Lt8/j;->r0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
 
     return v1
 

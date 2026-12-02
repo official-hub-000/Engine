@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -27,29 +27,29 @@
 
     new-instance v0, Lnb/x;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
     invoke-direct {v0, v1, v2, p1}, Lnb/x;-><init>(FFF)V
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p0
 
@@ -97,7 +97,7 @@
     invoke-virtual {p1, p0}, Lnb/x;->L0(F)Lnb/x;
 
     :cond_1
-    new-instance p0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget v0, p1, Lnb/x;->b:F
 
@@ -105,7 +105,7 @@
 
     iget p1, p1, Lnb/x;->d:F
 
-    invoke-direct {p0, v0, v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {p0, v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     return-object p0
 .end method

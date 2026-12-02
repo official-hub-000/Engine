@@ -48,7 +48,7 @@
     invoke-direct {p0}, Ljava/lang/Number;-><init>()V
 
     .line 3
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 4
     new-instance v0, Ljava/util/concurrent/atomic/AtomicInteger;

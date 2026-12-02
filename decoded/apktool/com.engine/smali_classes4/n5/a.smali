@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)Z
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -27,7 +27,7 @@
         }
     .end annotation
 
-    invoke-static {p1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p1}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result p1
 
@@ -38,11 +38,11 @@
     return v0
 
     :cond_0
-    invoke-virtual {p2}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->C1()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->C1()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     move-result-object p1
 
-    sget-object v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->All:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->All:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     const/4 v2, 0x1
 
@@ -51,26 +51,26 @@
     return v2
 
     :cond_1
-    iget-object p1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->snapToSurfaceConfigs:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/SnapToSurfaceConfigs;
+    iget-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->snapToSurfaceConfigs:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/SnapToSurfaceConfigs;
 
-    iget-boolean p1, p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/SnapToSurfaceConfigs;->useOldAxisMode:Z
+    iget-boolean p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/SnapToSurfaceConfigs;->useOldAxisMode:Z
 
     if-eqz p1, :cond_2
 
     return v0
 
     :cond_2
-    invoke-virtual {p2}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->C1()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->C1()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     move-result-object p1
 
-    sget-object v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->SnapToSurface:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->SnapToSurface:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     if-ne p1, v1, :cond_3
 
-    iget-object p1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->snapToSurfaceConfigs:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/SnapToSurfaceConfigs;
+    iget-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->snapToSurfaceConfigs:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/SnapToSurfaceConfigs;
 
-    iget-boolean p1, p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/SnapToSurfaceConfigs;->snapToSurface:Z
+    iget-boolean p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/SnapToSurfaceConfigs;->snapToSurface:Z
 
     if-nez p1, :cond_3
 

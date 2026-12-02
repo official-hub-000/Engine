@@ -42,17 +42,17 @@
     return-void
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
 
-    invoke-super {p0}, LCc/h;->b()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-super {p0}, LCc/h;->b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public c(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,24 +63,24 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, LCc/h;->c(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-super {p0, p1}, LCc/h;->c(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public d()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public d()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
 
-    invoke-super {p0}, LCc/h;->d()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-super {p0}, LCc/h;->d()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public e(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -91,7 +91,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, LCc/h;->e(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-super {p0, p1}, LCc/h;->e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 

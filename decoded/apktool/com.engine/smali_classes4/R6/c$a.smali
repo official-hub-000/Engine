@@ -1,5 +1,5 @@
 .class public LR6/c$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -38,7 +38,7 @@
 
     iput-object p2, p0, LR6/c$a;->b:Landroid/content/Context;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -64,7 +64,7 @@
 
     iget-object v2, p0, LR6/c$a;->b:Landroid/content/Context;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -95,7 +95,7 @@
 
     iget-object v1, p0, LR6/c$a;->b:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -111,7 +111,7 @@
 
     invoke-direct {v1, p0}, LR6/c$a$a;-><init>(LR6/c$a;)V
 
-    invoke-static {p1, v0, v1}, Lcom/engine/Activities/Editor/Panels/Files/Utils/b;->h(Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;)V
+    invoke-static {p1, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/b;->h(Landroid/view/View;Ljava/lang/String;Ljava/lang/Runnable;)V
 
     return-void
 .end method

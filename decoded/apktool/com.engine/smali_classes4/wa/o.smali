@@ -55,7 +55,7 @@
 
     if-eqz v0, :cond_4
 
-    const-class v1, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {v1, v0}, Ljava/lang/Class;->isAssignableFrom(Ljava/lang/Class;)Z
 
@@ -214,7 +214,7 @@
     throw v1
 .end method
 
-.method public static c(Ljava/lang/String;Lcom/google/gson/JsonObject;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public static c(Ljava/lang/String;Lcom/google/gson/JsonObject;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -275,7 +275,7 @@
     if-eqz v4, :cond_2
 
     :try_start_1
-    invoke-interface {v3, p1}, Lwa/p;->d(Lcom/google/gson/JsonObject;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-interface {v3, p1}, Lwa/p;->d(Lcom/google/gson/JsonObject;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object p0
 
@@ -285,7 +285,7 @@
 
     move-result-object p1
 
-    iput-object p1, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
+    iput-object p1, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -359,7 +359,7 @@
     return-object v0
 .end method
 
-.method public static d(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public static d(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -415,7 +415,7 @@
 
     if-eqz v4, :cond_2
 
-    invoke-interface {v3}, Lwa/p;->a()Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-interface {v3}, Lwa/p;->a()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object p0
 
@@ -425,7 +425,7 @@
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
 
     goto :goto_1
 
@@ -498,7 +498,7 @@
     throw p0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;)Lcom/google/gson/JsonObject;
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;)Lcom/google/gson/JsonObject;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

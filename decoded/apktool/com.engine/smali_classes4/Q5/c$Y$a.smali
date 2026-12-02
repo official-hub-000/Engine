@@ -63,7 +63,7 @@
 .method public run()V
     .locals 5
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->a()Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->a()Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v0
 
@@ -71,11 +71,11 @@
 
     iget-object v1, v1, LQ5/c$Y;->d:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->w(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->w(Ljava/lang/String;)V
 
-    sget-object v1, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->PANORAMA:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->PANORAMA:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->v(Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->v(Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)V
 
     iget-object v1, p0, LQ5/c$Y$a;->d:LQ5/c$Y;
 
@@ -95,7 +95,7 @@
 
     iget-object v4, v4, LQ5/c$Y;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -119,9 +119,9 @@
 
     invoke-direct {v2, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v2, v0}, LHb/e;->l(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;)V
+    invoke-static {v2, v0}, LHb/e;->l(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;)V
 
-    invoke-static {v0, v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/a;->a(Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;Ljava/io/File;)V
+    invoke-static {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/a;->a(Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;Ljava/io/File;)V
 
     new-instance v0, LQ5/c$Y$a$a;
 

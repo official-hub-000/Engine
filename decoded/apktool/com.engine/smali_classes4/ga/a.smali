@@ -6,13 +6,13 @@
 # instance fields
 .field public a:Lbc/c;
 
-.field public b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.field public b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
 
 # direct methods
-.method public constructor <init>(Lbc/c;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+.method public constructor <init>(Lbc/c;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -31,9 +31,9 @@
 
     iput-object p1, p0, Lga/a;->a:Lbc/c;
 
-    iput-object p2, p0, Lga/a;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object p2, p0, Lga/a;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    iput-object p3, p0, Lga/a;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object p3, p0, Lga/a;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     return-void
 .end method

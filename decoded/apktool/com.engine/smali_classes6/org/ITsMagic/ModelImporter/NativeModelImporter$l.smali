@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/ITsMagic/ModelImporter/NativeModelImporter;->cleanupAnimation(Lcom/engine/Engines/Engine/Animation/AnimationData;)V
+    value = Lorg/ITsMagic/ModelImporter/NativeModelImporter;->cleanupAnimation(Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,18 +20,18 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Predicate<",
-        "Lcom/engine/Engines/Engine/Animation/Frame;",
+        "Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;",
         ">;"
     }
 .end annotation
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/Animation/c;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Animation/c;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Animation/c;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,7 +48,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$l;->b:Lcom/engine/Engines/Engine/Animation/c;
+    iput-object p1, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$l;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -57,7 +57,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Animation/Frame;)Z
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;)Z
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -77,7 +77,7 @@
     :cond_0
     sget-object v1, Lorg/ITsMagic/ModelImporter/NativeModelImporter$m;->a:[I
 
-    iget-object v2, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$l;->b:Lcom/engine/Engines/Engine/Animation/c;
+    iget-object v2, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$l;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
 
@@ -104,7 +104,7 @@
     return v2
 
     :cond_1
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/Frame;->e()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->e()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
@@ -119,7 +119,7 @@
     return v0
 
     :cond_3
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/Frame;->l()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->l()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p1
 
@@ -134,7 +134,7 @@
     return v0
 
     :cond_5
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/Frame;->n()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->n()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
@@ -149,7 +149,7 @@
     return v0
 
     :cond_7
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/Frame;->o()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->o()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
@@ -175,9 +175,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Animation/Frame;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$l;->a(Lcom/engine/Engines/Engine/Animation/Frame;)Z
+    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$l;->a(Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;)Z
 
     move-result p1
 

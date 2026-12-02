@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lic/a;->a(Ljava/lang/String;Lcom/google/android/filament/filamat/MaterialBuilder$m;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1Binder;)Llc/d;
+    value = Lic/a;->a(Ljava/lang/String;Lcom/google/android/filament/filamat/MaterialBuilder$m;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1Binder;)Llc/d;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UI3DCameraAimInputSystem;-><init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UI3DCameraAimInputSystem;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UI3DCameraAimInputSystem;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;
+    iput-object p1, p0, LJAVARuntime/UI3DCameraAimInputSystem;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -84,11 +84,11 @@
 .method public performClick()V
     .locals 2
 
-    iget-object v0, p0, LJAVARuntime/UI3DCameraAimInputSystem;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;
+    iget-object v0, p0, LJAVARuntime/UI3DCameraAimInputSystem;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;->setPerformClick(Z)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DCameraAimInputSystem;->setPerformClick(Z)V
 
     return-void
 .end method

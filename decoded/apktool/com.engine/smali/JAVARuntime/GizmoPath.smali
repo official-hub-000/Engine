@@ -66,7 +66,7 @@
 
     invoke-direct {p0}, LJAVARuntime/GizmoElement;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     new-instance v0, Ljava/lang/Object;
 
@@ -243,7 +243,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;)",
             "LJAVARuntime/GizmoPath;"
         }
@@ -269,7 +269,7 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/Vector/Vector2;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     add-int/lit8 v1, v1, 0x1
 
@@ -277,13 +277,13 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/Vector/Vector2;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     new-instance v4, LJAVARuntime/Vector3;
 
-    iget v5, v2, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v5, v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
-    iget v2, v2, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     const/4 v6, 0x0
 
@@ -291,9 +291,9 @@
 
     new-instance v2, LJAVARuntime/Vector3;
 
-    iget v5, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v5, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     invoke-direct {v2, v5, v6, v3}, LJAVARuntime/Vector3;-><init>(FFF)V
 
@@ -530,17 +530,17 @@
 
     iget-object v3, p0, LJAVARuntime/GizmoPath;->rotation:LJAVARuntime/Quaternion;
 
-    iget-object v3, v3, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v3, v3, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-static {v1, v2, v3}, LWc/c;->k([F[FLcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-static {v1, v2, v3}, LWc/c;->k([F[FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     iget-object v1, p0, LJAVARuntime/GizmoPath;->matrix:[F
 
     iget-object v2, p0, LJAVARuntime/GizmoPath;->scale:LJAVARuntime/Vector3;
 
-    iget-object v2, v2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, v2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {v1, v2}, LWc/c;->q([FLcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-static {v1, v2}, LWc/c;->q([FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_2
 
@@ -677,20 +677,20 @@
 
     if-eqz v2, :cond_1
 
-    iget-object v2, v2, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v2, v2, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    sget-object v3, Lcom/engine/Engines/Engine/Vertex/Vertex;->Q:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->Q:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eq v2, v3, :cond_1
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->j0()V
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->j0()V
 
     :cond_1
-    new-instance v2, Lcom/engine/Engines/Engine/Vertex/Vertex;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;-><init>()V
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object v3
 
@@ -849,13 +849,13 @@
     goto :goto_4
 
     :cond_6
-    iget-object v1, v4, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v4, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v2, v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->w2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->w2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
-    iget-object v1, v5, LJAVARuntime/NativeIntBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v1, v5, LJAVARuntime/NativeIntBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v2, v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o2(Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->o2(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     iget-object v1, p0, LJAVARuntime/GizmoPath;->objects:Ljava/util/List;
 
@@ -865,7 +865,7 @@
 
     iput v1, p0, LJAVARuntime/GizmoPath;->createdEntries:I
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->apply()V
 
     :cond_7
     iget-object v1, p0, LJAVARuntime/GizmoPath;->vertex:LJAVARuntime/Vertex;
@@ -876,9 +876,9 @@
 
     :cond_8
     :goto_5
-    sget-object v1, Lcom/engine/Engines/Engine/Vertex/Vertex;->Q:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->Q:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object v1
 
@@ -1091,9 +1091,9 @@
     .line 3
     iget-object v0, p0, LJAVARuntime/GizmoPath;->rotation:LJAVARuntime/Quaternion;
 
-    iget-object v0, v0, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v0, v0, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
 
     return-void
 .end method
@@ -1127,9 +1127,9 @@
     .line 4
     iget-object v0, p0, LJAVARuntime/GizmoPath;->rotation:LJAVARuntime/Quaternion;
 
-    iget-object v0, v0, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v0, v0, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->G0(FFFF)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->G0(FFFF)V
 
     return-void
 .end method

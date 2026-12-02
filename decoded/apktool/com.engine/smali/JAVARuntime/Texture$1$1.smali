@@ -60,7 +60,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
     iget-object v0, p0, LJAVARuntime/Texture$1$1;->val$finalVar:LJAVARuntime/Texture;
@@ -77,25 +77,25 @@
 
     check-cast v0, LGb/g;
 
-    new-instance v2, Lcom/engine/Engines/Utils/Variable;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual {v0}, LGb/g;->getFile()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-direct {v2, v1, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, v1, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v2
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-direct {v0, v1, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -108,7 +108,7 @@
 
     if-eqz p1, :cond_2
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const/4 v1, 0x0
 
@@ -121,7 +121,7 @@
     if-nez v0, :cond_1
 
     :try_start_0
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {p1}, LJb/b;->u(Ljava/lang/String;)LGb/g;
 

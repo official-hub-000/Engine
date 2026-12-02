@@ -3540,7 +3540,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/NavMesh/TilesLimitReachedException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/NavMesh/TilesLimitReachedException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -3566,7 +3566,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/NavMesh/TilesLimitReachedException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/NavMesh/TilesLimitReachedException;-><init>(Ljava/lang/String;)V
 
     throw p1
 
@@ -3885,7 +3885,7 @@
     goto :goto_0
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/NavMesh/TilesLimitReachedException;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/NavMesh/TilesLimitReachedException;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -3911,7 +3911,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/NavMesh/TilesLimitReachedException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/NavMesh/TilesLimitReachedException;-><init>(Ljava/lang/String;)V
 
     throw p1
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/JavaPool/JP$a;
+.implements Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP$a;
 
 
 # direct methods
@@ -20,9 +20,9 @@
 .method public final a(Ljava/lang/Object;)V
     .locals 0
 
-    check-cast p1, Lcom/engine/Engines/Engine/ImGUI/Backend/ImguiBackend$DrawData;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Backend/ImguiBackend$DrawData;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Backend/ImguiBackend$DrawData;->reset()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Backend/ImguiBackend$DrawData;->reset()V
 
     return-void
 .end method

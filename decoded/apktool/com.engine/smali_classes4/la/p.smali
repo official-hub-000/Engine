@@ -1,5 +1,5 @@
 .class public Lla/p;
-.super Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;
+.super Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;
 .source "SourceFile"
 
 # interfaces
@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public e:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+.field public e:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
 
 # direct methods
@@ -15,7 +15,7 @@
     .locals 0
 
     .line 1
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;-><init>()V
 
     return-void
 .end method
@@ -32,12 +32,12 @@
     .end annotation
 
     .line 2
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,14 +51,14 @@
     .end annotation
 
     .line 3
-    invoke-direct {p0, p1, p2}, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {p0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public bridge synthetic a()Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;
+.method public bridge synthetic a()Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;
     .locals 1
 
     invoke-virtual {p0}, Lla/p;->k()Lla/p;
@@ -88,53 +88,53 @@
 
     new-instance v0, Lla/p;
 
-    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;->guid:Ljava/lang/String;
+    iget-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;->guid:Ljava/lang/String;
 
     invoke-direct {v0, v1}, Lla/p;-><init>(Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public l()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+.method public l()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
     .locals 2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;->j()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;->j()V
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;->e()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentUtils/ObjectReference;->e()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
-    iget-object v1, p0, Lla/p;->e:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v1, p0, Lla/p;->e:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-eqz v1, :cond_0
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eq v1, v0, :cond_0
 
     const/4 v1, 0x0
 
-    iput-object v1, p0, Lla/p;->e:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iput-object v1, p0, Lla/p;->e:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     :cond_0
-    iget-object v1, p0, Lla/p;->e:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v1, p0, Lla/p;->e:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-nez v1, :cond_1
 
     if-eqz v0, :cond_1
 
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    iput-object v0, p0, Lla/p;->e:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iput-object v0, p0, Lla/p;->e:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     :cond_1
-    iget-object v0, p0, Lla/p;->e:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, Lla/p;->e:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     return-object v0
 .end method

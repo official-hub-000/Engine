@@ -56,11 +56,11 @@
 
     check-cast v0, Lsd/b;
 
-    invoke-virtual {v0}, Lsd/b;->g()Lcom/engine/Utils/ProjectFile/PFileSettings;
+    invoke-virtual {v0}, Lsd/b;->g()Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     move-result-object v1
 
-    iput p0, v1, Lcom/engine/Utils/ProjectFile/PFileSettings;->b:I
+    iput p0, v1, Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;->b:I
 
     add-int/lit8 v1, p0, 0x1
 
@@ -183,11 +183,11 @@
 
     check-cast v0, Lsd/b;
 
-    invoke-virtual {v0}, Lsd/b;->g()Lcom/engine/Utils/ProjectFile/PFileSettings;
+    invoke-virtual {v0}, Lsd/b;->g()Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     move-result-object v1
 
-    iput-boolean p0, v1, Lcom/engine/Utils/ProjectFile/PFileSettings;->c:Z
+    iput-boolean p0, v1, Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;->c:Z
 
     invoke-virtual {v0}, Lsd/b;->d()Ljava/util/List;
 

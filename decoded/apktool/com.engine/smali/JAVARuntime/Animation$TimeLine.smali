@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -44,16 +44,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    new-instance p1, Lcom/engine/Engines/Engine/Animation/Timeline;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Animation/Timeline;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;-><init>()V
 
-    iput-object p1, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iput-object p1, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
     return-void
 .end method
 
-.method public constructor <init>(LJAVARuntime/Animation;Lcom/engine/Engines/Engine/Animation/Timeline;)V
+.method public constructor <init>(LJAVARuntime/Animation;Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;)V
     .locals 0
     .annotation runtime LJAVARuntime/MethodArgs;
         value = {
@@ -81,7 +81,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p2, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iput-object p2, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
     return-void
 .end method
@@ -120,25 +120,25 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->f()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->f()Ljava/util/List;
 
     move-result-object v0
 
-    iget-object p1, p1, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object p1, p1, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     iget-object p1, p0, LJAVARuntime/Animation$TimeLine;->this$0:LJAVARuntime/Animation;
 
-    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/d;->u()Lcom/engine/Engines/Engine/Animation/AnimationData;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->u()Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/AnimationData;->z()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;->z()V
 
     return-void
 
@@ -165,9 +165,9 @@
         value = "Retorna o UID do componente da timeline."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->d()LKc/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->d()LKc/b;
 
     move-result-object v0
 
@@ -178,9 +178,9 @@
     return-object v0
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->d()LKc/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->d()LKc/b;
 
     move-result-object v0
 
@@ -204,9 +204,9 @@
         value = "Retorna o nome da entrada da timeline."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->e()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->e()Ljava/lang/String;
 
     move-result-object v0
 
@@ -245,9 +245,9 @@
 
     iget-object v1, p0, LJAVARuntime/Animation$TimeLine;->this$0:LJAVARuntime/Animation;
 
-    iget-object v2, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v2, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Animation/Timeline;->f()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->f()Ljava/util/List;
 
     move-result-object v2
 
@@ -255,9 +255,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/Animation/Frame;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-direct {v0, v1, p1}, LJAVARuntime/Animation$Frame;-><init>(LJAVARuntime/Animation;Lcom/engine/Engines/Engine/Animation/Frame;)V
+    invoke-direct {v0, v1, p1}, LJAVARuntime/Animation$Frame;-><init>(LJAVARuntime/Animation;Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;)V
 
     return-object v0
 .end method
@@ -278,9 +278,9 @@
     .annotation runtime LJAVARuntime/UnimplementedDoc;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->f()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->f()Ljava/util/List;
 
     move-result-object v0
 
@@ -304,9 +304,9 @@
         value = "Retorna o tamanho da timeline."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->h()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->h()I
 
     move-result v0
 
@@ -326,9 +326,9 @@
         value = "Retorna o UID do objeto da timeline."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->i()LKc/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->i()LKc/b;
 
     move-result-object v0
 
@@ -339,9 +339,9 @@
     return-object v0
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->i()LKc/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->i()LKc/b;
 
     move-result-object v0
 
@@ -365,13 +365,13 @@
         value = "Retorna o tipo da entrada da timeline."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->j()Lcom/engine/Engines/Engine/Animation/c;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->j()Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/Animation;->access$000(Lcom/engine/Engines/Engine/Animation/c;)LJAVARuntime/Animation$EntryType;
+    invoke-static {v0}, LJAVARuntime/Animation;->access$000(Lcom/itsmagic/engine/Engines/Engine/Animation/c;)LJAVARuntime/Animation$EntryType;
 
     move-result-object v0
 
@@ -410,25 +410,25 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Timeline;->f()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->f()Ljava/util/List;
 
     move-result-object v0
 
-    iget-object p1, p1, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object p1, p1, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     invoke-interface {v0, p1}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
     iget-object p1, p0, LJAVARuntime/Animation$TimeLine;->this$0:LJAVARuntime/Animation;
 
-    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/d;->u()Lcom/engine/Engines/Engine/Animation/AnimationData;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->u()Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/AnimationData;->z()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;->z()V
 
     return-void
 
@@ -472,9 +472,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Timeline;->m(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->m(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -509,13 +509,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/engine/Engines/Engine/Animation/Timeline;
+    iget-object v0, p0, LJAVARuntime/Animation$TimeLine;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-static {p1}, LJAVARuntime/Animation;->access$100(LJAVARuntime/Animation$EntryType;)Lcom/engine/Engines/Engine/Animation/c;
+    invoke-static {p1}, LJAVARuntime/Animation;->access$100(LJAVARuntime/Animation$EntryType;)Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Timeline;->o(Lcom/engine/Engines/Engine/Animation/c;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->o(Lcom/itsmagic/engine/Engines/Engine/Animation/c;)V
 
     return-void
 .end method

@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Consumer<",
-        "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+        "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
         ">;"
     }
 .end annotation
@@ -29,11 +29,11 @@
 # instance fields
 .field public final synthetic b:LMb/f;
 
-.field public final synthetic c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
 .field public final synthetic d:[I
 
-.field public final synthetic e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+.field public final synthetic e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
 .field public final synthetic f:[I
 
@@ -43,7 +43,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lrb/e$a$m$b$a$a;LMb/f;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;[ILcom/engine/Engines/Native/Base/NativeIntBuffer;[I[I)V
+.method public constructor <init>(Lrb/e$a$m$b$a$a;LMb/f;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;[ILcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;[I[I)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -76,11 +76,11 @@
 
     iput-object p2, p0, Lrb/e$a$m$b$a$a$b;->b:LMb/f;
 
-    iput-object p3, p0, Lrb/e$a$m$b$a$a$b;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p3, p0, Lrb/e$a$m$b$a$a$b;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     iput-object p4, p0, Lrb/e$a$m$b$a$a$b;->d:[I
 
-    iput-object p5, p0, Lrb/e$a$m$b$a$a$b;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object p5, p0, Lrb/e$a$m$b$a$a$b;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     iput-object p6, p0, Lrb/e$a$m$b$a$a$b;->f:[I
 
@@ -93,7 +93,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 11
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -104,7 +104,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
 
     move-result v0
 
@@ -118,17 +118,17 @@
     move v1, v0
 
     :goto_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v2
 
     if-ge v1, v2, :cond_5
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v3
 
@@ -137,88 +137,88 @@
     goto/16 :goto_3
 
     :cond_1
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     if-eqz v3, :cond_4
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     new-instance v3, LMb/f;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getRenderMatrix()[F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getRenderMatrix()[F
 
     move-result-object v4
 
     invoke-direct {v3, v4}, LMb/f;-><init>([F)V
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v4
 
     if-eqz v4, :cond_4
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v4
 
     if-lez v4, :cond_4
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e1()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e1()I
 
     move-result v4
 
     if-lez v4, :cond_4
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v4
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v5
 
     move v6, v0
 
     :goto_1
-    invoke-virtual {v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v7
 
     if-ge v6, v7, :cond_2
 
-    invoke-virtual {v4, v6}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v4, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v7
 
     add-int/lit8 v8, v6, 0x1
 
-    invoke-virtual {v4, v8}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v4, v8}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v8
 
     add-int/lit8 v9, v6, 0x2
 
-    invoke-virtual {v4, v9}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v4, v9}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v9
 
-    new-instance v10, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v10, v7, v8, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v10, v7, v8, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-virtual {v3, v10, v10}, LMb/f;->c0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v3, v10, v10}, LMb/f;->c0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object v7, p0, Lrb/e$a$m$b$a$a$b;->b:LMb/f;
 
-    invoke-virtual {v7, v10, v10}, LMb/f;->c0(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v7, v10, v10}, LMb/f;->c0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v7, p0, Lrb/e$a$m$b$a$a$b;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v7, p0, Lrb/e$a$m$b$a$a$b;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v7, v10}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->o0(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v7, v10}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->o0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     add-int/lit8 v6, v6, 0x3
 
@@ -228,13 +228,13 @@
     move v3, v0
 
     :goto_2
-    invoke-virtual {v5}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->i()I
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->i()I
 
     move-result v4
 
     if-ge v3, v4, :cond_3
 
-    invoke-virtual {v5, v3}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v5, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v4
 
@@ -244,9 +244,9 @@
 
     add-int/2addr v6, v4
 
-    iget-object v4, p0, Lrb/e$a$m$b$a$a$b;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v4, p0, Lrb/e$a$m$b$a$a$b;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v4, v6}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->b0(I)V
+    invoke-virtual {v4, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->b0(I)V
 
     add-int/lit8 v3, v3, 0x1
 
@@ -257,7 +257,7 @@
 
     aget v4, v3, v0
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v2
 
@@ -296,7 +296,7 @@
     goto/16 :goto_0
 
     :cond_5
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object p1
 
@@ -316,9 +316,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p0, p1}, Lrb/e$a$m$b$a$a$b;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p0, p1}, Lrb/e$a$m$b$a$a$b;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

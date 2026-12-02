@@ -20,13 +20,13 @@
 # instance fields
 .field public final synthetic a:LW5/b;
 
-.field public final synthetic b:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
 .field public final synthetic c:LY5/a;
 
 
 # direct methods
-.method public constructor <init>(LY5/a;LW5/b;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
+.method public constructor <init>(LY5/a;LW5/b;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,7 +51,7 @@
 
     iput-object p2, p0, LY5/a$a;->a:LW5/b;
 
-    iput-object p3, p0, LY5/a$a;->b:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iput-object p3, p0, LY5/a$a;->b:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -78,9 +78,9 @@
 
     iget-object v0, p0, LY5/a$a;->a:LW5/b;
 
-    iget-object v1, p0, LY5/a$a;->b:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object v1, p0, LY5/a$a;->b:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
-    invoke-static {p1, v0, v1}, LY5/a;->a(LY5/a;LW5/b;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
+    invoke-static {p1, v0, v1}, LY5/a;->a(LY5/a;LW5/b;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -125,7 +125,7 @@
 
     iget-object p1, p1, Lq8/a;->a:Lq8/b;
 
-    iget-object p1, p1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-nez p1, :cond_1
 

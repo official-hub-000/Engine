@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lrb/e;->M(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/view/View;LL4/a$e;)V
+    value = Lrb/e;->M(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/view/View;LL4/a$e;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -23,7 +23,7 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public final synthetic c:Landroid/app/Activity;
 
@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/app/Activity;Landroid/content/Context;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/app/Activity;Landroid/content/Context;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -46,7 +46,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, p0, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iput-object p2, p0, Lrb/e$a;->c:Landroid/app/Activity;
 
@@ -70,9 +70,9 @@
 
     new-instance p2, Lmd/b;
 
-    sget-object p3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EMPTY:LKc/b;
+    sget-object p3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EMPTY:LKc/b;
 
-    invoke-static {p3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -88,13 +88,13 @@
 
     new-instance p2, Lmd/b;
 
-    sget-object p3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_CREATE_CHILD_OBJECT:LKc/b;
+    sget-object p3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_CREATE_CHILD_OBJECT:LKc/b;
 
-    invoke-static {p3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p3
 
-    invoke-static {p1}, Lt7/a;->n(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
+    invoke-static {p1}, Lt7/a;->n(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
 
     move-result-object v0
 
@@ -112,9 +112,9 @@
 
     new-instance p2, Lmd/b;
 
-    sget-object p3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_CHANGE_PARENT:LKc/b;
+    sget-object p3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_CHANGE_PARENT:LKc/b;
 
-    invoke-static {p3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p3
 
@@ -128,7 +128,7 @@
 
     invoke-virtual {p0, p2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->i1()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->i1()Z
 
     move-result p2
 
@@ -168,9 +168,9 @@
 
     invoke-virtual {p0, p2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
 
-    sget-object p2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->Armature:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->Armature:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p2
 
@@ -191,9 +191,9 @@
     invoke-virtual {p0, p2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
 
     :cond_0
-    sget-object p2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->SkinnedModelRenderer:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->SkinnedModelRenderer:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p2
 
@@ -210,7 +210,7 @@
     invoke-virtual {p0, p2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
 
     :cond_1
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->i1()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->i1()Z
 
     move-result p2
 
@@ -240,9 +240,9 @@
 
     invoke-virtual {p0, p2}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
 
-    sget-object p2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->SkinJoint:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->SkinJoint:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-static {p1, p2}, Lrb/e;->C(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Z
+    invoke-static {p1, p2}, Lrb/e;->C(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Z
 
     move-result p1
 
@@ -250,9 +250,9 @@
 
     new-instance p1, Lmd/b;
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_ADD_CHILD_BONE:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_ADD_CHILD_BONE:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -266,9 +266,9 @@
 
     new-instance p1, Lmd/b;
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_ADD_SKELETON:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_ADD_SKELETON:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -289,9 +289,9 @@
     :cond_2
     new-instance p1, Lmd/b;
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_BATCH:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECT_UTILS_BATCH:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 

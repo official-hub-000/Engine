@@ -42,7 +42,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
+.method public static a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -53,7 +53,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->C()Lcom/google/android/filament/View;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->C()Lcom/google/android/filament/View;
 
     move-result-object p0
 
@@ -154,7 +154,7 @@
     return-void
 .end method
 
-.method public static b(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
+.method public static b(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

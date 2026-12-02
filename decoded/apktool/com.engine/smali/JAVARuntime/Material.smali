@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient material:Lcom/engine/Engines/Engine/Material/Material;
+.field public transient material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -26,14 +26,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/Material/Material;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Material/Material;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     .line 7
     invoke-static {}, LJAVARuntime/Thread;->isEngineThread()Z
@@ -43,15 +43,15 @@
     if-eqz v0, :cond_0
 
     .line 8
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->t0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->t0()V
 
     :cond_0
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -69,10 +69,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-void
 .end method
@@ -96,11 +96,11 @@
 
     if-eqz p0, :cond_3
 
-    iget-object v0, p0, LJAVARuntime/MaterialFile;->cache:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/MaterialFile;->cache:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
 
     move-result-object p0
 
@@ -111,15 +111,15 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lta/g;->i(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {v0}, Lta/g;->i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    iput-object v0, p0, LJAVARuntime/MaterialFile;->cache:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object v0, p0, LJAVARuntime/MaterialFile;->cache:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
 
     move-result-object p0
 
@@ -130,15 +130,15 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lta/g;->l(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {v0}, Lta/g;->l(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    iput-object v0, p0, LJAVARuntime/MaterialFile;->cache:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object v0, p0, LJAVARuntime/MaterialFile;->cache:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
 
     move-result-object p0
 
@@ -180,9 +180,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->B(Ljava/lang/String;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->B(Ljava/lang/String;)Z
 
     move-result p1
 
@@ -208,15 +208,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->C(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->C(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -247,9 +247,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->D(Ljava/lang/String;)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->D(Ljava/lang/String;)F
 
     move-result p1
 
@@ -275,9 +275,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->F(Ljava/lang/String;)LGb/p;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->F(Ljava/lang/String;)LGb/p;
 
     move-result-object p1
 
@@ -314,15 +314,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->H(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->H(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object p1
 
@@ -413,9 +413,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->N()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->N()Ljava/lang/String;
 
     move-result-object v0
 
@@ -475,9 +475,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->t0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->t0()V
 
     return-void
 .end method
@@ -678,9 +678,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Material/Material;->setBoolean(Ljava/lang/String;Z)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->setBoolean(Ljava/lang/String;Z)V
 
     return-void
 .end method
@@ -707,11 +707,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -812,9 +812,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
 
     return-void
 .end method
@@ -918,7 +918,7 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     invoke-virtual {p1}, LJAVARuntime/Matcap;->getFile()Ljava/lang/String;
 
@@ -930,7 +930,7 @@
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Engine/Material/Material;->x(Ljava/lang/String;LGb/p;)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->x(Ljava/lang/String;LGb/p;)V
 
     :cond_0
     return-void
@@ -1156,9 +1156,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1209,11 +1209,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     iget-object p2, p2, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Material/Material;->m0(Ljava/lang/String;LGb/p;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->m0(Ljava/lang/String;LGb/p;)V
 
     return-void
 .end method
@@ -1240,13 +1240,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     invoke-virtual {p2}, Lub/a;->getFilePath()Ljava/lang/String;
 
     move-result-object p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1297,11 +1297,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iget-object p2, p2, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p2, p2, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Material/Material;->o0(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->o0(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -1317,7 +1317,7 @@
 
     move-result-object v0
 
-    iget-object v1, p0, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v1, p0, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     invoke-virtual {v0, v1}, Lcom/google/gson/Gson;->toJson(Ljava/lang/Object;)Ljava/lang/String;
 

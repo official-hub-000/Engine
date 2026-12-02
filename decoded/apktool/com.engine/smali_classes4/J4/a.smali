@@ -29,7 +29,7 @@
 .method public abstract e()F
 .end method
 
-.method public abstract f(Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;)V
+.method public abstract f(Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

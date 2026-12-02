@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient axis:Lcom/engine/Engines/Input/Axis;
+.field public transient axis:Lcom/itsmagic/engine/Engines/Input/Axis;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -21,7 +21,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Input/Axis;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Input/Axis;)V
     .locals 0
     .annotation runtime LJAVARuntime/MethodArgs;
         value = {
@@ -45,22 +45,22 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Axis;->axis:Lcom/engine/Engines/Input/Axis;
+    iput-object p1, p0, LJAVARuntime/Axis;->axis:Lcom/itsmagic/engine/Engines/Input/Axis;
 
     .line 4
-    invoke-virtual {p1}, Lcom/engine/Engines/Input/Axis;->getName()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Input/Axis;->getName()Ljava/lang/String;
 
     move-result-object p1
 
     iput-object p1, p0, LJAVARuntime/Axis;->name:Ljava/lang/String;
 
     .line 5
-    iget-object p1, p0, LJAVARuntime/Axis;->axis:Lcom/engine/Engines/Input/Axis;
+    iget-object p1, p0, LJAVARuntime/Axis;->axis:Lcom/itsmagic/engine/Engines/Input/Axis;
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Input/Axis;->d(LJAVARuntime/Axis;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Input/Axis;->d(LJAVARuntime/Axis;)V
 
     return-void
 .end method
@@ -86,36 +86,36 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 8
     iput-object p1, p0, LJAVARuntime/Axis;->name:Ljava/lang/String;
 
     .line 9
-    invoke-static {p1}, LAc/a;->B(Ljava/lang/String;)Lcom/engine/Engines/Input/Axis;
+    invoke-static {p1}, LAc/a;->B(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Axis;
 
     move-result-object p1
 
-    iput-object p1, p0, LJAVARuntime/Axis;->axis:Lcom/engine/Engines/Input/Axis;
+    iput-object p1, p0, LJAVARuntime/Axis;->axis:Lcom/itsmagic/engine/Engines/Input/Axis;
 
     .line 10
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Input/Axis;->d(LJAVARuntime/Axis;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Input/Axis;->d(LJAVARuntime/Axis;)V
 
     return-void
 .end method
 
-.method private syncAxis()Lcom/engine/Engines/Input/Axis;
+.method private syncAxis()Lcom/itsmagic/engine/Engines/Input/Axis;
     .locals 1
 
     iget-object v0, p0, LJAVARuntime/Axis;->name:Ljava/lang/String;
 
-    invoke-static {v0}, LAc/a;->B(Ljava/lang/String;)Lcom/engine/Engines/Input/Axis;
+    invoke-static {v0}, LAc/a;->B(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Axis;
 
     move-result-object v0
 
-    iput-object v0, p0, LJAVARuntime/Axis;->axis:Lcom/engine/Engines/Input/Axis;
+    iput-object v0, p0, LJAVARuntime/Axis;->axis:Lcom/itsmagic/engine/Engines/Input/Axis;
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Input/Axis;->d(LJAVARuntime/Axis;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Input/Axis;->d(LJAVARuntime/Axis;)V
 
     return-object v0
 .end method
@@ -135,11 +135,11 @@
         value = "Retorna o nome do Axis."
     .end annotation
 
-    invoke-direct {p0}, LJAVARuntime/Axis;->syncAxis()Lcom/engine/Engines/Input/Axis;
+    invoke-direct {p0}, LJAVARuntime/Axis;->syncAxis()Lcom/itsmagic/engine/Engines/Input/Axis;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Input/Axis;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Input/Axis;->getName()Ljava/lang/String;
 
     move-result-object v0
 
@@ -159,15 +159,15 @@
         value = "Retorna o valor do Axis."
     .end annotation
 
-    invoke-direct {p0}, LJAVARuntime/Axis;->syncAxis()Lcom/engine/Engines/Input/Axis;
+    invoke-direct {p0}, LJAVARuntime/Axis;->syncAxis()Lcom/itsmagic/engine/Engines/Input/Axis;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Input/Axis;->c()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Input/Axis;->c()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -204,13 +204,13 @@
 
     if-eqz p1, :cond_0
 
-    invoke-direct {p0}, LJAVARuntime/Axis;->syncAxis()Lcom/engine/Engines/Input/Axis;
+    invoke-direct {p0}, LJAVARuntime/Axis;->syncAxis()Lcom/itsmagic/engine/Engines/Input/Axis;
 
     move-result-object v0
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Input/Axis;->e(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Input/Axis;->e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 

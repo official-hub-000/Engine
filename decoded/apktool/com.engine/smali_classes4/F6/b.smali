@@ -325,10 +325,10 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;",
             ">;II)",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;",
             ">;"
         }
     .end annotation

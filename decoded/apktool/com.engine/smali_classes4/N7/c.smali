@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
 .field public b:Ljava/lang/String;
 
@@ -17,16 +17,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LN7/c;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LN7/c;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -43,17 +43,17 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LN7/c;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LN7/c;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 5
     iput-object p1, p0, LN7/c;->b:Ljava/lang/String;
 
     .line 6
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -68,10 +68,10 @@
     return v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
 
-    iget-object v0, p0, LN7/c;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LN7/c;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-object v0
 .end method

@@ -1,5 +1,5 @@
 .class public Lp4/a;
-.super Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 .source "SourceFile"
 
 
@@ -9,7 +9,7 @@
 
     const-string v0, "Behaviours"
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -106,11 +106,11 @@
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->orientation:Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->orientation:Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;
 
     new-instance v1, Lp4/a$f;
 
@@ -118,7 +118,7 @@
 
     const-string v3, "Orientation"
 
-    const-class v4, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;
+    const-class v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;
 
     invoke-static {v3, v4, v0, v1}, LZ5/c;->f(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;LZ5/c$p0;)LW5/b;
 

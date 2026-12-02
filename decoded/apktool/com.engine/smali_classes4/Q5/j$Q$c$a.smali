@@ -51,9 +51,9 @@
 
     iget-object v0, v0, LQ5/j$Q;->d:Landroid/content/Context;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FAILED_TO_ZIP_PACKAGE:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FAILED_TO_ZIP_PACKAGE:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -79,7 +79,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/x;->c()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->c()V
 
     iget-object p1, p0, LQ5/j$Q$c$a;->a:LQ5/j$Q$c;
 
@@ -98,9 +98,9 @@
 
     iget-object p1, p1, LQ5/j$Q;->d:Landroid/content/Context;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUCCESS:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUCCESS:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 

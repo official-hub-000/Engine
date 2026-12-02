@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,11 +30,11 @@
     .locals 1
 
     .line 7
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/SlideRotate;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;)V
+    invoke-direct {p0, v0}, LJAVARuntime/SlideRotate;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;)V
 
     return-void
 .end method
@@ -57,12 +57,12 @@
     invoke-direct {p0}, LJAVARuntime/Component;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -77,21 +77,21 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iput-object p1, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;)LJAVARuntime/SlideRotate$Direction;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;)LJAVARuntime/SlideRotate$Direction;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -114,7 +114,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/SlideRotate$Direction;)Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
+.method private static ENUMCONVERT(LJAVARuntime/SlideRotate$Direction;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -130,7 +130,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
 
     move-result-object p0
 
@@ -146,9 +146,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getAxisName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getAxisName()Ljava/lang/String;
 
     move-result-object v0
 
@@ -169,9 +169,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getCurrentAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getCurrentAngle()F
 
     move-result v0
 
@@ -185,13 +185,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getDirection()Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getDirection()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/SlideRotate;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;)LJAVARuntime/SlideRotate$Direction;
+    invoke-static {v0}, LJAVARuntime/SlideRotate;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;)LJAVARuntime/SlideRotate$Direction;
 
     move-result-object v0
 
@@ -205,9 +205,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getLerp()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getLerp()F
 
     move-result v0
 
@@ -221,9 +221,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getMaxAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getMaxAngle()F
 
     move-result v0
 
@@ -237,9 +237,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getMinAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getMinAngle()F
 
     move-result v0
 
@@ -253,9 +253,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getSensibility()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->getSensibility()F
 
     move-result v0
 
@@ -267,9 +267,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->isLimited()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->isLimited()Z
 
     move-result v0
 
@@ -306,9 +306,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setAxisName(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setAxisName(Ljava/lang/String;)V
 
     return-void
 
@@ -344,9 +344,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setCurrentAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setCurrentAngle(F)V
 
     return-void
 .end method
@@ -373,13 +373,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-static {p1}, LJAVARuntime/SlideRotate;->ENUMCONVERT(LJAVARuntime/SlideRotate$Direction;)Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
+    invoke-static {p1}, LJAVARuntime/SlideRotate;->ENUMCONVERT(LJAVARuntime/SlideRotate$Direction;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setDirection(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setDirection(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate$i;)V
 
     return-void
 .end method
@@ -406,9 +406,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setLerp(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setLerp(F)V
 
     return-void
 .end method
@@ -435,9 +435,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setLimited(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setLimited(Z)V
 
     return-void
 .end method
@@ -464,9 +464,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setMaxAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setMaxAngle(F)V
 
     return-void
 .end method
@@ -493,9 +493,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setMinAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setMinAngle(F)V
 
     return-void
 .end method
@@ -522,9 +522,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
+    iget-object v0, p0, LJAVARuntime/SlideRotate;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setSensibility(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/SlideRotate;->setSensibility(F)V
 
     return-void
 .end method

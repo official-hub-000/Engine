@@ -188,9 +188,9 @@
     :goto_0
     iget-object p2, p0, LF4/c;->p:Landroid/view/View;
 
-    sget-object p3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANELS_SPACING:LKc/b;
+    sget-object p3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANELS_SPACING:LKc/b;
 
-    invoke-static {p3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p3
 
@@ -212,9 +212,9 @@
 
     if-eqz v0, :cond_0
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANELS_SPACING:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANELS_SPACING:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 

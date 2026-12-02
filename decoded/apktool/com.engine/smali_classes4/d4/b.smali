@@ -20,7 +20,7 @@
 .method public final a()V
     .locals 0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->a()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->a()V
 
     return-void
 .end method

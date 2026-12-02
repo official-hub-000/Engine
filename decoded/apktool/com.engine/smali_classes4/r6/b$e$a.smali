@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p;
+.implements Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p;
 
 
 # annotations
@@ -69,9 +69,9 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ERROR_PREFIX:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ERROR_PREFIX:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -99,9 +99,9 @@
 .method public b()V
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ERROR_NO_INTERNET_CONNECTION:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ERROR_NO_INTERNET_CONNECTION:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -114,7 +114,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
+.method public d(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -125,7 +125,7 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Import:Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Import:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
 
     if-ne p1, v0, :cond_0
 
@@ -137,7 +137,7 @@
     return-void
 .end method
 
-.method public e(IJJLcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
+.method public e(IJJLcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

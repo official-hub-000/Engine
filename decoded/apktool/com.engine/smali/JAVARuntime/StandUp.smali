@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/StandUp;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;)V
+    invoke-direct {p0, v0}, LJAVARuntime/StandUp;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iput-object p1, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->getRotationY()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->getRotationY()F
 
     move-result v0
 
@@ -120,7 +120,7 @@
     if-eqz p1, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
     iget-object p1, p1, LJAVARuntime/SpatialObject;->instance:Ljava/lang/ref/WeakReference;
 
@@ -128,15 +128,15 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->H0()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->H0()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->lookTo(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->lookTo(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 
@@ -174,11 +174,11 @@
     if-eqz p1, :cond_0
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->lookTo(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->lookTo(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 
@@ -212,9 +212,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->rotate(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->rotate(F)V
 
     return-void
 .end method
@@ -238,9 +238,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->rotateInSeconds(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->rotateInSeconds(F)V
 
     return-void
 .end method
@@ -267,9 +267,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->setRotationY(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->setRotationY(F)V
 
     return-void
 .end method
@@ -300,7 +300,7 @@
     if-eqz p1, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
     iget-object p1, p1, LJAVARuntime/SpatialObject;->instance:Ljava/lang/ref/WeakReference;
 
@@ -308,15 +308,15 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->H0()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->H0()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->lerpLookTo(Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->lerpLookTo(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
     return-void
 
@@ -357,11 +357,11 @@
     if-eqz p1, :cond_0
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
+    iget-object v0, p0, LJAVARuntime/StandUp;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->lerpLookTo(Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/StandUp;->lerpLookTo(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
     return-void
 

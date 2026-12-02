@@ -121,13 +121,13 @@
 
     iput v2, p0, LN7/b;->j:F
 
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const-string v3, "#FFE0A64D"
 
-    invoke-direct {v2, v3}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
+    invoke-direct {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
 
-    iget v2, v2, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     sget-object v3, Landroid/graphics/Paint$Style;->STROKE:Landroid/graphics/Paint$Style;
 

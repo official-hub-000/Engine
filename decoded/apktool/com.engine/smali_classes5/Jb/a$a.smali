@@ -19,7 +19,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;",
+            "Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;",
             ">;"
         }
     .end annotation
@@ -27,7 +27,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -55,7 +55,7 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+.method public a()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
     .locals 1
 
     iget-object v0, p0, LJb/a$a;->a:Ljava/lang/ref/WeakReference;
@@ -64,7 +64,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
 
     return-object v0
 .end method

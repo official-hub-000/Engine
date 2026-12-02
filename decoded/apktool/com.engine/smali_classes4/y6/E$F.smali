@@ -78,7 +78,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 4
 
     iget-object v0, p0, Ly6/E$F;->f:Ly6/E;
@@ -91,7 +91,7 @@
 
     move-result-object v0
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -111,12 +111,12 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v0, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v0, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v1
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -162,22 +162,22 @@
 
     if-nez v7, :cond_1
 
-    iget v1, p1, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget v1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     :cond_1
     if-ne v7, v2, :cond_2
 
-    iget v3, p1, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget v3, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     :cond_2
     if-ne v7, v4, :cond_3
 
-    iget v5, p1, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget v5, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     :cond_3
     if-ne v7, v6, :cond_4
 
-    iget v0, p1, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     :cond_4
     iget-object p1, p0, Ly6/E$F;->b:Lwa/H;
@@ -188,7 +188,7 @@
 
     iget p1, p0, Ly6/E$F;->d:I
 
-    invoke-static {p1, v1, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->j(IFF)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, v1, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->j(IFF)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
@@ -201,7 +201,7 @@
 
     iget p1, p0, Ly6/E$F;->d:I
 
-    invoke-static {p1, v1, v3, v5}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->k(IFFF)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, v1, v3, v5}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->k(IFFF)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
@@ -210,18 +210,18 @@
     :cond_6
     iget p1, p0, Ly6/E$F;->d:I
 
-    invoke-static {p1, v1, v3, v5, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->l(IFFFF)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, v1, v3, v5, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->l(IFFFF)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
     :goto_0
     iget-object v0, p0, Ly6/E$F;->f:Ly6/E;
 
-    invoke-static {v0}, Ly6/E;->r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {v0}, Ly6/E;->r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     iget-object p1, p0, Ly6/E$F;->f:Ly6/E;
 

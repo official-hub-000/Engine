@@ -99,9 +99,9 @@
 
     mul-int/2addr v4, v1
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     const/4 v6, 0x2
 
@@ -144,11 +144,11 @@
 
     add-int/lit8 v10, v10, 0x1
 
-    invoke-virtual {v0, v13, v12}, LGb/p;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, v13, v12}, LGb/p;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v14
 
-    invoke-virtual {v14}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v15
 
@@ -160,7 +160,7 @@
 
     aget-object v15, v6, v13
 
-    iget v14, v14, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v14, v14, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     aput v14, v15, v12
 
@@ -198,11 +198,11 @@
 
     if-ge v1, v3, :cond_2
 
-    invoke-virtual {v0, v7, v1}, LGb/p;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, v7, v1}, LGb/p;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v7
 
@@ -243,35 +243,35 @@
     :goto_7
     if-eqz v17, :cond_6
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    invoke-virtual/range {v17 .. v17}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
-
-    move-result v7
-
-    invoke-virtual {v1, v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->c0(F)V
-
-    invoke-virtual/range {v17 .. v17}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual/range {v17 .. v17}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v7
 
-    invoke-virtual {v1, v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->b0(F)V
+    invoke-virtual {v1, v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->c0(F)V
 
-    invoke-virtual/range {v17 .. v17}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual/range {v17 .. v17}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v7
 
-    invoke-virtual {v1, v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->a0(F)V
+    invoke-virtual {v1, v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->b0(F)V
+
+    invoke-virtual/range {v17 .. v17}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
+
+    move-result v7
+
+    invoke-virtual {v1, v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->a0(F)V
 
     const/high16 v7, 0x3f800000    # 1.0f
 
-    invoke-virtual {v1, v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->Z(F)V
+    invoke-virtual {v1, v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->Z(F)V
 
     aget-object v7, v6, v13
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     aput v1, v7, v12
 
@@ -280,7 +280,7 @@
     :cond_6
     aget-object v1, v6, v13
 
-    iget v7, v14, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v7, v14, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     aput v7, v1, v12
 
@@ -351,9 +351,9 @@
 
     aget v8, v8, v1
 
-    iput v8, v5, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iput v8, v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
-    invoke-virtual {v0, v7, v1, v5}, LGb/p;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v7, v1, v5}, LGb/p;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v7, v7, 0x1
 
@@ -381,7 +381,7 @@
 
 
 # virtual methods
-.method public e(LGb/p;Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLorg/ITsMagic/Atlas/c$b;)V
+.method public e(LGb/p;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLorg/ITsMagic/Atlas/c$b;)V
     .locals 12
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -412,7 +412,7 @@
         value = {
             "(",
             "LGb/p;",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "Ljava/util/List<",
             "Lch/h;",
             ">;I",

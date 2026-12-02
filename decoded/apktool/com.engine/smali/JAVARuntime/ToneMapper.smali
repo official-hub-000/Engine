@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/ToneMapper;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;)V
+    invoke-direct {p0, v0}, LJAVARuntime/ToneMapper;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,18 +73,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iput-object p1, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;)LJAVARuntime/ToneMapper$Type;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;)LJAVARuntime/ToneMapper$Type;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -107,7 +107,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/ToneMapper$Type;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;
+.method private static ENUMCONVERT(LJAVARuntime/ToneMapper$Type;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -123,7 +123,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;
 
     move-result-object p0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getContrast()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getContrast()F
 
     move-result v0
 
@@ -155,9 +155,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getOffsetB()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getOffsetB()F
 
     move-result v0
 
@@ -171,9 +171,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getOffsetG()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getOffsetG()F
 
     move-result v0
 
@@ -187,9 +187,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getOffsetR()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getOffsetR()F
 
     move-result v0
 
@@ -203,9 +203,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getPowerB()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getPowerB()F
 
     move-result v0
 
@@ -219,9 +219,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getPowerG()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getPowerG()F
 
     move-result v0
 
@@ -235,9 +235,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getPowerR()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getPowerR()F
 
     move-result v0
 
@@ -251,9 +251,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getSaturation()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getSaturation()F
 
     move-result v0
 
@@ -267,9 +267,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getSlopeB()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getSlopeB()F
 
     move-result v0
 
@@ -283,9 +283,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getSlopeG()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getSlopeG()F
 
     move-result v0
 
@@ -299,9 +299,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getSlopeR()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getSlopeR()F
 
     move-result v0
 
@@ -315,9 +315,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getTemperature()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getTemperature()F
 
     move-result v0
 
@@ -331,9 +331,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getTint()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getTint()F
 
     move-result v0
 
@@ -347,13 +347,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getTonnemapType()Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getTonnemapType()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/ToneMapper;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;)LJAVARuntime/ToneMapper$Type;
+    invoke-static {v0}, LJAVARuntime/ToneMapper;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;)LJAVARuntime/ToneMapper$Type;
 
     move-result-object v0
 
@@ -367,9 +367,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getVibrance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->getVibrance()F
 
     move-result v0
 
@@ -398,9 +398,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setContrast(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setContrast(F)V
 
     return-void
 .end method
@@ -427,9 +427,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setOffsetB(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setOffsetB(F)V
 
     return-void
 .end method
@@ -456,9 +456,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setOffsetG(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setOffsetG(F)V
 
     return-void
 .end method
@@ -485,9 +485,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setOffsetR(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setOffsetR(F)V
 
     return-void
 .end method
@@ -514,9 +514,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setPowerB(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setPowerB(F)V
 
     return-void
 .end method
@@ -543,9 +543,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setPowerG(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setPowerG(F)V
 
     return-void
 .end method
@@ -572,9 +572,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setPowerR(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setPowerR(F)V
 
     return-void
 .end method
@@ -601,9 +601,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setSaturation(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setSaturation(F)V
 
     return-void
 .end method
@@ -630,9 +630,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setSlopeB(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setSlopeB(F)V
 
     return-void
 .end method
@@ -659,9 +659,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setSlopeG(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setSlopeG(F)V
 
     return-void
 .end method
@@ -688,9 +688,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setSlopeR(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setSlopeR(F)V
 
     return-void
 .end method
@@ -717,9 +717,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setTemperature(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setTemperature(F)V
 
     return-void
 .end method
@@ -746,9 +746,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setTint(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setTint(F)V
 
     return-void
 .end method
@@ -775,13 +775,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-static {p1}, LJAVARuntime/ToneMapper;->ENUMCONVERT(LJAVARuntime/ToneMapper$Type;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;
+    invoke-static {p1}, LJAVARuntime/ToneMapper;->ENUMCONVERT(LJAVARuntime/ToneMapper$Type;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setTonnemapType(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setTonnemapType(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper$i;)V
 
     return-void
 .end method
@@ -808,9 +808,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
+    iget-object v0, p0, LJAVARuntime/ToneMapper;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setVibrance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ToneMapper;->setVibrance(F)V
 
     return-void
 .end method

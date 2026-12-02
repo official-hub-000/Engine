@@ -19,7 +19,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -29,7 +29,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,12 +57,12 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">()TT;"
         }
     .end annotation
@@ -73,7 +73,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     return-object v0
 .end method

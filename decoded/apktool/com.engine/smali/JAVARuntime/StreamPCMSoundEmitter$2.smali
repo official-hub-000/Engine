@@ -15,7 +15,7 @@
 
 
 # static fields
-.field static final synthetic $SwitchMap$com$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
+.field static final synthetic $SwitchMap$com$itsmagic$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
 
 
 # direct methods
@@ -30,7 +30,7 @@
 
     new-array v0, v0, [I
 
-    sput-object v0, LJAVARuntime/StreamPCMSoundEmitter$2;->$SwitchMap$com$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
+    sput-object v0, LJAVARuntime/StreamPCMSoundEmitter$2;->$SwitchMap$com$itsmagic$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
 
     :try_start_0
     sget-object v1, LOc/e$b;->PLAYING:LOc/e$b;
@@ -47,7 +47,7 @@
 
     :catch_0
     :try_start_1
-    sget-object v0, LJAVARuntime/StreamPCMSoundEmitter$2;->$SwitchMap$com$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
+    sget-object v0, LJAVARuntime/StreamPCMSoundEmitter$2;->$SwitchMap$com$itsmagic$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
 
     sget-object v1, LOc/e$b;->PAUSED:LOc/e$b;
 
@@ -63,7 +63,7 @@
 
     :catch_1
     :try_start_2
-    sget-object v0, LJAVARuntime/StreamPCMSoundEmitter$2;->$SwitchMap$com$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
+    sget-object v0, LJAVARuntime/StreamPCMSoundEmitter$2;->$SwitchMap$com$itsmagic$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
 
     sget-object v1, LOc/e$b;->STOPPED:LOc/e$b;
 

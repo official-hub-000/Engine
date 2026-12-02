@@ -35,10 +35,10 @@
     return-void
 .end method
 
-.method public static synthetic b(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;)LW7/e$d;
+.method public static synthetic b(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;)LW7/e$d;
     .locals 0
 
-    invoke-static {p0}, LW7/e;->d(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;)LW7/e$d;
+    invoke-static {p0}, LW7/e;->d(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;)LW7/e$d;
 
     move-result-object p0
 
@@ -53,7 +53,7 @@
     return-object p0
 .end method
 
-.method public static d(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;)LW7/e$d;
+.method public static d(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;)LW7/e$d;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -102,7 +102,7 @@
     return-object p0
 .end method
 
-.method public static e(LW7/e$d;)Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
+.method public static e(LW7/e$d;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -115,7 +115,7 @@
 
     if-nez p0, :cond_0
 
-    sget-object p0, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;->Unselected:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;->Unselected:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
 
     return-object p0
 
@@ -132,17 +132,17 @@
 
     if-eq p0, v0, :cond_1
 
-    sget-object p0, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;->Unselected:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;->Unselected:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
 
     return-object p0
 
     :cond_1
-    sget-object p0, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;->FullSelected:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;->FullSelected:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
 
     return-object p0
 
     :cond_2
-    sget-object p0, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;->PartiallySelected:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;->PartiallySelected:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
 
     return-object p0
 .end method
@@ -180,7 +180,7 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox;
+    check-cast p2, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox;
 
     invoke-virtual {p3, p1}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
@@ -200,17 +200,17 @@
 
     move-result-object p4
 
-    invoke-static {p4}, LW7/e;->e(LW7/e$d;)Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
+    invoke-static {p4}, LW7/e;->e(LW7/e$d;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;
 
     move-result-object p4
 
-    invoke-virtual {p2, p4}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox;->setState(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;)V
+    invoke-virtual {p2, p4}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox;->setState(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$b;)V
 
     new-instance p4, LW7/e$a;
 
     invoke-direct {p4, p0}, LW7/e$a;-><init>(LW7/e;)V
 
-    invoke-virtual {p2, p4}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox;->setOnStateChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$a;)V
+    invoke-virtual {p2, p4}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox;->setOnStateChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomDualModeCheckBox$a;)V
 
     invoke-virtual {p1, p3}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 

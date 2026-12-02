@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;
+.implements Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;
 
 
 # annotations
@@ -28,7 +28,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    instance-of v0, p1, Lcom/engine/Engines/Engine/ComponentsV2/Link/ObjectLink;
+    instance-of v0, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Link/ObjectLink;
 
     const/4 v1, 0x0
 
@@ -48,7 +48,7 @@
     return v1
 
     :cond_0
-    instance-of p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Link/PrefabLink;
+    instance-of p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Link/PrefabLink;
 
     if-eqz p1, :cond_1
 

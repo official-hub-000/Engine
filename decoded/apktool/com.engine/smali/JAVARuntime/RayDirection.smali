@@ -26,7 +26,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
     new-instance v0, Lqa/d;
@@ -62,16 +62,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
     new-instance v0, Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v0, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     iput-object v0, p0, LJAVARuntime/RayDirection;->rayDirection:Lqa/d;
 
@@ -96,7 +96,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/RayDirection;->rayDirection:Lqa/d;
@@ -118,9 +118,9 @@
 
     iget-object v0, p0, LJAVARuntime/RayDirection;->rayDirection:Lqa/d;
 
-    iget-object v0, v0, Lqa/d;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v0, Lqa/d;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -139,9 +139,9 @@
 
     iget-object v0, p0, LJAVARuntime/RayDirection;->rayDirection:Lqa/d;
 
-    iget-object v0, v0, Lqa/d;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v0, Lqa/d;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -175,9 +175,9 @@
 
     iget-object v0, p0, LJAVARuntime/RayDirection;->rayDirection:Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iput-object p1, v0, Lqa/d;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p1, v0, Lqa/d;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
@@ -209,9 +209,9 @@
 
     iget-object v0, p0, LJAVARuntime/RayDirection;->rayDirection:Lqa/d;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iput-object p1, v0, Lqa/d;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p1, v0, Lqa/d;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method

@@ -49,7 +49,7 @@
     return-void
 .end method
 
-.method public static h(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+.method public static h(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -89,7 +89,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-static {p0, p1, p2, v1, p4}, Lj4/b;->h(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-static {p0, p1, p2, v1, p4}, Lj4/b;->h(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
     goto :goto_1
 
@@ -124,11 +124,11 @@
 
     move-result-object v1
 
-    new-instance v3, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
+    new-instance v3, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
 
-    invoke-direct {v3, v2, v1}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v3, v2, v1}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p4, v3}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->a(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;)V
+    invoke-virtual {p4, v3}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->a(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;)V
 
     :goto_1
     add-int/lit8 v0, v0, 0x1
@@ -149,9 +149,9 @@
     const-string v1, ""
 
     :try_start_0
-    new-instance v2, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
+    new-instance v2, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
 
-    invoke-direct {v2}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;-><init>()V
 
     const/4 v3, 0x0
 
@@ -186,7 +186,7 @@
 
     if-eqz v6, :cond_1
 
-    invoke-virtual {p0, v5, v4, v5, v2}, Lj4/b;->g(Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-virtual {p0, v5, v4, v5, v2}, Lj4/b;->g(Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
     invoke-virtual {v4}, Ljava/io/File;->exists()Z
 
@@ -310,18 +310,18 @@
 
     iget-object v4, p0, Lj4/c;->e:Ljava/lang/String;
 
-    invoke-static {v4, v8, v9, v8, v2}, Lj4/b;->h(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-static {v4, v8, v9, v8, v2}, Lj4/b;->h(Ljava/lang/String;Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
     invoke-virtual {v8, v9}, Ljava/io/File;->renameTo(Ljava/io/File;)Z
 
     :cond_3
     invoke-virtual {v5}, Ljava/io/File;->delete()Z
 
-    new-instance v4, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
+    new-instance v4, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
 
-    invoke-direct {v4, v6, v7}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v4, v6, v7}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v2, v4}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->a(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;)V
+    invoke-virtual {v2, v4}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->a(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
@@ -351,7 +351,7 @@
 
     iget-object v1, p0, Lj4/c;->e:Ljava/lang/String;
 
-    invoke-virtual {p0, v1, v2, v0}, Lj4/c;->a(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
+    invoke-virtual {p0, v1, v2, v0}, Lj4/c;->a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
 
     iget-object v0, p0, Lj4/c;->d:Lj4/a;
 
@@ -386,7 +386,7 @@
     throw v0
 .end method
 
-.method public final g(Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+.method public final g(Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -424,7 +424,7 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {p0, p1, p2, v1, p4}, Lj4/b;->g(Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-virtual {p0, p1, p2, v1, p4}, Lj4/b;->g(Ljava/io/File;Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
     goto :goto_1
 
@@ -463,11 +463,11 @@
 
     move-result-object v1
 
-    new-instance v3, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
+    new-instance v3, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
 
-    invoke-direct {v3, v2, v1}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v3, v2, v1}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p4, v3}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->a(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;)V
+    invoke-virtual {p4, v3}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->a(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;)V
 
     :goto_1
     add-int/lit8 v0, v0, 0x1

@@ -70,7 +70,7 @@
     return-void
 .end method
 
-.method public b(Ljava/lang/String;Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Z
+.method public b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -97,7 +97,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->getUID()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->getUID()Ljava/lang/String;
 
     move-result-object p2
 
@@ -238,7 +238,7 @@
     return-void
 .end method
 
-.method public h(ILcom/engine/Engines/Engine/Vector/Vector2;)V
+.method public h(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -251,11 +251,11 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result p2
 

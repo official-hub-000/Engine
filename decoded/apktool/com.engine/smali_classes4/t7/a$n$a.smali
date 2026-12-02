@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
+.method public a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -53,7 +53,7 @@
         }
     .end annotation
 
-    iget-boolean p1, p1, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->isTemplate:Z
+    iget-boolean p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->isTemplate:Z
 
     xor-int/lit8 p1, p1, 0x1
 

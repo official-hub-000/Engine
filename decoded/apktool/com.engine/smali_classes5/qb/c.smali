@@ -17,7 +17,7 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 3
 
     :try_start_0
@@ -29,7 +29,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     :try_end_0
     .catch Ljava/lang/IllegalAccessException; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/InstantiationException; {:try_start_0 .. :try_end_0} :catch_0
@@ -120,7 +120,7 @@
     throw v0
 .end method
 
-.method public d(Lcom/google/gson/JsonObject;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public d(Lcom/google/gson/JsonObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -144,7 +144,7 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     :try_end_0
     .catch Lcom/google/gson/JsonSyntaxException; {:try_start_0 .. :try_end_0} :catch_0
 

@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,11 +30,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIBarHandler;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIBarHandler;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;)V
 
     return-void
 .end method
@@ -59,7 +59,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -74,18 +74,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIBarHandler;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
+    iput-object p1, p0, LJAVARuntime/UIBarHandler;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;)LJAVARuntime/UIBarHandler$Align;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;)LJAVARuntime/UIBarHandler$Align;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -108,7 +108,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/UIBarHandler$Align;)Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;
+.method private static ENUMCONVERT(LJAVARuntime/UIBarHandler$Align;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -124,7 +124,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;
 
     move-result-object p0
 
@@ -140,13 +140,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBarHandler;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
+    iget-object v0, p0, LJAVARuntime/UIBarHandler;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;->getAlign()Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;->getAlign()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIBarHandler;->ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;)LJAVARuntime/UIBarHandler$Align;
+    invoke-static {v0}, LJAVARuntime/UIBarHandler;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;)LJAVARuntime/UIBarHandler$Align;
 
     move-result-object v0
 
@@ -175,13 +175,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBarHandler;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
+    iget-object v0, p0, LJAVARuntime/UIBarHandler;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;
 
-    invoke-static {p1}, LJAVARuntime/UIBarHandler;->ENUMCONVERT(LJAVARuntime/UIBarHandler$Align;)Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;
+    invoke-static {p1}, LJAVARuntime/UIBarHandler;->ENUMCONVERT(LJAVARuntime/UIBarHandler$Align;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;->setAlign(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler;->setAlign(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIBarHandler$d;)V
 
     return-void
 .end method

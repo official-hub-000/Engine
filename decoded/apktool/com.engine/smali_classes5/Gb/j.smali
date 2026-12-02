@@ -4,11 +4,11 @@
 
 
 # instance fields
-.field public final p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+.field public final p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -19,24 +19,24 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget-object v1, p1, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v1, p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v2, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v2, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v0, v0, v2
 
     const/4 v2, 0x1
 
-    invoke-direct {p0, v0, v0, v1, v2}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
+    invoke-direct {p0, v0, v0, v1, v2}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
 
-    iput-object p1, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iput-object p1, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     return-void
 .end method
 
-.method public static L0(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Ljava/lang/String;)V
+.method public static L0(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Ljava/lang/String;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,11 +49,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     new-instance v1, LGb/j;
 
-    invoke-direct {v1, p0}, LGb/j;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+    invoke-direct {v1, p0}, LGb/j;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
 
     invoke-virtual {v1}, LGb/j;->d1()V
 
@@ -91,11 +91,11 @@
     :goto_1
     if-ge v6, v3, :cond_0
 
-    invoke-virtual {v1, v5, v6}, LGb/n;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v1, v5, v6}, LGb/n;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v7
 
-    iget v7, v7, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v7, v7, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-virtual {p0, v5, v6, v7}, Landroid/graphics/Bitmap;->setPixel(III)V
 
@@ -133,7 +133,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -159,7 +159,7 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
 
     move-result v1
 
@@ -167,7 +167,7 @@
 
     sget-object v1, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result v0
 
@@ -183,7 +183,7 @@
     :cond_2
     sget-object v1, Landroid/graphics/Bitmap$CompressFormat;->JPEG:Landroid/graphics/Bitmap$CompressFormat;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result v0
 
@@ -232,12 +232,12 @@
 
 
 # virtual methods
-.method public M0()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularDistanceFunction;
+.method public M0()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularDistanceFunction;
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularDistanceFunction:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularDistanceFunction;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularDistanceFunction:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularDistanceFunction;
 
     return-object v0
 .end method
@@ -245,19 +245,19 @@
 .method public N0()F
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularJitterModifier:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularJitterModifier:F
 
     return v0
 .end method
 
-.method public O0()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularReturnType;
+.method public O0()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularReturnType;
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularReturnType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularReturnType;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularReturnType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularReturnType;
 
     return-object v0
 .end method
@@ -265,19 +265,19 @@
 .method public P0()F
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mDomainWarpAmp:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mDomainWarpAmp:F
 
     return v0
 .end method
 
-.method public Q0()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
+.method public Q0()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mDomainWarpType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mDomainWarpType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
 
     return-object v0
 .end method
@@ -285,19 +285,19 @@
 .method public R0()F
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mFractalBounding:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mFractalBounding:F
 
     return v0
 .end method
 
-.method public S0()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+.method public S0()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mFractalType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mFractalType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
 
     return-object v0
 .end method
@@ -305,9 +305,9 @@
 .method public T0()F
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mFrequency:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mFrequency:F
 
     return v0
 .end method
@@ -315,9 +315,9 @@
 .method public U0()F
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mGain:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mGain:F
 
     return v0
 .end method
@@ -325,27 +325,27 @@
 .method public V0()F
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mLacunarity:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mLacunarity:F
 
     return v0
 .end method
 
-.method public W0()Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+.method public W0()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     return-object v0
 .end method
 
-.method public X0()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
+.method public X0()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mNoiseType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mNoiseType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
 
     return-object v0
 .end method
@@ -353,9 +353,9 @@
 .method public Y0()I
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mOctaves:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mOctaves:I
 
     return v0
 .end method
@@ -363,19 +363,19 @@
 .method public Z0()F
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mPingPongStrength:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mPingPongStrength:F
 
     return v0
 .end method
 
-.method public a1()Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$RotationType3D;
+.method public a1()Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$RotationType3D;
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mRotationType3D:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$RotationType3D;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mRotationType3D:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$RotationType3D;
 
     return-object v0
 .end method
@@ -383,9 +383,9 @@
 .method public b1()I
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mSeed:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mSeed:I
 
     return v0
 .end method
@@ -393,9 +393,9 @@
 .method public c1()F
     .locals 1
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mWeightedStrength:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mWeightedStrength:F
 
     return v0
 .end method
@@ -403,11 +403,11 @@
 .method public d1()V
     .locals 14
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;-><init>()V
 
-    const-class v1, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     invoke-virtual {v1}, Ljava/lang/Class;->getDeclaredFields()[Ljava/lang/reflect/Field;
 
@@ -437,7 +437,7 @@
     :try_start_0
     invoke-virtual {v5, v6}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    const-class v7, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;
+    const-class v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;
 
     invoke-virtual {v5}, Ljava/lang/reflect/Field;->getName()Ljava/lang/String;
 
@@ -449,7 +449,7 @@
 
     invoke-virtual {v7, v6}, Ljava/lang/reflect/AccessibleObject;->setAccessible(Z)V
 
-    iget-object v6, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v6, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     invoke-virtual {v5, v6}, Ljava/lang/reflect/Field;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -483,45 +483,45 @@
 
     move-result v2
 
-    new-instance v4, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;
 
     const/4 v5, 0x0
 
-    invoke-direct {v4, v5, v5}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;-><init>(FF)V
+    invoke-direct {v4, v5, v5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;-><init>(FF)V
 
-    new-instance v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;
 
-    invoke-direct {v6, v5, v5}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;-><init>(FF)V
+    invoke-direct {v6, v5, v5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;-><init>(FF)V
 
-    new-instance v7, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;
+    new-instance v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;
 
-    invoke-direct {v7}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;-><init>()V
+    invoke-direct {v7}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;-><init>()V
 
-    iget-object v8, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v8, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-object v8, v8, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->domainWarpFractalType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+    iget-object v8, v8, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->domainWarpFractalType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
 
-    invoke-virtual {v7, v8}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->SetFractalType(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;)V
+    invoke-virtual {v7, v8}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->SetFractalType(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;)V
 
-    iget-object v8, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v8, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v8, v8, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->dw_gain:F
+    iget v8, v8, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->dw_gain:F
 
-    invoke-virtual {v7, v8}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->SetFractalGain(F)V
+    invoke-virtual {v7, v8}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->SetFractalGain(F)V
 
-    iget-object v8, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v8, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v8, v8, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->dw_lacunarity:F
+    iget v8, v8, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->dw_lacunarity:F
 
-    invoke-virtual {v7, v8}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->SetFractalLacunarity(F)V
+    invoke-virtual {v7, v8}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->SetFractalLacunarity(F)V
 
-    iget-object v8, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v8, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v8, v8, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->dw_octaves:I
+    iget v8, v8, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->dw_octaves:I
 
     int-to-float v8, v8
 
-    invoke-virtual {v7, v8}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->SetFractalLacunarity(F)V
+    invoke-virtual {v7, v8}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->SetFractalLacunarity(F)V
 
     move v8, v3
 
@@ -551,63 +551,63 @@
 
     div-float/2addr v11, v13
 
-    iput v10, v4, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
+    iput v10, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
 
-    iput v11, v4, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
+    iput v11, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
 
-    iget-object v13, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v13, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-boolean v13, v13, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->enableDomainWarp:Z
+    iget-boolean v13, v13, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->enableDomainWarp:Z
 
     if-eqz v13, :cond_2
 
-    new-instance v13, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;
+    new-instance v13, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;
 
-    invoke-direct {v13, v10, v11}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;-><init>(FF)V
+    invoke-direct {v13, v10, v11}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;-><init>(FF)V
 
-    invoke-virtual {v0, v13}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->DomainWarp(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;)V
+    invoke-virtual {v0, v13}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->DomainWarp(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;)V
 
-    iget v10, v13, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
+    iget v10, v13, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
 
-    iget v11, v13, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
+    iget v11, v13, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
 
-    invoke-virtual {v7, v10, v11}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->GetNoise(FF)F
+    invoke-virtual {v7, v10, v11}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->GetNoise(FF)F
 
     move-result v10
 
-    iget-object v11, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v11, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget v11, v11, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->dw_frequency:F
+    iget v11, v11, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->dw_frequency:F
 
     mul-float v13, v10, v11
 
-    iput v13, v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
+    iput v13, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
 
     mul-float/2addr v10, v11
 
-    iput v10, v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
+    iput v10, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
 
     goto :goto_4
 
     :cond_2
-    iput v5, v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
+    iput v5, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
 
-    iput v5, v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
+    iput v5, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
 
     :goto_4
-    iget v10, v4, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
+    iget v10, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
 
-    iget v11, v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
+    iget v11, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->a:F
 
     add-float/2addr v10, v11
 
-    iget v11, v4, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
+    iget v11, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
 
-    iget v13, v6, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
+    iget v13, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$a;->b:F
 
     add-float/2addr v11, v13
 
-    invoke-virtual {v0, v10, v11}, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->GetNoise(FF)F
+    invoke-virtual {v0, v10, v11}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite;->GetNoise(FF)F
 
     move-result v10
 
@@ -617,17 +617,17 @@
 
     div-float/2addr v10, v11
 
-    iget-object v11, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v11, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->getColoRamp()Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->getColoRamp()Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object v11
 
-    invoke-virtual {v11, v10}, Lcom/engine/Engines/Engine/Gradient/Gradient;->x(F)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v11, v10}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->x(F)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v10
 
-    invoke-super {p0, v8, v9, v10}, LGb/n;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-super {p0, v8, v9, v10}, LGb/n;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v9, v9, 0x1
 
@@ -642,7 +642,7 @@
     return-void
 .end method
 
-.method public e1(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularDistanceFunction;)V
+.method public e1(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularDistanceFunction;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -653,9 +653,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularDistanceFunction:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularDistanceFunction;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularDistanceFunction:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularDistanceFunction;
 
     return-void
 .end method
@@ -671,14 +671,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularJitterModifier:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularJitterModifier:F
 
     return-void
 .end method
 
-.method public g1(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularReturnType;)V
+.method public g1(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularReturnType;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -689,9 +689,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularReturnType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularReturnType;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mCellularReturnType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$CellularReturnType;
 
     return-void
 .end method
@@ -707,14 +707,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mDomainWarpAmp:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mDomainWarpAmp:F
 
     return-void
 .end method
 
-.method public i1(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;)V
+.method public i1(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -725,9 +725,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mDomainWarpType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mDomainWarpType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$DomainWarpType;
 
     return-void
 .end method
@@ -743,14 +743,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mFractalBounding:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mFractalBounding:F
 
     return-void
 .end method
 
-.method public k1(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;)V
+.method public k1(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -761,9 +761,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mFractalType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mFractalType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$FractalType;
 
     return-void
 .end method
@@ -779,9 +779,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mFrequency:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mFrequency:F
 
     return-void
 .end method
@@ -797,9 +797,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mGain:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mGain:F
 
     return-void
 .end method
@@ -815,14 +815,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mLacunarity:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mLacunarity:F
 
     return-void
 .end method
 
-.method public o1(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;)V
+.method public o1(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -833,9 +833,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mNoiseType:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mNoiseType:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
 
     return-void
 .end method
@@ -851,9 +851,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mOctaves:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mOctaves:I
 
     return-void
 .end method
@@ -869,14 +869,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mPingPongStrength:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mPingPongStrength:F
 
     return-void
 .end method
 
-.method public r1(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$RotationType3D;)V
+.method public r1(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$RotationType3D;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -887,9 +887,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mRotationType3D:Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$RotationType3D;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mRotationType3D:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$RotationType3D;
 
     return-void
 .end method
@@ -905,9 +905,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mSeed:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mSeed:I
 
     return-void
 .end method
@@ -923,9 +923,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/j;->p:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, LGb/j;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->mWeightedStrength:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->mWeightedStrength:F
 
     return-void
 .end method

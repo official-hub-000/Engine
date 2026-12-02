@@ -19,11 +19,11 @@
 
 .field public final b:J
 
-.field public final c:Lcom/engine/Engines/Graphics/ShaderGraph/n;
+.field public final c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/n;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;JLcom/engine/Engines/Graphics/ShaderGraph/n;)V
+.method public constructor <init>(Ljava/lang/String;JLcom/itsmagic/engine/Engines/Graphics/ShaderGraph/n;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -44,7 +44,7 @@
 
     iput-wide p2, p0, Le7/v$c;->b:J
 
-    iput-object p4, p0, Le7/v$c;->c:Lcom/engine/Engines/Graphics/ShaderGraph/n;
+    iput-object p4, p0, Le7/v$c;->c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/n;
 
     return-void
 .end method

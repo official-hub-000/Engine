@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/p$b$d;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/p$b$d;
 
 
 # annotations

@@ -14,7 +14,7 @@
     .end annotation
 .end field
 
-.field public b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # direct methods
@@ -61,11 +61,11 @@
 
     iget-object v1, p0, Lch/k;->a:Ljava/util/List;
 
-    invoke-virtual {v0, v1}, Lch/f;->c(Ljava/util/List;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0, v1}, Lch/f;->c(Ljava/util/List;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    iput-object v0, p0, Lch/k;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, Lch/k;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
@@ -86,10 +86,10 @@
     return-object v0
 .end method
 
-.method public d()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public d()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Lch/k;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Lch/k;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method

@@ -54,11 +54,11 @@
 
     iget-object v0, v0, LB5/a$g;->a:LB5/a;
 
-    invoke-static {v0}, LB5/a;->H(LB5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-static {v0}, LB5/a;->H(LB5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v0
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushPlaceObjectsPerMeter:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushPlaceObjectsPerMeter:F
 
     return-void
 .end method
@@ -70,11 +70,11 @@
 
     iget-object v0, v0, LB5/a$g;->a:LB5/a;
 
-    invoke-static {v0}, LB5/a;->H(LB5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-static {v0}, LB5/a;->H(LB5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushPlaceObjectsPerMeter:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushPlaceObjectsPerMeter:F
 
     return v0
 .end method

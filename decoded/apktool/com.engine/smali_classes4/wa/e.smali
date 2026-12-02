@@ -75,43 +75,43 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_NUMBER_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_NUMBER_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->x:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_STRING_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_STRING_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->y:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_TYPE_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_TYPE_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->z:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_VECTOR_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_VECTOR_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->A:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_LIST_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_LIST_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->B:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_DYNAMIC_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_DYNAMIC_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->C:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_TEXTURE_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_TEXTURE_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->D:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_CUBEMAP_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_CUBEMAP_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->E:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_BRANCH_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_BRANCH_COLOR:LKc/b;
 
     sput-object v0, Lwa/e;->F:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_SELECTED_BORDER:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_SELECTED_BORDER:LKc/b;
 
     sput-object v0, Lwa/e;->G:LKc/b;
 
@@ -141,7 +141,7 @@
 
     sget-object p0, Lwa/e;->x:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -156,7 +156,7 @@
 
     sget-object p0, Lwa/e;->z:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -175,7 +175,7 @@
 
     sget-object p0, Lwa/e;->x:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -184,7 +184,7 @@
     :pswitch_0
     sget-object p0, Lwa/e;->C:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -193,7 +193,7 @@
     :pswitch_1
     sget-object p0, Lwa/e;->A:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -202,7 +202,7 @@
     :pswitch_2
     sget-object p0, Lwa/e;->y:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -211,7 +211,7 @@
     :pswitch_3
     sget-object p0, Lwa/e;->F:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -220,7 +220,7 @@
     :pswitch_4
     sget-object p0, Lwa/e;->B:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -229,7 +229,7 @@
     :pswitch_5
     sget-object p0, Lwa/e;->z:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -272,7 +272,7 @@
 
     sget-object v0, Lwa/e;->x:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -284,7 +284,7 @@
 
     sget-object v0, Lwa/e;->G:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -294,9 +294,9 @@
 .method public static d()I
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 

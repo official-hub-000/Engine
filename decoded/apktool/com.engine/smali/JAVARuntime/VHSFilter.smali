@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 7
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/VHSFilter;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;)V
+    invoke-direct {p0, v0}, LJAVARuntime/VHSFilter;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;)V
 
     return-void
 .end method
@@ -50,12 +50,12 @@
     invoke-direct {p0}, LJAVARuntime/Component;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -70,16 +70,16 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iput-object p1, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -93,9 +93,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getColorBleed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getColorBleed()F
 
     move-result v0
 
@@ -109,9 +109,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getDesaturation()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getDesaturation()F
 
     move-result v0
 
@@ -125,9 +125,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getDistortion()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getDistortion()F
 
     move-result v0
 
@@ -141,9 +141,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getIntensity()F
 
     move-result v0
 
@@ -157,9 +157,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getNoiseStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getNoiseStrength()F
 
     move-result v0
 
@@ -173,9 +173,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getScanlineStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getScanlineStrength()F
 
     move-result v0
 
@@ -189,9 +189,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTime()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTime()F
 
     move-result v0
 
@@ -205,9 +205,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTrackingBandHeight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTrackingBandHeight()F
 
     move-result v0
 
@@ -221,9 +221,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTrackingNoise()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTrackingNoise()F
 
     move-result v0
 
@@ -237,9 +237,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTrackingSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTrackingSpeed()F
 
     move-result v0
 
@@ -253,9 +253,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTrackingStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->getTrackingStrength()F
 
     move-result v0
 
@@ -284,9 +284,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setColorBleed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setColorBleed(F)V
 
     return-void
 .end method
@@ -313,9 +313,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setDesaturation(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setDesaturation(F)V
 
     return-void
 .end method
@@ -342,9 +342,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setDistortion(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setDistortion(F)V
 
     return-void
 .end method
@@ -371,9 +371,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setIntensity(F)V
 
     return-void
 .end method
@@ -400,9 +400,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setNoiseStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setNoiseStrength(F)V
 
     return-void
 .end method
@@ -429,9 +429,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setScanlineStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setScanlineStrength(F)V
 
     return-void
 .end method
@@ -458,9 +458,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTime(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTime(F)V
 
     return-void
 .end method
@@ -487,9 +487,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTrackingBandHeight(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTrackingBandHeight(F)V
 
     return-void
 .end method
@@ -516,9 +516,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTrackingNoise(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTrackingNoise(F)V
 
     return-void
 .end method
@@ -545,9 +545,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTrackingSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTrackingSpeed(F)V
 
     return-void
 .end method
@@ -574,9 +574,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
+    iget-object v0, p0, LJAVARuntime/VHSFilter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTrackingStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/VHSFilter;->setTrackingStrength(F)V
 
     return-void
 .end method

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LL8/c;->e(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
+    value = LL8/c;->e(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+.field public final synthetic a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
 .field public final synthetic b:LL8/d;
 
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method public constructor <init>(LL8/c;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
+.method public constructor <init>(LL8/c;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -53,7 +53,7 @@
 
     iput-object p1, p0, LL8/c$b;->d:LL8/c;
 
-    iput-object p2, p0, LL8/c$b;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iput-object p2, p0, LL8/c$b;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     iput-object p3, p0, LL8/c$b;->b:LL8/d;
 
@@ -79,13 +79,13 @@
 
     iget-object p1, p0, LL8/c$b;->d:LL8/c;
 
-    iget-object v0, p0, LL8/c$b;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v0, p0, LL8/c$b;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     iget-object v1, p0, LL8/c$b;->b:LL8/d;
 
     iget-object v2, p0, LL8/c$b;->c:Landroid/content/Context;
 
-    invoke-virtual {p1, v0, v1, v2}, LL8/c;->f(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
+    invoke-virtual {p1, v0, v1, v2}, LL8/c;->f(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
 
     return-void
 .end method

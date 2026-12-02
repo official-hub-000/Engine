@@ -219,11 +219,11 @@
 
     iget-object v0, p0, Lr6/b$a;->a:Lr6/b;
 
-    invoke-static {p1}, Lr6/b$l;->u(Lr6/b$l;)Lcom/engine/Activities/Editor/Extensions/PackageManager/r$b;
+    invoke-static {p1}, Lr6/b$l;->u(Lr6/b$l;)Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/r$b;
 
     move-result-object p1
 
-    invoke-static {v0, p1}, Lr6/b;->p1(Lr6/b;Lcom/engine/Activities/Editor/Extensions/PackageManager/r$b;)Lr6/b$k;
+    invoke-static {v0, p1}, Lr6/b;->p1(Lr6/b;Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/r$b;)Lr6/b$k;
 
     move-result-object p1
 
@@ -249,11 +249,11 @@
     return-void
 
     :cond_0
-    invoke-static {p1}, Lr6/b$l;->u(Lr6/b$l;)Lcom/engine/Activities/Editor/Extensions/PackageManager/r$b;
+    invoke-static {p1}, Lr6/b$l;->u(Lr6/b$l;)Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/r$b;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/PackageManager/r$b;->w()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/r$b;->w()Z
 
     move-result v0
 
@@ -261,11 +261,11 @@
 
     iget-object v0, p0, Lr6/b$a;->a:Lr6/b;
 
-    invoke-static {p1}, Lr6/b$l;->u(Lr6/b$l;)Lcom/engine/Activities/Editor/Extensions/PackageManager/r$b;
+    invoke-static {p1}, Lr6/b$l;->u(Lr6/b$l;)Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/r$b;
 
     move-result-object v1
 
-    invoke-static {v0, v1}, Lr6/b;->p1(Lr6/b;Lcom/engine/Activities/Editor/Extensions/PackageManager/r$b;)Lr6/b$k;
+    invoke-static {v0, v1}, Lr6/b;->p1(Lr6/b;Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/r$b;)Lr6/b$k;
 
     move-result-object v0
 

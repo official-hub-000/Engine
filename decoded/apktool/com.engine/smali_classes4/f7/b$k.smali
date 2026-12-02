@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lf7/b;->f(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    value = Lf7/b;->f(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
 .field public final synthetic b:Lf7/b$z;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Lf7/b$z;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lf7/b$k;->a:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p1, p0, Lf7/b$k;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     iput-object p2, p0, Lf7/b$k;->b:Lf7/b$z;
 
@@ -54,20 +54,20 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 4
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget-object v3, p0, Lf7/b$k;->a:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v3, p0, Lf7/b$k;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v2, v2, v3
 
@@ -77,11 +77,11 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget-object v3, p0, Lf7/b$k;->a:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v3, p0, Lf7/b$k;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v2, v2, v3
 
@@ -93,12 +93,12 @@
 
     const-string v2, ""
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -111,11 +111,11 @@
 
     if-eqz p1, :cond_0
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
-    iget-object v0, p0, Lf7/b$k;->a:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, Lf7/b$k;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     iget-object p1, p0, Lf7/b$k;->b:Lf7/b$z;
 

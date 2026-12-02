@@ -59,15 +59,15 @@
 
     iget-object p1, p1, LJ5/b$n;->c:LJ5/b;
 
-    iget-object p1, p1, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p1, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
 
     move-result-object p1
 
     const/4 v0, 0x1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->f(Z)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->f(Z)V
 
     iget-object p1, p0, LJ5/b$n$a$c;->a:LJ5/b$n$a;
 
@@ -75,13 +75,13 @@
 
     iget-object p1, p1, LJ5/b$n;->c:LJ5/b;
 
-    iget-object p1, p1, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p1, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
 
     move-result-object p1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->e(Z)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->e(Z)V
 
     iget-object p1, p0, LJ5/b$n$a$c;->a:LJ5/b$n$a;
 

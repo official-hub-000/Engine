@@ -1,5 +1,5 @@
 .class public Lh5/d;
-.super Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+.super Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 .source "SourceFile"
 
 
@@ -16,7 +16,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;-><init>(Lb9/a;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;-><init>(Lb9/a;)V
 
     return-void
 .end method
@@ -33,7 +33,7 @@
     .end annotation
 
     .line 2
-    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method

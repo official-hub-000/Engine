@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lb9/c$a;)Lcom/engine/Activities/Editor/Interface/Areas/SplitArea;
+.method public static a(Lb9/c$a;)Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/SplitArea;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -28,10 +28,10 @@
     return-object p0
 .end method
 
-.method public static b()Lcom/engine/Activities/App$c;
+.method public static b()Lcom/itsmagic/engine/Activities/App$c;
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/App$c;->Engine:Lcom/engine/Activities/App$c;
+    sget-object v0, Lcom/itsmagic/engine/Activities/App$c;->Engine:Lcom/itsmagic/engine/Activities/App$c;
 
     return-object v0
 .end method
@@ -58,7 +58,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;",
+            "Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;",
             ">;"
         }
     .end annotation

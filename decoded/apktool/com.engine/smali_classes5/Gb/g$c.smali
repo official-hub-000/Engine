@@ -47,7 +47,7 @@
 
     iget-object v0, p0, LGb/g$c;->b:LGb/g;
 
-    invoke-static {v0}, LGb/g;->E0(LGb/g;)Lcom/engine/Engines/Engine/Texture/Data/a;
+    invoke-static {v0}, LGb/g;->E0(LGb/g;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     move-result-object v0
 
@@ -56,7 +56,7 @@
     :try_start_0
     iget-object v0, p0, LGb/g$c;->b:LGb/g;
 
-    invoke-static {v0}, LGb/g;->E0(LGb/g;)Lcom/engine/Engines/Engine/Texture/Data/a;
+    invoke-static {v0}, LGb/g;->E0(LGb/g;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     move-result-object v0
 
@@ -76,7 +76,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, LGb/g;->F0(LGb/g;Lcom/engine/Engines/Engine/Texture/Data/a;)Lcom/engine/Engines/Engine/Texture/Data/a;
+    invoke-static {v0, v1}, LGb/g;->F0(LGb/g;Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     :cond_0
     return-void

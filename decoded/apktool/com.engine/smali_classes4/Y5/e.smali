@@ -52,7 +52,7 @@
     :try_start_0
     iget-object p0, p0, LW5/b;->b:LX5/h;
 
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string p3, "temp"
 
@@ -68,9 +68,9 @@
 
     move-result-wide v0
 
-    invoke-direct {p2, p3, v0, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {p2, p3, v0, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
-    invoke-interface {p0, p2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p0, p2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -125,9 +125,9 @@
 
     move-result-object p2
 
-    sget-object v0, Lcom/engine/Activities/Editor/Utils/E$a;->FloatNumber:Lcom/engine/Activities/Editor/Utils/E$a;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;->FloatNumber:Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;
 
-    invoke-static {v0, p2}, Lcom/engine/Activities/Editor/Utils/E;->e(Lcom/engine/Activities/Editor/Utils/E$a;Landroid/view/View;)V
+    invoke-static {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->e(Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;Landroid/view/View;)V
 
     :try_start_0
     invoke-virtual {p0, p1, p2}, LY5/e;->f(LW5/b;Landroid/view/View;)V
@@ -163,17 +163,17 @@
     goto :goto_1
 
     :cond_0
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    invoke-static {v0, p4, v1}, Led/e;->A(Landroid/widget/LinearLayout;Landroid/content/Context;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-static {v0, p4, v1}, Led/e;->A(Landroid/widget/LinearLayout;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :cond_1
     :goto_1
@@ -191,9 +191,9 @@
 
     new-array v4, v0, [F
 
-    new-instance v7, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v7, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v7}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
     const/high16 v0, 0x40a00000    # 5.0f
 
@@ -211,7 +211,7 @@
 
     move-object v10, p2
 
-    invoke-direct/range {v1 .. v10}, LY5/e$b;-><init>(LY5/e;[F[FLandroid/os/Handler;Ljava/lang/Runnable;Lcom/engine/Engines/Engine/Vector/Vector2;ILW5/b;Landroid/view/View;)V
+    invoke-direct/range {v1 .. v10}, LY5/e$b;-><init>(LY5/e;[F[FLandroid/os/Handler;Ljava/lang/Runnable;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;ILW5/b;Landroid/view/View;)V
 
     invoke-virtual {p3, p4}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -244,7 +244,7 @@
     iput-object p3, p1, LW5/b;->k:LX5/f;
 
     :try_start_1
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object p3
 
@@ -293,7 +293,7 @@
     invoke-virtual {p3}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_4
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object p3
 
@@ -359,7 +359,7 @@
 
     iget-object p1, p0, LY5/e;->b:Landroid/content/Context;
 
-    invoke-static {p2, p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p2, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
 
     goto :goto_1
 
@@ -379,7 +379,7 @@
 
     iget-object p1, p0, LY5/e;->b:Landroid/content/Context;
 
-    invoke-static {p2, p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p2, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
 
     goto :goto_1
 
@@ -394,7 +394,7 @@
 
     iget-object p1, p0, LY5/e;->b:Landroid/content/Context;
 
-    invoke-static {p2, p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p2, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -431,13 +431,13 @@
 
     iget-object v0, p1, LW5/b;->b:LX5/h;
 
-    invoke-interface {v0}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v0}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Utils/Variable;->toString()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;->toString()Ljava/lang/String;
 
     move-result-object v0
 
@@ -455,7 +455,7 @@
 
     if-nez v1, :cond_1
 
-    invoke-static {v0, p2}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     iput-object v0, p0, LY5/e;->c:Ljava/lang/String;
 

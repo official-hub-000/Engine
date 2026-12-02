@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->values()[Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->values()[Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, Lg6/d$c;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Download:Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Download:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, Lg6/d$c;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Import:Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Import:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

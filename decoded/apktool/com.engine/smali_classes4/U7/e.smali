@@ -4,13 +4,13 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+.field public a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
-.field public b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+.field public b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
 
-.field public d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
+.field public d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
 
 .field public e:Ldc/a;
 

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient physicsSettings:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+.field public transient physicsSettings:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -27,19 +27,19 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    iput-object v0, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -57,10 +57,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    iput-object p1, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
     return-void
 .end method
@@ -82,13 +82,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    iget-object v0, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;->b()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;->b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -130,13 +130,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    iget-object v0, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, p1, p2, p3}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v1, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;->e(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;->e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -173,11 +173,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    iget-object v0, p0, LJAVARuntime/PhysicsSettings;->physicsSettings:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;->e(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;->e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method

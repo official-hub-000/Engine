@@ -6,9 +6,9 @@
 # instance fields
 .field public a:LU7/e;
 
-.field public b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
+.field public b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
 
 .field public d:Z
 
@@ -33,13 +33,13 @@
 
     iput-boolean v1, p0, LU7/b;->e:Z
 
-    new-instance v2, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;-><init>()V
 
-    iput-object v2, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iput-object v2, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    new-instance v0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
 
     new-instance v2, Lcom/google/android/filament/Skybox$a;
 
@@ -51,29 +51,29 @@
 
     move-result-object v2
 
-    invoke-direct {v0, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;-><init>(Lcom/google/android/filament/Skybox$a;)V
+    invoke-direct {v0, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;-><init>(Lcom/google/android/filament/Skybox$a;)V
 
-    iput-object v0, p0, LU7/b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
+    iput-object v0, p0, LU7/b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
 
     iget-object v2, p0, LU7/b;->a:LU7/e;
 
-    iget-object v2, v2, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v2, v2, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->H(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;)V
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->H(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;)V
 
-    new-instance v0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
 
     new-instance v2, Lcom/google/android/filament/IndirectLight$a;
 
     invoke-direct {v2}, Lcom/google/android/filament/IndirectLight$a;-><init>()V
 
-    new-instance v4, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const-string v5, "#ff9d9d9d"
 
-    invoke-direct {v4, v5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
+    invoke-direct {v4, v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->p0()[F
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->p0()[F
 
     move-result-object v4
 
@@ -91,81 +91,81 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v0, v2, v4}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;-><init>(Lcom/google/android/filament/IndirectLight$a;LHb/b;)V
+    invoke-direct {v0, v2, v4}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;-><init>(Lcom/google/android/filament/IndirectLight$a;LHb/b;)V
 
-    iput-object v0, p0, LU7/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
+    iput-object v0, p0, LU7/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
 
     iget-object v2, p0, LU7/b;->a:LU7/e;
 
-    iget-object v2, v2, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v2, v2, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->G(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;)V
-
-    iget-object v0, p0, LU7/b;->a:LU7/e;
-
-    new-instance v2, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
-
-    invoke-direct {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;-><init>()V
-
-    iput-object v2, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->G(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v2, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
-    iget-object v0, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;-><init>()V
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->O(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
-
-    iget-object v0, p0, LU7/b;->a:LU7/e;
-
-    iget-object v0, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
-
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->L(Z)V
+    iput-object v2, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    iget-object v2, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+
+    iget-object v0, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->O(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
+
+    iget-object v0, p0, LU7/b;->a:LU7/e;
+
+    iget-object v0, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->L(Z)V
+
+    iget-object v0, p0, LU7/b;->a:LU7/e;
+
+    iget-object v0, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
     sget-object v2, Lcom/google/android/filament/View$d;->OPAQUE:Lcom/google/android/filament/View$d;
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->I(Lcom/google/android/filament/View$d;)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->I(Lcom/google/android/filament/View$d;)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    iget-object v0, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
     const/16 v2, 0x200
 
-    invoke-virtual {v0, v1, v1, v2, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->P(IIII)V
+    invoke-virtual {v0, v1, v1, v2, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->P(IIII)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    new-instance v4, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;-><init>()V
 
-    iput-object v4, v0, LU7/e;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
-
-    iget-object v0, p0, LU7/b;->a:LU7/e;
-
-    iget-object v4, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
-
-    iget-object v0, v0, LU7/e;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
-
-    invoke-virtual {v4, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->J(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;)V
+    iput-object v4, v0, LU7/e;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v4, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v4, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
-    iget-object v0, v0, LU7/e;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+    iget-object v0, v0, LU7/e;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;->t()Lbc/c;
+    invoke-virtual {v4, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->J(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;)V
+
+    iget-object v0, p0, LU7/b;->a:LU7/e;
+
+    iget-object v4, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+
+    iget-object v0, v0, LU7/e;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;->t()Lbc/c;
 
     move-result-object v0
 
-    invoke-virtual {v4, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
+    invoke-virtual {v4, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
@@ -177,7 +177,7 @@
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    new-instance v2, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
 
     new-instance v4, Lcom/google/android/filament/LightManager$a;
 
@@ -207,28 +207,28 @@
 
     move-result-object v1
 
-    invoke-direct {v2, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;-><init>(Lcom/google/android/filament/LightManager$a;)V
+    invoke-direct {v2, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;-><init>(Lcom/google/android/filament/LightManager$a;)V
 
-    iput-object v2, v0, LU7/e;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
+    iput-object v2, v0, LU7/e;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v1, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v1, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    iget-object v0, v0, LU7/e;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
+    iget-object v0, v0, LU7/e;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;->s()Lbc/c;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;->s()Lbc/c;
 
     move-result-object v0
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -253,59 +253,59 @@
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    iget-object v0, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->R()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->R()V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    iget-object v0, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->J(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->J(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    iget-object v0, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->O(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
-
-    iget-object v0, p0, LU7/b;->a:LU7/e;
-
-    iget-object v0, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
-
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->H(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->O(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v0, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->G(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->H(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v2, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v0, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    iget-object v0, v0, LU7/e;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->G(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;->t()Lbc/c;
+    iget-object v0, p0, LU7/b;->a:LU7/e;
+
+    iget-object v2, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+
+    iget-object v0, v0, LU7/e;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;->t()Lbc/c;
 
     move-result-object v0
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v2, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v2, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    iget-object v0, v0, LU7/e;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
+    iget-object v0, v0, LU7/e;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;->s()Lbc/c;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;->s()Lbc/c;
 
     move-result-object v0
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
@@ -315,15 +315,15 @@
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
+    iget-object v0, v0, LU7/e;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;->destroyImmediate()V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
+    iget-object v0, v0, LU7/e;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;->s()Lbc/c;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;->s()Lbc/c;
 
     move-result-object v0
 
@@ -331,35 +331,35 @@
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+    iget-object v0, v0, LU7/e;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;->destroyImmediate()V
-
-    iget-object v0, p0, LU7/b;->a:LU7/e;
-
-    iget-object v0, v0, LU7/e;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
-
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->destroyImmediate()V
-
-    iget-object v0, p0, LU7/b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
-
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;->destroyImmediate()V
-
-    iget-object v0, p0, LU7/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
-
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;->destroyImmediate()V
 
     iget-object v0, p0, LU7/b;->a:LU7/e;
 
-    iget-object v0, v0, LU7/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v0, v0, LU7/e;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->destroyImmediate()V
+
+    iget-object v0, p0, LU7/b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;->destroyImmediate()V
+
+    iget-object v0, p0, LU7/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;->destroyImmediate()V
+
+    iget-object v0, p0, LU7/b;->a:LU7/e;
+
+    iget-object v0, v0, LU7/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->destroyImmediate()V
 
     iput-object v1, p0, LU7/b;->a:LU7/e;
 
-    iput-object v1, p0, LU7/b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
+    iput-object v1, p0, LU7/b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentSkybox;
 
-    iput-object v1, p0, LU7/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
+    iput-object v1, p0, LU7/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
 
     return-void
 .end method

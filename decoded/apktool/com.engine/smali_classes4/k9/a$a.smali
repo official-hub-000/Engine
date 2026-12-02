@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lk9/a;->f(ZZLcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
+    value = Lk9/a;->f(ZZLcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -70,7 +70,7 @@
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    const-class v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     invoke-static {v2}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -92,11 +92,11 @@
 
     move-result-object v4
 
-    check-cast v4, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    iget-object v5, v4, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v5, v4, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->d1()Z
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->d1()Z
 
     move-result v5
 
@@ -105,7 +105,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v5
 
@@ -114,7 +114,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v5
 
@@ -122,25 +122,25 @@
 
     iget-object v5, p0, Lk9/a$a;->d:Lk9/a;
 
-    invoke-static {v5}, Lk9/a;->a(Lk9/a;)Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    invoke-static {v5}, Lk9/a;->a(Lk9/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     move-result-object v5
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v6
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getRenderMatrix()[F
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getRenderMatrix()[F
 
     move-result-object v7
 
-    invoke-virtual {v5, v6, v7}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/engine/Engines/Engine/Vertex/Vertex;[F)Z
+    invoke-virtual {v5, v6, v7}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;[F)Z
 
     move-result v5
 
     if-eqz v5, :cond_2
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v5
     :try_end_1
@@ -149,7 +149,7 @@
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     :try_start_2
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getRenderMatrix()[F
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getRenderMatrix()[F
 
     move-result-object v4
 
@@ -157,7 +157,7 @@
 
     sget-object v7, LJAVARuntime/Vertex$RayMode;->ClosestPoint:LJAVARuntime/Vertex$RayMode;
 
-    invoke-virtual {v5, v4, v6, v7}, Lcom/engine/Engines/Engine/Vertex/Vertex;->N2([FLqa/c;LJAVARuntime/Vertex$RayMode;)Lqa/a;
+    invoke-virtual {v5, v4, v6, v7}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->N2([FLqa/c;LJAVARuntime/Vertex$RayMode;)Lqa/a;
 
     move-result-object v4
 
@@ -225,15 +225,15 @@
 
     iget-object v5, p0, Lk9/a$a;->d:Lk9/a;
 
-    invoke-static {v5}, Lk9/a;->b(Lk9/a;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {v5}, Lk9/a;->b(Lk9/a;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v5
 
-    invoke-virtual {v4}, Lqa/a;->v()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4}, Lqa/a;->v()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v6
 
-    invoke-virtual {v5, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;->r2(Lcom/engine/Engines/Engine/Vector/Vector3;)F
+    invoke-virtual {v5, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->r2(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
 
     move-result v5
 
@@ -257,15 +257,15 @@
 
     iget-object v2, p0, Lk9/a$a;->d:Lk9/a;
 
-    invoke-static {v2}, Lk9/a;->b(Lk9/a;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {v2}, Lk9/a;->b(Lk9/a;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v2
 
-    invoke-virtual {v3}, Lqa/a;->v()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v3}, Lqa/a;->v()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v3
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->r2(Lcom/engine/Engines/Engine/Vector/Vector3;)F
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->r2(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
 
     move-result v2
 

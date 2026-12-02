@@ -49,13 +49,13 @@
 
     iget-object v1, v0, LJAVARuntime/Vertex$8;->this$0:LJAVARuntime/Vertex;
 
-    iget-object v1, v1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, v1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v0, v0, LJAVARuntime/Vertex$8;->val$buffer:LJAVARuntime/Point3Buffer;
 
     iget-object v0, v0, LJAVARuntime/Point3Buffer;->buffer:LEc/n;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->n2(LEc/n;)V
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->n2(LEc/n;)V
 
     iget-object v0, p0, LJAVARuntime/Vertex$8$1;->this$1:LJAVARuntime/Vertex$8;
 

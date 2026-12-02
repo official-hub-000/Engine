@@ -4,19 +4,19 @@
 
 
 # instance fields
-.field public h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+.field public h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
-.field public i:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+.field public i:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
 .field public final j:Lqa/c;
 
 .field public final k:Lqa/d;
 
-.field public final l:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;Lj5/a;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;Lj5/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -31,7 +31,7 @@
         }
     .end annotation
 
-    invoke-direct {p0, p1, p3}, Lk5/a;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;Lj5/a;)V
+    invoke-direct {p0, p1, p3}, Lk5/a;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;Lj5/a;)V
 
     new-instance p3, Lqa/c;
 
@@ -45,22 +45,22 @@
 
     iput-object p3, p0, Lk5/c;->k:Lqa/d;
 
-    new-instance p3, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p3}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object p3, p0, Lk5/c;->l:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p3, p0, Lk5/c;->l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iput-object p1, p0, Lk5/c;->h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    iput-object p1, p0, Lk5/c;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
-    iput-object p2, p0, Lk5/c;->i:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iput-object p2, p0, Lk5/c;->i:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public h(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public h(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -73,41 +73,41 @@
         }
     .end annotation
 
-    iget-object p2, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
+    iget-object p2, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
 
-    iget-object p2, p2, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object p2, p2, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
     iget-object v0, p0, Lk5/c;->k:Lqa/d;
 
-    invoke-virtual {p2, p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/engine/Engines/Engine/Vector/Vector2;Lqa/d;)Lqa/d;
+    invoke-virtual {p2, p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lqa/d;)Lqa/d;
 
     iget-object p1, p0, Lk5/c;->k:Lqa/d;
 
-    iget-object p2, p1, Lqa/d;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p1, Lqa/d;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p1, p1, Lqa/d;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, Lqa/d;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v0, p0, Lk5/c;->i:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, Lk5/c;->i:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object v1, p0, Lk5/c;->l:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lk5/c;->l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {p2, p1, v0, v1}, LO9/m;->d(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-static {p2, p1, v0, v1}, LO9/m;->d(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p0, Lk5/c;->h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    iget-object p1, p0, Lk5/c;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->c1:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->c1:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p0, Lk5/c;->l:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p0, Lk5/c;->l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p1, p0, Lk5/c;->h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    iget-object p1, p0, Lk5/c;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->applyBrushPress()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->applyBrushPress()V
 
     :cond_0
     return-void

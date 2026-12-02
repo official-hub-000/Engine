@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Ljava/lang/Object;Ljava/lang/reflect/Field;Lcom/engine/Engines/Utils/Variable;)Z
+.method public static a(Ljava/lang/Object;Ljava/lang/reflect/Field;Lcom/itsmagic/engine/Engines/Utils/Variable;)Z
     .locals 12
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -62,7 +62,7 @@
     if-ne v0, v1, :cond_0
 
     :try_start_0
-    iget v0, p2, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     invoke-virtual {p1, p0, v0}, Ljava/lang/reflect/Field;->setFloat(Ljava/lang/Object;F)V
     :try_end_0
@@ -83,7 +83,7 @@
 
     move-result-object p1
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     invoke-static {p0, p1, p2}, Lg9/b;->f(Ljava/lang/Object;Ljava/lang/String;F)V
 
@@ -96,7 +96,7 @@
     :try_start_1
     new-instance v0, Ljava/lang/Float;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     invoke-direct {v0, p2}, Ljava/lang/Float;-><init>(F)V
 
@@ -120,7 +120,7 @@
     if-ne v0, v1, :cond_2
 
     :try_start_2
-    iget v0, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     invoke-virtual {p1, p0, v0}, Ljava/lang/reflect/Field;->setInt(Ljava/lang/Object;I)V
     :try_end_2
@@ -141,7 +141,7 @@
 
     move-result-object p1
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     invoke-static {p0, p1, p2}, Lg9/b;->g(Ljava/lang/Object;Ljava/lang/String;I)V
 
@@ -154,7 +154,7 @@
     :try_start_3
     new-instance v0, Ljava/lang/Integer;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     invoke-direct {v0, p2}, Ljava/lang/Integer;-><init>(I)V
 
@@ -176,7 +176,7 @@
     if-ne v0, v8, :cond_4
 
     :try_start_4
-    iget-object v0, p2, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {p1, p0, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
     :try_end_4
@@ -197,7 +197,7 @@
 
     move-result-object p1
 
-    iget-object p2, p2, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {p0, p1, p2}, Lg9/b;->j(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 
@@ -210,7 +210,7 @@
     if-ne v0, v1, :cond_5
 
     :try_start_5
-    iget-object v0, p2, Lcom/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
 
     invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
@@ -235,7 +235,7 @@
 
     move-result-object p1
 
-    iget-object p2, p2, Lcom/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
 
     invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
 
@@ -252,7 +252,7 @@
     :try_start_6
     new-instance v0, Ljava/lang/Boolean;
 
-    iget-object p2, p2, Lcom/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
 
     invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
 
@@ -280,7 +280,7 @@
     if-ne v0, v1, :cond_7
 
     :try_start_7
-    iget v0, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-char v0, v0
 
@@ -303,7 +303,7 @@
 
     move-result-object p1
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-char p2, p2
 
@@ -318,7 +318,7 @@
     :try_start_8
     new-instance v0, Ljava/lang/Character;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-char p2, p2
 
@@ -344,7 +344,7 @@
     if-ne v0, v1, :cond_9
 
     :try_start_9
-    iget v0, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-short v0, v0
 
@@ -367,7 +367,7 @@
 
     move-result-object p1
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-short p2, p2
 
@@ -382,7 +382,7 @@
     :try_start_a
     new-instance v0, Ljava/lang/Short;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-short p2, p2
 
@@ -408,7 +408,7 @@
     if-ne v0, v1, :cond_b
 
     :try_start_b
-    iget v0, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-byte v0, v0
 
@@ -431,7 +431,7 @@
 
     move-result-object p1
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-byte p2, p2
 
@@ -446,7 +446,7 @@
     :try_start_c
     new-instance v0, Ljava/lang/Byte;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-byte p2, p2
 
@@ -472,7 +472,7 @@
     if-ne v0, v1, :cond_d
 
     :try_start_d
-    iget-wide v0, p2, Lcom/engine/Engines/Utils/Variable;->long_value:J
+    iget-wide v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->long_value:J
 
     invoke-virtual {p1, p0, v0, v1}, Ljava/lang/reflect/Field;->setLong(Ljava/lang/Object;J)V
     :try_end_d
@@ -493,7 +493,7 @@
 
     move-result-object p1
 
-    iget-wide v0, p2, Lcom/engine/Engines/Utils/Variable;->long_value:J
+    iget-wide v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->long_value:J
 
     invoke-static {p0, p1, v0, v1}, Lg9/b;->h(Ljava/lang/Object;Ljava/lang/String;J)V
 
@@ -506,7 +506,7 @@
     :try_start_e
     new-instance v0, Ljava/lang/Long;
 
-    iget-wide v1, p2, Lcom/engine/Engines/Utils/Variable;->long_value:J
+    iget-wide v1, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->long_value:J
 
     invoke-direct {v0, v1, v2}, Ljava/lang/Long;-><init>(J)V
 
@@ -530,7 +530,7 @@
     if-ne v0, v1, :cond_f
 
     :try_start_f
-    iget-wide v0, p2, Lcom/engine/Engines/Utils/Variable;->double_value:D
+    iget-wide v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->double_value:D
 
     invoke-virtual {p1, p0, v0, v1}, Ljava/lang/reflect/Field;->setDouble(Ljava/lang/Object;D)V
     :try_end_f
@@ -551,7 +551,7 @@
 
     move-result-object p1
 
-    iget-wide v0, p2, Lcom/engine/Engines/Utils/Variable;->double_value:D
+    iget-wide v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->double_value:D
 
     invoke-static {p0, p1, v0, v1}, Lg9/b;->e(Ljava/lang/Object;Ljava/lang/String;D)V
 
@@ -564,7 +564,7 @@
     :try_start_10
     new-instance v0, Ljava/lang/Double;
 
-    iget-wide v1, p2, Lcom/engine/Engines/Utils/Variable;->double_value:D
+    iget-wide v1, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->double_value:D
 
     invoke-direct {v0, v1, v2}, Ljava/lang/Double;-><init>(D)V
 
@@ -588,7 +588,7 @@
     :try_start_11
     new-instance v0, Ljava/lang/Float;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
     invoke-direct {v0, p2}, Ljava/lang/Float;-><init>(F)V
 
@@ -612,7 +612,7 @@
     :try_start_12
     new-instance v0, Ljava/lang/Integer;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     invoke-direct {v0, p2}, Ljava/lang/Integer;-><init>(I)V
 
@@ -636,7 +636,7 @@
     :try_start_13
     new-instance v0, Ljava/lang/Boolean;
 
-    iget-object p2, p2, Lcom/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
 
     invoke-virtual {p2}, Ljava/lang/Boolean;->booleanValue()Z
 
@@ -664,7 +664,7 @@
     :try_start_14
     new-instance v0, Ljava/lang/Character;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-char p2, p2
 
@@ -690,7 +690,7 @@
     :try_start_15
     new-instance v0, Ljava/lang/Short;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-short p2, p2
 
@@ -716,7 +716,7 @@
     :try_start_16
     new-instance v0, Ljava/lang/Byte;
 
-    iget p2, p2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     int-to-byte p2, p2
 
@@ -742,7 +742,7 @@
     :try_start_17
     new-instance v0, Ljava/lang/Long;
 
-    iget-wide v1, p2, Lcom/engine/Engines/Utils/Variable;->long_value:J
+    iget-wide v1, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->long_value:J
 
     invoke-direct {v0, v1, v2}, Ljava/lang/Long;-><init>(J)V
 
@@ -766,7 +766,7 @@
     :try_start_18
     new-instance v0, Ljava/lang/Double;
 
-    iget-wide v1, p2, Lcom/engine/Engines/Utils/Variable;->double_value:D
+    iget-wide v1, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->double_value:D
 
     invoke-direct {v0, v1, v2}, Ljava/lang/Double;-><init>(D)V
 
@@ -788,7 +788,7 @@
     if-ne v0, v8, :cond_19
 
     :try_start_19
-    iget-object v0, p2, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {p1, p0, v0}, Ljava/lang/reflect/Field;->set(Ljava/lang/Object;Ljava/lang/Object;)V
     :try_end_19
@@ -809,7 +809,7 @@
 
     move-result-object p1
 
-    iget-object p2, p2, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {p0, p1, p2}, Lg9/b;->j(Ljava/lang/Object;Ljava/lang/String;Ljava/lang/String;)V
 

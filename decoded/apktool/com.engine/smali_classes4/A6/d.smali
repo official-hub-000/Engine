@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -18,7 +18,7 @@
 .method public abstract b()V
 .end method
 
-.method public abstract c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
+.method public abstract c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;I)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,
@@ -31,7 +31,7 @@
     .end annotation
 .end method
 
-.method public abstract d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -42,7 +42,7 @@
     .end annotation
 .end method
 
-.method public abstract e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -53,7 +53,7 @@
     .end annotation
 .end method
 
-.method public abstract f(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -64,7 +64,7 @@
     .end annotation
 .end method
 
-.method public abstract g(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract g(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

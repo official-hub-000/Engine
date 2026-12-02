@@ -28,9 +28,9 @@
 
     iget-object v0, p0, Le7/z;->b:Ljava/lang/String;
 
-    check-cast p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphBranchConnection;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphBranchConnection;
 
-    invoke-static {v0, p1}, Le7/H;->i(Ljava/lang/String;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphBranchConnection;)Z
+    invoke-static {v0, p1}, Le7/H;->i(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphBranchConnection;)Z
 
     move-result p1
 

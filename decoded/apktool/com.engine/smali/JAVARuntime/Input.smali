@@ -57,7 +57,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -95,16 +95,16 @@
 
     if-ne v0, v1, :cond_0
 
-    iget-object p0, p0, LJAVARuntime/Component;->javaComponent:Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+    iget-object p0, p0, LJAVARuntime/Component;->javaComponent:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
 
-    invoke-static {p0}, LAc/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, LAc/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object p0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-static {p0}, LAc/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, LAc/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     :goto_0
     return-void
@@ -204,11 +204,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, LAc/a;->B(Ljava/lang/String;)Lcom/engine/Engines/Input/Axis;
+    invoke-static {p0}, LAc/a;->B(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Axis;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Input/Axis;->f()LJAVARuntime/Axis;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Input/Axis;->f()LJAVARuntime/Axis;
 
     move-result-object p0
 
@@ -284,11 +284,11 @@
         value = "Retorna o vetor de deslize do toque que mais se deslocou."
     .end annotation
 
-    invoke-static {}, LAc/a;->k()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {}, LAc/a;->k()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -371,11 +371,11 @@
     if-eqz v0, :cond_0
 
     .line 2
-    invoke-virtual {v0}, LCc/h;->b()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, LCc/h;->b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object p0
 
@@ -446,13 +446,13 @@
     if-eqz p1, :cond_0
 
     .line 5
-    iget-object p0, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p0, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p0}, LCc/h;->c(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0, p0}, LCc/h;->c(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object p0
 
@@ -537,7 +537,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, LAc/a;->i(Ljava/lang/String;)Lcom/engine/Engines/Input/Key;
+    invoke-static {p0}, LAc/a;->i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object p0
 
@@ -594,7 +594,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, LAc/a;->i(Ljava/lang/String;)Lcom/engine/Engines/Input/Key;
+    invoke-static {p0}, LAc/a;->i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object p0
 
@@ -603,7 +603,7 @@
     return v0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Input/Key;->f()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Input/Key;->f()Z
 
     move-result p0
 
@@ -656,7 +656,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, LAc/a;->i(Ljava/lang/String;)Lcom/engine/Engines/Input/Key;
+    invoke-static {p0}, LAc/a;->i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object p0
 
@@ -665,7 +665,7 @@
     return v0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Input/Key;->g()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Input/Key;->g()Z
 
     move-result p0
 
@@ -718,7 +718,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, LAc/a;->i(Ljava/lang/String;)Lcom/engine/Engines/Input/Key;
+    invoke-static {p0}, LAc/a;->i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object p0
 
@@ -727,7 +727,7 @@
     return v0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Input/Key;->h()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Input/Key;->h()Z
 
     move-result p0
 
@@ -977,13 +977,13 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {p0}, LAc/a;->B(Ljava/lang/String;)Lcom/engine/Engines/Input/Axis;
+    invoke-static {p0}, LAc/a;->B(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Axis;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Input/Axis;->f()LJAVARuntime/Axis;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Input/Axis;->f()LJAVARuntime/Axis;
 
     move-result-object p0
 
@@ -1039,14 +1039,14 @@
     if-nez v0, :cond_1
 
     .line 2
-    invoke-static {p0}, LAc/a;->E(Ljava/lang/String;)Lcom/engine/Engines/Input/Key;
+    invoke-static {p0}, LAc/a;->E(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
     .line 3
-    invoke-virtual {p0}, Lcom/engine/Engines/Input/Key;->m()LJAVARuntime/Key;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Input/Key;->m()LJAVARuntime/Key;
 
     move-result-object p0
 
@@ -1094,9 +1094,9 @@
     .end annotation
 
     .line 5
-    iget-object p0, p0, LJAVARuntime/Key;->key:Lcom/engine/Engines/Input/Key;
+    iget-object p0, p0, LJAVARuntime/Key;->key:Lcom/itsmagic/engine/Engines/Input/Key;
 
-    invoke-static {p0}, LAc/a;->D(Lcom/engine/Engines/Input/Key;)Lcom/engine/Engines/Input/Key;
+    invoke-static {p0}, LAc/a;->D(Lcom/itsmagic/engine/Engines/Input/Key;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     return-void
 .end method
@@ -1134,16 +1134,16 @@
 
     if-ne v0, v1, :cond_0
 
-    iget-object p0, p0, LJAVARuntime/Component;->javaComponent:Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+    iget-object p0, p0, LJAVARuntime/Component;->javaComponent:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
 
-    invoke-static {p0}, LAc/a;->F(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, LAc/a;->F(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object p0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-static {p0}, LAc/a;->F(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, LAc/a;->F(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     :goto_0
     return-void

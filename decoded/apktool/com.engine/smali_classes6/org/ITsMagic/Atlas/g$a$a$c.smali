@@ -85,9 +85,9 @@
 
     invoke-interface {v0, v1}, Lorg/ITsMagic/Atlas/g$b;->b(Ljava/lang/String;)V
 
-    new-instance v0, Lcom/engine/Engines/Engine/Material/Material;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Material/Material;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;-><init>()V
 
     iget-object v1, p0, Lorg/ITsMagic/Atlas/g$a$a$c;->f:Lorg/ITsMagic/Atlas/g$a$a;
 
@@ -107,7 +107,7 @@
 
     iget-object v2, p0, Lorg/ITsMagic/Atlas/g$a$a$c;->b:Ljava/lang/String;
 
-    invoke-virtual {v0, v1, v2}, Lcom/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
     iget-object v1, p0, Lorg/ITsMagic/Atlas/g$a$a$c;->f:Lorg/ITsMagic/Atlas/g$a$a;
@@ -140,7 +140,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -211,11 +211,11 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->J()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->J()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->D()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->D()Ljava/lang/String;
 
     move-result-object v2
 
@@ -236,22 +236,22 @@
     move-result-object v1
 
     :goto_0
-    iput-object v1, v0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Material/Material;->e:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->e:Z
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Material/Material;->g0(Landroid/content/Context;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->g0(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
     :try_start_0
-    iget-object v2, v0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v2, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
@@ -276,7 +276,7 @@
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, v0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v4, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -289,13 +289,13 @@
     invoke-virtual {v1}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_1
-    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     iget-object v2, p0, Lorg/ITsMagic/Atlas/g$a$a$c;->d:Ljava/lang/String;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
-    invoke-direct {v1, v2, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v2, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     iget-object v0, p0, Lorg/ITsMagic/Atlas/g$a$a$c;->f:Lorg/ITsMagic/Atlas/g$a$a;
 
@@ -303,11 +303,11 @@
 
     iget-object v0, v0, Lorg/ITsMagic/Atlas/g$a;->d:Lorg/ITsMagic/Atlas/g;
 
-    invoke-static {v0}, Lorg/ITsMagic/Atlas/g;->g(Lorg/ITsMagic/Atlas/g;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0}, Lorg/ITsMagic/Atlas/g;->g(Lorg/ITsMagic/Atlas/g;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     iget-object v0, p0, Lorg/ITsMagic/Atlas/g$a$a$c;->e:Ljava/util/concurrent/CountDownLatch;
 

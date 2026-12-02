@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field private transient buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+.field private transient buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
 
 # direct methods
@@ -23,7 +23,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -49,14 +49,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 7
-    invoke-static {p1}, LDc/a;->g(I)Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    invoke-static {p1}, LDc/a;->g(I)Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
     move-result-object p1
 
-    iput-object p1, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iput-object p1, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
     return-void
 .end method
@@ -79,7 +79,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -89,9 +89,9 @@
 .method public capacity()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->i()I
 
     move-result v0
 
@@ -145,9 +145,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->N(I)B
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->N(I)B
 
     move-result p1
 
@@ -157,9 +157,9 @@
 .method public getBytes()[B
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->B()[B
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->B()[B
 
     move-result-object v0
 
@@ -213,9 +213,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->S(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->S(I)V
 
     return-void
 .end method
@@ -237,9 +237,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->U([B)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->U([B)V
 
     return-void
 .end method
@@ -290,25 +290,25 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->i()I
 
     move-result v0
 
     if-eq p1, v0, :cond_2
 
     .line 3
-    invoke-static {p1}, LDc/a;->g(I)Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    invoke-static {p1}, LDc/a;->g(I)Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
     move-result-object v0
 
     if-eqz p2, :cond_1
 
     .line 4
-    iget-object p2, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object p2, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->i()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->i()I
 
     move-result p2
 
@@ -318,22 +318,22 @@
 
     .line 5
     :goto_0
-    iget-object p1, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object p1, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->i()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->i()I
 
     move-result p1
 
     if-ge v1, p1, :cond_1
 
     .line 6
-    iget-object p1, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object p1, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->N(I)B
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->N(I)B
 
     move-result p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->T(B)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->T(B)V
 
     add-int/lit8 v1, v1, 0x1
 
@@ -341,9 +341,9 @@
 
     .line 7
     :cond_0
-    iget-object p2, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object p2, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->i()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->i()I
 
     move-result p2
 
@@ -353,13 +353,13 @@
     if-ge v1, p1, :cond_1
 
     .line 8
-    iget-object p2, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object p2, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {p2, v1}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->N(I)B
+    invoke-virtual {p2, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->N(I)B
 
     move-result p2
 
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->T(B)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->T(B)V
 
     add-int/lit8 v1, v1, 0x1
 
@@ -367,7 +367,7 @@
 
     .line 9
     :cond_1
-    iput-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iput-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
     :cond_2
     return-void
@@ -393,13 +393,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->S(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->S(I)V
 
-    iget-object p1, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object p1, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->T(B)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->T(B)V
 
     return-void
 .end method
@@ -407,9 +407,9 @@
 .method public size()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/engine/Engines/Native/Base/NativeByteBuffer;
+    iget-object v0, p0, LJAVARuntime/OHDataBase;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeByteBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeByteBuffer;->i()I
 
     move-result v0
 

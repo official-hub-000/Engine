@@ -123,9 +123,9 @@
 
     iput-object p2, p0, LY5/g;->e:Landroid/view/View;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Utils/E$a;->IntNumber:Lcom/engine/Activities/Editor/Utils/E$a;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;->IntNumber:Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;
 
-    invoke-static {v0, p2}, Lcom/engine/Activities/Editor/Utils/E;->e(Lcom/engine/Activities/Editor/Utils/E$a;Landroid/view/View;)V
+    invoke-static {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->e(Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;Landroid/view/View;)V
 
     invoke-virtual {p0, p1, p2}, LY5/g;->g(LW5/b;Landroid/view/View;)V
 
@@ -189,7 +189,7 @@
     iput-object p3, p1, LW5/b;->k:LX5/f;
 
     :try_start_0
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object p3
 
@@ -238,7 +238,7 @@
     invoke-virtual {p3}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_2
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object p3
 
@@ -275,7 +275,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :cond_0
     iget-object v0, p1, LW5/b;->l:Ljava/lang/String;
@@ -312,13 +312,13 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    invoke-interface {p1}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {p1}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Utils/Variable;->toString()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;->toString()Ljava/lang/String;
 
     move-result-object p1
 
@@ -336,7 +336,7 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {p1, p2}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     iput-object p1, p0, LY5/g;->f:Ljava/lang/String;
 

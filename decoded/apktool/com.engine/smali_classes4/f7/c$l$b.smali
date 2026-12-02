@@ -61,21 +61,21 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {p1, p5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {p1, p5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
     const/4 p2, 0x0
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->g0(I)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->g0(I)V
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->Y(I)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->Y(I)V
 
     const/16 p2, 0xff
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->X(I)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->X(I)V
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     return p1
 .end method

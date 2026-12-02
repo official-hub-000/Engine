@@ -71,15 +71,15 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v1, ""
 
     const-string v2, "@@ASSET@@Engine/Primitives/Models/square.obj"
 
-    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {p1, v0}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p1, v0}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     return-void
 .end method

@@ -55,27 +55,27 @@
 
     iget-object v0, p0, LE5/d$b$a;->b:LE5/d$b;
 
-    iget-object v0, v0, LE5/d$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, LE5/d$b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAnchor:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAnchor:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;-><init>()V
 
     iget-object v1, p0, LE5/d$b$a;->b:LE5/d$b;
 
-    iget-object v1, v1, LE5/d$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v1, LE5/d$b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     :cond_0
     sget-object v1, LE5/d$u;->b:[I
@@ -107,53 +107,53 @@
     goto :goto_0
 
     :cond_1
-    invoke-virtual {v0, v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomOffset(I)V
+    invoke-virtual {v0, v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomOffset(I)V
 
     iget-object v1, p0, LE5/d$b$a;->b:LE5/d$b;
 
-    iget-object v1, v1, LE5/d$b;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v1, LE5/d$b;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    sget-object v1, Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;->ToTopOf:Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;->ToTopOf:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomAnchor(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomAnchor(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
 
     goto :goto_0
 
     :cond_2
-    invoke-virtual {v0, v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopOffset(I)V
+    invoke-virtual {v0, v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopOffset(I)V
 
     iget-object v1, p0, LE5/d$b$a;->b:LE5/d$b;
 
-    iget-object v1, v1, LE5/d$b;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v1, LE5/d$b;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    sget-object v1, Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;->ToTopOf:Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;->ToTopOf:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopAnchor(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopAnchor(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
 
     :goto_0
     iget-object v0, p0, LE5/d$b$a;->b:LE5/d$b;
 
-    iget-object v0, v0, LE5/d$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, LE5/d$b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLocalPosition()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLocalPosition()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v0
 
-    invoke-virtual {v0, v3}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
+    invoke-virtual {v0, v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
 
     :cond_3
     return-void

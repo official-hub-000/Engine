@@ -43,6 +43,30 @@ jobs:
       - name: Rebuild unsigned APKs from decoded trees
         run: bash scripts/rebuild-apk.sh "$GITHUB_WORKSPACE/build/unsigned"
 
+      - name: JNI consistency checks (smali <-> native)
+        run: |
+          set -e
+          BASE=decoded/apktool/com.engine
+          grep -q 'package="com.engine"' "$BASE/AndroidManifest.xml" \
+            || { echo "##[error] manifest appId is not com.engine"; exit 1; }
+          test -f "$BASE/smali_classes5/com/itsmagic/engine/Engines/Native/Base/NativeCharBuffer.smali" \
+            || test -f "$BASE/smali_classes4/com/itsmagic/engine/Engines/Native/Base/NativeCharBuffer.smali" \
+            || { echo "##[error] JNI-bound classes not at original package (com.itsmagic.engine)"; exit 1; }
+          if grep -rq "Lcom/engine/" "$BASE"/smali_classes*/ 2>/dev/null; then
+            echo "##[error] renamed code-package refs present (would break JNI symbol binding)"; exit 1
+          fi
+          if grep -rq "com\.itsmagic\.enginestable" "$BASE" decoded/apktool/config.* decoded/apktool/gallery_files 2>/dev/null; then
+            echo "##[error] old appId (com.itsmagic.enginestable) strings remain"; exit 1
+          fi
+          echo "::warning::code package kept as com.itsmagic.engine (JNI-safe); appId=com.engine"
+          total=0
+          for so in decoded/apktool/config.arm64_v8a/lib/arm64-v8a/*.so; do
+            n=$(grep -ao "Java_com_itsmagic_engine_" "$so" 2>/dev/null | wc -l || true)
+            total=$((total + n))
+            echo "::warning::$(basename "$so"): JNI symbol refs with original package: $n"
+          done
+          echo "::warning::total Java_com_itsmagic_engine_* symbol refs across native libs: $total"
+
       - name: Sign APKs with a FRESH keystore
         env:
           KEY_PASS: ${{ secrets.ENGINE_KS_PASS || 'enginepass' }}

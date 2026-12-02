@@ -61,15 +61,15 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    invoke-interface {v0}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v0}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     iget-object v1, p0, LW5/h$d;->b:Landroid/view/View;
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     return-void
 .end method

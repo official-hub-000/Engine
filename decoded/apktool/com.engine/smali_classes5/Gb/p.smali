@@ -80,7 +80,7 @@
     return-void
 .end method
 
-.method public static K(Lcom/engine/Engines/Engine/Texture/Data/a;)LGb/p$d;
+.method public static K(Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;)LGb/p$d;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -93,7 +93,7 @@
 
     new-instance v0, LGb/p$a;
 
-    invoke-direct {v0, p0}, LGb/p$a;-><init>(Lcom/engine/Engines/Engine/Texture/Data/a;)V
+    invoke-direct {v0, p0}, LGb/p$a;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;)V
 
     return-object v0
 .end method
@@ -292,7 +292,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -316,7 +316,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -332,7 +332,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -356,7 +356,7 @@
 
     move-result-object v0
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -374,7 +374,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -398,7 +398,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -442,11 +442,11 @@
     return-void
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string v0, "Texture is not renderable yet"
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -465,11 +465,11 @@
     return-wide v0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string v1, "Texture not renderable"
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -487,7 +487,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -511,7 +511,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -529,7 +529,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -553,7 +553,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -571,7 +571,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -595,7 +595,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -613,7 +613,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -637,12 +637,12 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
 
-.method public I()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+.method public I()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
     .locals 3
 
     new-instance v0, Ljava/lang/RuntimeException;
@@ -678,7 +678,7 @@
     throw v0
 .end method
 
-.method public J()Lcom/engine/Engines/Engine/Texture/Data/a;
+.method public J()Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
     .locals 2
 
     new-instance v0, Ljava/lang/RuntimeException;
@@ -690,7 +690,7 @@
     throw v0
 .end method
 
-.method public L(IIIILcom/engine/Engines/Engine/Texture/Data/a$b;)V
+.method public L(IIIILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -709,7 +709,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -733,7 +733,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -771,7 +771,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p0, p3, p4, p1, p2}, Lcom/engine/Engines/Engine/GC/SGC;->put(Ljava/lang/Object;JLca/b;Z)V
+    invoke-static {p0, p3, p4, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->put(Ljava/lang/Object;JLca/b;Z)V
 
     :cond_0
     return-void
@@ -780,7 +780,7 @@
 .method public N()Z
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -804,7 +804,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -852,7 +852,7 @@
 .method public V()Z
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -876,7 +876,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -912,7 +912,7 @@
 .method public a0()Z
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -936,7 +936,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -944,7 +944,7 @@
 .method public apply()V
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -968,7 +968,7 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -1060,7 +1060,7 @@
 
     iput-boolean v0, p0, LGb/p;->i:Z
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/GC/SGC;->destroyImmediate(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->destroyImmediate(Ljava/lang/Object;)V
 
     return-void
 
@@ -1091,7 +1091,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1115,7 +1115,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1207,7 +1207,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1231,7 +1231,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1309,12 +1309,12 @@
 
     move v4, p4
 
-    invoke-virtual/range {v0 .. v5}, LGb/p;->L(IIIILcom/engine/Engines/Engine/Texture/Data/a$b;)V
+    invoke-virtual/range {v0 .. v5}, LGb/p;->L(IIIILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;)V
 
     return-void
 .end method
 
-.method public k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1329,7 +1329,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1353,7 +1353,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1389,7 +1389,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1413,7 +1413,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1433,7 +1433,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1457,7 +1457,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1477,7 +1477,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1501,7 +1501,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1521,7 +1521,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1545,7 +1545,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1569,7 +1569,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1593,7 +1593,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1619,7 +1619,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1643,7 +1643,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1700,7 +1700,7 @@
     return-void
 .end method
 
-.method public t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+.method public t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1761,7 +1761,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1785,12 +1785,12 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
 
-.method public u(Ljava/io/File;ILcom/engine/Engines/Engine/Texture/Data/a$a;)V
+.method public u(Ljava/io/File;ILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1805,7 +1805,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1829,7 +1829,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1849,7 +1849,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1873,12 +1873,12 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
 
-.method public v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1891,7 +1891,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1915,7 +1915,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -1935,7 +1935,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -1959,12 +1959,12 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
 
-.method public w(IILcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public w(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1979,7 +1979,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -2003,7 +2003,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -2023,7 +2023,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -2047,12 +2047,12 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
 
-.method public abstract x()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+.method public abstract x()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
 .end method
 
 .method public x0(IIIII)V
@@ -2074,7 +2074,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -2098,7 +2098,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -2116,7 +2116,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -2140,7 +2140,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -2166,7 +2166,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -2190,7 +2190,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -2208,7 +2208,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -2232,7 +2232,7 @@
 
     move-result-object p2
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -2248,7 +2248,7 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -2272,7 +2272,7 @@
 
     move-result-object v0
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method

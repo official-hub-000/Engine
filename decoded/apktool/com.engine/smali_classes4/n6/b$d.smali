@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Extensions/PackageManager/a$p;
+.implements Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Ln6/b;->X(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ln6/b$l;)V
+    value = Ln6/b;->X(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ln6/b$l;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -76,7 +76,7 @@
     return-void
 .end method
 
-.method public c(Lcom/engine/Activities/Editor/Extensions/PackageManager/a$l;)V
+.method public c(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$l;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -87,15 +87,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/a$l;->e()Lcom/engine/Activities/Editor/Extensions/PackageManager/a$m;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$l;->e()Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$m;
 
     move-result-object v0
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/PackageManager/a$m;->Downloaded:Lcom/engine/Activities/Editor/Extensions/PackageManager/a$m;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$m;->Downloaded:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$m;
 
     if-ne v0, v1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/a$l;->m()Ljava/io/File;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$l;->m()Ljava/io/File;
 
     move-result-object p1
 
@@ -110,7 +110,7 @@
 
     invoke-direct {v0, p0}, Ln6/b$d$a;-><init>(Ln6/b$d;)V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Extensions/PackageManager/a$l;->c(Lcom/engine/Activities/Editor/Extensions/PackageManager/a$o;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$l;->c(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$o;)V
 
     return-void
 .end method

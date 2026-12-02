@@ -11,12 +11,12 @@
     invoke-direct {p0}, LJAVARuntime/PanelArea;-><init>()V
 
     .line 4
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -28,10 +28,10 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/PanelArea;-><init>(Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;)V
+    invoke-direct {p0, p1}, LJAVARuntime/PanelArea;-><init>(Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -41,11 +41,11 @@
 .method public closeWhenPressBack()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->d1()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->d1()V
 
     return-void
 .end method
@@ -53,11 +53,11 @@
 .method public getFloatingH()F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->j1()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->j1()F
 
     move-result v0
 
@@ -67,11 +67,11 @@
 .method public getFloatingW()F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->k1()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->k1()F
 
     move-result v0
 
@@ -81,11 +81,11 @@
 .method public getFloatingX()F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->l1()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->l1()F
 
     move-result v0
 
@@ -95,11 +95,11 @@
 .method public getFloatingY()F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->m1()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->m1()F
 
     move-result v0
 
@@ -109,11 +109,11 @@
 .method public isAllowCloseX()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->r1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->r1()Z
 
     move-result v0
 
@@ -123,11 +123,11 @@
 .method public isCaptureTouchWhenClickOutside()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->s1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->s1()Z
 
     move-result v0
 
@@ -137,11 +137,11 @@
 .method public isCloseWhenClickOutside()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->t1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->t1()Z
 
     move-result v0
 
@@ -151,11 +151,11 @@
 .method public isCloseWhenPressBack()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->u1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->u1()Z
 
     move-result v0
 
@@ -165,11 +165,11 @@
 .method public isOpen()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->Z()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->Z()Z
 
     move-result v0
 
@@ -179,11 +179,11 @@
 .method public isResizeable()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->v1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->v1()Z
 
     move-result v0
 
@@ -201,11 +201,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->B1(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->B1(Z)V
 
     return-void
 .end method
@@ -221,11 +221,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->C1(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->C1(Z)V
 
     return-void
 .end method
@@ -241,11 +241,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
 
     return-void
 .end method
@@ -261,11 +261,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->E1(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->E1(Z)V
 
     return-void
 .end method
@@ -281,11 +281,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->H1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->H1(F)V
 
     return-void
 .end method
@@ -301,11 +301,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->I1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->I1(F)V
 
     return-void
 .end method
@@ -321,11 +321,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->J1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->J1(F)V
 
     return-void
 .end method
@@ -341,11 +341,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->K1(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->K1(F)V
 
     return-void
 .end method
@@ -361,11 +361,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    iget-object v0, p0, LJAVARuntime/PanelArea;->instance:Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    check-cast v0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
 
     return-void
 .end method

@@ -30,7 +30,7 @@
 
     check-cast p1, Lorg/blacksquircle/ui/editorkit/plugin/base/PluginSupplier;
 
-    invoke-static {v0, p1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a$a;->c(Landroid/content/Context;Lorg/blacksquircle/ui/editorkit/plugin/base/PluginSupplier;)Lvf/P0;
+    invoke-static {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a$a;->c(Landroid/content/Context;Lorg/blacksquircle/ui/editorkit/plugin/base/PluginSupplier;)Lvf/P0;
 
     move-result-object p1
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/ITsMagic/ModelImporter/NativeModelImporter;->cleanupAnimation(Lcom/engine/Engines/Engine/Animation/AnimationData;)V
+    value = Lorg/ITsMagic/ModelImporter/NativeModelImporter;->cleanupAnimation(Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Predicate<",
-        "Lcom/engine/Engines/Engine/Animation/Timeline;",
+        "Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;",
         ">;"
     }
 .end annotation
@@ -37,7 +37,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Animation/Timeline;)Z
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -50,25 +50,25 @@
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/Timeline;->i()LKc/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->i()LKc/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/Timeline;->d()LKc/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->d()LKc/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/Timeline;->e()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->e()Ljava/lang/String;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/Timeline;->j()Lcom/engine/Engines/Engine/Animation/c;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;->j()Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     move-result-object p1
 
@@ -100,9 +100,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Animation/Timeline;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;
 
-    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$j;->a(Lcom/engine/Engines/Engine/Animation/Timeline;)Z
+    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$j;->a(Lcom/itsmagic/engine/Engines/Engine/Animation/Timeline;)Z
 
     move-result p1
 

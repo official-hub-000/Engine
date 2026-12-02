@@ -5,7 +5,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lf7/b;->d(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    value = Lf7/b;->d(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "LZ5/c$m0<",
-        "Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;",
+        "Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;",
         ">;"
     }
 .end annotation
@@ -25,11 +25,11 @@
 # instance fields
 .field public final synthetic a:Lf7/b$z;
 
-.field public final synthetic b:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
 
 # direct methods
-.method public constructor <init>(Lf7/b$z;Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+.method public constructor <init>(Lf7/b$z;Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -44,7 +44,7 @@
 
     iput-object p1, p0, Lf7/b$t;->a:Lf7/b$z;
 
-    iput-object p2, p0, Lf7/b$t;->b:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iput-object p2, p0, Lf7/b$t;->b:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     invoke-direct {p0}, LZ5/c$m0;-><init>()V
 
@@ -63,7 +63,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -74,9 +74,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lf7/b$t;->b:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v0, p0, Lf7/b$t;->b:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->setNoiseType(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->setNoiseType(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;)V
 
     iget-object p1, p0, Lf7/b$t;->a:Lf7/b$z;
 
@@ -96,9 +96,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;
 
-    invoke-virtual {p0, p1}, Lf7/b$t;->d(Lcom/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;)V
+    invoke-virtual {p0, p1}, Lf7/b$t;->d(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/FastNoiseLite$NoiseType;)V
 
     return-void
 .end method

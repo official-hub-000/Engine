@@ -10,7 +10,7 @@
 .method public abstract dispatchTouchWhenOutSideRect()Z
 .end method
 
-.method public abstract getController()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+.method public abstract getController()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 .end method
 
 .method public abstract getControllerRect()Lma/b;

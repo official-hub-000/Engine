@@ -127,24 +127,24 @@
     return-void
 .end method
 
-.method public d()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.method public d()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
     .locals 1
 
     iget-object v0, p0, LU6/c$d;->a:LU6/c;
 
-    invoke-virtual {v0}, LU6/c;->q()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-virtual {v0}, LU6/c;->q()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public e()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public e()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
 
     iget-object v0, p0, LU6/c$d;->a:LU6/c;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getScreenPositionOfCursor()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getScreenPositionOfCursor()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
@@ -156,7 +156,7 @@
 
     iget-object v0, p0, LU6/c$d;->a:LU6/c;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getEditorView()Lorg/blacksquircle/ui/editorkit/widget/TextProcessor;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getEditorView()Lorg/blacksquircle/ui/editorkit/widget/TextProcessor;
 
     move-result-object v0
 
@@ -168,7 +168,7 @@
 
     iget-object v0, p0, LU6/c$d;->a:LU6/c;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getCursorPosition()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getCursorPosition()I
 
     move-result v0
 
@@ -192,7 +192,7 @@
 
     iget-object v0, p0, LU6/c$d;->a:LU6/c;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getText()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getText()Ljava/lang/String;
 
     move-result-object v0
 

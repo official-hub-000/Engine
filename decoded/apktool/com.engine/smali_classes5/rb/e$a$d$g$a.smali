@@ -65,7 +65,7 @@
 
     invoke-direct {v1, p0}, Lrb/e$a$d$g$a$a;-><init>(Lrb/e$a$d$g$a;)V
 
-    invoke-static {v0, p1, v1}, Lcom/engine/Activities/Editor/Utils/z;->c(Landroid/content/Context;Landroid/view/View;Lcom/engine/Activities/Editor/Utils/A;)V
+    invoke-static {v0, p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/z;->c(Landroid/content/Context;Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Utils/A;)V
 
     return-void
 .end method

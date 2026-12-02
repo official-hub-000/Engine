@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/ThreadLocal<",
-        "Lcom/engine/Engines/Engine/Color/ColorINT;",
+        "Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;",
         ">;"
     }
 .end annotation
@@ -33,12 +33,12 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     return-object v0
 .end method
@@ -46,7 +46,7 @@
 .method public bridge synthetic initialValue()Ljava/lang/Object;
     .locals 1
 
-    invoke-virtual {p0}, LO9/o$b;->a()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0}, LO9/o$b;->a()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 

@@ -16,13 +16,13 @@
 
 .field public b:I
 
-.field public c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
 .field public d:Lia/a$a;
 
 
 # direct methods
-.method public constructor <init>(LCc/h;ILcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
+.method public constructor <init>(LCc/h;ILcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -52,12 +52,12 @@
     iput p2, p0, Lia/a;->b:I
 
     .line 5
-    iput-object p3, p0, Lia/a;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iput-object p3, p0, Lia/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     return-void
 .end method
 
-.method public constructor <init>(LCc/h;ILcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;Lia/a$a;)V
+.method public constructor <init>(LCc/h;ILcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;Lia/a$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -87,7 +87,7 @@
     iput p2, p0, Lia/a;->b:I
 
     .line 10
-    iput-object p3, p0, Lia/a;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iput-object p3, p0, Lia/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     .line 11
     iput-object p4, p0, Lia/a;->d:Lia/a$a;

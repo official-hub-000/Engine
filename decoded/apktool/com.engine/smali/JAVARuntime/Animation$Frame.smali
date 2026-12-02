@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/Animation/Frame;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -44,16 +44,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 4
-    new-instance p1, Lcom/engine/Engines/Engine/Animation/Frame;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Animation/Frame;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;-><init>()V
 
-    iput-object p1, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iput-object p1, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     return-void
 .end method
 
-.method public constructor <init>(LJAVARuntime/Animation;Lcom/engine/Engines/Engine/Animation/Frame;)V
+.method public constructor <init>(LJAVARuntime/Animation;Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;)V
     .locals 0
     .annotation runtime LJAVARuntime/MethodArgs;
         value = {
@@ -81,7 +81,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p2, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iput-object p2, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     return-void
 .end method
@@ -93,9 +93,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->e()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->e()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
@@ -106,13 +106,13 @@
     return-object v0
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->e()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->e()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -124,9 +124,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->h()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->h()F
 
     move-result v0
 
@@ -149,9 +149,9 @@
     .annotation runtime LJAVARuntime/UnimplementedDoc;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->i()I
 
     move-result v0
 
@@ -163,9 +163,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->j()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->j()Ljava/lang/String;
 
     move-result-object v0
 
@@ -177,9 +177,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->k()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->k()I
 
     move-result v0
 
@@ -191,9 +191,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->l()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->l()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object v0
 
@@ -204,13 +204,13 @@
     return-object v0
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->l()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->l()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
 
     move-result-object v0
 
@@ -222,9 +222,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->n()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->n()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
@@ -235,13 +235,13 @@
     return-object v0
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->n()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->n()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -253,9 +253,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->o()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->o()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
@@ -266,13 +266,13 @@
     return-object v0
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/Frame;->o()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->o()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -298,7 +298,7 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     if-nez p1, :cond_0
 
@@ -307,10 +307,10 @@
     goto :goto_0
 
     :cond_0
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->u(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->u(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -334,9 +334,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->w(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->w(F)V
 
     return-void
 .end method
@@ -374,9 +374,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->x(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->x(I)V
 
     return-void
 .end method
@@ -400,9 +400,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->y(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->y(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -426,9 +426,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->z(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->z(I)V
 
     return-void
 .end method
@@ -452,7 +452,7 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     if-nez p1, :cond_0
 
@@ -461,10 +461,10 @@
     goto :goto_0
 
     :cond_0
-    iget-object p1, p1, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object p1, p1, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->B(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->B(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     return-void
 .end method
@@ -488,7 +488,7 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     if-nez p1, :cond_0
 
@@ -497,10 +497,10 @@
     goto :goto_0
 
     :cond_0
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->D(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->D(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -524,7 +524,7 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v0, p0, LJAVARuntime/Animation$Frame;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     if-nez p1, :cond_0
 
@@ -533,10 +533,10 @@
     goto :goto_0
 
     :cond_0
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->E(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->E(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method

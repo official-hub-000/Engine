@@ -57,19 +57,19 @@
         }
     .end annotation
 
-    const-class p1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    const-class p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/World/a;->k(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/World/a;->k(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
     if-eqz p1, :cond_0
 
     new-instance p3, Lt7/a$v$a;
 
-    invoke-direct {p3, p0, p1, p2}, Lt7/a$v$a;-><init>(Lt7/a$v;Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;Landroid/content/Context;)V
+    invoke-direct {p3, p0, p1, p2}, Lt7/a$v$a;-><init>(Lt7/a$v;Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;Landroid/content/Context;)V
 
     const-string p1, "Area settings"
 

@@ -42,10 +42,10 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -53,15 +53,15 @@
 
     iget-object v2, p0, Lf5/a$h;->a:Lf5/a;
 
-    invoke-static {v2}, Lf5/a;->o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v2}, Lf5/a;->o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
-    iget-boolean v2, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iget-boolean v2, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Z)Ljava/lang/StringBuilder;
 
@@ -73,12 +73,12 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -93,21 +93,21 @@
 
     iget-object v0, p0, Lf5/a$h;->a:Lf5/a;
 
-    invoke-static {v0}, Lf5/a;->o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v0}, Lf5/a;->o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
 
     invoke-virtual {p1}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result p1
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     :cond_0
     return-void

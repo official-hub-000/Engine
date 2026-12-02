@@ -1,5 +1,5 @@
 .class public Lb5/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -28,7 +28,7 @@
 
 .field public Y:F
 
-.field public Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+.field public Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
 .field public a0:Landroid/widget/TextView;
 
@@ -38,7 +38,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Activities/Editor/Extensions/CloudSync/a;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -53,7 +53,7 @@
 
     const-string v1, "Cloud sync"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
@@ -61,25 +61,25 @@
 
     const/4 v0, 0x0
 
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
-    iput-object p1, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iput-object p1, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     return-void
 .end method
 
-.method public static synthetic m1(Lb5/a;)Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+.method public static synthetic m1(Lb5/a;)Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
     .locals 0
 
-    iget-object p0, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object p0, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     return-object p0
 .end method
 
-.method public static synthetic n1(Lb5/a;Lcom/engine/Activities/Editor/Extensions/CloudSync/a;)Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+.method public static synthetic n1(Lb5/a;Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;)Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
     .locals 0
 
-    iput-object p1, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iput-object p1, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     return-object p1
 .end method
@@ -95,29 +95,29 @@
 .method private p1()V
     .locals 8
 
-    iget-object v0, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v0, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->A()Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->A()Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     move-result-object v0
 
-    iput-object v0, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iput-object v0, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     :cond_0
-    iget-object v0, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v0, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     if-nez v0, :cond_1
 
     return-void
 
     :cond_1
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->y()Lcom/engine/Activities/Editor/Extensions/CloudSync/Settings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->y()Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/Settings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Activities/Editor/Extensions/CloudSync/Settings;->enableCloudSync:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/Settings;->enableCloudSync:Z
 
     const/16 v1, 0x8
 
@@ -152,11 +152,11 @@
 
     check-cast v4, Lb5/b;
 
-    iget-object v5, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v5, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     iget-object v6, v4, Lb5/b;->a:Ld4/a;
 
-    invoke-virtual {v5, v6}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->C(Ld4/a;)Z
+    invoke-virtual {v5, v6}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->C(Ld4/a;)Z
 
     move-result v5
 
@@ -246,17 +246,17 @@
     move v3, v2
 
     :goto_3
-    iget-object v4, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v4, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
-    invoke-virtual {v4}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->n()I
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->n()I
 
     move-result v4
 
     if-ge v3, v4, :cond_a
 
-    iget-object v4, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v4, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
-    invoke-virtual {v4, v3}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->m(I)Ld4/a;
+    invoke-virtual {v4, v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->m(I)Ld4/a;
 
     move-result-object v4
 
@@ -320,23 +320,23 @@
 
     invoke-virtual {v0, v3}, Lu7/a;->o(Ljava/util/Comparator;)V
 
-    iget-object v0, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v0, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->z()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->z()I
 
     move-result v0
 
-    iget-object v3, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v3, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->n()I
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->n()I
 
     move-result v3
 
     sub-int/2addr v0, v3
 
-    iget-object v3, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v3, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->z()I
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->z()I
 
     move-result v3
 
@@ -394,7 +394,7 @@
     return-void
 .end method
 
-.method public static q1(Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static q1(Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -409,14 +409,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {v0, p0, p1}, Lb5/a;->r1(Lcom/engine/Activities/Editor/Extensions/CloudSync/a;Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, p0, p1}, Lb5/a;->r1(Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static r1(Lcom/engine/Activities/Editor/Extensions/CloudSync/a;Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static r1(Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -445,7 +445,7 @@
 .method public A0()Landroid/view/View;
     .locals 5
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c004d
 
@@ -483,7 +483,7 @@
 
     new-instance v3, Landroidx/recyclerview/widget/LinearLayoutManager;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
@@ -527,7 +527,7 @@
 
     new-instance v1, Lu7/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -560,14 +560,14 @@
     return-object v0
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 2
 
     new-instance v0, Lb5/a;
 
-    iget-object v1, p0, Lb5/a;->Z:Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    iget-object v1, p0, Lb5/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
-    invoke-direct {v0, v1}, Lb5/a;-><init>(Lcom/engine/Activities/Editor/Extensions/CloudSync/a;)V
+    invoke-direct {v0, v1}, Lb5/a;-><init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;)V
 
     return-object v0
 .end method
@@ -575,7 +575,7 @@
 .method public k1()V
     .locals 2
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
 
     iget v0, p0, Lb5/a;->Y:F
 
@@ -612,7 +612,7 @@
 .method public l1()V
     .locals 0
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->l1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->l1()V
 
     invoke-direct {p0}, Lb5/a;->p1()V
 

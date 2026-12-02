@@ -54,11 +54,11 @@
 
     iget-object v0, v0, LD5/b$e;->a:LD5/b;
 
-    invoke-static {v0}, LD5/b;->H(LD5/b;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/b;->H(LD5/b;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->levelHeight:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->levelHeight:F
 
     return-void
 .end method
@@ -70,11 +70,11 @@
 
     iget-object v0, v0, LD5/b$e;->a:LD5/b;
 
-    invoke-static {v0}, LD5/b;->H(LD5/b;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/b;->H(LD5/b;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->levelHeight:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->levelHeight:F
 
     return v0
 .end method
@@ -86,11 +86,11 @@
 
     iget-object v0, v0, LD5/b$e;->a:LD5/b;
 
-    invoke-static {v0}, LD5/b;->H(LD5/b;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/b;->H(LD5/b;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLevelHeightMaxSliderValue()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLevelHeightMaxSliderValue()F
 
     move-result v0
 
@@ -104,11 +104,11 @@
 
     iget-object v0, v0, LD5/b$e;->a:LD5/b;
 
-    invoke-static {v0}, LD5/b;->H(LD5/b;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/b;->H(LD5/b;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLevelHeightMinSliderValue()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLevelHeightMinSliderValue()F
 
     move-result v0
 

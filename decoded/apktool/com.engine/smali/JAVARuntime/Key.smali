@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient key:Lcom/engine/Engines/Input/Key;
+.field public transient key:Lcom/itsmagic/engine/Engines/Input/Key;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -21,7 +21,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Input/Key;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Input/Key;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -39,22 +39,22 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Key;->key:Lcom/engine/Engines/Input/Key;
+    iput-object p1, p0, LJAVARuntime/Key;->key:Lcom/itsmagic/engine/Engines/Input/Key;
 
     .line 4
-    invoke-virtual {p1}, Lcom/engine/Engines/Input/Key;->getName()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Input/Key;->getName()Ljava/lang/String;
 
     move-result-object p1
 
     iput-object p1, p0, LJAVARuntime/Key;->name:Ljava/lang/String;
 
     .line 5
-    iget-object p1, p0, LJAVARuntime/Key;->key:Lcom/engine/Engines/Input/Key;
+    iget-object p1, p0, LJAVARuntime/Key;->key:Lcom/itsmagic/engine/Engines/Input/Key;
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Input/Key;->l(LJAVARuntime/Key;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Input/Key;->l(LJAVARuntime/Key;)V
 
     return-void
 .end method
@@ -80,7 +80,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     if-eqz p1, :cond_0
 
@@ -88,14 +88,14 @@
     iput-object p1, p0, LJAVARuntime/Key;->name:Ljava/lang/String;
 
     .line 9
-    invoke-static {p1}, LAc/a;->E(Ljava/lang/String;)Lcom/engine/Engines/Input/Key;
+    invoke-static {p1}, LAc/a;->E(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object p1
 
-    iput-object p1, p0, LJAVARuntime/Key;->key:Lcom/engine/Engines/Input/Key;
+    iput-object p1, p0, LJAVARuntime/Key;->key:Lcom/itsmagic/engine/Engines/Input/Key;
 
     .line 10
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Input/Key;->l(LJAVARuntime/Key;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Input/Key;->l(LJAVARuntime/Key;)V
 
     return-void
 
@@ -110,18 +110,18 @@
     throw p1
 .end method
 
-.method private syncKey()Lcom/engine/Engines/Input/Key;
+.method private syncKey()Lcom/itsmagic/engine/Engines/Input/Key;
     .locals 1
 
     iget-object v0, p0, LJAVARuntime/Key;->name:Ljava/lang/String;
 
-    invoke-static {v0}, LAc/a;->E(Ljava/lang/String;)Lcom/engine/Engines/Input/Key;
+    invoke-static {v0}, LAc/a;->E(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object v0
 
-    iput-object v0, p0, LJAVARuntime/Key;->key:Lcom/engine/Engines/Input/Key;
+    iput-object v0, p0, LJAVARuntime/Key;->key:Lcom/itsmagic/engine/Engines/Input/Key;
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Input/Key;->l(LJAVARuntime/Key;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Input/Key;->l(LJAVARuntime/Key;)V
 
     return-object v0
 .end method
@@ -141,11 +141,11 @@
         value = "Retorna o nome da Key."
     .end annotation
 
-    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/engine/Engines/Input/Key;
+    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Input/Key;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Input/Key;->getName()Ljava/lang/String;
 
     move-result-object v0
 
@@ -165,11 +165,11 @@
         value = "Verifica se a Key acabou de ser pressionada. Retorna verdadeiro apenas no primeiro quadro em que ela foi pressionada."
     .end annotation
 
-    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/engine/Engines/Input/Key;
+    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Input/Key;->f()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Input/Key;->f()Z
 
     move-result v0
 
@@ -189,11 +189,11 @@
         value = "Verifica se a Key est\u00e1 sendo mantida pressionada. Retorna verdadeiro em todos os quadros enquanto ela permanecer pressionada."
     .end annotation
 
-    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/engine/Engines/Input/Key;
+    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Input/Key;->g()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Input/Key;->g()Z
 
     move-result v0
 
@@ -213,11 +213,11 @@
         value = "Verifica se a Key acabou de ser liberada. Retorna verdadeiro apenas no primeiro quadro ap\u00f3s ela ser liberada."
     .end annotation
 
-    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/engine/Engines/Input/Key;
+    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Input/Key;->h()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Input/Key;->h()Z
 
     move-result v0
 
@@ -249,11 +249,11 @@
         }
     .end annotation
 
-    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/engine/Engines/Input/Key;
+    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Input/Key;->i(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Input/Key;->i(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -283,11 +283,11 @@
         }
     .end annotation
 
-    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/engine/Engines/Input/Key;
+    invoke-direct {p0}, LJAVARuntime/Key;->syncKey()Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Input/Key;->a(Ljava/lang/Object;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Input/Key;->a(Ljava/lang/Object;)V
 
     return-void
 .end method

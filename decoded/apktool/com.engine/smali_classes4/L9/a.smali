@@ -392,7 +392,7 @@
     throw p1
 .end method
 
-.method public l(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LM9/a;
+.method public l(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)LM9/a;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -427,7 +427,7 @@
 
     check-cast v2, LM9/a;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->h()LKc/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->h()LKc/b;
 
     move-result-object v3
 
@@ -489,7 +489,7 @@
 
     if-eqz p1, :cond_3
 
-    const-string p1, "ITsMagic terrain data file"
+    const-string p1, "Engine terrain data file"
 
     invoke-virtual {v0, p1}, LEb/b;->c(Ljava/lang/String;)V
 
@@ -503,11 +503,11 @@
 
     const-string v2, "table"
 
-    invoke-virtual {p1}, LO9/f;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p1}, LO9/f;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object p1
 
-    invoke-virtual {v0, v2, p1}, LEb/b;->a(Ljava/lang/String;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, v2, p1}, LEb/b;->a(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     :cond_0
     :goto_0
@@ -527,7 +527,7 @@
 
     check-cast p1, LM9/a;
 
-    invoke-virtual {p1}, LM9/a;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p1}, LM9/a;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v2
 
@@ -555,7 +555,7 @@
 
     move-result-object p1
 
-    invoke-virtual {v0, p1, v2}, LEb/b;->a(Ljava/lang/String;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v0, p1, v2}, LEb/b;->a(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     :cond_1
     add-int/lit8 v1, v1, 0x1
@@ -633,7 +633,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;",
             ">;I)Z"
         }
     .end annotation
@@ -657,7 +657,7 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
     move v5, v0
 
@@ -678,7 +678,7 @@
 
     check-cast v6, LM9/a;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->h()LKc/b;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->h()LKc/b;
 
     move-result-object v7
 
@@ -698,7 +698,7 @@
     :cond_1
     new-instance v2, LM9/a;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->h()LKc/b;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->h()LKc/b;
 
     move-result-object v3
 
@@ -748,13 +748,13 @@
 
     move-result-object v6
 
-    check-cast v6, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    check-cast v6, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
     invoke-virtual {v3}, LM9/a;->d()LKc/b;
 
     move-result-object v7
 
-    invoke-virtual {v6, v7}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->b(LKc/b;)Z
+    invoke-virtual {v6, v7}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->b(LKc/b;)Z
 
     move-result v6
 

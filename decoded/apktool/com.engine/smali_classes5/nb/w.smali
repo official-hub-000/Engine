@@ -2536,7 +2536,7 @@
 
     :catch_0
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -2552,7 +2552,7 @@
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method

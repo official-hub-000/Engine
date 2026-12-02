@@ -19,7 +19,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;",
             ">;"
         }
     .end annotation
@@ -29,7 +29,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -61,7 +61,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -104,7 +104,7 @@
     throw p0
 .end method
 
-.method public static b(I)Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+.method public static b(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -124,7 +124,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     monitor-exit v0
 
@@ -140,7 +140,7 @@
     throw p0
 .end method
 
-.method public static c(I)Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+.method public static c(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -157,7 +157,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     return-object p0
 .end method
@@ -200,7 +200,7 @@
     return v0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)Z
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -255,7 +255,7 @@
     return-void
 .end method
 
-.method public static h(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+.method public static h(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

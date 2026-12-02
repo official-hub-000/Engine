@@ -60,11 +60,11 @@
 
     iget-object p1, p1, LW5/c$c;->b:LW5/d;
 
-    iget-object p1, p1, LW5/d;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object p1, p1, LW5/d;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object p1
 

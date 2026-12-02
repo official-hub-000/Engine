@@ -43,7 +43,7 @@
     .end annotation
 .end method
 
-.method public abstract c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+.method public abstract c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

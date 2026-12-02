@@ -45,7 +45,7 @@
 .method public run()V
     .locals 2
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
@@ -53,7 +53,7 @@
 
     invoke-direct {v1}, LQ5/n;-><init>()V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     return-void
 .end method

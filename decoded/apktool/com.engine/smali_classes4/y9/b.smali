@@ -18,7 +18,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             "Ly9/a;",
             ">;"
         }
@@ -156,9 +156,9 @@
     goto :goto_2
 
     :cond_2
-    iget-object v5, v4, Ly9/a$a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v5, v4, Ly9/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/Vector/Vector3;->B0()I
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->B0()I
 
     move-result v5
 
@@ -175,9 +175,9 @@
 
     if-eqz v7, :cond_3
 
-    iget-object v7, v7, Ly9/a$a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v7, v7, Ly9/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->B0()I
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->B0()I
 
     move-result v7
 
@@ -251,7 +251,7 @@
     :cond_0
     if-eqz p1, :cond_3
 
-    iget-object v0, p1, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p1, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_2
 
@@ -354,17 +354,17 @@
 
     if-eqz v2, :cond_1
 
-    iget-object v3, v2, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v3, v2, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v3}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v3}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v3
 
     if-eqz v3, :cond_1
 
-    iget-object v2, v2, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, v2, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v2, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->S(Ljava/lang/String;)Z
+    invoke-virtual {v2, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->S(Ljava/lang/String;)Z
 
     move-result v2
 
@@ -430,7 +430,7 @@
     return v0
 .end method
 
-.method public f(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ly9/a;
+.method public f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ly9/a;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -507,7 +507,7 @@
     return v0
 .end method
 
-.method public h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -555,7 +555,7 @@
     return-void
 .end method
 
-.method public i(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public i(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -595,7 +595,7 @@
 
     check-cast v2, Ly9/a;
 
-    invoke-virtual {p1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->onCollision(Ly9/a;)V
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->onCollision(Ly9/a;)V
 
     add-int/lit8 v1, v1, 0x1
 
@@ -621,7 +621,7 @@
 
     check-cast v2, Ly9/a;
 
-    invoke-virtual {p1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->onCollisionEnter(Ly9/a;)V
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->onCollisionEnter(Ly9/a;)V
 
     add-int/lit8 v1, v1, 0x1
 
@@ -645,7 +645,7 @@
 
     check-cast v1, Ly9/a;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->onCollisionStop(Ly9/a;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->onCollisionStop(Ly9/a;)V
 
     add-int/lit8 v0, v0, 0x1
 
@@ -655,7 +655,7 @@
     return-void
 .end method
 
-.method public j(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public j(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -716,7 +716,7 @@
 
     iget-object v2, p0, Ly9/b;->b:Ljava/util/Map;
 
-    iget-object v3, v1, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v3, v1, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-interface {v2, v3}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -763,7 +763,7 @@
 
     iget-object v1, p0, Ly9/b;->b:Ljava/util/Map;
 
-    iget-object v2, v0, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, v0, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-interface {v1, v2, v0}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 

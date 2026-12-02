@@ -15,13 +15,13 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
 .field public b:I
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,7 +36,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LPc/b$a;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p1, p0, LPc/b$a;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     iput p2, p0, LPc/b$a;->b:I
 
@@ -45,10 +45,10 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.method public a()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
     .locals 1
 
-    iget-object v0, p0, LPc/b$a;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LPc/b$a;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     return-object v0
 .end method

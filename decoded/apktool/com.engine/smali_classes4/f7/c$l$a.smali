@@ -61,11 +61,11 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {p1, p5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {p1, p5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result p2
 
@@ -78,15 +78,15 @@
     return p5
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result p2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result p4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
@@ -120,9 +120,9 @@
 
     const/high16 p2, 0x3f800000    # 1.0f
 
-    invoke-virtual {p1, p3, p2, p2, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {p1, p3, p2, p2, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     return p1
 

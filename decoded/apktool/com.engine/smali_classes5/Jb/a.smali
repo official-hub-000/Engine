@@ -54,7 +54,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;)V
+.method public static a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -72,7 +72,7 @@
     monitor-enter v0
 
     :try_start_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;->y()J
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;->y()J
 
     move-result-wide v1
 
@@ -80,7 +80,7 @@
 
     new-instance v4, LJb/a$a;
 
-    invoke-direct {v4, p0}, LJb/a$a;-><init>(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;)V
+    invoke-direct {v4, p0}, LJb/a$a;-><init>(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;)V
 
     invoke-virtual {v3, v1, v2, v4}, Loe/X;->tb(JLjava/lang/Object;)Ljava/lang/Object;
 
@@ -98,7 +98,7 @@
     throw p0
 .end method
 
-.method public static b(J)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+.method public static b(J)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -124,7 +124,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, LJb/a$a;->a()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+    invoke-virtual {p0}, LJb/a$a;->a()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
 
     move-result-object p0
 

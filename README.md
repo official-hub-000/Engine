@@ -1,13 +1,13 @@
 # Engine — Android 3D Game Engine (rebranded clone)
 
-This repository is a **complete, rebrandable clone** of the *ITsMagic Engine 2.0*
+This repository is a **complete, rebrandable clone** of the *Engine 2.0*
 Android app, rebuilt under the branding **Engine** with Android package name
 **`com.engine`**.
 
 - **App name:** `Engine`
 - **Package (applicationId):** `com.engine`
-- **Companion / vision package:** `com.engine.vision`
-- **Internal namespace:** `com.engine.*` (was `com.itsmagic.engine.*`)
+- **Companion / vision package:** `com.itsmagic.vision` (not part of this build)
+- **Internal namespace:** `com.itsmagic.engine.*` (kept original — see below)
 - **Version:** `B2.2026.05f8` (code `2107`), minSdk `26` / targetSdk `36`
 
 The source was obtained by fully decoding the original XAPK (apktool decode of
@@ -26,11 +26,16 @@ required to rebuild — the original signing keys were withheld (see
 | Shaders (GLSL/PBR/IBL/post-process/Vulkan) | `shaders/` + `decoded/.../assets/Engine/...` | source present |
 | Original XAPK reference | `original/` (splits are LFS pointers; manifest is metadata) | reference |
 
-The `decoded/apktool/` trees are **already rebranded** to `com.engine` /
-`Engine` (package references, app label, provider authority, permissions, the
-internal `com.engine` namespace, and user-facing brand text). The third-party
-class references (e.g. `org.ITsMagic.Atlas`) are intentionally left untouched —
-they are a different library namespace, not the app package.
+The `decoded/apktool/` trees are **rebranded the JNI-safe way**: the installer
+identity is `com.engine` (manifest `package` attr, provider authorities) and
+all user-facing text says **Engine**, while the Java/smali code package stays
+`com.itsmagic.engine.*` — exactly as compiled into the native `.so`
+libraries. Renaming Java classes would break every JNI binding (the native
+libs export `Java_com_itsmagic_engine_...` symbols and call
+`FindClass("com/itsmagic/engine/...")`), which is invisible to users. The
+third-party class references (e.g. `org.itsmagic.Atlas`-style namespaces) are
+intentionally left untouched — they are a different library namespace, not
+the app package.
 
 ## Splits
 
@@ -87,13 +92,16 @@ Outputs land in `build/`:
 - `build/signed/*.apk` — the individual signed splits.
 
 The signing key is generated at build time and never reuses the original
-ItsMagic key.
+Engine key.
 
 ## Re-running the rebrand
 
-`scripts/rebrand.py` performs the package + brand transformation and is
-idempotent. The decoded trees in this repo are already rebranded, so you only
-need to run it again if you re-import the original source.
+`scripts/rebrand-v2.sh` (JNI-safe v2) applies the appId + brand-only
+transformation and is idempotent; `scripts/rebrand.py` is the legacy v1
+that also renamed the smali code package — do **not** use v1 on these trees
+(it breaks JNI bindings against the native libraries). The decoded trees in
+this repo are already rebranded, so you only need to run v2 again if you
+re-import the original source.
 
 ## Shader / rendering features present
 

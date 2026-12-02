@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public static a(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -33,23 +33,23 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "Landroid/content/Context;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, p2, p3, v0}, LH5/c;->b(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LH5/a;)V
+    invoke-static {p0, p1, p2, p3, v0}, LH5/c;->b(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LH5/a;)V
 
     return-void
 .end method
 
-.method public static b(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LH5/a;)V
+.method public static b(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LH5/a;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -72,11 +72,11 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "Landroid/content/Context;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "LH5/a;",
             ")V"
         }
@@ -94,12 +94,12 @@
 
     move-object v5, p4
 
-    invoke-static/range {v0 .. v5}, LH5/c;->c(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;ZLH5/a;)V
+    invoke-static/range {v0 .. v5}, LH5/c;->c(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;ZLH5/a;)V
 
     return-void
 .end method
 
-.method public static c(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;ZLH5/a;)V
+.method public static c(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;ZLH5/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -124,11 +124,11 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "Landroid/content/Context;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Z",
             "LH5/a;",
             ")V"
@@ -137,34 +137,34 @@
 
     if-nez p5, :cond_0
 
-    invoke-static {p0, p2, p3}, LH5/c;->g(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-static {p0, p2, p3}, LH5/c;->g(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-interface {p5, p0, p1, p2, p3}, LH5/a;->a(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-interface {p5, p0, p1, p2, p3}, LH5/a;->a(Ljava/util/List;Landroid/content/Context;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     :goto_0
     if-eqz p4, :cond_1
 
-    invoke-static {p0, p2, p3, p1}, LH5/c;->j(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+    invoke-static {p0, p2, p3, p1}, LH5/c;->j(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
 
-    invoke-static {p0, p2, p3, p1}, LH5/c;->k(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+    invoke-static {p0, p2, p3, p1}, LH5/c;->k(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
 
-    invoke-static {p0, p2, p3, p1}, LH5/c;->d(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+    invoke-static {p0, p2, p3, p1}, LH5/c;->d(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
 
-    invoke-static {p0, p2, p3, p1}, LH5/c;->l(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+    invoke-static {p0, p2, p3, p1}, LH5/c;->l(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
 
-    invoke-static {p0, p2, p3, p1}, LH5/c;->n(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+    invoke-static {p0, p2, p3, p1}, LH5/c;->n(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
 
-    invoke-static {p0, p2, p3, p1}, LH5/c;->m(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+    invoke-static {p0, p2, p3, p1}, LH5/c;->m(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
 
     :cond_1
-    invoke-static {p0, p2, p3}, LH5/c;->f(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-static {p0, p2, p3}, LH5/c;->f(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    invoke-static {p0, p2, p3, p1}, LH5/c;->h(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+    invoke-static {p0, p2, p3, p1}, LH5/c;->h(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
 
-    invoke-static {p0, p2, p3}, LH5/c;->i(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-static {p0, p2, p3}, LH5/c;->i(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     const/4 p1, 0x0
 
@@ -179,11 +179,11 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     const/4 p3, 0x1
 
-    invoke-virtual {p2, p3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D1(Z)V
+    invoke-virtual {p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D1(Z)V
 
     add-int/lit8 p1, p1, 0x1
 
@@ -193,7 +193,7 @@
     return-void
 .end method
 
-.method public static d(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+.method public static d(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -214,10 +214,10 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Landroid/content/Context;",
             ")V"
         }
@@ -227,7 +227,7 @@
 
     invoke-direct {p3}, Ll5/a;-><init>()V
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v0, 0x41
 
@@ -235,7 +235,7 @@
 
     const/16 v2, 0xe8
 
-    invoke-direct {v5, v2, v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v2, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lp5/a;
 
@@ -257,13 +257,13 @@
 
     move-object v9, p3
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object v0
 
-    iput-object v0, p1, LH5/d;->o:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object v0, p1, LH5/d;->o:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v0, 0xbd
 
@@ -271,7 +271,7 @@
 
     const/16 v2, 0x44
 
-    invoke-direct {v5, v2, v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v2, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lp5/b;
 
@@ -287,13 +287,13 @@
 
     move-object v2, p2
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object v0
 
-    iput-object v0, p1, LH5/d;->p:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object v0, p1, LH5/d;->p:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v0, 0x97
 
@@ -301,7 +301,7 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v5, v2, v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v2, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lp5/c;
 
@@ -317,16 +317,16 @@
 
     move-object v2, p2
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p0
 
-    iput-object p0, p1, LH5/d;->q:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p0, p1, LH5/d;->q:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     return-void
 .end method
 
-.method public static e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+.method public static e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
     .locals 17
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -359,23 +359,23 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Ljava/lang/String;",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Color/ColorINT;",
+            "Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;",
             "Z",
             "Ljava/lang/String;",
             "Lo5/a;",
             "Ll5/b;",
             ")",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;"
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;"
         }
     .end annotation
 
-    new-instance v6, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     sget-object v2, Ljava/lang/Boolean;->TRUE:Ljava/lang/Boolean;
 
@@ -389,13 +389,13 @@
 
     move-object/from16 v1, p3
 
-    invoke-direct/range {v0 .. v5}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>(Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ZZ)V
+    invoke-direct/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>(Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;ZZ)V
 
-    new-instance v7, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    new-instance v7, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-object/from16 v0, p1
 
-    iget-object v1, v0, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object v1, v0, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
     move-object v0, v7
 
@@ -407,37 +407,37 @@
 
     move-object/from16 v5, p9
 
-    invoke-direct/range {v0 .. v5}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;Lo5/a;Ll5/b;)V
+    invoke-direct/range {v0 .. v5}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;Lo5/a;Ll5/b;)V
 
-    new-instance v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v3, 0x40400000    # 3.0f
 
     const/4 v4, 0x0
 
-    invoke-direct {v2, v4, v3, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v4, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    new-instance v3, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v3, v4, v4, v4}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFF)V
+    invoke-direct {v3, v4, v4, v4}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFF)V
 
-    new-instance v5, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v8, 0x3f800000    # 1.0f
 
-    invoke-direct {v5, v8}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
+    invoke-direct {v5, v8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
 
-    sget-object v8, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v8, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
-    invoke-direct {v1, v2, v3, v5, v8}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-direct {v1, v2, v3, v5, v8}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
     const/4 v2, 0x2
 
-    new-array v2, v2, [Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    new-array v2, v2, [Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     const/4 v3, 0x0
 
@@ -447,29 +447,29 @@
 
     aput-object v7, v2, v5
 
-    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;[Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;[Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v2, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v6, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v6, v4, v4, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v6, v4, v4, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    new-instance v9, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v9, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v9, v4, v4, v4}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFF)V
+    invoke-direct {v9, v4, v4, v4}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFF)V
 
-    new-instance v4, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v10, 0x3f000000    # 0.5f
 
-    invoke-direct {v4, v10}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
+    invoke-direct {v4, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
 
-    invoke-direct {v2, v6, v9, v4, v8}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-direct {v2, v6, v9, v4, v8}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
-    new-instance v4, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/MRToGizmo;
+    new-instance v4, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/MRToGizmo;
 
     const/4 v13, 0x1
 
@@ -483,15 +483,15 @@
 
     move-object/from16 v16, p7
 
-    invoke-direct/range {v11 .. v16}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/MRToGizmo;-><init>(Ljava/lang/String;ZZLcom/engine/Engines/Engine/Color/ColorINT;Ljava/lang/String;)V
+    invoke-direct/range {v11 .. v16}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/MRToGizmo;-><init>(Ljava/lang/String;ZZLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Ljava/lang/String;)V
 
-    new-array v5, v5, [Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    new-array v5, v5, [Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     aput-object v4, v5, v3
 
-    invoke-direct {v1, v2, v5}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;[Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {v1, v2, v5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;[Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->B(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-object/from16 v1, p0
 
@@ -500,7 +500,7 @@
     return-object v7
 .end method
 
-.method public static f(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public static f(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -519,91 +519,91 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v3, -0x3f800000    # -4.0f
 
     const/4 v4, 0x0
 
-    invoke-direct {v2, v4, v4, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v4, v4, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    sget-object v3, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
-    invoke-direct {v1, v2, v3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-direct {v1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
     const-string v2, "EditorAxisCube"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
 
-    new-instance v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;
+    new-instance v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;
 
-    invoke-direct {v1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;-><init>()V
 
-    iput-object v1, p1, LH5/d;->M:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;
+    iput-object v1, p1, LH5/d;->M:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v2, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v5, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
+    invoke-direct {v5, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
 
-    invoke-direct {v2, v5, v3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-direct {v2, v5, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
     const-string v4, "AxisCubeCameraAngler"
 
-    invoke-direct {v1, v4, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+    invoke-direct {v1, v4, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object v2
 
     invoke-interface {v2, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    new-instance v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v2, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v4, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const v5, -0x39e3c800    # -9998.0f
 
     const v6, -0x39e3c000    # -10000.0f
 
-    invoke-direct {v4, v6, v5, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v4, v6, v5, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v2, v4, v3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-direct {v2, v4, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
     const-string v3, "AxisCubeCameraParent"
 
-    invoke-direct {v0, v3, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+    invoke-direct {v0, v3, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
 
-    new-instance v2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCube;
+    new-instance v2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCube;
 
-    iget-object v3, p1, LH5/d;->M:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;
+    iget-object v3, p1, LH5/d;->M:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;
 
-    invoke-direct {v2, v3, p2}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCube;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v2, v3, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCube;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCubeCamera;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    iput-object v2, p1, LH5/d;->N:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCube;
+    iput-object v2, p1, LH5/d;->N:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/AxisCube;
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object p1
 
@@ -614,7 +614,7 @@
     return-void
 .end method
 
-.method public static g(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public static g(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 17
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -633,10 +633,10 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -645,45 +645,45 @@
 
     move-object/from16 v1, p2
 
-    new-instance v2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;
+    new-instance v2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;
 
-    invoke-direct {v2, v1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v2, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    new-instance v3, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DSlideController;
+    new-instance v3, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DSlideController;
 
-    invoke-direct {v3, v1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DSlideController;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v3, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DSlideController;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    new-instance v4, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DPinch;
+    new-instance v4, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DPinch;
 
-    invoke-direct {v4, v1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DPinch;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v4, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DPinch;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    new-instance v5, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DZoom;
+    new-instance v5, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DZoom;
 
-    invoke-direct {v5, v4, v1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DZoom;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DPinch;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v5, v4, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DZoom;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DPinch;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    iput-object v5, v0, LH5/d;->O:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DZoom;
+    iput-object v5, v0, LH5/d;->O:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DZoom;
 
-    new-instance v6, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v7, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v7, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v8, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v8, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v9, -0x3f200000    # -7.0f
 
     const/4 v10, 0x0
 
-    invoke-direct {v8, v10, v10, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v8, v10, v10, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    sget-object v9, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v9, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
-    invoke-direct {v7, v8, v9}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-direct {v7, v8, v9}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
     const-string v8, "Main Camera"
 
-    invoke-direct {v6, v8, v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+    invoke-direct {v6, v8, v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
 
-    new-instance v7, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    new-instance v7, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
     const/4 v15, 0x0
 
@@ -697,83 +697,83 @@
 
     move-object v11, v7
 
-    invoke-direct/range {v11 .. v16}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;-><init>(FFFZI)V
+    invoke-direct/range {v11 .. v16}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;-><init>(FFFZI)V
 
-    iput-object v7, v0, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iput-object v7, v0, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
-    iput-object v6, v7, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v6, v7, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v6, v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v6, v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    new-instance v7, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v7, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v8, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v8, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v9, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v9, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v9, v10, v10, v10}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v9, v10, v10, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v8, v9}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v8, v9}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const-string v9, "cameraAngler"
 
-    invoke-direct {v7, v9, v8}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+    invoke-direct {v7, v9, v8}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
 
-    new-instance v8, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DVerticalSlide;
+    new-instance v8, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DVerticalSlide;
 
-    invoke-direct {v8, v2, v3, v1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DVerticalSlide;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DSlideController;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v8, v2, v3, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DVerticalSlide;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DSlideController;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    invoke-virtual {v7, v8}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v7, v8}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object v8
 
     invoke-interface {v8, v6}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    new-instance v6, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v8, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v8, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v9, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v9, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v11, 0x40000000    # 2.0f
 
-    invoke-direct {v9, v10, v11, v10}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v9, v10, v11, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v8, v9}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v8, v9}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const-string v9, "cameraParent"
 
-    invoke-direct {v6, v9, v8}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+    invoke-direct {v6, v9, v8}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
 
-    new-instance v8, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DHorizontalSlide;
+    new-instance v8, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DHorizontalSlide;
 
-    invoke-direct {v8, v2, v3, v1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DHorizontalSlide;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DSlideController;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v8, v2, v3, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DHorizontalSlide;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DSlideController;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    invoke-virtual {v6, v8}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v6, v8}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v6, v5}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v6, v5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v6, v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v6, v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v6, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v6, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v6, v3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v6, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    new-instance v3, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DMoviments;
+    new-instance v3, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DMoviments;
 
-    invoke-direct {v3, v2, v1, v5}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DMoviments;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DZoom;)V
+    invoke-direct {v3, v2, v1, v5}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DMoviments;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DTwoFingerSlide;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/RTS3DCamera/RTS3DZoom;)V
 
-    invoke-virtual {v6, v3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v6, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object v1
 
     invoke-interface {v1, v7}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iput-object v6, v0, LH5/d;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v6, v0, LH5/d;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-object/from16 v0, p0
 
@@ -782,7 +782,7 @@
     return-void
 .end method
 
-.method public static h(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+.method public static h(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -803,10 +803,10 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Landroid/content/Context;",
             ")V"
         }
@@ -816,56 +816,56 @@
 
     invoke-direct {p3}, Lx5/a;-><init>()V
 
-    new-instance v0, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;
 
-    iget-object v1, p1, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object v1, p1, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
-    invoke-direct {v0, v1, p2, p3}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ll5/b;)V
+    invoke-direct {v0, v1, p2, p3}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ll5/b;)V
 
-    new-instance p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance p3, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v2, 0x40400000    # 3.0f
 
     const/4 v3, 0x0
 
-    invoke-direct {v1, v3, v2, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v1, v3, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    new-instance v2, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v2, v3, v3, v3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFF)V
+    invoke-direct {v2, v3, v3, v3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFF)V
 
-    new-instance v3, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v4, 0x3f800000    # 1.0f
 
-    invoke-direct {v3, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
+    invoke-direct {v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(F)V
 
-    sget-object v4, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
-    invoke-direct {p3, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-direct {p3, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
     const/4 v1, 0x1
 
-    new-array v1, v1, [Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    new-array v1, v1, [Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     const/4 v2, 0x0
 
     aput-object v0, v1, v2
 
-    invoke-direct {p2, p3, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;[Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;[Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     invoke-interface {p0, p2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iput-object v0, p1, LH5/d;->c:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;
+    iput-object v0, p1, LH5/d;->c:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;
 
     return-void
 .end method
 
-.method public static i(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public static i(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -884,44 +884,44 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    sget-object v3, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
-    invoke-direct {v1, v2, v3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
+    invoke-direct {v1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;)V
 
     const-string v2, "PivotGizmoObject"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)V
 
-    new-instance v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/PivotGizmo;
+    new-instance v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/PivotGizmo;
 
-    invoke-direct {v1, p2}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/PivotGizmo;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v1, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/PivotGizmo;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    iput-object v1, p1, LH5/d;->d:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/PivotGizmo;
+    iput-object v1, p1, LH5/d;->d:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/PivotGizmo;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     return-void
 .end method
 
-.method public static j(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+.method public static j(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -942,16 +942,16 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Landroid/content/Context;",
             ")V"
         }
     .end annotation
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x41
 
@@ -959,7 +959,7 @@
 
     const/16 v1, 0xe8
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lq5/a;
 
@@ -983,13 +983,13 @@
 
     move-object v2, p2
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->e:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0xbd
 
@@ -997,7 +997,7 @@
 
     const/16 v1, 0x44
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lq5/b;
 
@@ -1015,13 +1015,13 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->f:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->f:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x97
 
@@ -1029,7 +1029,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lq5/c;
 
@@ -1047,16 +1047,16 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p0
 
-    iput-object p0, p1, LH5/d;->g:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p0, p1, LH5/d;->g:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     return-void
 .end method
 
-.method public static k(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+.method public static k(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1077,16 +1077,16 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Landroid/content/Context;",
             ")V"
         }
     .end annotation
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x41
 
@@ -1094,7 +1094,7 @@
 
     const/16 v1, 0xe8
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lr5/c;
 
@@ -1118,13 +1118,13 @@
 
     move-object v2, p2
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->l:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->l:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0xbd
 
@@ -1132,7 +1132,7 @@
 
     const/16 v1, 0x44
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lr5/d;
 
@@ -1150,13 +1150,13 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->m:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->m:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x97
 
@@ -1164,7 +1164,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lr5/e;
 
@@ -1182,16 +1182,16 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p0
 
-    iput-object p0, p1, LH5/d;->n:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p0, p1, LH5/d;->n:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     return-void
 .end method
 
-.method public static l(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+.method public static l(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1212,20 +1212,20 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Landroid/content/Context;",
             ")V"
         }
     .end annotation
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0xdc
 
-    invoke-direct {v5, p3, p3, p3}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, p3, p3, p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Ls5/a;
 
@@ -1249,13 +1249,13 @@
 
     move-object v2, p2
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->h:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->h:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x41
 
@@ -1263,7 +1263,7 @@
 
     const/16 v1, 0xe8
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Ls5/b;
 
@@ -1281,13 +1281,13 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->i:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->i:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0xbd
 
@@ -1295,7 +1295,7 @@
 
     const/16 v1, 0x44
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Ls5/c;
 
@@ -1313,13 +1313,13 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->j:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->j:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x97
 
@@ -1327,7 +1327,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Ls5/d;
 
@@ -1345,16 +1345,16 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p0
 
-    iput-object p0, p1, LH5/d;->k:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p0, p1, LH5/d;->k:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     return-void
 .end method
 
-.method public static m(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+.method public static m(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1375,18 +1375,18 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Landroid/content/Context;",
             ")V"
         }
     .end annotation
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     new-instance v8, Lt5/a;
 
@@ -1410,13 +1410,13 @@
 
     move-object v2, p2
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->v:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->v:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x41
 
@@ -1424,7 +1424,7 @@
 
     const/16 v1, 0xe8
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lu5/a;
 
@@ -1444,13 +1444,13 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->w:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->w:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0xbd
 
@@ -1458,7 +1458,7 @@
 
     const/16 v1, 0x44
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lu5/b;
 
@@ -1476,13 +1476,13 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->x:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->x:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x97
 
@@ -1490,7 +1490,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lu5/c;
 
@@ -1508,16 +1508,16 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p0
 
-    iput-object p0, p1, LH5/d;->y:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p0, p1, LH5/d;->y:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     return-void
 .end method
 
-.method public static n(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
+.method public static n(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Landroid/content/Context;)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1538,18 +1538,18 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;",
             "LH5/d;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Landroid/content/Context;",
             ")V"
         }
     .end annotation
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     new-instance v8, Lv5/a;
 
@@ -1573,13 +1573,13 @@
 
     move-object v2, p2
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->r:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->r:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x41
 
@@ -1587,7 +1587,7 @@
 
     const/16 v1, 0xe8
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lw5/a;
 
@@ -1607,13 +1607,13 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->s:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->s:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0xbd
 
@@ -1621,7 +1621,7 @@
 
     const/16 v1, 0x44
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lw5/b;
 
@@ -1639,13 +1639,13 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p3
 
-    iput-object p3, p1, LH5/d;->t:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p3, p1, LH5/d;->t:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 p3, 0x97
 
@@ -1653,7 +1653,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v5, v1, p3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v5, v1, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     new-instance v8, Lw5/c;
 
@@ -1671,11 +1671,11 @@
 
     move-object v1, p1
 
-    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    invoke-static/range {v0 .. v9}, LH5/c;->e(Ljava/util/List;LH5/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;ZLjava/lang/String;Lo5/a;Ll5/b;)Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     move-result-object p0
 
-    iput-object p0, p1, LH5/d;->u:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
+    iput-object p0, p1, LH5/d;->u:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/EditorAxis;
 
     return-void
 .end method

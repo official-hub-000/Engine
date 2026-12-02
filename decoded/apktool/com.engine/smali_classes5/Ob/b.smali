@@ -60,7 +60,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/Vertex/Vertex;)LOb/a;
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)LOb/a;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -73,13 +73,13 @@
 
     if-eqz p0, :cond_2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v0
 
     if-lez v0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e1()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e1()I
 
     move-result v0
 
@@ -116,7 +116,7 @@
 
     move-result v3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->o0()I
 
     move-result v4
 
@@ -136,11 +136,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->d1()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v3
 
@@ -148,7 +148,7 @@
 
     invoke-direct {v4}, LOb/a;-><init>()V
 
-    invoke-static {v2, v3}, Lm9/a;->c(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;)Ljava/util/List;
+    invoke-static {v2, v3}, Lm9/a;->c(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)Ljava/util/List;
 
     move-result-object v2
 
@@ -156,11 +156,11 @@
 
     new-instance v2, LOb/c;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->o0()I
 
     move-result v3
 
-    invoke-direct {v2, p0, v4, v3}, LOb/c;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;LOb/a;I)V
+    invoke-direct {v2, p0, v4, v3}, LOb/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LOb/a;I)V
 
     invoke-virtual {p0}, LRc/m;->hashCode()I
 

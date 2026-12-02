@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,16 +24,16 @@
     .locals 1
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/VoxelGenerator;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;)V
+    invoke-direct {p0, v0}, LJAVARuntime/VoxelGenerator;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -48,13 +48,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
+    iput-object p1, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -86,12 +86,12 @@
     return p1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
+    iget-object v0, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
 
     return-object v0
 .end method
@@ -127,11 +127,11 @@
 
     if-nez p1, :cond_0
 
-    iget-object p1, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
+    iget-object p1, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;->setListener(LV9/c;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;->setListener(LV9/c;)V
 
     return-void
 
@@ -172,9 +172,9 @@
 
     invoke-direct {v2, p0, v1, v0}, LJAVARuntime/VoxelGenerator$2;-><init>(LJAVARuntime/VoxelGenerator;LJAVARuntime/VoxelGeneratorListener;LJAVARuntime/VoxelVertexGeneratorListener;)V
 
-    iget-object v0, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
+    iget-object v0, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;->setListener(LV9/c;)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;->setListener(LV9/c;)V
 
     new-instance v0, Lzb/b;
 
@@ -201,9 +201,9 @@
 
     invoke-direct {v1, p0, v0}, LJAVARuntime/VoxelGenerator$4;-><init>(LJAVARuntime/VoxelGenerator;LJAVARuntime/VoxelGeneratorListenerV2;)V
 
-    iget-object v0, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
+    iget-object v0, p0, LJAVARuntime/VoxelGenerator;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;->setListener(LV9/c;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/TerrainSystem/VoxelGenerator;->setListener(LV9/c;)V
 
     new-instance v0, Lzb/b;
 

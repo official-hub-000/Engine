@@ -53,11 +53,11 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/Cursor3D;->J:Lcom/engine/Engines/Engine/Vector/Vector3;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/Cursor3D;->J:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v0, 0x41200000    # 10.0f
 
-    invoke-static {p1, v0}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->v1(Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-static {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->v1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
     return-void
 .end method

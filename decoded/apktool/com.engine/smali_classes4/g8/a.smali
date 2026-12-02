@@ -28,7 +28,7 @@
 
 .field public c:Lg8/b;
 
-.field public d:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public e:Landroid/view/LayoutInflater;
 
@@ -568,10 +568,10 @@
     return-object p1
 .end method
 
-.method public n()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public n()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    iget-object v0, p0, Lg8/a;->d:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lg8/a;->d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object v0
 .end method
@@ -910,7 +910,7 @@
 
     iget-object p2, p0, Lg8/a;->b:Landroid/content/Context;
 
-    invoke-static {p1, p2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->c(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->c(Landroid/view/View;Landroid/content/Context;)V
 
     return-void
 .end method
@@ -1186,7 +1186,7 @@
     return-void
 .end method
 
-.method public x(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public x(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1197,7 +1197,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lg8/a;->d:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, Lg8/a;->d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method

@@ -71,7 +71,7 @@
 
     const-string v2, ".go"
 
-    invoke-static {v1, v2, v0}, Lcom/engine/Activities/Editor/Utils/x;->k(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$j;)V
+    invoke-static {v1, v2, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->k(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$j;)V
 
     return-void
 .end method

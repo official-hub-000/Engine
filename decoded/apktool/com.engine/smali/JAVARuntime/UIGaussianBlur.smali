@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIGaussianBlur;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIGaussianBlur;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,18 +73,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
+    iput-object p1, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;)LJAVARuntime/UIGaussianBlur$Quality;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;)LJAVARuntime/UIGaussianBlur$Quality;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -107,7 +107,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/UIGaussianBlur$Quality;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;
+.method private static ENUMCONVERT(LJAVARuntime/UIGaussianBlur$Quality;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -123,7 +123,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;
 
     move-result-object p0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
+    iget-object v0, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->getBlurRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->getBlurRadius()F
 
     move-result v0
 
@@ -155,13 +155,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
+    iget-object v0, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->getQuality()Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->getQuality()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIGaussianBlur;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;)LJAVARuntime/UIGaussianBlur$Quality;
+    invoke-static {v0}, LJAVARuntime/UIGaussianBlur;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;)LJAVARuntime/UIGaussianBlur$Quality;
 
     move-result-object v0
 
@@ -190,9 +190,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
+    iget-object v0, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->setBlurRadius(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->setBlurRadius(F)V
 
     return-void
 .end method
@@ -219,13 +219,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
+    iget-object v0, p0, LJAVARuntime/UIGaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;
 
-    invoke-static {p1}, LJAVARuntime/UIGaussianBlur;->ENUMCONVERT(LJAVARuntime/UIGaussianBlur$Quality;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;
+    invoke-static {p1}, LJAVARuntime/UIGaussianBlur;->ENUMCONVERT(LJAVARuntime/UIGaussianBlur$Quality;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->setQuality(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur;->setQuality(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIGaussianBlur$e;)V
 
     return-void
 .end method

@@ -14,12 +14,12 @@
 .end annotation
 
 .annotation system Ldalvik/annotation/SourceDebugExtension;
-    value = "SMAP\nGLSLStyler.kt\nKotlin\n*S Kotlin\n*F\n+ 1 GLSLStyler.kt\ncom/engine/Activities/Editor/Panels/Scripting/Interfaces/GLSL/GLSLStyler\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,142:1\n1807#2,3:143\n*S KotlinDebug\n*F\n+ 1 GLSLStyler.kt\ncom/engine/Activities/Editor/Panels/Scripting/Interfaces/GLSL/GLSLStyler\n*L\n58#1:143,3\n*E\n"
+    value = "SMAP\nGLSLStyler.kt\nKotlin\n*S Kotlin\n*F\n+ 1 GLSLStyler.kt\ncom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/GLSL/GLSLStyler\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,142:1\n1807#2,3:143\n*S KotlinDebug\n*F\n+ 1 GLSLStyler.kt\ncom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/GLSL/GLSLStyler\n*L\n58#1:143,3\n*E\n"
 .end annotation
 
 .annotation build Lkotlin/jvm/internal/t0;
     value = {
-        "SMAP\nGLSLStyler.kt\nKotlin\n*S Kotlin\n*F\n+ 1 GLSLStyler.kt\ncom/engine/Activities/Editor/Panels/Scripting/Interfaces/GLSL/GLSLStyler\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,142:1\n1807#2,3:143\n*S KotlinDebug\n*F\n+ 1 GLSLStyler.kt\ncom/engine/Activities/Editor/Panels/Scripting/Interfaces/GLSL/GLSLStyler\n*L\n58#1:143,3\n*E\n"
+        "SMAP\nGLSLStyler.kt\nKotlin\n*S Kotlin\n*F\n+ 1 GLSLStyler.kt\ncom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/GLSL/GLSLStyler\n+ 2 _Collections.kt\nkotlin/collections/CollectionsKt___CollectionsKt\n*L\n1#1,142:1\n1807#2,3:143\n*S KotlinDebug\n*F\n+ 1 GLSLStyler.kt\ncom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/GLSL/GLSLStyler\n*L\n58#1:143,3\n*E\n"
     }
 .end annotation
 

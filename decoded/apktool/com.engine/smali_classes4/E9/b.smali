@@ -104,7 +104,7 @@
     return-void
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

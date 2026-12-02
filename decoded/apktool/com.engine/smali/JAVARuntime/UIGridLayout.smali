@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIGridLayout;-><init>(Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIGridLayout;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+    iput-object p1, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -86,9 +86,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->getColumns()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->getColumns()I
 
     move-result v0
 
@@ -100,9 +100,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->getSpacing()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->getSpacing()I
 
     move-result v0
 
@@ -114,9 +114,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->isAutoColumns()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->isAutoColumns()Z
 
     move-result v0
 
@@ -145,9 +145,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->setAutoColumns(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->setAutoColumns(Z)V
 
     return-void
 .end method
@@ -174,9 +174,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->setColumns(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->setColumns(I)V
 
     return-void
 .end method
@@ -203,9 +203,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
+    iget-object v0, p0, LJAVARuntime/UIGridLayout;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->setSpacing(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIGridLayout;->setSpacing(I)V
 
     return-void
 .end method

@@ -1,5 +1,5 @@
 .class public LRa/a;
-.super Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.super Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 .source "SourceFile"
 
 
@@ -7,7 +7,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
 
     return-void
 .end method
@@ -22,7 +22,7 @@
     return-object v0
 .end method
 
-.method public O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -41,7 +41,7 @@
 .method public P()LKc/b;
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_EVENT_TOPBAR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_EVENT_TOPBAR:LKc/b;
 
     return-object v0
 .end method

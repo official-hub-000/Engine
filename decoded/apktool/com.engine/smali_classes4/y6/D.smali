@@ -11,7 +11,7 @@
 
 .field public final synthetic b:LJAVARuntime/Component;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public final synthetic d:I
 
@@ -21,7 +21,7 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Ly6/E;LJAVARuntime/Component;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;)V
+.method public synthetic constructor <init>(Ly6/E;LJAVARuntime/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
@@ -30,7 +30,7 @@
 
     iput-object p2, p0, Ly6/D;->b:LJAVARuntime/Component;
 
-    iput-object p3, p0, Ly6/D;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p3, p0, Ly6/D;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iput p4, p0, Ly6/D;->d:I
 
@@ -50,7 +50,7 @@
 
     iget-object v1, p0, Ly6/D;->b:LJAVARuntime/Component;
 
-    iget-object v2, p0, Ly6/D;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, p0, Ly6/D;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget v3, p0, Ly6/D;->d:I
 
@@ -60,7 +60,7 @@
 
     move-object v6, p1
 
-    invoke-static/range {v0 .. v6}, Ly6/E;->b(Ly6/E;LJAVARuntime/Component;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;Landroid/view/View;)V
+    invoke-static/range {v0 .. v6}, Ly6/E;->b(Ly6/E;LJAVARuntime/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;Landroid/view/View;)V
 
     return-void
 .end method

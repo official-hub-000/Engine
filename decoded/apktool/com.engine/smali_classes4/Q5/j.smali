@@ -252,7 +252,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -279,17 +279,17 @@
     return-void
 
     :cond_1
-    new-instance p1, Lcom/engine/Activities/Editor/Utils/h$b;
+    new-instance p1, Lcom/itsmagic/engine/Activities/Editor/Utils/h$b;
 
-    invoke-direct {p1}, Lcom/engine/Activities/Editor/Utils/h$b;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/h$b;-><init>()V
 
     const/4 v1, 0x1
 
-    iput-boolean v1, p1, Lcom/engine/Activities/Editor/Utils/h$b;->a:Z
+    iput-boolean v1, p1, Lcom/itsmagic/engine/Activities/Editor/Utils/h$b;->a:Z
 
-    iput-boolean v1, p1, Lcom/engine/Activities/Editor/Utils/h$b;->b:Z
+    iput-boolean v1, p1, Lcom/itsmagic/engine/Activities/Editor/Utils/h$b;->b:Z
 
-    invoke-static {p0, p1}, Lcom/engine/Activities/Editor/Utils/h;->i(Landroid/content/Context;Lcom/engine/Activities/Editor/Utils/h$b;)Lcom/engine/Activities/Editor/Utils/h$c;
+    invoke-static {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/h;->i(Landroid/content/Context;Lcom/itsmagic/engine/Activities/Editor/Utils/h$b;)Lcom/itsmagic/engine/Activities/Editor/Utils/h$c;
 
     move-result-object p0
 
@@ -341,7 +341,7 @@
     goto/16 :goto_1
 
     :cond_4
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -365,7 +365,7 @@
 
     if-eqz v6, :cond_5
 
-    invoke-virtual {p0, v5}, Lcom/engine/Activities/Editor/Utils/h$c;->e(Ljava/lang/String;)Z
+    invoke-virtual {p0, v5}, Lcom/itsmagic/engine/Activities/Editor/Utils/h$c;->e(Ljava/lang/String;)Z
 
     move-result v5
 
@@ -457,7 +457,7 @@
 
     invoke-direct {v5, v6, v4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    invoke-static {v5}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -465,7 +465,7 @@
 
     move-result-object v4
 
-    invoke-virtual {p0, v4}, Lcom/engine/Activities/Editor/Utils/h$c;->e(Ljava/lang/String;)Z
+    invoke-virtual {p0, v4}, Lcom/itsmagic/engine/Activities/Editor/Utils/h$c;->e(Ljava/lang/String;)Z
 
     move-result v4
 
@@ -488,7 +488,7 @@
 
     if-eqz v4, :cond_8
 
-    invoke-virtual {p0, v5}, Lcom/engine/Activities/Editor/Utils/h$c;->e(Ljava/lang/String;)Z
+    invoke-virtual {p0, v5}, Lcom/itsmagic/engine/Activities/Editor/Utils/h$c;->e(Ljava/lang/String;)Z
 
     move-result v4
 
@@ -635,9 +635,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OPEN:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OPEN:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -664,9 +664,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COPY_TO_WORLD:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COPY_TO_WORLD:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -680,9 +680,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CLEAR_IMPORTED_DATA:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CLEAR_IMPORTED_DATA:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -696,9 +696,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->BUILD_COLLISION_VTX:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->BUILD_COLLISION_VTX:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -714,9 +714,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXTRACT_ANIMATION:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXTRACT_ANIMATION:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -732,9 +732,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DELETE_UNUSED_FILES:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DELETE_UNUSED_FILES:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -768,9 +768,9 @@
     :cond_2
     new-instance v7, Lmd/b;
 
-    sget-object v13, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COPY_TO_WORLD:LKc/b;
+    sget-object v13, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COPY_TO_WORLD:LKc/b;
 
-    invoke-static {v13}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v13}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v13
 
@@ -806,7 +806,7 @@
 
     invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p1 .. p1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p1 .. p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v15
 
@@ -822,7 +822,7 @@
 
     invoke-direct {v7, v13}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v7}, Lcom/engine/Engines/Sound/Imported/AudioConfig;->f(Ljava/io/File;)Ljava/io/File;
+    invoke-static {v7}, Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;->f(Ljava/io/File;)Ljava/io/File;
 
     move-result-object v7
 
@@ -830,9 +830,9 @@
 
     new-instance v13, Lmd/b;
 
-    sget-object v15, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EDIT:LKc/b;
+    sget-object v15, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EDIT:LKc/b;
 
-    invoke-static {v15}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v15}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v15
 
@@ -849,9 +849,9 @@
     :cond_5
     new-instance v7, Lmd/b;
 
-    sget-object v10, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CREATE_PREFAB:LKc/b;
+    sget-object v10, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CREATE_PREFAB:LKc/b;
 
-    invoke-static {v10}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v10}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v10
 
@@ -870,9 +870,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CREATE_POOL:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CREATE_POOL:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -888,9 +888,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CREATE_CURVE_OF:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CREATE_CURVE_OF:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -913,9 +913,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INSTALL_PLUGIN:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INSTALL_PLUGIN:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -938,9 +938,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXTRACT_HERE:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXTRACT_HERE:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -954,9 +954,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXTRACT_TO_FOLDER:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXTRACT_TO_FOLDER:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -979,9 +979,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EDIT:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EDIT:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -995,9 +995,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1011,9 +1011,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GENERATE_NORMAL_MAP:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GENERATE_NORMAL_MAP:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1029,9 +1029,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GENERATE_CUBEMAP:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GENERATE_CUBEMAP:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1054,9 +1054,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EDIT:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EDIT:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1077,9 +1077,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EDIT:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EDIT:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1111,9 +1111,9 @@
     :cond_d
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1134,9 +1134,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1157,9 +1157,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1180,9 +1180,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1203,9 +1203,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1226,9 +1226,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1280,9 +1280,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH_SELECTED:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1303,9 +1303,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ATTACH:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1325,9 +1325,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVERT_FACE_ORIENTATION:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVERT_FACE_ORIENTATION:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1343,9 +1343,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVERT_NORMALS:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVERT_NORMALS:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1359,9 +1359,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RECALCULATE_NORMALS:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RECALCULATE_NORMALS:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1375,9 +1375,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CONVERT_TO_OBJ:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CONVERT_TO_OBJ:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1393,9 +1393,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->BUILD_CONVEX_HULL:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->BUILD_CONVEX_HULL:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1411,9 +1411,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->BUILD_DECIMATE:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->BUILD_DECIMATE:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1432,9 +1432,9 @@
 
     if-ne v7, v8, :cond_19
 
-    sget-object v7, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COPY_TO_WORLD:LKc/b;
+    sget-object v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COPY_TO_WORLD:LKc/b;
 
-    invoke-static {v7}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -1462,7 +1462,7 @@
 
     invoke-direct {v13}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p1 .. p1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p1 .. p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v15
 
@@ -1525,9 +1525,9 @@
 
     :catch_0
     :cond_18
-    sget-object v7, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->IMPORT:LKc/b;
+    sget-object v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->IMPORT:LKc/b;
 
-    invoke-static {v7}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -1544,9 +1544,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CLEAR_IMPORTED_DATA:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CLEAR_IMPORTED_DATA:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1577,9 +1577,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NEW:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NEW:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1603,9 +1603,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DELETE:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DELETE:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1619,9 +1619,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RENAME:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RENAME:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1642,9 +1642,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->BATCH:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->BATCH:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1658,9 +1658,9 @@
 
     new-instance v7, Lmd/b;
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1674,9 +1674,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->IMPORT_FILES:LKc/b;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->IMPORT_FILES:LKc/b;
 
-    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1690,9 +1690,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_GITHUB_SHARE_GROUP:LKc/b;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_GITHUB_SHARE_GROUP:LKc/b;
 
-    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -1718,7 +1718,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p1 .. p1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p1 .. p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1874,9 +1874,9 @@
     :cond_21
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RENAME:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RENAME:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1890,9 +1890,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DELETE:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DELETE:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1906,9 +1906,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DUPLICATE:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DUPLICATE:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1924,9 +1924,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->MOVE:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->MOVE:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1942,9 +1942,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COPY:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COPY:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1960,9 +1960,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FIND_USAGES:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FIND_USAGES:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -1984,9 +1984,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OPEN_WITH:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OPEN_WITH:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -2002,9 +2002,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_GITHUB_SHARE_GROUP:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_GITHUB_SHARE_GROUP:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -2018,25 +2018,25 @@
 
     invoke-interface {v6, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
     if-eqz v0, :cond_22
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/engine/Engines/Engine/Settings/VCSSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
 
     if-eqz v0, :cond_22
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->VCS:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->VCS:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -2059,9 +2059,9 @@
 
     new-instance v0, Lmd/b;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPLORE_META_FILES:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPLORE_META_FILES:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -2085,7 +2085,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p1 .. p1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p1 .. p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2266,7 +2266,7 @@
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2340,7 +2340,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2385,15 +2385,15 @@
     if-ne v1, v3, :cond_1
 
     :cond_0
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->A()Z
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->A()Z
 
     move-result v1
 
     if-eqz v1, :cond_17
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PLEASE_WAIT_FOR_WORLD_TO_FINISH_LOADING:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PLEASE_WAIT_FOR_WORLD_TO_FINISH_LOADING:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2420,7 +2420,7 @@
 
     iget-object p1, p1, Lsd/b;->a:Ljava/lang/String;
 
-    invoke-static {p0, p2, p1}, Lf7/a;->D1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, p2, p1}, Lf7/a;->D1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     goto :goto_0
 
@@ -2429,7 +2429,7 @@
 
     iget-object p1, p1, Lsd/b;->a:Ljava/lang/String;
 
-    invoke-static {p0, p2, p1}, Lf7/c;->X1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, p2, p1}, Lf7/c;->X1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     :goto_0
     return v4
@@ -2443,7 +2443,7 @@
 
     iget-object p1, p1, Lsd/b;->a:Ljava/lang/String;
 
-    invoke-static {p0, p2, p1}, Lf5/a;->G1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, p2, p1}, Lf5/a;->G1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return v4
 
@@ -2456,7 +2456,7 @@
 
     iget-object p1, p1, Lsd/b;->a:Ljava/lang/String;
 
-    invoke-static {p0, p2, p1}, Lg7/a;->F1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, p2, p1}, Lg7/a;->F1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return v4
 
@@ -2467,7 +2467,7 @@
 
     iget-object p0, p1, Lsd/b;->a:Ljava/lang/String;
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
@@ -2475,7 +2475,7 @@
 
     invoke-direct {p2, p0}, LH4/e;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, p2}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     return v4
 
@@ -2486,7 +2486,7 @@
 
     iget-object p0, p1, Lsd/b;->a:Ljava/lang/String;
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
@@ -2494,7 +2494,7 @@
 
     invoke-direct {p2, p0}, LH4/d;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, p2}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     return v4
 
@@ -2531,7 +2531,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -2584,7 +2584,7 @@
 
     if-eqz v5, :cond_8
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2592,7 +2592,7 @@
 
     invoke-direct {v5}, LQ5/j$v;-><init>()V
 
-    invoke-static {v2, v4, v5}, Lcom/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/b$g;)V
+    invoke-static {v2, v4, v5}, Lcom/itsmagic/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/b$g;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -2655,7 +2655,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -2708,7 +2708,7 @@
 
     if-eqz v8, :cond_d
 
-    invoke-static {v7}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -2716,7 +2716,7 @@
 
     invoke-direct {v8}, LQ5/j$R;-><init>()V
 
-    invoke-static {v7, v4, v8}, Lcom/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/b$g;)V
+    invoke-static {v7, v4, v8}, Lcom/itsmagic/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/b$g;)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_2
 
@@ -2741,7 +2741,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -2771,7 +2771,7 @@
 
     invoke-direct {p0}, LQ5/j$c0;-><init>()V
 
-    invoke-static {v0, v4, p0}, Lcom/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/b$g;)V
+    invoke-static {v0, v4, p0}, Lcom/itsmagic/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/b$g;)V
 
     return v4
 
@@ -2814,7 +2814,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -2830,7 +2830,7 @@
 
     invoke-direct {p1, p2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1}, Lcom/engine/Engines/Sound/Imported/AudioConfig;->f(Ljava/io/File;)Ljava/io/File;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;->f(Ljava/io/File;)Ljava/io/File;
 
     move-result-object p1
 
@@ -2843,7 +2843,7 @@
 
     invoke-direct {p2, p1}, LQ5/j$d0;-><init>(Ljava/io/File;)V
 
-    invoke-static {p0, p1, p2}, Lcom/engine/Activities/Editor/Panels/Files/Utils/a;->d(Landroid/view/View;Ljava/io/File;Lcom/engine/Activities/Editor/Panels/Files/Utils/a$c;)V
+    invoke-static {p0, p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/a;->d(Landroid/view/View;Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/a$c;)V
 
     return v4
 
@@ -2902,7 +2902,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2940,7 +2940,7 @@
 
     if-nez p0, :cond_0
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p0
 
@@ -2948,7 +2948,7 @@
 
     invoke-direct {v0, p1}, LH4/c;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     :cond_0
     return-void

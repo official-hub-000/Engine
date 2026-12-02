@@ -69,7 +69,7 @@
 
     if-eqz v3, :cond_0
 
-    invoke-virtual {v2}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v2}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     goto :goto_1
 

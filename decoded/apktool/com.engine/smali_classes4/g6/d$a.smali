@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p;
+.implements Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p;
 
 
 # annotations
@@ -69,9 +69,9 @@
 
     iget-object v0, p0, Lg6/d$a;->a:Lg6/d;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ERROR_NO_INTERNET_CONNECTION:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ERROR_NO_INTERNET_CONNECTION:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -80,7 +80,7 @@
     return-void
 .end method
 
-.method public c(IJJJZLcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
+.method public c(IJJJZLcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -180,9 +180,9 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object p4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->IMPORTING_TEMPLATE:LKc/b;
+    sget-object p4, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->IMPORTING_TEMPLATE:LKc/b;
 
-    invoke-static {p4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p4
 
@@ -211,9 +211,9 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object p4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DOWNLOADING_TEMPLATE:LKc/b;
+    sget-object p4, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DOWNLOADING_TEMPLATE:LKc/b;
 
-    invoke-static {p4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p4
 
@@ -238,9 +238,9 @@
 
     invoke-direct {p4}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object p7, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DOWNLOADING_TEMPLATE:LKc/b;
+    sget-object p7, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DOWNLOADING_TEMPLATE:LKc/b;
 
-    invoke-static {p7}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p7
 
@@ -266,7 +266,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
+.method public d(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -281,17 +281,17 @@
 
     iget-object v0, v0, Lf6/b;->b:Ljava/lang/String;
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Import:Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Import:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
 
     if-ne p1, v0, :cond_0
 
     iget-object p1, p0, Lg6/d$a;->a:Lg6/d;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INSTALLING_JAVA:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INSTALLING_JAVA:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 

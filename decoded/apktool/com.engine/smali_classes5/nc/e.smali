@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public final b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public final b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
 .field public final c:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
@@ -36,7 +36,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;Ljava/util/List;Ljava/util/List;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;Ljava/util/List;Ljava/util/List;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -54,7 +54,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;",
+            "Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;",
             "Ljava/util/List<",
             "Lnc/f;",
             ">;",
@@ -66,7 +66,7 @@
 
     invoke-direct {p0}, LRc/m;-><init>()V
 
-    iput-object p1, p0, Lnc/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iput-object p1, p0, Lnc/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     iput-object p2, p0, Lnc/e;->c:Ljava/util/List;
 
@@ -109,14 +109,14 @@
     return-object v0
 .end method
 
-.method public u()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public u()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
     .locals 2
 
-    iget-object v0, p0, Lnc/e;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iget-object v0, p0, Lnc/e;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     iget-object v1, p0, Lnc/e;->c:Ljava/util/List;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;->t(Ljava/util/List;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;->t(Ljava/util/List;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 

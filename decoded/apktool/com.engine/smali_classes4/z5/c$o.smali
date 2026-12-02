@@ -15,5 +15,5 @@
 
 
 # virtual methods
-.method public abstract get()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public abstract get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 .end method

@@ -6,11 +6,11 @@
 # instance fields
 .field public a:Ljava/lang/String;
 
-.field public b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -27,7 +27,7 @@
 
     iput-object p1, p0, LTb/j;->a:Ljava/lang/String;
 
-    iput-object p2, p0, LTb/j;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p2, p0, LTb/j;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
@@ -62,10 +62,10 @@
     return-object v0
 .end method
 
-.method public c()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public c()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, LTb/j;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LTb/j;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method

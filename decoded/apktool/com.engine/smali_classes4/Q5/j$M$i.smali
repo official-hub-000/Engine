@@ -42,7 +42,7 @@
 
     invoke-direct {p0}, Ljava/util/LinkedList;-><init>()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->values()[Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->values()[Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     move-result-object p1
 
@@ -63,7 +63,7 @@
 
     invoke-direct {v3, v4}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->m(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->m(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -89,9 +89,9 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->MY_PREFIX:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->MY_PREFIX:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -107,7 +107,7 @@
 
     new-instance v6, LQ5/j$M$i$a;
 
-    invoke-direct {v6, p0, v2, v4}, LQ5/j$M$i$a;-><init>(LQ5/j$M$i;Lcom/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;)V
+    invoke-direct {v6, p0, v2, v4}, LQ5/j$M$i$a;-><init>(LQ5/j$M$i;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;)V
 
     invoke-direct {v5, v3, v6}, Lmd/b;-><init>(Ljava/lang/String;Lmd/d;)V
 

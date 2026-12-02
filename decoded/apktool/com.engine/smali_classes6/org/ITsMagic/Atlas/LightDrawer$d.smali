@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->values()[Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->values()[Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, Lorg/ITsMagic/Atlas/LightDrawer$d;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->FAST:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->FAST:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, Lorg/ITsMagic/Atlas/LightDrawer$d;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->BALANCED:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->BALANCED:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, Lorg/ITsMagic/Atlas/LightDrawer$d;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->HIGH_QUALITY:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->HIGH_QUALITY:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

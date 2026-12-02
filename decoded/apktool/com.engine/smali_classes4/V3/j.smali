@@ -399,26 +399,26 @@
     goto :goto_0
 
     :goto_1
-    new-instance p0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
-    iput-boolean v1, p0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean v1, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean v0, p0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     if-eqz p5, :cond_3
 
-    sget-object p5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object p5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
-    invoke-virtual {p0, p5}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0, p5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_3
     new-instance p5, LGb/n;
 
-    invoke-direct {p5, p1, p2, p0}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {p5, p1, p2, p0}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     mul-int p0, p1, p2
 

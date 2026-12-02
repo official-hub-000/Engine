@@ -62,9 +62,9 @@
 
     new-instance p1, Lmd/b;
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RESTORE:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RESTORE:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -78,9 +78,9 @@
 
     new-instance p1, Lmd/b;
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PROJECTS_MENU_EXPORT_BACKUP:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PROJECTS_MENU_EXPORT_BACKUP:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -94,9 +94,9 @@
 
     new-instance p1, Lmd/b;
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DELETE:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DELETE:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 

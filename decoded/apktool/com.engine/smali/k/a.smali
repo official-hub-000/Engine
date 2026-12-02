@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -29,7 +29,7 @@
 
     const/16 v2, 0xf
 
-    invoke-virtual {p0, v2, v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->j0(III)V
+    invoke-virtual {p0, v2, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->j0(III)V
 
     return-void
 .end method

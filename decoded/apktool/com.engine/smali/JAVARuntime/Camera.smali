@@ -30,7 +30,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -43,16 +43,16 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Camera;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Camera;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     .locals 1
     .annotation runtime LJAVARuntime/MethodArgs;
         value = {
@@ -73,7 +73,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
     new-instance v0, LJAVARuntime/Camera$InternalFiltering;
@@ -83,15 +83,15 @@
     iput-object v0, p0, LJAVARuntime/Camera;->internalFiltering:LJAVARuntime/Camera$InternalFiltering;
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iput-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;)LJAVARuntime/Camera$ResolutionMode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;)LJAVARuntime/Camera$ResolutionMode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -114,7 +114,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/Camera$ResolutionMode;)Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
+.method private static ENUMCONVERT(LJAVARuntime/Camera$ResolutionMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -130,7 +130,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
 
     move-result-object p0
 
@@ -183,9 +183,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->determineImageResolutionPercentage()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->determineImageResolutionPercentage()I
 
     move-result v0
 
@@ -207,13 +207,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getBackgroundType()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getBackgroundType()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;
 
     move-result-object v0
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;->Alpha:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;->Alpha:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;
 
     if-ne v0, v1, :cond_0
 
@@ -227,12 +227,12 @@
     return v0
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     return-object v0
 .end method
@@ -252,9 +252,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFarPlane()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFarPlane()F
 
     move-result v0
 
@@ -276,9 +276,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFixedResolutionPixelsHeight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFixedResolutionPixelsHeight()I
 
     move-result v0
 
@@ -300,9 +300,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFixedResolutionPixelsWidth()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFixedResolutionPixelsWidth()I
 
     move-result v0
 
@@ -324,9 +324,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFov()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFov()F
 
     move-result v0
 
@@ -348,17 +348,17 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageBuffer()Ldc/a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageBuffer()Ldc/a;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageBuffer()Ldc/a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageBuffer()Ldc/a;
 
     move-result-object v0
 
@@ -389,9 +389,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFreeResolutionPixels()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFreeResolutionPixels()I
 
     move-result v0
 
@@ -413,9 +413,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFrustumMatrix()[F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFrustumMatrix()[F
 
     move-result-object v0
 
@@ -444,9 +444,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getHierarchyCameraMatrix()[F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getHierarchyCameraMatrix()[F
 
     move-result-object v0
 
@@ -475,9 +475,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageHeight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageHeight()I
 
     move-result v0
 
@@ -499,9 +499,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageRatio()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageRatio()F
 
     move-result v0
 
@@ -523,9 +523,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageWidth()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageWidth()I
 
     move-result v0
 
@@ -562,9 +562,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getInverseFrustumMatrix()[F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getInverseFrustumMatrix()[F
 
     move-result-object v0
 
@@ -593,9 +593,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getInverseViewMatrix()[F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getInverseViewMatrix()[F
 
     move-result-object v0
 
@@ -624,9 +624,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getLayer()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getLayer()I
 
     move-result v0
 
@@ -648,9 +648,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getMinimalDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getMinimalDistance()F
 
     move-result v0
 
@@ -672,9 +672,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getNearPlane()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getNearPlane()F
 
     move-result v0
 
@@ -696,9 +696,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->D0:LJAVARuntime/CameraObjectFilter;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->D0:LJAVARuntime/CameraObjectFilter;
 
     return-object v0
 .end method
@@ -718,9 +718,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getOrtho_diameter()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getOrtho_diameter()F
 
     move-result v0
 
@@ -742,13 +742,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getProjection()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getProjection()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
 
     move-result-object v0
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Orthographic:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Orthographic:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
 
     if-ne v0, v1, :cond_0
 
@@ -774,9 +774,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFrustumMatrix()[F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFrustumMatrix()[F
 
     move-result-object v0
 
@@ -798,9 +798,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRectHeight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRectHeight()F
 
     move-result v0
 
@@ -822,9 +822,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRectPosX()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRectPosX()F
 
     move-result v0
 
@@ -846,9 +846,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRectPosY()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRectPosY()F
 
     move-result v0
 
@@ -870,9 +870,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRectWidth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRectWidth()F
 
     move-result v0
 
@@ -894,15 +894,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraDirection()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraDirection()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -929,15 +929,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraPosition()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraPosition()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -964,9 +964,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderDistance()F
 
     move-result v0
 
@@ -988,9 +988,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderPercentage()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderPercentage()F
 
     move-result v0
 
@@ -1012,13 +1012,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getResolutionMode()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getResolutionMode()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/Camera;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;)LJAVARuntime/Camera$ResolutionMode;
+    invoke-static {v0}, LJAVARuntime/Camera;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;)LJAVARuntime/Camera$ResolutionMode;
 
     move-result-object v0
 
@@ -1040,9 +1040,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectHeight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectHeight()F
 
     move-result v0
 
@@ -1064,9 +1064,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectPosX()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectPosX()F
 
     move-result v0
 
@@ -1088,9 +1088,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectPosY()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectPosY()F
 
     move-result v0
 
@@ -1112,9 +1112,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectWidth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectWidth()F
 
     move-result v0
 
@@ -1133,9 +1133,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getViewMatrix()[F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getViewMatrix()[F
 
     move-result-object v0
 
@@ -1180,9 +1180,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isCubeVisible(FFFF)Z
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isCubeVisible(FFFF)Z
 
     move-result p1
 
@@ -1221,11 +1221,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isCubeVisible(Lcom/engine/Engines/Engine/Vector/Vector3;F)Z
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isCubeVisible(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Z
 
     move-result p1
 
@@ -1267,9 +1267,9 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isPointVisible(FFF)Z
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isPointVisible(FFF)Z
 
     move-result p1
 
@@ -1305,15 +1305,15 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     invoke-virtual {p1}, LJAVARuntime/SpatialObject;->getGlobalPosition()LJAVARuntime/Vector3;
 
     move-result-object p1
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isPointVisible(Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isPointVisible(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
@@ -1349,11 +1349,11 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     const-class v1, LJAVARuntime/Vector3;
 
-    invoke-static {v1}, Lcom/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -1363,9 +1363,9 @@
 
     move-result-object p1
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isPointVisible(Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isPointVisible(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
@@ -1401,11 +1401,11 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isPointVisible(Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isPointVisible(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
@@ -1450,9 +1450,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isSphereVisible(FFFF)Z
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isSphereVisible(FFFF)Z
 
     move-result p1
 
@@ -1491,11 +1491,11 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object p1, p1, LJAVARuntime/Transform;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p1, LJAVARuntime/Transform;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isSphereVisible(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;F)Z
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isSphereVisible(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;F)Z
 
     move-result p1
 
@@ -1534,11 +1534,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isSphereVisible(Lcom/engine/Engines/Engine/Vector/Vector3;F)Z
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isSphereVisible(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Z
 
     move-result p1
 
@@ -1579,9 +1579,9 @@
     if-eqz v0, :cond_1
 
     .line 2
-    iget-object v0, p1, LJAVARuntime/ModelRenderer;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object v0, p1, LJAVARuntime/ModelRenderer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
@@ -1593,11 +1593,11 @@
 
     .line 3
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object v1, p1, LJAVARuntime/ModelRenderer;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object v1, p1, LJAVARuntime/ModelRenderer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v1
 
@@ -1607,9 +1607,9 @@
 
     move-result-object p1
 
-    iget-object p1, p1, LJAVARuntime/Transform;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p1, LJAVARuntime/Transform;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/engine/Engines/Engine/Vertex/Vertex;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)Z
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)Z
 
     move-result p1
 
@@ -1658,17 +1658,17 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-virtual {p2}, LJAVARuntime/SpatialObject;->getTransform()LJAVARuntime/Transform;
 
     move-result-object p2
 
-    iget-object p2, p2, LJAVARuntime/Transform;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p2, p2, LJAVARuntime/Transform;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/engine/Engines/Engine/Vertex/Vertex;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)Z
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)Z
 
     move-result p1
 
@@ -1707,13 +1707,13 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p2, p2, LJAVARuntime/Transform;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p2, p2, LJAVARuntime/Transform;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/engine/Engines/Engine/Vertex/Vertex;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)Z
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)Z
 
     move-result p1
 
@@ -1752,11 +1752,11 @@
     .end annotation
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/engine/Engines/Engine/Vertex/Vertex;[F)Z
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->isVisible(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;[F)Z
 
     move-result p1
 
@@ -1775,9 +1775,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->recalculateMatrices()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->recalculateMatrices()V
 
     return-void
 .end method
@@ -1814,17 +1814,17 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     float-to-int p1, p1
 
     float-to-int p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenCoordToWorldNormal(II)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenCoordToWorldNormal(II)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p1
 
@@ -1863,13 +1863,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenCoordToWorldNormal(II)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenCoordToWorldNormal(II)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p1
 
@@ -1905,7 +1905,7 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     invoke-virtual {p1}, LJAVARuntime/Point2;->getX()I
 
@@ -1915,11 +1915,11 @@
 
     move-result p1
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenCoordToWorldNormal(II)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenCoordToWorldNormal(II)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p1
 
@@ -1955,7 +1955,7 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 8
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     invoke-virtual {p1}, LJAVARuntime/Vector2;->getX()F
 
@@ -1969,11 +1969,11 @@
 
     float-to-int p1, p1
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenCoordToWorldNormal(II)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenCoordToWorldNormal(II)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p1
 
@@ -2012,13 +2012,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     float-to-int p1, p1
 
     float-to-int p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(II)Lqa/d;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(II)Lqa/d;
 
     move-result-object p1
 
@@ -2061,9 +2061,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(II)Lqa/d;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(II)Lqa/d;
 
     move-result-object p1
 
@@ -2103,7 +2103,7 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     invoke-virtual {p1}, LJAVARuntime/Point2;->getX()I
 
@@ -2113,7 +2113,7 @@
 
     move-result p1
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(II)Lqa/d;
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(II)Lqa/d;
 
     move-result-object p1
 
@@ -2153,7 +2153,7 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 8
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     invoke-virtual {p1}, LJAVARuntime/Vector2;->getX()F
 
@@ -2167,7 +2167,7 @@
 
     float-to-int p1, p1
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(II)Lqa/d;
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(II)Lqa/d;
 
     move-result-object p1
 
@@ -2212,22 +2212,22 @@
 
     if-ne p1, v0, :cond_0
 
-    iget-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    sget-object v0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;->Alpha:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;->Alpha:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setBackgroundType(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setBackgroundType(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;)V
 
     goto :goto_0
 
     :cond_0
     if-nez p1, :cond_1
 
-    iget-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    sget-object v0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;->Skybox:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;->Skybox:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setBackgroundType(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setBackgroundType(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$F;)V
 
     :cond_1
     :goto_0
@@ -2264,9 +2264,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setFixedResolutionPixelsHeight(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setFixedResolutionPixelsHeight(I)V
 
     return-void
 .end method
@@ -2301,9 +2301,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setFixedResolutionPixelsWidth(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setFixedResolutionPixelsWidth(I)V
 
     return-void
 .end method
@@ -2338,9 +2338,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setFov(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setFov(F)V
 
     return-void
 .end method
@@ -2375,9 +2375,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setFreeResolutionPixels(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setFreeResolutionPixels(I)V
 
     return-void
 .end method
@@ -2412,9 +2412,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setLayer(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setLayer(I)V
 
     return-void
 .end method
@@ -2449,9 +2449,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setMinimalDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setMinimalDistance(F)V
 
     return-void
 .end method
@@ -2486,9 +2486,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->D0:LJAVARuntime/CameraObjectFilter;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->D0:LJAVARuntime/CameraObjectFilter;
 
     return-void
 .end method
@@ -2523,9 +2523,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setOrthoDiameter(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setOrthoDiameter(F)V
 
     return-void
 .end method
@@ -2564,20 +2564,20 @@
 
     if-ne p1, v0, :cond_0
 
-    iget-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    sget-object v0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Orthographic:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Orthographic:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setProjection(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setProjection(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object p1, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    sget-object v0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Perspective:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Perspective:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setProjection(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setProjection(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;)V
 
     :goto_0
     return-void
@@ -2613,9 +2613,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRectHeight(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRectHeight(F)V
 
     return-void
 .end method
@@ -2650,9 +2650,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRectPosX(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRectPosX(F)V
 
     return-void
 .end method
@@ -2687,9 +2687,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRectPosY(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRectPosY(F)V
 
     return-void
 .end method
@@ -2724,9 +2724,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRectWidth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRectWidth(F)V
 
     return-void
 .end method
@@ -2761,9 +2761,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRenderDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRenderDistance(F)V
 
     return-void
 .end method
@@ -2798,9 +2798,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRenderPercentage(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setRenderPercentage(F)V
 
     return-void
 .end method
@@ -2835,13 +2835,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-static {p1}, LJAVARuntime/Camera;->ENUMCONVERT(LJAVARuntime/Camera$ResolutionMode;)Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
+    invoke-static {p1}, LJAVARuntime/Camera;->ENUMCONVERT(LJAVARuntime/Camera$ResolutionMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setResolutionMode(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setResolutionMode(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$H;)V
 
     return-void
 .end method
@@ -2903,7 +2903,7 @@
     invoke-virtual {v0}, LJAVARuntime/File;->isAccessible()Z
 
     .line 13
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     new-instance v1, Ljava/io/File;
 
@@ -2929,7 +2929,7 @@
 
     invoke-direct {v1, p1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->takeScreenShot(Ljava/io/File;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->takeScreenShot(Ljava/io/File;)V
 
     return-void
 .end method
@@ -3065,7 +3065,7 @@
 
     .line 8
     :cond_0
-    iget-object p3, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object p3, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     new-instance v0, Ljava/io/File;
 
@@ -3085,7 +3085,7 @@
 
     invoke-direct {v0, p1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p3, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->takeScreenShot(Ljava/io/File;)V
+    invoke-virtual {p3, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->takeScreenShot(Ljava/io/File;)V
 
     return-void
 .end method
@@ -3117,17 +3117,17 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->worldToScreenCoordinates(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->worldToScreenCoordinates(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
     new-instance v0, LJAVARuntime/Point2;
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method

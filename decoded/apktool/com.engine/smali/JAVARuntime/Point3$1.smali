@@ -497,7 +497,7 @@
     return-object p1
 .end method
 
-.method public restore(Lcom/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
+.method public restore(Lcom/itsmagic/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -510,19 +510,19 @@
         }
     .end annotation
 
-    iget-object p2, p1, Lcom/engine/Engines/Utils/Variable;->type:Lcom/engine/Engines/Utils/Variable$a;
+    iget-object p2, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->type:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    sget-object v0, Lcom/engine/Engines/Utils/Variable$a;->Vector3:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Vector3:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     if-ne p2, v0, :cond_0
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->vector3_value:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->vector3_value:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eqz p1, :cond_0
 
     new-instance p2, LJAVARuntime/Point3;
 
-    invoke-direct {p2, p1}, LJAVARuntime/Point3;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {p2, p1}, LJAVARuntime/Point3;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-object p2
 
@@ -532,7 +532,7 @@
     return-object p1
 .end method
 
-.method public save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/engine/Engines/Utils/Variable;
+.method public save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -551,20 +551,20 @@
 
     if-eqz p2, :cond_0
 
-    new-instance p3, Lcom/engine/Engines/Utils/Variable;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object p2, p2, LJAVARuntime/Point3;->vector:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Point3;->vector:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p3, p1, p2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {p3, p1, p2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-object p3
 
     :cond_0
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    sget-object p3, Lcom/engine/Engines/Utils/Variable$a;->Vector3:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object p3, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Vector3:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {p2, p1, p3}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {p2, p1, p3}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object p2
 .end method

@@ -4,15 +4,15 @@
 
 
 # instance fields
-.field public final g:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+.field public final g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-.field public final h:Lcom/engine/Engines/Engine/Animation/d;
+.field public final h:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
 .field public i:Z
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;Lcom/engine/Engines/Engine/Animation/d;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;Lcom/itsmagic/engine/Engines/Engine/Animation/d;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -29,9 +29,9 @@
 
     if-eqz p2, :cond_0
 
-    iput-object p1, p0, LA5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iput-object p1, p0, LA5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    iput-object p2, p0, LA5/a;->h:Lcom/engine/Engines/Engine/Animation/d;
+    iput-object p2, p0, LA5/a;->h:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
     invoke-virtual {p0}, LA5/a;->I()V
 
@@ -47,7 +47,7 @@
 
 
 # virtual methods
-.method public final G(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public final G(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 11
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -69,7 +69,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -78,7 +78,7 @@
 
     new-instance v1, LA5/a$c;
 
-    invoke-direct {v1, p0, p3}, LA5/a$c;-><init>(LA5/a;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v1, p0, p3}, LA5/a$c;-><init>(LA5/a;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     sget-object v2, Lc8/c$b;->Disconnected:Lc8/c$b;
 
@@ -132,7 +132,7 @@
 
     new-instance v4, LA5/a$d;
 
-    invoke-direct {v4, p0, p3}, LA5/a$d;-><init>(LA5/a;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v4, p0, p3}, LA5/a$d;-><init>(LA5/a;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     sget-object v7, Lc8/c$b;->Top:Lc8/c$b;
 
@@ -178,7 +178,7 @@
 
     new-instance v7, LA5/a$e;
 
-    invoke-direct {v7, p0, p3}, LA5/a$e;-><init>(LA5/a;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v7, p0, p3}, LA5/a$e;-><init>(LA5/a;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     sget-object v8, Lc8/c$b;->Middle:Lc8/c$b;
 
@@ -224,7 +224,7 @@
 
     new-instance v8, LA5/a$f;
 
-    invoke-direct {v8, p0, p3}, LA5/a$f;-><init>(LA5/a;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v8, p0, p3}, LA5/a$f;-><init>(LA5/a;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     sget-object v9, Lc8/c$b;->Bottom:Lc8/c$b;
 
@@ -296,7 +296,7 @@
 
     sget-object p2, LA5/a$g;->a:[I
 
-    invoke-virtual {p3}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->C1()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->C1()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     move-result-object p3
 
@@ -353,11 +353,11 @@
 
     sget-object v0, Lm8/b;->f:LT8/a;
 
-    iget-object v0, v0, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object v0, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
 
     move-result v0
 
@@ -387,11 +387,11 @@
 .method public final J()V
     .locals 1
 
-    iget-object v0, p0, LA5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LA5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->saveAnimations()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->saveAnimations()V
 
     :cond_0
     return-void
@@ -438,10 +438,10 @@
     return-void
 .end method
 
-.method public g()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
+.method public g()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;->S:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;->S:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
 
     return-object v0
 .end method
@@ -457,9 +457,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LA5/a;->h:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object v1, p0, LA5/a;->h:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Animation/d;->getName()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->getName()Ljava/lang/String;
 
     move-result-object v1
 
@@ -476,7 +476,7 @@
     return-object v0
 .end method
 
-.method public o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -498,12 +498,12 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lz5/d;->o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-super {p0, p1, p2, p3}, Lz5/d;->o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     new-instance v0, Lc8/k;
 
@@ -517,12 +517,12 @@
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {p0, p1, p2, p3}, LA5/a;->G(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-virtual {p0, p1, p2, p3}, LA5/a;->G(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     return-void
 .end method
 
-.method public p(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public p(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -544,12 +544,12 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     new-instance v0, Lc8/k;
 
@@ -563,12 +563,12 @@
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {p1, p2, p3}, LF5/a;->h(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-static {p1, p2, p3}, LF5/a;->h(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     return-void
 .end method
 
-.method public r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -590,12 +590,12 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     new-instance v0, Lc8/k;
 
@@ -613,7 +613,7 @@
 
     new-instance v2, LA5/a$a;
 
-    invoke-direct {v2, p0, p3}, LA5/a$a;-><init>(LA5/a;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v2, p0, p3}, LA5/a$a;-><init>(LA5/a;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     sget-object v3, Lc8/c$b;->Left:Lc8/c$b;
 
@@ -671,7 +671,7 @@
 
     new-instance v4, LA5/a$b;
 
-    invoke-direct {v4, p0, p3}, LA5/a$b;-><init>(LA5/a;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v4, p0, p3}, LA5/a$b;-><init>(LA5/a;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     sget-object v7, Lc8/c$b;->Right:Lc8/c$b;
 
@@ -679,7 +679,7 @@
 
     invoke-direct {v0, v8, v4, v7, p2}, Lc8/o;-><init>(ILc8/r;Lc8/c$b;Landroid/content/Context;)V
 
-    iget-boolean v4, p3, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->j0:Z
+    iget-boolean v4, p3, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->j0:Z
 
     const/4 v7, 0x0
 
@@ -735,12 +735,12 @@
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {p1, p2, p3}, LF5/a;->d(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-static {p1, p2, p3}, LF5/a;->d(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     return-void
 .end method
 
-.method public s(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public s(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -770,7 +770,7 @@
     return-void
 .end method
 
-.method public u(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public u(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -783,36 +783,36 @@
         }
     .end annotation
 
-    iget-object p1, p0, LA5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object p1, p0, LA5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    iget-object v0, p0, LA5/a;->h:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object v0, p0, LA5/a;->h:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->setSelectedAnimation(Lcom/engine/Engines/Engine/Animation/d;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->setSelectedAnimation(Lcom/itsmagic/engine/Engines/Engine/Animation/d;)V
 
-    iget-object p1, p0, LA5/a;->h:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p1, p0, LA5/a;->h:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    iget-object v0, p0, LA5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LA5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    invoke-static {p1, v0}, LO4/a;->d(Lcom/engine/Engines/Engine/Animation/d;Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;)V
+    invoke-static {p1, v0}, LO4/a;->d(Lcom/itsmagic/engine/Engines/Engine/Animation/d;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;)V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->j2()Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->j2()Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->u0(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->u0(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
     :cond_0
-    sget-object p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Disable:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Disable:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     const/4 v0, 0x1
 
-    invoke-virtual {p2, p1, v0, v0}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->P1(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;ZZ)V
+    invoke-virtual {p2, p1, v0, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->P1(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;ZZ)V
 
     invoke-virtual {p0}, LA5/a;->I()V
 

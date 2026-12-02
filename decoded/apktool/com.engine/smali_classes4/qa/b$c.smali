@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/ThreadLocal<",
-        "Lcom/engine/Engines/Engine/Vector/Vector2;",
+        "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
         ">;"
     }
 .end annotation
@@ -33,12 +33,12 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
     return-object v0
 .end method
@@ -46,7 +46,7 @@
 .method public bridge synthetic initialValue()Ljava/lang/Object;
     .locals 1
 
-    invoke-virtual {p0}, Lqa/b$c;->a()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p0}, Lqa/b$c;->a()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 

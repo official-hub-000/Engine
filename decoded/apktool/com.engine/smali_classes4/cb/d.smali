@@ -28,7 +28,7 @@
     .end annotation
 .end field
 
-.field public static final d:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public static final d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
 
 # direct methods
@@ -51,11 +51,11 @@
 
     sput-object v0, Lcb/d;->c:Ljava/util/IdentityHashMap;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    sput-object v0, Lcb/d;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    sput-object v0, Lcb/d;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-void
 .end method
@@ -78,7 +78,7 @@
     return-void
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/NoCode/NoCodeData;FLcb/d$b;Z)V
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;FLcb/d$b;Z)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -102,11 +102,11 @@
     return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
-    invoke-static {p0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -115,7 +115,7 @@
     return-void
 
     :cond_1
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     move-result-object v0
 
@@ -152,13 +152,13 @@
 
     invoke-virtual {v4, v3}, Ljava/util/HashSet;->add(Ljava/lang/Object;)Z
 
-    invoke-static {v0, v3, p1, p3}, Lcb/d;->c(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FZ)Lqa/a;
+    invoke-static {v0, v3, p1, p3}, Lcb/d;->c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FZ)Lqa/a;
 
     move-result-object v4
 
     if-eqz v4, :cond_4
 
-    invoke-virtual {v4}, Lqa/a;->getGameObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v4}, Lqa/a;->getGameObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
@@ -178,7 +178,7 @@
     return-void
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FZ)Lqa/a;
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FZ)Lqa/a;
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -284,7 +284,7 @@
 
     move v6, p2
 
-    invoke-static/range {v3 .. v8}, Lcb/d;->f(Lcb/d$c;Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FJ)V
+    invoke-static/range {v3 .. v8}, Lcb/d;->f(Lcb/d$c;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FJ)V
 
     :cond_5
     iget-object p0, v2, Lcb/d$c;->a:Lqa/a;
@@ -339,7 +339,7 @@
     return p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/NoCode/NoCodeData;F)Z
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;F)Z
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -359,11 +359,11 @@
     return v0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
-    invoke-static {p0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -372,7 +372,7 @@
     return v0
 
     :cond_1
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     move-result-object v1
 
@@ -413,13 +413,13 @@
     :cond_3
     const/4 v5, 0x1
 
-    invoke-static {v1, v4, p1, v5}, Lcb/d;->c(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FZ)Lqa/a;
+    invoke-static {v1, v4, p1, v5}, Lcb/d;->c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FZ)Lqa/a;
 
     move-result-object v4
 
     if-eqz v4, :cond_4
 
-    invoke-virtual {v4}, Lqa/a;->getGameObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v4}, Lqa/a;->getGameObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
@@ -437,7 +437,7 @@
     return v0
 .end method
 
-.method public static f(Lcb/d$c;Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FJ)V
+.method public static f(Lcb/d$c;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FJ)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -456,9 +456,9 @@
         }
     .end annotation
 
-    sget-object v0, Lcb/d;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    sget-object v0, Lcb/d;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p2, v0}, LCc/h;->c(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p2, v0}, LCc/h;->c(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     invoke-static {}, Lb9/a;->j()I
 
@@ -470,7 +470,7 @@
 
     iput-wide p4, p0, Lcb/d$c;->c:J
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/engine/Engines/Engine/Vector/Vector2;)Lqa/d;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lqa/d;
 
     move-result-object p1
 
@@ -504,7 +504,7 @@
     return-void
 .end method
 
-.method public static g(Lcom/engine/Engines/Engine/NoCode/NoCodeData;F)Lcb/d$b;
+.method public static g(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;F)Lcb/d$b;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -529,12 +529,12 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p0, p1, v0, v1}, Lcb/d;->b(Lcom/engine/Engines/Engine/NoCode/NoCodeData;FLcb/d$b;Z)V
+    invoke-static {p0, p1, v0, v1}, Lcb/d;->b(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;FLcb/d$b;Z)V
 
     return-object v0
 .end method
 
-.method public static h(Lcom/engine/Engines/Engine/NoCode/NoCodeData;F)Lcb/d$b;
+.method public static h(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;F)Lcb/d$b;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -559,12 +559,12 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p0, p1, v0, v1}, Lcb/d;->b(Lcom/engine/Engines/Engine/NoCode/NoCodeData;FLcb/d$b;Z)V
+    invoke-static {p0, p1, v0, v1}, Lcb/d;->b(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;FLcb/d$b;Z)V
 
     return-object v0
 .end method
 
-.method public static i(Lcom/engine/Engines/Engine/NoCode/NoCodeData;LCc/h;F)Z
+.method public static i(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;LCc/h;F)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -588,11 +588,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
-    invoke-static {p0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -601,7 +601,7 @@
     return v0
 
     :cond_1
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     move-result-object v1
 
@@ -616,13 +616,13 @@
 
     move-result p2
 
-    invoke-static {v1, p1, p2, v0}, Lcb/d;->c(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FZ)Lqa/a;
+    invoke-static {v1, p1, p2, v0}, Lcb/d;->c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;LCc/h;FZ)Lqa/a;
 
     move-result-object p1
 
     if-eqz p1, :cond_3
 
-    invoke-virtual {p1}, Lqa/a;->getGameObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1}, Lqa/a;->getGameObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 

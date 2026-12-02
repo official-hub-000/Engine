@@ -304,7 +304,7 @@
 
     invoke-virtual {v1, v4}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v1, v0, LP4/b;->b:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object v1, v0, LP4/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     if-eqz v1, :cond_4
 
@@ -376,7 +376,7 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
-    iget-object p2, v0, LP4/b;->b:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object p2, v0, LP4/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
     if-eqz p2, :cond_7
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/World/a$k;
+.implements Lcom/itsmagic/engine/Engines/Engine/World/a$k;
 
 
 # annotations
@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public onFailed()Lcom/engine/Engines/Engine/World/World;
+.method public onFailed()Lcom/itsmagic/engine/Engines/Engine/World/World;
     .locals 3
 
     sget-object v0, Lm8/b;->n:Ljava/util/concurrent/atomic/AtomicBoolean;

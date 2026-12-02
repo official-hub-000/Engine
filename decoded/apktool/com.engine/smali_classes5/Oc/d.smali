@@ -7,7 +7,7 @@
 
 
 # instance fields
-.field public final F:Lcom/engine/Engines/Sound/Imported/g;
+.field public final F:Lcom/itsmagic/engine/Engines/Sound/Imported/g;
 
 .field public final G:I
 
@@ -19,7 +19,7 @@
 
 .field public final K:I
 
-.field public final L:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+.field public final L:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
 .field public final M:Ljava/lang/Object;
 
@@ -53,11 +53,11 @@
 
     move-result-object v0
 
-    invoke-static {p1}, Lcom/engine/Engines/Sound/Imported/d;->c(Ljava/io/File;)Lcom/engine/Engines/Sound/Imported/d$b;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->c(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
     move-result-object p1
 
-    invoke-direct {p0, v0, p1}, LOc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/d$b;)V
+    invoke-direct {p0, v0, p1}, LOc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)V
 
     return-void
 .end method
@@ -80,16 +80,16 @@
     .end annotation
 
     .line 1
-    invoke-static {p1}, Lcom/engine/Engines/Sound/Imported/d;->d(Ljava/lang/String;)Lcom/engine/Engines/Sound/Imported/d$b;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->d(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
     move-result-object v0
 
-    invoke-direct {p0, p1, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/d$b;)V
+    invoke-direct {p0, p1, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/d$b;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -103,15 +103,15 @@
     .end annotation
 
     .line 3
-    iget-object v0, p2, Lcom/engine/Engines/Sound/Imported/d$b;->a:Lcom/engine/Engines/Sound/Imported/b;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->a:Lcom/itsmagic/engine/Engines/Sound/Imported/b;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
 
     move-result-object v0
 
-    iget-object v1, p2, Lcom/engine/Engines/Sound/Imported/d$b;->b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iget-object v1, p2, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
-    invoke-direct {p0, p1, v0, v1}, LOc/a;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;)V
+    invoke-direct {p0, p1, v0, v1}, LOc/a;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;)V
 
     .line 4
     new-instance p1, Ljava/lang/Object;
@@ -126,14 +126,14 @@
     iput-boolean p1, p0, LOc/d;->P:Z
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Sound/Imported/g;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Sound/Imported/g;
 
-    invoke-direct {v0, p2}, Lcom/engine/Engines/Sound/Imported/g;-><init>(Lcom/engine/Engines/Sound/Imported/d$b;)V
+    invoke-direct {v0, p2}, Lcom/itsmagic/engine/Engines/Sound/Imported/g;-><init>(Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)V
 
-    iput-object v0, p0, LOc/d;->F:Lcom/engine/Engines/Sound/Imported/g;
+    iput-object v0, p0, LOc/d;->F:Lcom/itsmagic/engine/Engines/Sound/Imported/g;
 
     .line 7
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->getSampleRate()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->getSampleRate()I
 
     move-result v0
 
@@ -154,7 +154,7 @@
     iput p1, p0, LOc/d;->G:I
 
     .line 8
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->getSampleRate()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->getSampleRate()I
 
     move-result v0
 
@@ -220,18 +220,18 @@
     iput v0, p0, LOc/d;->J:I
 
     .line 12
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;-><init>(I)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;-><init>(I)V
 
-    iput-object v0, p0, LOc/d;->L:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iput-object v0, p0, LOc/d;->L:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     .line 13
-    iget-object p1, p2, Lcom/engine/Engines/Sound/Imported/d$b;->b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iget-object p1, p2, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
-    iget p1, p1, Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;->pcmFrames:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;->pcmFrames:I
 
-    invoke-virtual {p0, p1, v1}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->g0(II)V
+    invoke-virtual {p0, p1, v1}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->g0(II)V
 
     .line 14
     invoke-virtual {p0}, LOc/d;->F0()V
@@ -269,7 +269,7 @@
 
     :cond_0
     :try_start_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
 
     move-result v1
 
@@ -285,7 +285,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
 
     move-result v1
 
@@ -316,7 +316,7 @@
 
     iget v1, p0, LOc/d;->N:I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->d0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->d0()I
 
     move-result v2
 
@@ -376,7 +376,7 @@
 .method public final E0()Z
     .locals 5
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
 
     move-result v0
 
@@ -387,7 +387,7 @@
     return v1
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
 
     move-result v0
 
@@ -399,7 +399,7 @@
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->q0(I)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->q0(I)V
 
     iput v0, p0, LOc/d;->N:I
 
@@ -414,7 +414,7 @@
 
     iget v2, p0, LOc/d;->G:I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->d0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->d0()I
 
     move-result v3
 
@@ -433,19 +433,19 @@
     return v1
 
     :cond_2
-    iget-object v3, p0, LOc/d;->F:Lcom/engine/Engines/Sound/Imported/g;
+    iget-object v3, p0, LOc/d;->F:Lcom/itsmagic/engine/Engines/Sound/Imported/g;
 
-    iget-object v4, p0, LOc/d;->L:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v4, p0, LOc/d;->L:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v3, v0, v2, v4}, Lcom/engine/Engines/Sound/Imported/g;->b(IILcom/engine/Engines/Native/Base/NativeShortBuffer;)I
+    invoke-virtual {v3, v0, v2, v4}, Lcom/itsmagic/engine/Engines/Sound/Imported/g;->b(IILcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;)I
 
     move-result v2
 
     if-lez v2, :cond_3
 
-    iget-object v1, p0, LOc/d;->L:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v1, p0, LOc/d;->L:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {p0, v1, v0, v2}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->r0(Lcom/engine/Engines/Native/Base/NativeShortBuffer;II)V
+    invoke-virtual {p0, v1, v0, v2}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->r0(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;II)V
 
     add-int/2addr v0, v2
 
@@ -472,7 +472,7 @@
 .method public final G0()Z
     .locals 5
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
 
     move-result v0
 
@@ -483,18 +483,18 @@
     return v1
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->c0()Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->c0()Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;
 
     move-result-object v0
 
-    sget-object v2, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;->Playing:Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;->Playing:Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;
 
     if-eq v0, v2, :cond_1
 
     return v1
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
 
     move-result v0
 
@@ -513,7 +513,7 @@
     :cond_2
     iget v2, p0, LOc/d;->N:I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->d0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->d0()I
 
     move-result v4
 
@@ -539,7 +539,7 @@
 .method public a()V
     .locals 2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
 
     move-result v0
 
@@ -572,7 +572,7 @@
 .method public b()Z
     .locals 5
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->h0()Z
 
     move-result v0
 
@@ -583,7 +583,7 @@
     return v1
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
 
     move-result v0
 
@@ -591,7 +591,7 @@
 
     move-result v0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->isLoop()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->isLoop()Z
 
     move-result v2
 
@@ -619,11 +619,11 @@
     return v3
 
     :cond_2
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->c0()Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->c0()Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;
 
     move-result-object v2
 
-    sget-object v4, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;->Stopped:Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;
+    sget-object v4, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;->Stopped:Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;
 
     if-ne v2, v4, :cond_3
 
@@ -636,7 +636,7 @@
     :cond_3
     iget v2, p0, LOc/d;->N:I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->d0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->d0()I
 
     move-result v4
 
@@ -664,7 +664,7 @@
 
     invoke-static {p0}, LQc/b;->k(LQc/b$b;)V
 
-    iget-object v0, p0, LOc/d;->L:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LOc/d;->L:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     invoke-virtual {v0}, LFc/a;->v()Z
 
@@ -672,9 +672,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LOc/d;->L:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LOc/d;->L:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->destroyImmediate()V
 
     :cond_0
     invoke-super {p0}, LOc/a;->destroy()V
@@ -685,11 +685,11 @@
 .method public j0()V
     .locals 2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->c0()Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->c0()Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;
 
     move-result-object v0
 
-    sget-object v1, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;->Stopped:Lcom/engine/Engines/Sound/Native/NativeSoundEmitter$c;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;->Stopped:Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter$c;
 
     if-ne v0, v1, :cond_0
 
@@ -720,7 +720,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->seekTo(I)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->seekTo(I)V
 
     const/4 p1, 0x1
 
@@ -728,7 +728,7 @@
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->X()I
 
     move-result v0
 

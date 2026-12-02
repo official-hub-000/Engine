@@ -57,11 +57,11 @@
 
     iget-object v0, v0, LD5/a$d;->b:LD5/a;
 
-    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
     move-result-object v0
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->selectedBrushID:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->selectedBrushID:I
 
     return-void
 .end method
@@ -73,11 +73,11 @@
 
     iget-object v0, v0, LD5/a$d;->b:LD5/a;
 
-    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->selectedBrushID:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->selectedBrushID:I
 
     return v0
 .end method

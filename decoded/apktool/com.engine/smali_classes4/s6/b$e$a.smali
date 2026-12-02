@@ -1,5 +1,5 @@
 .class public Ls6/b$e$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -15,13 +15,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
 .field public final synthetic c:Ls6/b$e;
 
 
 # direct methods
-.method public constructor <init>(Ls6/b$e;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public constructor <init>(Ls6/b$e;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,9 +36,9 @@
 
     iput-object p1, p0, Ls6/b$e$a;->c:Ls6/b$e;
 
-    iput-object p2, p0, Ls6/b$e$a;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object p2, p0, Ls6/b$e$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -64,9 +64,9 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Ls6/b$e$a;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iget-object v1, p0, Ls6/b$e$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    invoke-interface {v0, v1, p1}, Ls6/b$d;->a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Landroid/view/View;)V
+    invoke-interface {v0, v1, p1}, Ls6/b$d;->a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Landroid/view/View;)V
 
     return-void
 .end method

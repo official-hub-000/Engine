@@ -11,11 +11,11 @@
 
 .field public final b:Ljava/lang/String;
 
-.field public final c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+.field public final c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
 .field public d:Z
 
-.field public e:Lcom/engine/Engines/Engine/Material/Material;
+.field public e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 .field public final f:Llc/f;
 
@@ -27,7 +27,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/engine/Engines/Engine/Material/Material;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,12 +57,12 @@
     move-object v4, p4
 
     .line 1
-    invoke-direct/range {v0 .. v5}, Lmc/e;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/engine/Engines/Engine/Material/Material;Z)V
+    invoke-direct/range {v0 .. v5}, Lmc/e;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/itsmagic/engine/Engines/Engine/Material/Material;Z)V
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/engine/Engines/Engine/Material/Material;Z)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/itsmagic/engine/Engines/Engine/Material/Material;Z)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -113,16 +113,16 @@
     iput-object p1, p0, Lmc/e;->b:Ljava/lang/String;
 
     .line 7
-    iput-object p2, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iput-object p2, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     .line 8
     iput-object p3, p0, Lmc/e;->a:Llc/b;
 
     .line 9
-    iput-object p4, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p4, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     .line 10
-    invoke-virtual {p2, v0}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->n0(Llc/f;)V
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->n0(Llc/f;)V
 
     if-eqz p5, :cond_0
 
@@ -196,17 +196,17 @@
 .method public a()V
     .locals 1
 
-    iget-object v0, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v0, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->T()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->T()V
 
     :cond_0
     return-void
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/Material/Material;Ljava/util/List;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/util/List;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -222,30 +222,30 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;",
             ">;)V"
         }
     .end annotation
 
-    iput-object p1, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iget-object p1, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object p1, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->n0(Llc/f;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->n0(Llc/f;)V
 
-    iget-object p1, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object p1, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->W(Ljava/util/List;)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->W(Ljava/util/List;)V
 
-    iget-object p1, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object p1, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     iget-object p2, p0, Lmc/e;->f:Llc/f;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->n0(Llc/f;)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->n0(Llc/f;)V
 
     const/4 p1, 0x1
 
@@ -271,14 +271,14 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;",
             ">;)V"
         }
     .end annotation
 
-    iget-object v0, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v0, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->X(Ljava/util/List;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->X(Ljava/util/List;)V
 
     return-void
 .end method
@@ -293,7 +293,7 @@
     return-object v0
 .end method
 
-.method public d()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public d()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
     .locals 1
 
     iget-object v0, p0, Lmc/e;->a:Llc/b;
@@ -305,7 +305,7 @@
     return-object v0
 
     :cond_0
-    invoke-virtual {v0}, Llc/b;->e()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v0}, Llc/b;->e()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -366,11 +366,11 @@
 .method public h()V
     .locals 1
 
-    iget-object v0, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v0, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->r0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->r0()V
 
     :cond_0
     return-void
@@ -406,27 +406,27 @@
     iput-boolean v0, p0, Lmc/e;->i:Z
 
     :cond_0
-    iget-object v0, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v0, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->n(Lta/b;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->n(Lta/b;)V
 
     :cond_1
     return-void
 .end method
 
-.method public j()Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+.method public j()Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
     .locals 1
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "<T:",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;",
             ">()TT;"
         }
     .end annotation
 
-    iget-object v0, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v0, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     return-object v0
 .end method
@@ -434,9 +434,9 @@
 .method public final n()V
     .locals 3
 
-    iget-object v0, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v0, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->B()Lwc/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->B()Lwc/b;
 
     move-result-object v0
 
@@ -451,17 +451,17 @@
     invoke-virtual {v0, v1, v2}, Lwc/b;->l(J)V
 
     :cond_0
-    iget-object v0, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v0, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     iget-object v1, p0, Lmc/e;->a:Llc/b;
 
-    invoke-virtual {v1}, Llc/b;->e()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v1}, Llc/b;->e()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
-    iget-object v2, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v2, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, v1, v2}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->c0(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->c0(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     return-void
 .end method
@@ -595,9 +595,9 @@
 
     iget-object v1, p0, Lmc/e;->b:Ljava/lang/String;
 
-    iget-object v2, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v2, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
-    invoke-static {v2}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->l(Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    invoke-static {v2}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->l(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     move-result-object v2
 
@@ -607,9 +607,9 @@
 
     move-result-object v3
 
-    iget-object v4, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v4, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0, v1, v2, v3, v4}, Lmc/e;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {v0, v1, v2, v3, v4}, Lmc/e;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     return-object v0
 .end method
@@ -636,9 +636,9 @@
 
     iget-object v1, p0, Lmc/e;->a:Llc/b;
 
-    iget-object v2, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v2, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iget-object v2, v2, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v1, v0, v2}, Llc/b;->n(Lnc/i;Ljava/lang/String;)Z
 
@@ -648,9 +648,9 @@
 
     invoke-virtual {p0}, Lmc/e;->n()V
 
-    iget-object v0, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->Y()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->Y()V
 
     :cond_1
     return-void
@@ -679,11 +679,11 @@
     move-result-object v1
 
     :goto_0
-    iget-object v2, p0, Lmc/e;->c:Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    iget-object v2, p0, Lmc/e;->c:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     iget-object v3, p0, Lmc/e;->a:Llc/b;
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->s0(Lnc/i;Llc/b;)Lnc/i;
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;->s0(Lnc/i;Llc/b;)Lnc/i;
 
     move-result-object v2
 
@@ -723,9 +723,9 @@
 
     iget-object v0, p0, Lmc/e;->a:Llc/b;
 
-    iget-object v3, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v3, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iget-object v3, v3, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v3, v3, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v0, v1, v3}, Llc/b;->n(Lnc/i;Ljava/lang/String;)Z
 
@@ -738,9 +738,9 @@
     :cond_4
     iget-object v0, p0, Lmc/e;->a:Llc/b;
 
-    iget-object v1, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v1, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Llc/b;->a(Ljava/lang/String;)Z
 
@@ -757,7 +757,7 @@
 
     iget-object v0, p0, Lmc/e;->a:Llc/b;
 
-    invoke-virtual {v0}, Llc/b;->e()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v0}, Llc/b;->e()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -765,9 +765,9 @@
 
     invoke-virtual {p0}, Lmc/e;->n()V
 
-    iget-object v0, p0, Lmc/e;->e:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, Lmc/e;->e:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->Y()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->Y()V
 
     :cond_6
     const/4 v0, 0x0

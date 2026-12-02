@@ -42,10 +42,10 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -53,11 +53,11 @@
 
     iget-object v2, p0, Lf7/c$L;->a:Lf7/c;
 
-    invoke-static {v2}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v2}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
-    iget v2, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostBlue:I
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostBlue:I
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -69,12 +69,12 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -89,13 +89,13 @@
 
     iget-object v0, p0, Lf7/c$L;->a:Lf7/c;
 
-    invoke-static {v0}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v0}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostBlue:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostBlue:I
 
     iget-object p1, p0, Lf7/c$L;->a:Lf7/c;
 

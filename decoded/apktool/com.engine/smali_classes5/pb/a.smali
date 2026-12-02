@@ -69,7 +69,7 @@
 
     invoke-direct {v0}, Lpb/a$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     new-instance v0, Ljava/util/HashMap;
 
@@ -143,7 +143,7 @@
     :try_start_1
     const-string v2, "lowTaskUpdate"
 
-    const-class v3, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     sget-object v4, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
@@ -180,7 +180,7 @@
 
     move-result-object v2
 
-    const-class v3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eq v2, v3, :cond_1
 
@@ -296,7 +296,7 @@
 
     move-result-object v2
 
-    const-class v3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eq v2, v3, :cond_1
 
@@ -466,7 +466,7 @@
 
     move-result-object v1
 
-    const-class v3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eq v1, v3, :cond_3
 
@@ -551,7 +551,7 @@
     :try_start_1
     const-string v2, "preUpdate"
 
-    const-class v3, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     sget-object v4, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
@@ -589,7 +589,7 @@
     :try_start_3
     const-string v2, "disabledPreUpdate"
 
-    const-class v3, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     sget-object v4, Ljava/lang/Boolean;->TYPE:Ljava/lang/Class;
 
@@ -623,7 +623,7 @@
 
     move-result-object v2
 
-    const-class v3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eq v2, v3, :cond_2
 
@@ -902,11 +902,11 @@
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
     :goto_0
-    const-class v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eq p0, v2, :cond_3
 
-    const-class v2, Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    const-class v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     if-eq p0, v2, :cond_3
 

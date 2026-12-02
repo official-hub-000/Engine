@@ -99,7 +99,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :cond_0
     return-void
@@ -118,13 +118,13 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, ""
 
-    invoke-direct {v1, v2, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v1, v2, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
-    invoke-interface {v0, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v0, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -140,7 +140,7 @@
 
     iget-object v1, p0, LY5/f$h;->c:Landroid/view/View;
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     iget-object v0, p0, LY5/f$h;->b:LY5/f$i;
 
@@ -177,7 +177,7 @@
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :cond_0
     const/4 v0, 0x0
@@ -189,11 +189,11 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    invoke-interface {v0}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v0}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v0}, LWc/b;->u1(Ljava/lang/String;)F
 

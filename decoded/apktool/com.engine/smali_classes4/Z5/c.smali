@@ -26,7 +26,7 @@
     return-void
 .end method
 
-.method public static A(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+.method public static A(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -53,9 +53,9 @@
 
     iget-object p0, v0, LW5/b;->Q:LW5/a;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -79,7 +79,7 @@
 
     new-instance v4, LZ5/c$r;
 
-    invoke-direct {v4, p1}, LZ5/c$r;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v4, p1}, LZ5/c$r;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     sget-object v5, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -95,7 +95,7 @@
 
     new-instance v3, LZ5/c$s;
 
-    invoke-direct {v3, p1}, LZ5/c$s;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v3, p1}, LZ5/c$s;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     const-string v4, "Y"
 
@@ -119,7 +119,7 @@
 
     new-instance v4, LZ5/c$t;
 
-    invoke-direct {v4, p1, p2, p0}, LZ5/c$t;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;LW5/b;)V
+    invoke-direct {v4, p1, p2, p0}, LZ5/c$t;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LW5/b;)V
 
     const-string p0, "R"
 
@@ -136,7 +136,7 @@
     return-object v0
 .end method
 
-.method public static B(Ljava/lang/String;Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)LW5/b;
+.method public static B(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -151,14 +151,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LZ5/c;->C(Ljava/lang/String;Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)LW5/b;
+    invoke-static {p0, p1, v0}, LZ5/c;->C(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static C(Ljava/lang/String;Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)LW5/b;
+.method public static C(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)LW5/b;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -199,7 +199,7 @@
 
     new-instance v3, LZ5/c$B;
 
-    invoke-direct {v3, p1}, LZ5/c$B;-><init>(Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)V
+    invoke-direct {v3, p1}, LZ5/c$B;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)V
 
     sget-object v4, LW5/b$a;->SLIntWrap:LW5/b$a;
 
@@ -217,7 +217,7 @@
 
     new-instance v3, LZ5/c$C;
 
-    invoke-direct {v3, p1}, LZ5/c$C;-><init>(Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)V
+    invoke-direct {v3, p1}, LZ5/c$C;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)V
 
     const-string v5, "Y"
 
@@ -235,7 +235,7 @@
 
     new-instance v4, LZ5/c$D;
 
-    invoke-direct {v4, p1, p2, v2}, LZ5/c$D;-><init>(Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;LW5/b;)V
+    invoke-direct {v4, p1, p2, v2}, LZ5/c$D;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/UVec2I;LW5/b;)V
 
     const-string p1, "R"
 
@@ -253,7 +253,7 @@
     return-object v2
 .end method
 
-.method public static D(Ljava/lang/String;Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)LW5/b;
+.method public static D(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -268,14 +268,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LZ5/c;->E(Ljava/lang/String;Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)LW5/b;
+    invoke-static {p0, p1, v0}, LZ5/c;->E(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static E(Ljava/lang/String;Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)LW5/b;
+.method public static E(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)LW5/b;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -316,7 +316,7 @@
 
     new-instance v3, LZ5/c$E;
 
-    invoke-direct {v3, p1}, LZ5/c$E;-><init>(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)V
+    invoke-direct {v3, p1}, LZ5/c$E;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)V
 
     sget-object v4, LW5/b$a;->SLIntWrap:LW5/b$a;
 
@@ -334,7 +334,7 @@
 
     new-instance v3, LZ5/c$F;
 
-    invoke-direct {v3, p1}, LZ5/c$F;-><init>(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)V
+    invoke-direct {v3, p1}, LZ5/c$F;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)V
 
     const-string v5, "Y"
 
@@ -352,7 +352,7 @@
 
     new-instance v4, LZ5/c$H;
 
-    invoke-direct {v4, p1, p2, v2}, LZ5/c$H;-><init>(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;LW5/b;)V
+    invoke-direct {v4, p1, p2, v2}, LZ5/c$H;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;LW5/b;)V
 
     const-string p1, "R"
 
@@ -370,7 +370,7 @@
     return-object v2
 .end method
 
-.method public static F(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+.method public static F(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -385,14 +385,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LZ5/c;->G(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+    invoke-static {p0, p1, v0}, LZ5/c;->G(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static G(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+.method public static G(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -433,7 +433,7 @@
 
     new-instance v3, LZ5/c$I;
 
-    invoke-direct {v3, p1}, LZ5/c$I;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v3, p1}, LZ5/c$I;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     sget-object v4, LW5/b$a;->SLIntWrap:LW5/b$a;
 
@@ -451,7 +451,7 @@
 
     new-instance v3, LZ5/c$J;
 
-    invoke-direct {v3, p1}, LZ5/c$J;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v3, p1}, LZ5/c$J;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     const-string v5, "Y"
 
@@ -469,7 +469,7 @@
 
     new-instance v4, LZ5/c$K;
 
-    invoke-direct {v4, p1, p2, v2}, LZ5/c$K;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;LW5/b;)V
+    invoke-direct {v4, p1, p2, v2}, LZ5/c$K;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LW5/b;)V
 
     const-string p1, "R"
 
@@ -487,7 +487,7 @@
     return-object v2
 .end method
 
-.method public static H(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+.method public static H(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -502,14 +502,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LZ5/c;->I(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+    invoke-static {p0, p1, v0}, LZ5/c;->I(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static I(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+.method public static I(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -550,7 +550,7 @@
 
     new-instance v3, LZ5/c$i0;
 
-    invoke-direct {v3, p1}, LZ5/c$i0;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v3, p1}, LZ5/c$i0;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     sget-object v4, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -568,7 +568,7 @@
 
     new-instance v3, LZ5/c$j0;
 
-    invoke-direct {v3, p1}, LZ5/c$j0;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v3, p1}, LZ5/c$j0;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const-string v5, "Y"
 
@@ -584,7 +584,7 @@
 
     new-instance v5, LZ5/c$k0;
 
-    invoke-direct {v5, p1}, LZ5/c$k0;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v5, p1}, LZ5/c$k0;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const-string v6, "z"
 
@@ -602,7 +602,7 @@
 
     new-instance v4, LZ5/c$l0;
 
-    invoke-direct {v4, p1, p2, v2}, LZ5/c$l0;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;LW5/b;)V
+    invoke-direct {v4, p1, p2, v2}, LZ5/c$l0;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LW5/b;)V
 
     const-string p1, "R"
 
@@ -620,7 +620,7 @@
     return-object v2
 .end method
 
-.method public static J(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;)LW5/b;
+.method public static J(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;)LW5/b;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -663,7 +663,7 @@
 
     new-instance v3, LZ5/c$f;
 
-    invoke-direct {v3, p1, p3}, LZ5/c$f;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;)V
+    invoke-direct {v3, p1, p3}, LZ5/c$f;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;)V
 
     sget-object v4, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -681,7 +681,7 @@
 
     new-instance v3, LZ5/c$g;
 
-    invoke-direct {v3, p1, p3}, LZ5/c$g;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;)V
+    invoke-direct {v3, p1, p3}, LZ5/c$g;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;)V
 
     const-string v5, "Y"
 
@@ -697,7 +697,7 @@
 
     new-instance v5, LZ5/c$h;
 
-    invoke-direct {v5, p1, p3}, LZ5/c$h;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;)V
+    invoke-direct {v5, p1, p3}, LZ5/c$h;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;)V
 
     const-string v6, "Z"
 
@@ -715,7 +715,7 @@
 
     new-instance v4, LZ5/c$i;
 
-    invoke-direct {v4, p1, p2, p3, v2}, LZ5/c$i;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;LW5/b;)V
+    invoke-direct {v4, p1, p2, p3, v2}, LZ5/c$i;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LZ5/c$s0;LW5/b;)V
 
     const-string p1, "R"
 
@@ -892,7 +892,7 @@
     return-object v2
 .end method
 
-.method public static N(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+.method public static N(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -907,14 +907,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LZ5/c;->O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+    invoke-static {p0, p1, v0}, LZ5/c;->O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+.method public static O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -929,20 +929,20 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
-    invoke-static {p0, p1, p2, v0}, LZ5/c;->P(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;I)LW5/b;
+    invoke-static {p0, p1, p2, v0}, LZ5/c;->P(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;I)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static P(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;I)LW5/b;
+.method public static P(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;I)LW5/b;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1001,7 +1001,7 @@
 
     new-instance v4, LZ5/c$v;
 
-    invoke-direct {v4, p1}, LZ5/c$v;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v4, p1}, LZ5/c$v;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     sget-object v5, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -1017,7 +1017,7 @@
 
     new-instance v3, LZ5/c$G;
 
-    invoke-direct {v3, p1}, LZ5/c$G;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v3, p1}, LZ5/c$G;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const-string v4, "Y"
 
@@ -1033,7 +1033,7 @@
 
     new-instance v4, LZ5/c$R;
 
-    invoke-direct {v4, p1}, LZ5/c$R;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v4, p1}, LZ5/c$R;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const-string v6, "Z"
 
@@ -1051,7 +1051,7 @@
 
     new-instance v4, LZ5/c$c0;
 
-    invoke-direct {v4, p1, p2, v1}, LZ5/c$c0;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;LW5/b;)V
+    invoke-direct {v4, p1, p2, v1}, LZ5/c$c0;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LW5/b;)V
 
     const-string p1, "R"
 
@@ -1250,7 +1250,7 @@
     return-object v2
 .end method
 
-.method public static T(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+.method public static T(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1265,14 +1265,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LZ5/c;->U(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+    invoke-static {p0, p1, v0}, LZ5/c;->U(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static U(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+.method public static U(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1313,7 +1313,7 @@
 
     new-instance v3, LZ5/c$L;
 
-    invoke-direct {v3, p1}, LZ5/c$L;-><init>(Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-direct {v3, p1}, LZ5/c$L;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     sget-object v4, LW5/b$a;->SLIntWrap:LW5/b$a;
 
@@ -1331,7 +1331,7 @@
 
     new-instance v3, LZ5/c$M;
 
-    invoke-direct {v3, p1}, LZ5/c$M;-><init>(Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-direct {v3, p1}, LZ5/c$M;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     const-string v5, "Y"
 
@@ -1347,7 +1347,7 @@
 
     new-instance v5, LZ5/c$N;
 
-    invoke-direct {v5, p1}, LZ5/c$N;-><init>(Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-direct {v5, p1}, LZ5/c$N;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     const-string v6, "Z"
 
@@ -1363,7 +1363,7 @@
 
     new-instance v5, LZ5/c$O;
 
-    invoke-direct {v5, p1}, LZ5/c$O;-><init>(Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-direct {v5, p1}, LZ5/c$O;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     const-string v6, "W"
 
@@ -1381,7 +1381,7 @@
 
     new-instance v4, LZ5/c$P;
 
-    invoke-direct {v4, p1, p2, v2}, LZ5/c$P;-><init>(Lcom/engine/Engines/Engine/Vector/Vector4;Lcom/engine/Engines/Engine/Vector/Vector4;LW5/b;)V
+    invoke-direct {v4, p1, p2, v2}, LZ5/c$P;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;LW5/b;)V
 
     const-string p1, "R"
 
@@ -1399,7 +1399,7 @@
     return-object v2
 .end method
 
-.method public static V(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+.method public static V(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1412,15 +1412,15 @@
 
     const/16 v0, 0xc8
 
-    sget-object v1, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;->Fixed:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;->Fixed:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;
 
     const/16 v2, 0x132
 
-    invoke-virtual {p0, v2, v0, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->G1(IILcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-virtual {p0, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->G1(IILcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
 
     return-void
 .end method
@@ -1796,7 +1796,7 @@
     return-object v6
 .end method
 
-.method public static i(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;LZ5/e;)LW5/b;
+.method public static i(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;LZ5/e;)LW5/b;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1819,15 +1819,15 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {v1, p0, v2, p1}, LW5/a;-><init>(Ljava/lang/String;ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-direct {v1, p0, v2, p1}, LW5/a;-><init>(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     invoke-direct {v0, v1}, LW5/b;-><init>(LW5/a;)V
 
     iget-object p0, v0, LW5/b;->Q:LW5/a;
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p1
 
@@ -1903,9 +1903,9 @@
 
     invoke-direct {v1, p2}, LZ5/c$b0;-><init>(LZ5/e;)V
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ADD_NEW:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ADD_NEW:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1979,7 +1979,7 @@
     return-object p0
 .end method
 
-.method public static l(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)LW5/b;
+.method public static l(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1994,14 +1994,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LZ5/c;->m(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)LW5/b;
+    invoke-static {p0, p1, v0}, LZ5/c;->m(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static m(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)LW5/b;
+.method public static m(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)LW5/b;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2042,7 +2042,7 @@
 
     new-instance v3, LZ5/c$n;
 
-    invoke-direct {v3, p1}, LZ5/c$n;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-direct {v3, p1}, LZ5/c$n;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     sget-object v4, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -2062,7 +2062,7 @@
 
     new-instance v3, LZ5/c$o;
 
-    invoke-direct {v3, p1}, LZ5/c$o;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-direct {v3, p1}, LZ5/c$o;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     const-string v5, "Y"
 
@@ -2078,7 +2078,7 @@
 
     new-instance v5, LZ5/c$p;
 
-    invoke-direct {v5, p1}, LZ5/c$p;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-direct {v5, p1}, LZ5/c$p;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     const-string v7, "Z"
 
@@ -2096,7 +2096,7 @@
 
     new-instance v4, LZ5/c$q;
 
-    invoke-direct {v4, p1, p2, v2}, LZ5/c$q;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;LW5/b;)V
+    invoke-direct {v4, p1, p2, v2}, LZ5/c$q;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;LW5/b;)V
 
     const-string p1, "R"
 
@@ -2114,7 +2114,7 @@
     return-object v2
 .end method
 
-.method public static n(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)LW5/b;
+.method public static n(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2129,20 +2129,20 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
-    invoke-static {p0, p1, p2, v0}, LZ5/c;->o(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;I)LW5/b;
+    invoke-static {p0, p1, p2, v0}, LZ5/c;->o(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;I)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static o(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;I)LW5/b;
+.method public static o(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;I)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2159,22 +2159,22 @@
         }
     .end annotation
 
-    sget-object p3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
+    sget-object p3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
 
-    invoke-static {p3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p3
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, p2, p3, v0}, LZ5/c;->p(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;ILcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)LW5/b;
+    invoke-static {p0, p1, p2, p3, v0}, LZ5/c;->p(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;ILcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static p(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;ILcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)LW5/b;
+.method public static p(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;ILcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)LW5/b;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2199,7 +2199,7 @@
 
     const/4 v2, 0x1
 
-    invoke-direct {v1, p0, v2, p4}, LW5/a;-><init>(Ljava/lang/String;ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-direct {v1, p0, v2, p4}, LW5/a;-><init>(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     invoke-direct {v0, v1}, LW5/b;-><init>(LW5/a;)V
 
@@ -2225,7 +2225,7 @@
 
     new-instance v1, LZ5/c$j;
 
-    invoke-direct {v1, p1}, LZ5/c$j;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-direct {v1, p1}, LZ5/c$j;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     sget-object v3, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -2245,7 +2245,7 @@
 
     new-instance v1, LZ5/c$k;
 
-    invoke-direct {v1, p1}, LZ5/c$k;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-direct {v1, p1}, LZ5/c$k;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     const-string v4, "Y"
 
@@ -2259,7 +2259,7 @@
 
     new-instance v1, LZ5/c$l;
 
-    invoke-direct {v1, p1}, LZ5/c$l;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-direct {v1, p1}, LZ5/c$l;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     const-string v4, "Z"
 
@@ -2283,11 +2283,11 @@
 
     new-instance v1, LZ5/c$m;
 
-    invoke-direct {v1, p1, p2, p0}, LZ5/c$m;-><init>(Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;LW5/b;)V
+    invoke-direct {v1, p1, p2, p0}, LZ5/c$m;-><init>(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;LW5/b;)V
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RESET:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->RESET:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2304,7 +2304,7 @@
     return-object v0
 .end method
 
-.method public static q(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)LW5/b;
+.method public static q(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2321,13 +2321,13 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT_GREEN:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
-    invoke-static {p0, p1, p2, v0, p3}, LZ5/c;->p(Ljava/lang/String;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;ILcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)LW5/b;
+    invoke-static {p0, p1, p2, v0, p3}, LZ5/c;->p(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;ILcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)LW5/b;
 
     move-result-object p0
 
@@ -2355,7 +2355,7 @@
 
     invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     array-length v1, v0
 
@@ -2409,7 +2409,7 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     aget v0, v0, p1
 
@@ -2417,7 +2417,7 @@
 
     invoke-virtual {p3, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     aget p1, v0, p1
 
@@ -2457,7 +2457,7 @@
 
     invoke-direct {v3}, Ljava/util/ArrayList;-><init>()V
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     array-length v1, v0
 
@@ -2501,7 +2501,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     aget v0, v0, p1
 
@@ -2509,7 +2509,7 @@
 
     invoke-virtual {p2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     aget p1, v0, p1
 
@@ -2573,7 +2573,7 @@
     throw p0
 .end method
 
-.method public static u(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+.method public static u(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2588,14 +2588,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LZ5/c;->v(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+    invoke-static {p0, p1, v0}, LZ5/c;->v(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static v(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+.method public static v(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2612,14 +2612,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, p2, v0}, LZ5/c;->w(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)LW5/b;
+    invoke-static {p0, p1, p2, v0}, LZ5/c;->w(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static w(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)LW5/b;
+.method public static w(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)LW5/b;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2662,7 +2662,7 @@
 
     new-instance v3, LZ5/c$u;
 
-    invoke-direct {v3, p1, p3}, LZ5/c$u;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)V
+    invoke-direct {v3, p1, p3}, LZ5/c$u;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)V
 
     sget-object v4, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -2680,7 +2680,7 @@
 
     new-instance v3, LZ5/c$w;
 
-    invoke-direct {v3, p1, p3}, LZ5/c$w;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)V
+    invoke-direct {v3, p1, p3}, LZ5/c$w;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)V
 
     const-string v5, "Y"
 
@@ -2698,7 +2698,7 @@
 
     new-instance v4, LZ5/c$x;
 
-    invoke-direct {v4, p1, p2, p3, v2}, LZ5/c$x;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;LW5/b;)V
+    invoke-direct {v4, p1, p2, p3, v2}, LZ5/c$x;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;LW5/b;)V
 
     const-string p1, "R"
 

@@ -20,7 +20,7 @@
 
 .field public h:LX5/g;
 
-.field public i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+.field public i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
 .field public j:I
 
@@ -170,7 +170,7 @@
     iput-boolean p2, p0, LW5/a;->c:Z
 
     .line 19
-    invoke-virtual {p0, v1}, LW5/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-virtual {p0, v1}, LW5/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     return-void
 .end method
@@ -272,12 +272,12 @@
     iput-boolean p2, p0, LW5/a;->c:Z
 
     .line 58
-    invoke-virtual {p0, v2}, LW5/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-virtual {p0, v2}, LW5/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ZLX5/h;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+.method public constructor <init>(Ljava/lang/String;ZLX5/h;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -376,12 +376,12 @@
     iput-boolean p2, p0, LW5/a;->c:Z
 
     .line 78
-    invoke-virtual {p0, p4}, LW5/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-virtual {p0, p4}, LW5/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ZLX5/h;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;LX5/g;)V
+.method public constructor <init>(Ljava/lang/String;ZLX5/h;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;LX5/g;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -482,7 +482,7 @@
     iput-boolean p2, p0, LW5/a;->c:Z
 
     .line 98
-    invoke-virtual {p0, p4}, LW5/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-virtual {p0, p4}, LW5/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     .line 99
     iput-object p5, p0, LW5/a;->h:LX5/g;
@@ -490,7 +490,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+.method public constructor <init>(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -584,7 +584,7 @@
     iput-boolean p2, p0, LW5/a;->c:Z
 
     .line 38
-    invoke-virtual {p0, p3}, LW5/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-virtual {p0, p3}, LW5/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     return-void
 .end method
@@ -606,7 +606,7 @@
 
     iput-object v0, p0, LW5/a;->h:LX5/g;
 
-    invoke-virtual {p0, v0}, LW5/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-virtual {p0, v0}, LW5/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     iget-object v1, p0, LW5/a;->n:Ljava/util/List;
 
@@ -671,21 +671,21 @@
     return-void
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
     .locals 1
 
-    iget-object v0, p0, LW5/a;->i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iget-object v0, p0, LW5/a;->i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;-><init>()V
 
-    iput-object v0, p0, LW5/a;->i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iput-object v0, p0, LW5/a;->i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     :cond_0
-    iget-object v0, p0, LW5/a;->i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iget-object v0, p0, LW5/a;->i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     return-object v0
 .end method
@@ -698,7 +698,7 @@
     return v0
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -709,7 +709,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LW5/a;->i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iput-object p1, p0, LW5/a;->i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     return-void
 .end method

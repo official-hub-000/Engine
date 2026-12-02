@@ -21,7 +21,7 @@
 
     iget-object p0, p0, LW5/b;->b:LX5/h;
 
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
@@ -33,9 +33,9 @@
 
     const-string p3, "temp"
 
-    invoke-direct {p2, p3, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p2, p3, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {p0, p2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p0, p2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     :cond_0
     const/4 p0, 0x0
@@ -57,7 +57,7 @@
     :cond_0
     iget-object p0, p0, LW5/b;->b:LX5/h;
 
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual {p1}, Landroid/widget/TextView;->getText()Ljava/lang/CharSequence;
 
@@ -69,9 +69,9 @@
 
     const-string p3, ""
 
-    invoke-direct {p2, p3, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p2, p3, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {p0, p2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p0, p2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     :cond_1
     const/4 p0, 0x0
@@ -289,9 +289,9 @@
 
     :cond_5
     :goto_0
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -299,9 +299,9 @@
 
     :cond_6
     :goto_1
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -309,9 +309,9 @@
 
     :cond_7
     :goto_2
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_TEXT_COLOR:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_TEXT_COLOR:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -319,9 +319,9 @@
 
     :cond_8
     :goto_3
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p0
 
@@ -373,11 +373,11 @@
 
     iget-object v0, p0, LW5/b;->b:LX5/h;
 
-    invoke-interface {v0}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v0}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {}, Ld8/c;->o()Landroid/app/Activity;
 
@@ -403,17 +403,17 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->f2()Lcom/engine/Engines/Engine/Animation/d;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->f2()Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
     move-result-object v0
 
     if-eqz v0, :cond_5
 
-    iget-object v0, p0, LW5/b;->N:Lcom/engine/Engines/Engine/Animation/c;
+    iget-object v0, p0, LW5/b;->N:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     if-eqz v0, :cond_5
 
-    iget-object v1, p0, LW5/b;->P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v1, p0, LW5/b;->P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-eqz v1, :cond_3
 
@@ -433,13 +433,13 @@
 
     invoke-direct {v0, v1}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    iget-object p0, p0, LW5/b;->P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p0, p0, LW5/b;->P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->k1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->k1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
-    invoke-static {v0, p0}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->h3(LKc/b;Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-static {v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->h3(LKc/b;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     goto :goto_0
 
@@ -460,13 +460,13 @@
 
     invoke-direct {v0, v1}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    iget-object p0, p0, LW5/b;->P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p0, p0, LW5/b;->P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->x0()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->x0()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
-    invoke-static {v0, p0}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->l3(LKc/b;Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-static {v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->l3(LKc/b;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     goto :goto_0
 
@@ -487,20 +487,20 @@
 
     invoke-direct {v0, v1}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    iget-object p0, p0, LW5/b;->P:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p0, p0, LW5/b;->P:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->w0()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->w0()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
-    invoke-static {v0, p0}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->j3(LKc/b;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Z
+    invoke-static {v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->j3(LKc/b;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Z
 
     :cond_2
     :goto_0
     return-void
 
     :cond_3
-    iget-object v1, p0, LW5/b;->O:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v1, p0, LW5/b;->O:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-nez v1, :cond_4
 
@@ -523,7 +523,7 @@
     goto/16 :goto_2
 
     :pswitch_0
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getImageFromAnimation(Ljava/lang/String;)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getImageFromAnimation(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -541,7 +541,7 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v4, v2, v0, v1}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
 
     goto/16 :goto_2
 
@@ -551,7 +551,7 @@
     goto/16 :goto_1
 
     :pswitch_1
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getSquare5FromAnimation(Ljava/lang/String;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getSquare5FromAnimation(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     move-result-object v1
 
@@ -569,12 +569,12 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v4, v2, v0, v1}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
 
     goto/16 :goto_2
 
     :pswitch_2
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getQuatFromAnimation(Ljava/lang/String;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getQuatFromAnimation(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object v1
 
@@ -592,12 +592,12 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v4, v2, v0, v1}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
 
     goto/16 :goto_2
 
     :pswitch_3
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getVec2FromAnimation(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getVec2FromAnimation(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
@@ -615,12 +615,12 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v4, v2, v0, v1}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
 
     goto/16 :goto_2
 
     :pswitch_4
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getVec2FromAnimation(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getVec2FromAnimation(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
@@ -638,12 +638,12 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v4, v2, v0, v1}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
 
     goto :goto_2
 
     :pswitch_5
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getVec3FromAnimation(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getVec3FromAnimation(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v1
 
@@ -661,12 +661,12 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v4, v2, v0, v1}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
 
     goto :goto_2
 
     :pswitch_6
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getColorFromAnimation(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getColorFromAnimation(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v1
 
@@ -684,7 +684,7 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3, v4, v2, v0, v1}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
 
     goto :goto_2
 
@@ -701,7 +701,7 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getIntFromAnimation(Ljava/lang/String;)I
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getIntFromAnimation(Ljava/lang/String;)I
 
     move-result p0
 
@@ -709,7 +709,7 @@
 
     move-result-object p0
 
-    invoke-static {v3, v4, v2, v0, p0}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
 
     goto :goto_2
 
@@ -726,7 +726,7 @@
 
     invoke-direct {v4, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getFloatFromAnimation(Ljava/lang/String;)F
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getFloatFromAnimation(Ljava/lang/String;)F
 
     move-result p0
 
@@ -734,7 +734,7 @@
 
     move-result-object p0
 
-    invoke-static {v3, v4, v2, v0, p0}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
+    invoke-static {v3, v4, v2, v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->d3(LKc/b;LKc/b;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Animation/c;Ljava/lang/Object;)Z
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -985,7 +985,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-static {p0, p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
 
     :cond_0
     return-void
@@ -1127,11 +1127,11 @@
 
     iget-object p0, p0, LW5/b;->c:LX5/k;
 
-    invoke-interface {p0}, LX5/k;->getParent()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {p0}, LX5/k;->getParent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
-    invoke-virtual {p1, p0}, Ln7/b;->y1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, p0}, Ln7/b;->y1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method
@@ -1151,7 +1151,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->f2()Lcom/engine/Engines/Engine/Animation/d;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->f2()Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
     move-result-object v0
 
@@ -1170,7 +1170,7 @@
 
     invoke-direct {v2, p1}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, v2, p2}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->r2(LKc/b;LKc/b;Ljava/lang/String;)Z
+    invoke-static {v0, v2, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->r2(LKc/b;LKc/b;Ljava/lang/String;)Z
 
     move-result v0
 
@@ -1189,7 +1189,7 @@
 
     invoke-direct {p0, p1}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0, p0, p2}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->s2(LKc/b;LKc/b;Ljava/lang/String;)Z
+    invoke-static {v0, p0, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->s2(LKc/b;LKc/b;Ljava/lang/String;)Z
 
     move-result p0
 
@@ -1402,7 +1402,7 @@
 
     move-object v6, v2
 
-    check-cast v6, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    check-cast v6, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     const v2, 0x7f09052d
 
@@ -1511,7 +1511,7 @@
     :goto_5
     iget-object v1, v8, LW5/b;->Q:LW5/a;
 
-    invoke-virtual {v1}, LW5/a;->b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v1}, LW5/a;->b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v1
 
@@ -1523,11 +1523,11 @@
 
     iget-object v1, v8, LW5/b;->Q:LW5/a;
 
-    invoke-virtual {v1}, LW5/a;->b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v1}, LW5/a;->b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
 
     move-result v1
 
@@ -1535,11 +1535,11 @@
 
     iget-object v1, v8, LW5/b;->Q:LW5/a;
 
-    invoke-virtual {v1}, LW5/a;->b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v1}, LW5/a;->b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
 
     move-result v1
 
@@ -1602,9 +1602,9 @@
     goto :goto_8
 
     :cond_d
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -1751,23 +1751,23 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {v12, v0}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
+    invoke-virtual {v12, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
 
     iget-object v0, v8, LW5/b;->Q:LW5/a;
 
     iget-object v0, v0, LW5/a;->g:LX5/h;
 
-    invoke-interface {v0}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v0}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->booolean_value:Ljava/lang/Boolean;
 
     invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
 
     move-result v0
 
-    invoke-virtual {v12, v0}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
+    invoke-virtual {v12, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -1784,7 +1784,7 @@
 
     invoke-direct {v0, v8}, LW5/h$R;-><init>(LW5/b;)V
 
-    invoke-virtual {v12, v0}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
+    invoke-virtual {v12, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
 
     goto :goto_e
 
@@ -1795,7 +1795,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {v12, v0}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
+    invoke-virtual {v12, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
 
     :cond_15
     :goto_e
@@ -2840,11 +2840,11 @@
     :try_start_3
     iget-object v3, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v3}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v3}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v3
 
-    iget-object v3, v3, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v3, v3, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v3}, LWc/b;->u1(Ljava/lang/String;)F
 
@@ -2869,7 +2869,7 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    check-cast v3, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     const/high16 v4, 0x40800000    # 4.0f
 
@@ -2879,7 +2879,7 @@
 
     int-to-float v5, v5
 
-    invoke-virtual {v3, v5}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomRight(F)V
+    invoke-virtual {v3, v5}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomRight(F)V
 
     invoke-static {v4}, LWc/b;->k0(F)I
 
@@ -2887,7 +2887,7 @@
 
     int-to-float v5, v5
 
-    invoke-virtual {v3, v5}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopRight(F)V
+    invoke-virtual {v3, v5}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopRight(F)V
 
     invoke-static {v4}, LWc/b;->k0(F)I
 
@@ -2895,7 +2895,7 @@
 
     int-to-float v5, v5
 
-    invoke-virtual {v3, v5}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomLeft(F)V
+    invoke-virtual {v3, v5}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomLeft(F)V
 
     invoke-static {v4}, LWc/b;->k0(F)I
 
@@ -2903,19 +2903,19 @@
 
     int-to-float v4, v4
 
-    invoke-virtual {v3, v4}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopLeft(F)V
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopLeft(F)V
 
     iget v4, v9, LW5/b;->u:F
 
     div-float v4, v16, v4
 
-    invoke-virtual {v3, v4}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setValue(F)V
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setValue(F)V
 
     new-instance v4, LW5/h$g0;
 
     invoke-direct {v4, v9}, LW5/h$g0;-><init>(LW5/b;)V
 
-    invoke-virtual {v3, v4}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setOnValueChangeListener(Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;)V
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setOnValueChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;)V
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_1
 
@@ -2980,11 +2980,11 @@
     :try_start_6
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v4}, LWc/b;->w1(Ljava/lang/String;)I
 
@@ -3029,33 +3029,33 @@
 
     invoke-virtual {v5, v7}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setCurrentValue(I)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
     invoke-virtual {v5, v3}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setFillColor(I)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
     invoke-virtual {v5, v3}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setBaseColor(I)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
     invoke-virtual {v5, v3}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setCircleFillColor(I)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
@@ -3133,13 +3133,13 @@
 
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
-    invoke-static {v4, v3}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {v4, v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     new-instance v4, LW5/h$g;
 
@@ -3150,7 +3150,7 @@
     .catch Ljava/lang/Exception; {:try_start_7 .. :try_end_7} :catch_0
 
     :try_start_8
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object v4
 
@@ -3173,7 +3173,7 @@
     invoke-virtual {v4}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_e
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object v4
 
@@ -3242,11 +3242,11 @@
 
     iget-object v8, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v8}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v8}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v8
 
-    iget-object v8, v8, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v8, v8, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-nez v8, :cond_39
 
@@ -3391,7 +3391,7 @@
 
     iget-object v7, v9, LW5/b;->c:LX5/k;
 
-    invoke-interface {v7}, LX5/k;->get()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {v7}, LX5/k;->get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v7
 
@@ -3401,13 +3401,13 @@
 
     invoke-virtual {v4, v6}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
 
-    invoke-static {v7}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v7}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v8
 
     if-eqz v8, :cond_40
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object v7
 
@@ -3529,7 +3529,7 @@
 
     iget-object v7, v9, LW5/b;->d:LX5/d;
 
-    invoke-interface {v7}, LX5/d;->get()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-interface {v7}, LX5/d;->get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v7
 
@@ -3548,9 +3548,9 @@
 
     invoke-direct {v8}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v11, v7, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v11, v7, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object v11
 
@@ -3560,7 +3560,7 @@
 
     invoke-virtual {v8, v11}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getTitle()Ljava/lang/String;
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getTitle()Ljava/lang/String;
 
     move-result-object v7
 
@@ -3668,11 +3668,11 @@
     :try_start_d
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const-string v5, "true"
 
@@ -3820,7 +3820,7 @@
 
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
@@ -3828,36 +3828,36 @@
 
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Utils/Variable;->color_value:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->color_value:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     goto :goto_17
 
     :cond_4e
-    new-instance v4, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     :goto_17
     if-nez v4, :cond_4f
 
-    new-instance v4, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     iget-object v5, v9, LW5/b;->b:LX5/h;
 
-    new-instance v6, Lcom/engine/Engines/Utils/Variable;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-direct {v6, v15, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct {v6, v15, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    invoke-interface {v5, v6}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v5, v6}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     :cond_4f
-    iget v4, v4, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-static {v4}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
 
@@ -3955,13 +3955,13 @@
 
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
     if-eqz v4, :cond_54
 
-    iget-object v5, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v5, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz v5, :cond_54
 
@@ -3975,7 +3975,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v6, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v6, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v6}, Lcd/b;->O(Ljava/lang/String;)Ljava/lang/String;
 
@@ -3997,7 +3997,7 @@
 
     invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v13
 
@@ -4023,7 +4023,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v11
 
@@ -4055,7 +4055,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -4063,7 +4063,7 @@
 
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v6, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v6, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -4085,7 +4085,7 @@
 
     new-instance v5, LW5/h$N;
 
-    invoke-direct {v5, v9, v10, v3, v4}, LW5/h$N;-><init>(LW5/b;Landroid/content/Context;Landroid/widget/ImageView;Lcom/engine/Engines/Utils/Variable;)V
+    invoke-direct {v5, v9, v10, v3, v4}, LW5/h$N;-><init>(LW5/b;Landroid/content/Context;Landroid/widget/ImageView;Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     invoke-virtual {v3, v5}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
     :try_end_11
@@ -4153,13 +4153,13 @@
 
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
     if-eqz v4, :cond_5d
 
-    iget-object v5, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v5, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz v5, :cond_5d
 
@@ -4175,7 +4175,7 @@
 
     if-ne v5, v6, :cond_57
 
-    iget-object v5, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v5, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const-string v6, "@@UIG@@"
 
@@ -4194,7 +4194,7 @@
 
     move-result-object v5
 
-    iget-object v6, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v6, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const/4 v7, 0x7
 
@@ -4240,7 +4240,7 @@
 
     if-ne v5, v6, :cond_58
 
-    iget-object v5, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v5, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const-string v6, "@@MG@@"
 
@@ -4259,7 +4259,7 @@
 
     move-result-object v5
 
-    iget-object v6, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v6, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const/4 v7, 0x6
 
@@ -4302,7 +4302,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v6, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v6, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v6}, Lcd/b;->O(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4324,7 +4324,7 @@
 
     invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v13
 
@@ -4350,7 +4350,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v11
 
@@ -4375,7 +4375,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -4383,7 +4383,7 @@
 
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v6, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v6, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -4398,7 +4398,7 @@
     goto/16 :goto_1b
 
     :cond_5a
-    iget-object v5, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v5, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const-string v6, ".ivo"
 
@@ -4419,7 +4419,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v6, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v6, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v6}, Lcd/b;->O(Ljava/lang/String;)Ljava/lang/String;
 
@@ -4441,7 +4441,7 @@
 
     invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v13
 
@@ -4467,7 +4467,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v11
 
@@ -4492,7 +4492,7 @@
 
     invoke-direct {v5}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static/range {p5 .. p5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {p5 .. p5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -4500,7 +4500,7 @@
 
     invoke-virtual {v5, v7}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v6, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v6, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -4522,7 +4522,7 @@
 
     new-instance v5, LW5/h$L;
 
-    invoke-direct {v5, v9, v10, v3, v4}, LW5/h$L;-><init>(LW5/b;Landroid/content/Context;Landroid/widget/ImageView;Lcom/engine/Engines/Utils/Variable;)V
+    invoke-direct {v5, v9, v10, v3, v4}, LW5/h$L;-><init>(LW5/b;Landroid/content/Context;Landroid/widget/ImageView;Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     invoke-virtual {v3, v5}, Landroid/view/View;->setOnLongClickListener(Landroid/view/View$OnLongClickListener;)V
     :try_end_17
@@ -4568,19 +4568,19 @@
 
     if-eqz v7, :cond_5f
 
-    invoke-interface {v7}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v7}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v7
 
     if-eqz v7, :cond_5f
 
-    iget-object v8, v7, Lcom/engine/Engines/Utils/Variable;->type:Lcom/engine/Engines/Utils/Variable$a;
+    iget-object v8, v7, Lcom/itsmagic/engine/Engines/Utils/Variable;->type:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    sget-object v11, Lcom/engine/Engines/Utils/Variable$a;->String:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v11, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->String:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     if-ne v8, v11, :cond_5f
 
-    iget-object v7, v7, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v7, v7, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz v7, :cond_5f
 
@@ -4695,11 +4695,11 @@
 
     iget-object v8, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v8}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v8}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v8
 
-    iget-object v8, v8, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v8, v8, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-nez v8, :cond_65
 
@@ -4788,27 +4788,27 @@
 
     if-ne v4, v5, :cond_6a
 
-    sget-object v4, Lcom/engine/Activities/Editor/Utils/E$a;->Password:Lcom/engine/Activities/Editor/Utils/E$a;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;->Password:Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;
 
-    invoke-static {v4, v3}, Lcom/engine/Activities/Editor/Utils/E;->e(Lcom/engine/Activities/Editor/Utils/E$a;Landroid/view/View;)V
+    invoke-static {v4, v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->e(Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;Landroid/view/View;)V
 
     goto :goto_23
 
     :cond_6a
-    sget-object v4, Lcom/engine/Activities/Editor/Utils/E$a;->MultiLineText:Lcom/engine/Activities/Editor/Utils/E$a;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;->MultiLineText:Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;
 
-    invoke-static {v4, v3}, Lcom/engine/Activities/Editor/Utils/E;->e(Lcom/engine/Activities/Editor/Utils/E$a;Landroid/view/View;)V
+    invoke-static {v4, v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->e(Lcom/itsmagic/engine/Activities/Editor/Utils/E$a;Landroid/view/View;)V
 
     :goto_23
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
-    invoke-static {v4, v3}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {v4, v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     new-instance v4, LW5/h$d;
 
@@ -4819,7 +4819,7 @@
     .catch Ljava/lang/Exception; {:try_start_18 .. :try_end_18} :catch_0
 
     :try_start_19
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object v4
 
@@ -4848,7 +4848,7 @@
     invoke-virtual {v4}, Ljava/lang/Throwable;->printStackTrace()V
 
     :goto_24
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object v4
 
@@ -4927,11 +4927,11 @@
     :try_start_1c
     iget-object v4, v9, LW5/b;->b:LX5/h;
 
-    invoke-interface {v4}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v4}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v4}, LWc/b;->u1(Ljava/lang/String;)F
 
@@ -4988,33 +4988,33 @@
 
     invoke-virtual {v7, v3}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setCurrentValue(I)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
     invoke-virtual {v7, v3}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setFillColor(I)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
     invoke-virtual {v7, v3}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setBaseColor(I)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
     invoke-virtual {v7, v3}, Lorg/mohammedalaa/seekbar/RangeSeekBarView;->setCircleFillColor(I)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
@@ -5118,13 +5118,13 @@
 
     :cond_73
     :goto_2f
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->f2()Lcom/engine/Engines/Engine/Animation/d;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->f2()Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
     move-result-object v3
 
     if-eqz v3, :cond_75
 
-    iget-object v3, v9, LW5/b;->N:Lcom/engine/Engines/Engine/Animation/c;
+    iget-object v3, v9, LW5/b;->N:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     if-eqz v3, :cond_75
 
@@ -5397,13 +5397,13 @@
     goto :goto_2
 
     :cond_5
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->f2()Lcom/engine/Engines/Engine/Animation/d;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->f2()Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
     move-result-object p3
 
     if-eqz p3, :cond_7
 
-    iget-object p3, p2, LW5/b;->N:Lcom/engine/Engines/Engine/Animation/c;
+    iget-object p3, p2, LW5/b;->N:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     if-eqz p3, :cond_7
 
@@ -5539,7 +5539,7 @@
     :goto_0
     iget-object v0, p1, LW5/b;->Q:LW5/a;
 
-    invoke-virtual {v0}, LW5/a;->b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v0}, LW5/a;->b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v0
 
@@ -5547,11 +5547,11 @@
 
     iget-object v0, p1, LW5/b;->Q:LW5/a;
 
-    invoke-virtual {v0}, LW5/a;->b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v0}, LW5/a;->b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v0
 
-    invoke-virtual {v0, p5}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
+    invoke-virtual {v0, p5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
 
     iget-object p1, p1, LW5/b;->Q:LW5/a;
 

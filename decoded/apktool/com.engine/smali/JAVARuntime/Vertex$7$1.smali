@@ -49,13 +49,13 @@
 
     iget-object v1, v0, LJAVARuntime/Vertex$7;->this$0:LJAVARuntime/Vertex;
 
-    iget-object v1, v1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, v1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v0, v0, LJAVARuntime/Vertex$7;->val$triangles:LJAVARuntime/NativeIntBuffer;
 
-    iget-object v0, v0, LJAVARuntime/NativeIntBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v0, LJAVARuntime/NativeIntBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o2(Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->o2(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     iget-object v0, p0, LJAVARuntime/Vertex$7$1;->this$1:LJAVARuntime/Vertex$7;
 

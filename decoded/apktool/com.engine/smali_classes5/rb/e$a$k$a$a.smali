@@ -115,7 +115,7 @@
     :cond_2
     iget-object v1, p0, Lrb/e$a$k$a$a;->a:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -219,7 +219,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -254,15 +254,15 @@
 
     iget-object v1, v1, Lrb/e$a$k;->a:Lrb/e$a;
 
-    iget-object v1, v1, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v1, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v0, v0, Lrb/e$a$k$a;->a:Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;
+    iget-object v0, v0, Lrb/e$a$k$a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;
 
     new-instance v2, Lrb/e$a$k$a$a$a;
 
     invoke-direct {v2, p0}, Lrb/e$a$k$a$a$a;-><init>(Lrb/e$a$k$a$a;)V
 
-    invoke-static {v1, v0, p1, v2}, LR4/a;->D1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;Ljava/lang/String;Ljava/lang/Runnable;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v1, v0, p1, v2}, LR4/a;->D1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;Ljava/lang/String;Ljava/lang/Runnable;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

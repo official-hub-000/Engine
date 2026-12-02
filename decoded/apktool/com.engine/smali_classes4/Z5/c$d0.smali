@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 1
 
     const/4 v0, 0x0
@@ -62,7 +62,7 @@
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -75,7 +75,7 @@
 
     if-eqz p1, :cond_0
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     :try_start_0
     iget-object v0, p0, LZ5/c$d0;->a:Ljava/util/List;

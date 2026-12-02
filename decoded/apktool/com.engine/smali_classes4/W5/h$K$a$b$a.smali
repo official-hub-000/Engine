@@ -55,7 +55,7 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    invoke-interface {v0}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v0}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v0
 
@@ -63,7 +63,7 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v2, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v2, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz v2, :cond_1
 
@@ -73,7 +73,7 @@
 
     if-nez v2, :cond_1
 
-    iget-object v1, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const-string v2, "@@MG@@"
 
@@ -83,7 +83,7 @@
 
     if-eqz v1, :cond_0
 
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const/4 v1, 0x6
 
@@ -94,7 +94,7 @@
     return-object v0
 
     :cond_0
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     return-object v0
 
@@ -182,7 +182,7 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -200,9 +200,9 @@
 
     const-string v2, "temp"
 
-    invoke-direct {v1, v2, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v2, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {v0, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v0, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     :cond_0
     return-void

@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/Color/ColorINT;LJAVARuntime/Point3;)Z
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;LJAVARuntime/Point3;)Z
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -29,7 +29,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v0
 
@@ -39,7 +39,7 @@
 
     if-ne v0, v1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v0
 
@@ -49,7 +49,7 @@
 
     if-ne v0, v1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result p0
 
@@ -70,7 +70,7 @@
     return p0
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;)Z
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -87,9 +87,9 @@
 
     if-eqz p1, :cond_0
 
-    iget p0, p0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p0, p0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     if-ne p0, p1, :cond_0
 
@@ -104,7 +104,7 @@
     return p0
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Vector/Vector2;)Z
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Z
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -121,21 +121,21 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    iget v1, p1, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v1, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     cmpl-float v0, v0, v1
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result p0
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     cmpl-float p0, p0, p1
 
@@ -152,7 +152,7 @@
     return p0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -169,11 +169,11 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
@@ -181,11 +181,11 @@
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
@@ -193,11 +193,11 @@
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result p0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -216,7 +216,7 @@
     return p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;F)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -231,18 +231,18 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    invoke-static {p0, p1, p2, v0}, Lh9/a;->f(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;FLcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p0, p1, p2, v0}, Lh9/a;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;FLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;FLcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;FLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -263,17 +263,17 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v0
 
     int-to-float v0, v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v2
 
@@ -287,17 +287,17 @@
 
     float-to-int v0, v0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v3
 
@@ -311,17 +311,17 @@
 
     float-to-int v1, v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v2
 
     int-to-float v2, v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v4
 
@@ -335,17 +335,17 @@
 
     float-to-int v2, v2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->B()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->B()I
 
     move-result v3
 
     int-to-float v3, v3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->B()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->B()I
 
     move-result p1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->B()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->B()I
 
     move-result p0
 
@@ -359,28 +359,28 @@
 
     float-to-int p0, v3
 
-    invoke-virtual {p3, p0, v0, v1, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->k0(IIII)V
+    invoke-virtual {p3, p0, v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->k0(IIII)V
 
     goto :goto_0
 
     :cond_0
     if-eqz p0, :cond_1
 
-    invoke-virtual {p3, p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p3, p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     goto :goto_0
 
     :cond_1
     if-eqz p1, :cond_2
 
-    invoke-virtual {p3, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p3, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :cond_2
     :goto_0
     return-object p3
 .end method
 
-.method public static g(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;F)V
+.method public static g(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -399,17 +399,17 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v0
 
     int-to-float v0, v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v2
 
@@ -423,17 +423,17 @@
 
     float-to-int v0, v0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->J()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->J()I
 
     move-result v3
 
@@ -447,17 +447,17 @@
 
     float-to-int v1, v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v2
 
     int-to-float v2, v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->C()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->C()I
 
     move-result v4
 
@@ -471,17 +471,17 @@
 
     float-to-int v2, v2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->B()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->B()I
 
     move-result v3
 
     int-to-float v3, v3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->B()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->B()I
 
     move-result p1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->B()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->B()I
 
     move-result v4
 
@@ -495,7 +495,7 @@
 
     float-to-int p1, v3
 
-    invoke-virtual {p0, p1, v0, v1, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->k0(IIII)V
+    invoke-virtual {p0, p1, v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->k0(IIII)V
 
     :cond_0
     return-void

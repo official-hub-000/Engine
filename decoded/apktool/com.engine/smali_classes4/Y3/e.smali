@@ -1,5 +1,5 @@
 .class public LY3/e;
-.super Lcom/engine/Activities/Editor/Extensions/AIAgent/v;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;
 .source "SourceFile"
 
 
@@ -23,7 +23,7 @@
 
     const-string v2, "Returns documentation for a JAVARuntime API method."
 
-    invoke-direct {p0, v1, v2, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Activities/Editor/Extensions/AIAgent/u;)V
+    invoke-direct {p0, v1, v2, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/u;)V
 
     const-string v0, "JAVARuntime method target, e.g. javaruntime.Vector3.setX."
 
@@ -31,25 +31,25 @@
 
     const-string v2, "target"
 
-    invoke-virtual {p0, v2, v0, v1}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->b(Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-virtual {p0, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->b(Ljava/lang/String;Ljava/lang/String;Z)V
 
-    invoke-virtual {p0, v2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->B(Ljava/lang/String;)V
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->B(Ljava/lang/String;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->JAVA_CODING:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->JAVA_CODING:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->LUA_CODING:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->LUA_CODING:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->EXPLAIN:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->EXPLAIN:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->PLANNING:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->PLANNING:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->THINK:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->THINK:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    filled-new-array {v0, v1, v2, v3, v4}, [Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    filled-new-array {v0, v1, v2, v3, v4}, [Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->A([Lcom/engine/Activities/Editor/Extensions/AIAgent/g;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->A([Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;)V
 
     return-void
 .end method
@@ -187,7 +187,7 @@
 
     if-eqz v3, :cond_0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
 
     move-result-object v5
 
@@ -255,7 +255,7 @@
 
     move-result-object p0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
 
     move-result-object p1
 

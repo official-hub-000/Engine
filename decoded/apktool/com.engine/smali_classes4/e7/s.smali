@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/Texture/Data/a$b;
+.implements Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;
 
 
 # instance fields

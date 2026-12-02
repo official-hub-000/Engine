@@ -22,9 +22,9 @@
 
 .field public final b:Ljava/lang/Object;
 
-.field public final c:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-.field public final d:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
 .field public final synthetic e:Lx7/e;
 
@@ -51,17 +51,17 @@
 
     iput-object p1, p0, Lx7/e$c;->b:Ljava/lang/Object;
 
-    new-instance p1, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object p1, p0, Lx7/e$c;->c:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p1, p0, Lx7/e$c;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    new-instance p1, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object p1, p0, Lx7/e$c;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p1, p0, Lx7/e$c;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-void
 .end method
@@ -128,7 +128,7 @@
     monitor-enter p1
 
     :try_start_0
-    iget-object v0, p0, Lx7/e$c;->c:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, Lx7/e$c;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
 
@@ -138,9 +138,9 @@
 
     move-result v2
 
-    invoke-virtual {v0, v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
+    invoke-virtual {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
 
-    iget-object v0, p0, Lx7/e$c;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, Lx7/e$c;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getRawX()F
 
@@ -150,7 +150,7 @@
 
     move-result p2
 
-    invoke-virtual {v0, v1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
+    invoke-virtual {v0, v1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
 
     new-instance p2, Lzb/b;
 
@@ -237,7 +237,7 @@
     monitor-enter p1
 
     :try_start_2
-    iget-object v0, p0, Lx7/e$c;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, Lx7/e$c;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getRawX()F
 
@@ -247,9 +247,9 @@
 
     move-result v3
 
-    invoke-virtual {v0, v2, v3}, Lcom/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
+    invoke-virtual {v0, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
 
-    iget-object v0, p0, Lx7/e$c;->c:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, Lx7/e$c;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     invoke-virtual {p2}, Landroid/view/MotionEvent;->getX()F
 
@@ -259,7 +259,7 @@
 
     move-result p2
 
-    invoke-virtual {v0, v2, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->O(FF)F
+    invoke-virtual {v0, v2, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->O(FF)F
 
     move-result p2
 

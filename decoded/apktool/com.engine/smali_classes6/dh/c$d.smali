@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/World/b$g;
+.implements Lcom/itsmagic/engine/Engines/Engine/World/b$g;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Ldh/c;->c()Lcom/engine/Engines/Engine/World/b$g;
+    value = Ldh/c;->c()Lcom/itsmagic/engine/Engines/Engine/World/b$g;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -42,7 +42,7 @@
     return-void
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

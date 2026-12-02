@@ -44,21 +44,9 @@
 
     new-instance p1, LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_DOWNLOADS_LH:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_DOWNLOADS_LH:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
-
-    move-result-object v0
-
-    invoke-direct {p1, v0}, LKc/b;-><init>(LKc/b;)V
-
-    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    new-instance p1, LKc/b;
-
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_DOWNLOADS_HL:LKc/b;
-
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
 
     move-result-object v0
 
@@ -68,21 +56,9 @@
 
     new-instance p1, LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_PRICE_LH:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_DOWNLOADS_HL:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
-
-    move-result-object v0
-
-    invoke-direct {p1, v0}, LKc/b;-><init>(LKc/b;)V
-
-    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
-
-    new-instance p1, LKc/b;
-
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_PRICE_HL:LKc/b;
-
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
 
     move-result-object v0
 
@@ -92,9 +68,9 @@
 
     new-instance p1, LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_DATE_OF:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_PRICE_LH:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
 
     move-result-object v0
 
@@ -104,9 +80,33 @@
 
     new-instance p1, LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_DATE_FO:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_PRICE_HL:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
+
+    move-result-object v0
+
+    invoke-direct {p1, v0}, LKc/b;-><init>(LKc/b;)V
+
+    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, LKc/b;
+
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_DATE_OF:LKc/b;
+
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
+
+    move-result-object v0
+
+    invoke-direct {p1, v0}, LKc/b;-><init>(LKc/b;)V
+
+    invoke-virtual {p0, p1}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, LKc/b;
+
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_FILTER_DATE_FO:LKc/b;
+
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->j(LKc/b;)LKc/b;
 
     move-result-object v0
 

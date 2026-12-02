@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIBackgroundBlur;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIBackgroundBlur;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,18 +73,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
+    iput-object p1, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;)LJAVARuntime/UIBackgroundBlur$Quality;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;)LJAVARuntime/UIBackgroundBlur$Quality;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -107,7 +107,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/UIBackgroundBlur$Quality;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;
+.method private static ENUMCONVERT(LJAVARuntime/UIBackgroundBlur$Quality;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -123,7 +123,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;
 
     move-result-object p0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
+    iget-object v0, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->getBlurRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->getBlurRadius()F
 
     move-result v0
 
@@ -155,13 +155,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
+    iget-object v0, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->getQuality()Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->getQuality()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIBackgroundBlur;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;)LJAVARuntime/UIBackgroundBlur$Quality;
+    invoke-static {v0}, LJAVARuntime/UIBackgroundBlur;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;)LJAVARuntime/UIBackgroundBlur$Quality;
 
     move-result-object v0
 
@@ -190,9 +190,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
+    iget-object v0, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->setBlurRadius(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->setBlurRadius(F)V
 
     return-void
 .end method
@@ -219,13 +219,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
+    iget-object v0, p0, LJAVARuntime/UIBackgroundBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;
 
-    invoke-static {p1}, LJAVARuntime/UIBackgroundBlur;->ENUMCONVERT(LJAVARuntime/UIBackgroundBlur$Quality;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;
+    invoke-static {p1}, LJAVARuntime/UIBackgroundBlur;->ENUMCONVERT(LJAVARuntime/UIBackgroundBlur$Quality;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->setQuality(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur;->setQuality(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIBackgroundBlur$d;)V
 
     return-void
 .end method

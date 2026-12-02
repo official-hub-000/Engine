@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lh4/a;->b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lmd/b;
+    value = Lh4/a;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lmd/b;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lh4/a$b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, p0, Lh4/a$b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -61,23 +61,23 @@
 
     const-string p1, "NEW_OBJECT_CAMERA"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
-    invoke-static {}, Lh4/a;->a()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {}, Lh4/a;->a()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;-><init>()V
 
-    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;-><init>()V
 
     const/4 v2, 0x2
 
-    new-array v2, v2, [Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    new-array v2, v2, [Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     const/4 v3, 0x0
 
@@ -89,33 +89,33 @@
 
     const-string v1, "Camera"
 
-    invoke-static {v1, p1, v2}, Lf4/b;->p(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;[Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v1, p1, v2}, Lf4/b;->p(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;[Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    iget-object v1, p0, Lh4/a$b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, Lh4/a$b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v1, :cond_0
 
-    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;-><init>()V
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    iget-object v1, p0, Lh4/a$b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, Lh4/a$b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    iget-object p1, p0, Lh4/a$b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p0, Lh4/a$b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getEditor()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getEditor()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object p1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
 
     :cond_0
     return-void

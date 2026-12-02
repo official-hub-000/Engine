@@ -46,7 +46,7 @@
     return-void
 .end method
 
-.method private addParent(Ljava/util/List;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method private addParent(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -65,28 +65,28 @@
             "Ljava/util/List<",
             "Ljava/lang/String;",
             ">;",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ")V"
         }
     .end annotation
 
-    iget-object v0, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object v0
 
     invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object p2, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {p0, p1, p2}, LJAVARuntime/SpatialObject$1;->addParent(Ljava/util/List;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {p0, p1, p2}, LJAVARuntime/SpatialObject$1;->addParent(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     :cond_0
     return-void
@@ -290,18 +290,18 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>()V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public restore(Lcom/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
+.method public restore(Lcom/itsmagic/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -314,13 +314,13 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->type:Lcom/engine/Engines/Utils/Variable$a;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->type:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    sget-object v1, Lcom/engine/Engines/Utils/Variable$a;->String:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->String:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     if-ne v0, v1, :cond_7
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz v0, :cond_7
 
@@ -330,7 +330,7 @@
 
     if-nez v1, :cond_7
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->a(Ljava/lang/String;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->a(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;
 
     move-result-object v1
 
@@ -340,26 +340,26 @@
 
     invoke-virtual {p0, v1}, LJAVARuntime/SpatialObject$1;->log(Ljava/lang/String;)V
 
-    sget-object v1, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-static {v0, v1}, LWb/k;->h(Ljava/lang/String;Lcom/engine/Engines/Engine/World/World;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0, v1}, LWb/k;->h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/World/World;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_7
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object p1
 
     return-object p1
 
     :cond_0
-    iget-object v0, p2, Lg9/q;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p2, Lg9/q;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_6
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
@@ -371,15 +371,15 @@
     move-object v0, v2
 
     :goto_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object v2
 
-    iget-object v3, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->masterParentDuplicableID:Ljava/lang/String;
+    iget-object v3, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->masterParentDuplicableID:Ljava/lang/String;
 
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -391,7 +391,7 @@
 
     invoke-virtual {p0, p1}, LJAVARuntime/SpatialObject$1;->log(Ljava/lang/String;)V
 
-    iget-object p1, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectsDuplicableIDs:Ljava/util/List;
+    iget-object p1, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectsDuplicableIDs:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->size()I
 
@@ -402,7 +402,7 @@
     if-le p1, p2, :cond_4
 
     :goto_1
-    iget-object p1, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectsDuplicableIDs:Ljava/util/List;
+    iget-object p1, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectsDuplicableIDs:Ljava/util/List;
 
     invoke-interface {p1}, Ljava/util/List;->size()I
 
@@ -410,7 +410,7 @@
 
     if-ge p2, p1, :cond_3
 
-    iget-object p1, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectsDuplicableIDs:Ljava/util/List;
+    iget-object p1, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectsDuplicableIDs:Ljava/util/List;
 
     invoke-interface {p1, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -418,7 +418,7 @@
 
     check-cast p1, Ljava/lang/String;
 
-    invoke-static {v0, p1}, Lrb/e;->r(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0, p1}, Lrb/e;->r(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
@@ -452,7 +452,7 @@
 
     invoke-virtual {p0, p1}, LJAVARuntime/SpatialObject$1;->log(Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object p1
 
@@ -463,7 +463,7 @@
 
     invoke-virtual {p0, p1}, LJAVARuntime/SpatialObject$1;->log(Ljava/lang/String;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object p1
 
@@ -474,17 +474,17 @@
 
     invoke-virtual {p0, v0}, LJAVARuntime/SpatialObject$1;->log(Ljava/lang/String;)V
 
-    iget-object v0, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectUniqueID:Ljava/lang/String;
+    iget-object v0, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectUniqueID:Ljava/lang/String;
 
-    sget-object v1, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-static {v0, v1}, LWb/k;->h(Ljava/lang/String;Lcom/engine/Engines/Engine/World/World;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0, v1}, LWb/k;->h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/World/World;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_7
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object p1
 
@@ -495,30 +495,30 @@
 
     invoke-virtual {p0, v0}, LJAVARuntime/SpatialObject$1;->log(Ljava/lang/String;)V
 
-    iget-object v0, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectUniqueID:Ljava/lang/String;
+    iget-object v0, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/SpatialInspectorSave;->objectUniqueID:Ljava/lang/String;
 
-    sget-object v1, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-static {v0, v1}, LWb/k;->h(Ljava/lang/String;Lcom/engine/Engines/Engine/World/World;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0, v1}, LWb/k;->h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/World/World;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_7
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object p1
 
     return-object p1
 
     :cond_7
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->type:Lcom/engine/Engines/Utils/Variable$a;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->type:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    sget-object v1, Lcom/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     if-ne v0, v1, :cond_9
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz p1, :cond_9
 
@@ -533,21 +533,21 @@
 
     move-result-object v0
 
-    const-class v1, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
+    const-class v1, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
 
     invoke-virtual {v0, p1, v1}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
 
     if-eqz p1, :cond_9
 
     if-eqz p2, :cond_8
 
-    iget-object p2, p2, Lg9/q;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lg9/q;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->o(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->o(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_2
 
@@ -558,13 +558,13 @@
 
     :cond_8
     :goto_2
-    invoke-virtual {p1}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->k()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->k()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 
     if-eqz p1, :cond_9
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object p1
     :try_end_0
@@ -581,7 +581,7 @@
     return-object p1
 .end method
 
-.method public save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/engine/Engines/Utils/Variable;
+.method public save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -609,7 +609,7 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v0, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
 
     iget-object p2, p2, LJAVARuntime/SpatialObject;->instance:Ljava/lang/ref/WeakReference;
 
@@ -617,15 +617,15 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {v0, p2}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v0, p2}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     if-eqz p3, :cond_0
 
-    iget-object p2, p3, Lg9/q;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p3, Lg9/q;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->o(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->o(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_0
 
@@ -636,19 +636,19 @@
 
     :cond_0
     :goto_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->q()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->q()V
 
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->r()Ljava/lang/String;
 
     move-result-object p3
 
-    invoke-direct {p2, p1, p3}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p2, p1, p3}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    sget-object p3, Lcom/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object p3, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    iput-object p3, p2, Lcom/engine/Engines/Utils/Variable;->type:Lcom/engine/Engines/Utils/Variable$a;
+    iput-object p3, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->type:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -658,13 +658,13 @@
     invoke-virtual {p2}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_1
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string p3, ""
 
-    sget-object v0, Lcom/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {p2, p1, p3, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {p2, p1, p3, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object p2
 .end method

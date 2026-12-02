@@ -54,9 +54,9 @@
     .end annotation
 
     :try_start_0
-    sget-object p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/Cursor3D;->J:Lcom/engine/Engines/Engine/Vector/Vector3;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/Cursor3D;->J:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->T()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
     :try_end_0
@@ -69,9 +69,9 @@
     :catch_0
     move-exception p1
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
 
@@ -92,19 +92,19 @@
 
     const-string v3, "@@ASSET@@Engine/Primitives/Models/render_target.obj"
 
-    invoke-static/range {v1 .. v7}, Lf4/b;->v(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;Ljava/lang/String;Landroid/content/Context;Lnc/a;ZZ)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static/range {v1 .. v7}, Lf4/b;->v(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Ljava/lang/String;Landroid/content/Context;Lnc/a;ZZ)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/RenderTextureExtractor;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/RenderTextureExtractor;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/RenderTextureExtractor;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Prototyping/RenderTextureExtractor;-><init>()V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    sget-object v2, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;->FixedResolution:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;->FixedResolution:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;
 
     const/4 v5, 0x0
 
@@ -114,43 +114,43 @@
 
     move-object v1, v0
 
-    invoke-direct/range {v1 .. v6}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;-><init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;IIZZ)V
+    invoke-direct/range {v1 .. v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;IIZZ)V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;-><init>()V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     const v1, 0x3dcccccd    # 0.1f
 
     const/high16 v2, 0x3f800000    # 1.0f
 
-    invoke-virtual {v0, v2, v2, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(FFF)V
+    invoke-virtual {v0, v2, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(FFF)V
 
     iget-object v0, p0, Lh4/a$u$e;->a:Lh4/a$u;
 
-    iget-object v0, v0, Lh4/a$u;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lh4/a$u;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     iget-object p1, p0, Lh4/a$u$e;->a:Lh4/a$u;
 
-    iget-object p1, p1, Lh4/a$u;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lh4/a$u;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getEditor()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getEditor()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object p1
 
     const/4 v0, 0x1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
 
     :cond_0
     return-void

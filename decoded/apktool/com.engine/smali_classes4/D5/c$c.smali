@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LD5/c;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LD5/c;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -74,7 +74,7 @@
 
     iget-object v0, p0, LD5/c$c;->b:LD5/c;
 
-    invoke-static {v0}, LD5/c;->H(LD5/c;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/c;->H(LD5/c;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
@@ -82,7 +82,7 @@
 
     invoke-direct {v1, p0, p1}, LD5/c$c$b;-><init>(LD5/c$c;Ljava/util/List;)V
 
-    invoke-virtual {v0, p1, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getTerrainLayerSelector(Ljava/util/List;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain$S;)V
+    invoke-virtual {v0, p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getTerrainLayerSelector(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain$S;)V
 
     return-void
 .end method

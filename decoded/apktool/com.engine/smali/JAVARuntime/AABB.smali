@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/Vector/AABB;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/AABB;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/AABB;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/AABB;-><init>(Lcom/engine/Engines/Engine/Vector/AABB;)V
+    invoke-direct {p0, v0}, LJAVARuntime/AABB;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;)V
 
     return-void
 .end method
@@ -65,7 +65,7 @@
     .end annotation
 
     .line 6
-    new-instance v10, Lcom/engine/Engines/Engine/Vector/AABB;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     const/4 v8, 0x0
 
@@ -87,11 +87,11 @@
 
     move/from16 v6, p6
 
-    invoke-direct/range {v0 .. v9}, Lcom/engine/Engines/Engine/Vector/AABB;-><init>(FFFFFFFFF)V
+    invoke-direct/range {v0 .. v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;-><init>(FFFFFFFFF)V
 
     move-object v0, p0
 
-    invoke-direct {p0, v10}, LJAVARuntime/AABB;-><init>(Lcom/engine/Engines/Engine/Vector/AABB;)V
+    invoke-direct {p0, v10}, LJAVARuntime/AABB;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;)V
 
     return-void
 .end method
@@ -138,7 +138,7 @@
     .end annotation
 
     .line 7
-    new-instance v10, Lcom/engine/Engines/Engine/Vector/AABB;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     move-object v0, v10
 
@@ -160,11 +160,11 @@
 
     move/from16 v9, p9
 
-    invoke-direct/range {v0 .. v9}, Lcom/engine/Engines/Engine/Vector/AABB;-><init>(FFFFFFFFF)V
+    invoke-direct/range {v0 .. v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;-><init>(FFFFFFFFF)V
 
     move-object v0, p0
 
-    invoke-direct {p0, v10}, LJAVARuntime/AABB;-><init>(Lcom/engine/Engines/Engine/Vector/AABB;)V
+    invoke-direct {p0, v10}, LJAVARuntime/AABB;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;)V
 
     return-void
 .end method
@@ -288,7 +288,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/AABB;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -306,13 +306,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iput-object p1, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Vector/AABB;->g0(LJAVARuntime/AABB;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->g0(LJAVARuntime/AABB;)V
 
     return-void
 .end method
@@ -331,13 +331,13 @@
 
     new-instance v0, LJAVARuntime/AABB;
 
-    iget-object v1, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v1, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/AABB;->w()Lcom/engine/Engines/Engine/Vector/AABB;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->w()Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, LJAVARuntime/AABB;-><init>(Lcom/engine/Engines/Engine/Vector/AABB;)V
+    invoke-direct {v0, v1}, LJAVARuntime/AABB;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;)V
 
     return-object v0
 .end method
@@ -352,13 +352,13 @@
         value = "Retorna a posi\u00e7\u00e3o central do AABB."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->C()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -378,9 +378,9 @@
         value = "Retorna o comprimento do m\u00e1ximo das bordas/limites."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->W()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->W()F
 
     move-result v0
 
@@ -400,9 +400,9 @@
         value = "Retorna o comprimento do m\u00ednimo das bordas/limites."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->X()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->X()F
 
     move-result v0
 
@@ -422,13 +422,13 @@
         value = "Retorna o m\u00e1ximo das bordas/limites."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->J()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->J()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -448,13 +448,13 @@
         value = "Retorna o m\u00ednimo das bordas/limites."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->O()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->O()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -474,9 +474,9 @@
         value = "Retorna o X do m\u00e1ximo das bordas."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/AABB;->x:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->x:F
 
     return v0
 .end method
@@ -494,9 +494,9 @@
         value = "Retorna o X do m\u00ednimo das bordas."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/AABB;->xn:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->xn:F
 
     return v0
 .end method
@@ -514,9 +514,9 @@
         value = "Retorna o Y do m\u00e1ximo das bordas."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/AABB;->y:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->y:F
 
     return v0
 .end method
@@ -534,9 +534,9 @@
         value = "Retorna o Y do m\u00ednimo das bordas."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/AABB;->yn:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->yn:F
 
     return v0
 .end method
@@ -554,9 +554,9 @@
         value = "Retorna o Z do m\u00e1ximo das bordas."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/AABB;->z:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->z:F
 
     return v0
 .end method
@@ -574,9 +574,9 @@
         value = "Retorna o Z do m\u00ednimo das bordas."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/AABB;->zn:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->zn:F
 
     return v0
 .end method
@@ -611,11 +611,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/AABB;->U(Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->U(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
@@ -641,9 +641,9 @@
         value = "Retorna o comprimento do m\u00e1ximo das bordas/limites."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->W()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->W()F
 
     move-result v0
 
@@ -660,9 +660,9 @@
         value = "Retorna o comprimento do m\u00ednimo das bordas/limites."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->X()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->X()F
 
     move-result v0
 
@@ -679,9 +679,9 @@
         value = "Retorna a dist\u00e2ncia m\u00e1xima do centro."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->getRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->getRadius()F
 
     move-result v0
 
@@ -718,29 +718,29 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3;->getX()F
 
     move-result v1
 
-    iput v1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->x:F
+    iput v1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->x:F
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3;->getY()F
 
     move-result v1
 
-    iput v1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->y:F
+    iput v1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->y:F
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3;->getZ()F
 
     move-result p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->z:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->z:F
 
     return-void
 .end method
@@ -775,29 +775,29 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3;->getX()F
 
     move-result v1
 
-    iput v1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->xn:F
+    iput v1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->xn:F
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3;->getY()F
 
     move-result v1
 
-    iput v1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->yn:F
+    iput v1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->yn:F
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     invoke-virtual {p1}, LJAVARuntime/Vector3;->getZ()F
 
     move-result p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->zn:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->zn:F
 
     return-void
 .end method
@@ -832,9 +832,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->x:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->x:F
 
     return-void
 .end method
@@ -869,9 +869,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->xn:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->xn:F
 
     return-void
 .end method
@@ -906,9 +906,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->y:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->y:F
 
     return-void
 .end method
@@ -943,9 +943,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->yn:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->yn:F
 
     return-void
 .end method
@@ -980,9 +980,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->z:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->z:F
 
     return-void
 .end method
@@ -1017,9 +1017,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/engine/Engines/Engine/Vector/AABB;
+    iget-object v0, p0, LJAVARuntime/AABB;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/AABB;->zn:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->zn:F
 
     return-void
 .end method

@@ -104,23 +104,23 @@
 
     move-result-object v0
 
-    iget-object v3, p1, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v3, p1, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v3, v3, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v3, v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz v3, :cond_0
 
     :goto_0
-    iget v3, v3, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     goto :goto_1
 
     :cond_0
-    new-instance v3, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v6, 0xff
 
-    invoke-direct {v3, v6, v6, v6}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v3, v6, v6, v6}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     goto :goto_0
 

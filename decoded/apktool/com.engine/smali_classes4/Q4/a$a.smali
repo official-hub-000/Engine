@@ -69,17 +69,17 @@
 
     new-instance p2, LN7/c;
 
-    new-instance p3, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance p3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     iget v0, p1, Landroid/graphics/PointF;->x:F
 
     iget p1, p1, Landroid/graphics/PointF;->y:F
 
-    invoke-direct {p3, v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
+    invoke-direct {p3, v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
 
     const-string p1, "New Entry"
 
-    invoke-direct {p2, p1, p3}, LN7/c;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {p2, p1, p3}, LN7/c;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     iget-object p1, p0, LQ4/a$a;->a:LQ4/a;
 

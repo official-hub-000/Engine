@@ -4,13 +4,13 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Material/Material;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 .field public b:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             ">;"
         }
     .end annotation
@@ -18,7 +18,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -37,7 +37,7 @@
 
     iput-object v0, p0, Lrb/h;->b:Ljava/util/List;
 
-    iput-object p1, p0, Lrb/h;->a:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, Lrb/h;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-void
 .end method

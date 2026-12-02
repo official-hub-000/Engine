@@ -1,5 +1,5 @@
 .class public La4/d;
-.super Lcom/engine/Activities/Editor/Extensions/AIAgent/v;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;
 .source "SourceFile"
 
 
@@ -15,17 +15,17 @@
 
     const-string v2, "Lists every scene object with its name and SINGLE_GUID."
 
-    invoke-direct {p0, v1, v2, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Activities/Editor/Extensions/AIAgent/u;)V
+    invoke-direct {p0, v1, v2, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/u;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->z()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->z()V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->LEVEL_EDITION:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->LEVEL_EDITION:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    filled-new-array {v0}, [Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    filled-new-array {v0}, [Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->A([Lcom/engine/Activities/Editor/Extensions/AIAgent/g;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->A([Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;)V
 
     return-void
 .end method

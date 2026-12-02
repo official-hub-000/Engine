@@ -45,7 +45,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;ILI8/a;)Z
+.method public static a(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;ILI8/a;)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -76,7 +76,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->g()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->g()Ljava/lang/String;
 
     move-result-object p1
 
@@ -101,11 +101,11 @@
     const/4 p1, 0x0
 
     :try_start_0
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->d()Lcom/engine/Engines/Engine/Settings/JavaSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->d()Lcom/itsmagic/engine/Engines/Engine/Settings/JavaSettings;
 
     new-instance v0, Ljava/util/ArrayList;
 
@@ -128,7 +128,7 @@
     :cond_1
     if-eqz p0, :cond_2
 
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v1
 
@@ -181,7 +181,7 @@
 
     if-eqz p0, :cond_3
 
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v4
 
@@ -205,7 +205,7 @@
     :cond_4
     if-eqz p0, :cond_5
 
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v3
     :try_end_0
@@ -281,7 +281,7 @@
     return-void
 .end method
 
-.method public static c(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;LI8/a;)V
+.method public static c(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;LI8/a;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -306,7 +306,7 @@
     if-eqz p0, :cond_0
 
     :try_start_0
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v0
 
@@ -325,13 +325,13 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {p0, v2, p1}, Lw8/b;->a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;ILI8/a;)Z
+    invoke-static {p0, v2, p1}, Lw8/b;->a(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;ILI8/a;)Z
 
     move-result v0
 
     if-eqz p0, :cond_1
 
-    invoke-static {p0}, Lt8/j;->D0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-static {p0}, Lt8/j;->D0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result v3
     :try_end_0

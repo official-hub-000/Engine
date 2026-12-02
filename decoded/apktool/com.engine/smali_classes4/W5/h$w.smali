@@ -73,7 +73,7 @@
 
     iget-object v0, v0, LW5/b;->c:LX5/k;
 
-    invoke-interface {v0}, LX5/k;->get()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {v0}, LX5/k;->get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -95,7 +95,7 @@
 
     iget-object v1, p0, LW5/h$w;->b:Landroid/widget/TextView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object v0
 

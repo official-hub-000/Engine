@@ -176,19 +176,19 @@
 
     invoke-static {p2, v1}, LG6/b;->t1(LG6/b;LG4/a;)LG4/a;
 
-    invoke-virtual {p1}, LCc/b;->a()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p1}, LCc/b;->a()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p2
 
-    iget p2, p2, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     float-to-int p2, p2
 
-    invoke-virtual {p1}, LCc/b;->a()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p1}, LCc/b;->a()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     float-to-int p1, p1
 
@@ -216,11 +216,11 @@
 
     iget-object p2, p0, LG6/b$a;->b:LG6/b;
 
-    invoke-static {p2}, LG6/b;->v1(LG6/b;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p2}, LG6/b;->v1(LG6/b;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->l1()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->l1()F
 
     move-result p2
 
@@ -234,11 +234,11 @@
 
     iget-object p2, p0, LG6/b$a;->b:LG6/b;
 
-    invoke-static {p2}, LG6/b;->v1(LG6/b;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p2}, LG6/b;->v1(LG6/b;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->m1()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->m1()F
 
     move-result p2
 

@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
 .field public b:F
 
@@ -12,7 +12,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;F)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;F)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -27,7 +27,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LB9/d;->a:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object p1, p0, LB9/d;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     iput p2, p0, LB9/d;->b:F
 
@@ -48,10 +48,10 @@
     return v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
     .locals 1
 
-    iget-object v0, p0, LB9/d;->a:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v0, p0, LB9/d;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     return-object v0
 .end method
@@ -82,7 +82,7 @@
     return-void
 .end method
 
-.method public e(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
+.method public e(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -93,7 +93,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LB9/d;->a:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object p1, p0, LB9/d;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     return-void
 .end method

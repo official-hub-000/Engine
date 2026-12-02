@@ -84,25 +84,25 @@
     invoke-virtual {v0, p1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :try_start_0
-    new-instance p1, Lcom/engine/Engines/Utils/Variable;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v0, ""
 
     iget v1, p0, LW5/h$J$a;->a:I
 
-    invoke-direct {p1, v0, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p1, v0, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
     iget-object v0, p0, LW5/h$J$a;->b:LW5/h$J;
 
     iget-object v1, v0, LW5/h$J;->d:Landroid/view/View;
 
-    iput-object v1, p1, Lcom/engine/Engines/Utils/Variable;->c:Landroid/view/View;
+    iput-object v1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->c:Landroid/view/View;
 
     iget-object v0, v0, LW5/h$J;->b:LW5/b;
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    invoke-interface {v0, p1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v0, p1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

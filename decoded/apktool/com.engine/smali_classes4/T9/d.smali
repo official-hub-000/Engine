@@ -44,7 +44,7 @@
     return p0
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIII)V
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIII)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,32 +63,32 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->setBlock(IIII)Z
+    invoke-virtual {p0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->setBlock(IIII)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    invoke-static {p1, p2, p3}, LS9/a;->h(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-static {p1, p2, p3}, LS9/a;->h(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object p0
 
     if-eqz p0, :cond_5
 
-    invoke-static {p0, p1, p2, p3, p4}, LT9/d;->b(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIII)V
+    invoke-static {p0, p1, p2, p3, p4}, LT9/d;->b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIII)V
 
     goto :goto_2
 
     :cond_0
-    invoke-virtual {p0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->internalBlockIndexX(I)I
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->internalBlockIndexX(I)I
 
     move-result p4
 
-    invoke-virtual {p0, p3}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->internalBlockIndexZ(I)I
+    invoke-virtual {p0, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->internalBlockIndexZ(I)I
 
     move-result v0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getWidth()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getWidth()I
 
     move-result v1
 
@@ -98,13 +98,13 @@
 
     add-int/lit8 p4, p1, 0x1
 
-    invoke-static {p4, p2, p3}, LS9/a;->h(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-static {p4, p2, p3}, LS9/a;->h(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object p4
 
     if-eqz p4, :cond_2
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
 
     goto :goto_0
 
@@ -113,17 +113,17 @@
 
     add-int/lit8 p4, p1, -0x1
 
-    invoke-static {p4, p2, p3}, LS9/a;->h(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-static {p4, p2, p3}, LS9/a;->h(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object p4
 
     if-eqz p4, :cond_2
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
 
     :cond_2
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getWidth()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getWidth()I
 
     move-result p4
 
@@ -133,13 +133,13 @@
 
     add-int/lit8 p3, p3, 0x1
 
-    invoke-static {p1, p2, p3}, LS9/a;->h(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-static {p1, p2, p3}, LS9/a;->h(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object p1
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
 
     goto :goto_1
 
@@ -148,17 +148,17 @@
 
     add-int/lit8 p3, p3, -0x1
 
-    invoke-static {p1, p2, p3}, LS9/a;->h(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-static {p1, p2, p3}, LS9/a;->h(III)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object p1
 
     if-eqz p1, :cond_4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
 
     :cond_4
     :goto_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->scheduleReconstruct()V
 
     :cond_5
     :goto_2

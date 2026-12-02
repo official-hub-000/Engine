@@ -61,7 +61,7 @@
 
     if-eqz v0, :cond_2
 
-    sget-object v0, Lcom/engine/Activities/App;->c:LT3/a;
+    sget-object v0, Lcom/itsmagic/engine/Activities/App;->c:LT3/a;
 
     if-eqz v0, :cond_1
 

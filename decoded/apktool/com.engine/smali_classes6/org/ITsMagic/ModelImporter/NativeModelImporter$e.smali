@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Consumer<",
-        "Lcom/engine/Engines/Engine/Material/Material;",
+        "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
         ">;"
     }
 .end annotation
@@ -57,7 +57,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -73,7 +73,7 @@
     return-void
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Material/Material;->L()Ljava/util/List;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->L()Ljava/util/List;
 
     move-result-object p1
 
@@ -101,7 +101,7 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;
 
     if-nez v1, :cond_2
 
@@ -110,7 +110,7 @@
     :cond_2
     const-string v2, "Texture"
 
-    iget-object v3, v1, Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;->type:Ljava/lang/String;
+    iget-object v3, v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;->type:Ljava/lang/String;
 
     invoke-virtual {v2, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -120,7 +120,7 @@
 
     iget-object v2, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$e;->b:Ljava/util/function/Consumer;
 
-    iget-object v1, v1, Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;->data:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;->data:Ljava/lang/String;
 
     invoke-interface {v2, v1}, Ljava/util/function/Consumer;->accept(Ljava/lang/Object;)V
 
@@ -146,9 +146,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Material/Material;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$e;->a(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {p0, p1}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$e;->a(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     return-void
 .end method

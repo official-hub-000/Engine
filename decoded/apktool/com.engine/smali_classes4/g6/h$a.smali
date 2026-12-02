@@ -116,7 +116,7 @@
 
     iget-object v2, v2, Lf6/b;->b:Ljava/lang/String;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 

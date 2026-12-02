@@ -100,7 +100,7 @@
 
     invoke-direct {v0}, LQb/b$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     return-void
 .end method
@@ -332,7 +332,7 @@
     throw v1
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/Vertex/Vertex;FF)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;FF)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -354,7 +354,7 @@
     :try_start_0
     sget-object v1, LQb/b;->c:Ljava/util/Map;
 
-    iget-object v2, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v2, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-interface {v1, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -366,9 +366,9 @@
 
     new-instance v2, LQb/b$c;
 
-    invoke-direct {v2, p0}, LQb/b$c;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-direct {v2, p0}, LQb/b$c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
-    iget-object v3, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v3, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-interface {v1, v3, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -422,7 +422,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v3}, LQb/b$b;->a()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v3}, LQb/b$b;->a()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
@@ -432,14 +432,14 @@
     :goto_1
     new-instance v3, LTb/g;
 
-    invoke-direct {v3, p0}, LTb/g;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-direct {v3, p0}, LTb/g;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     float-to-double v4, p2
 
     :try_start_1
-    invoke-virtual {v3, p1, v4, v5}, LTb/g;->f(FD)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v3, p1, v4, v5}, LTb/g;->f(FD)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
@@ -447,7 +447,7 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v3, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v3, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-virtual {p2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -461,11 +461,11 @@
 
     move-result-object p2
 
-    iput-object p2, p1, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iput-object p2, p1, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     new-instance p2, LQb/b$b;
 
-    invoke-direct {p2, p1, v1}, LQb/b$b;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;)V
+    invoke-direct {p2, p1, v1}, LQb/b$b;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;)V
 
     invoke-static {v2}, LQb/b$c;->b(LQb/b$c;)Ljava/util/Map;
 
@@ -503,7 +503,7 @@
 
     invoke-virtual {p1, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

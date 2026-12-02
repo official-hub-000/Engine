@@ -34,9 +34,9 @@
 
     iget v1, p0, Ldb/i;->c:I
 
-    check-cast p1, Lcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;
 
-    invoke-static {v0, v1, p1}, Ldb/j;->C0(Ljava/lang/String;ILcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;)Z
+    invoke-static {v0, v1, p1}, Ldb/j;->C0(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;)Z
 
     move-result p1
 

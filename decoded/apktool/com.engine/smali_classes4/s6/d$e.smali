@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Landroid/view/View;)V
+.method public a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Landroid/view/View;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,7 +57,7 @@
 
     sget-object v0, LL4/a$e;->Right:LL4/a$e;
 
-    invoke-static {p2, v0, p1}, Lr6/b;->N1(Landroid/view/View;LL4/a$e;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p2, v0, p1}, Lr6/b;->N1(Landroid/view/View;LL4/a$e;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

@@ -1,5 +1,5 @@
 .class public La7/c;
-.super Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+.super Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 .source "SourceFile"
 
 
@@ -17,7 +17,7 @@
 .method public constructor <init>()V
     .locals 1
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;-><init>()V
 
     const/4 v0, 0x0
 
@@ -83,7 +83,7 @@
 .method private i()V
     .locals 3
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getText()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getText()Ljava/lang/String;
 
     move-result-object v0
 
@@ -95,13 +95,13 @@
 
     invoke-direct {v1, v2}, La7/a;-><init>(LX6/b;)V
 
-    invoke-virtual {p0, v1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setLanguage(Lorg/blacksquircle/ui/language/base/Language;)V
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setLanguage(Lorg/blacksquircle/ui/language/base/Language;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setDefaultConfigs()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setDefaultConfigs()V
 
     invoke-direct {p0}, La7/c;->j()V
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setText(Ljava/lang/String;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setText(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -113,7 +113,7 @@
 
     invoke-direct {v0, p0}, La7/c$b;-><init>(La7/c;)V
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setRequestLineTips(Lorg/blacksquircle/ui/editorkit/utils/RequestLineTips;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setRequestLineTips(Lorg/blacksquircle/ui/editorkit/utils/RequestLineTips;)V
 
     return-void
 .end method
@@ -168,7 +168,7 @@
 
     iput-object v0, p0, La7/c;->c:Ljava/lang/String;
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->context:Landroid/content/Context;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->context:Landroid/content/Context;
 
     invoke-static {p1, v0}, Ln8/a;->s(Ljava/lang/String;Landroid/content/Context;)Ljava/lang/String;
 
@@ -184,14 +184,14 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setText(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setText(Ljava/lang/String;)V
 
     goto :goto_0
 
     :cond_0
     const-string p1, ""
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setText(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setText(Ljava/lang/String;)V
 
     :goto_0
     iget-object p1, p0, La7/c;->d:Landroid/text/TextWatcher;
@@ -204,7 +204,7 @@
 
     iput-object p1, p0, La7/c;->d:Landroid/text/TextWatcher;
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->addTextWatcher(Landroid/text/TextWatcher;)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->addTextWatcher(Landroid/text/TextWatcher;)V
 
     :cond_1
     return-void
@@ -274,7 +274,7 @@
 
     invoke-interface {p2, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-super {p0, p1, p2}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->inflateTopBarElements(Landroid/content/Context;Ljava/util/List;)V
+    invoke-super {p0, p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->inflateTopBarElements(Landroid/content/Context;Ljava/util/List;)V
 
     return-void
 .end method
@@ -287,7 +287,7 @@
         }
     .end annotation
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->init()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->init()V
 
     invoke-direct {p0}, La7/c;->i()V
 
@@ -297,7 +297,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setColorTheme(Lorg/blacksquircle/ui/language/base/model/ColorScheme;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setColorTheme(Lorg/blacksquircle/ui/language/base/model/ColorScheme;)V
 
     return-void
 .end method
@@ -324,7 +324,7 @@
     :cond_0
     invoke-virtual {p0}, La7/c;->unload()V
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->onClose(Landroid/content/Context;)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->onClose(Landroid/content/Context;)V
 
     return-void
 .end method
@@ -342,7 +342,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1, p2}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->openScript(Lsd/b;Landroid/content/Context;)V
+    invoke-super {p0, p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->openScript(Lsd/b;Landroid/content/Context;)V
 
     iget-object p1, p1, Lsd/b;->a:Ljava/lang/String;
 
@@ -364,7 +364,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1, p2}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->replaceScript(Lsd/b;Landroid/content/Context;)V
+    invoke-super {p0, p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->replaceScript(Lsd/b;Landroid/content/Context;)V
 
     invoke-virtual {p0, p2}, La7/c;->saveScript(Landroid/content/Context;)Z
 
@@ -386,7 +386,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->saveScript(Landroid/content/Context;)Z
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->saveScript(Landroid/content/Context;)Z
 
     const/4 v0, 0x0
 
@@ -395,7 +395,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getText()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getText()Ljava/lang/String;
 
     move-result-object v1
 
@@ -462,7 +462,7 @@
 .method public unload()V
     .locals 1
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->unload()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->unload()V
 
     const/4 v0, 0x0
 

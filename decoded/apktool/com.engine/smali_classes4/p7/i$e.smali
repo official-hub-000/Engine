@@ -63,7 +63,7 @@
 
     iget-object v0, p0, Lp7/i$e;->b:Lp7/i;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :cond_0
     return-void

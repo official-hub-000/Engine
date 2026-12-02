@@ -23,9 +23,9 @@
 
 
 # instance fields
-.field public final m:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.field public final m:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
-.field public final n:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.field public final n:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
 
 # direct methods
@@ -46,171 +46,171 @@
 
     invoke-direct {p0}, LEa/a;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     sget-object v1, Lwa/H;->TEXT:Lwa/H;
 
     const-string v2, "Title"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_TITLE:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_TITLE:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v3
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v2, "Message"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_MESSAGE:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_MESSAGE:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v4
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v2, "Type"
 
     sget-object v5, Lwa/H;->POPUP_DIALOG_TYPE:Lwa/H;
 
-    invoke-direct {v0, v2, v5}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v5}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_TYPE:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_TYPE:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v5
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v2, "Cancel Button"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_CANCEL_BUTTON:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_CANCEL_BUTTON:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v6
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v2, "Confirm Button"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_CONFIRM_BUTTON:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_CONFIRM_BUTTON:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v7
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v2, "Mid Button"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_MID_BUTTON:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_MID_BUTTON:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v8
 
-    filled-new-array/range {v3 .. v8}, [Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    filled-new-array/range {v3 .. v8}, [Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
-    iput-object v0, p0, LEa/d;->m:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iput-object v0, p0, LEa/d;->m:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     sget-object v1, Lwa/H;->BRANCH:Lwa/H;
 
     const-string v2, "On Cancel"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_ON_CANCEL:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_ON_CANCEL:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
-    new-instance v2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v3, "On Confirm"
 
-    invoke-direct {v2, v3, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v2, v3, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_ON_CONFIRM:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_ON_CONFIRM:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v2
 
-    new-instance v3, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v4, "On Mid"
 
-    invoke-direct {v3, v4, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v3, v4, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_ON_MID:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_ON_MID:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
-
-    move-result-object v1
-
-    invoke-virtual {v3, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
-    filled-new-array {v0, v2, v1}, [Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v3, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    move-result-object v1
+
+    filled-new-array {v0, v2, v1}, [Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
-    iput-object v0, p0, LEa/d;->n:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iput-object v0, p0, LEa/d;->n:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v0, "PopupDialogThreeButtons"
 
-    iput-object v0, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
 
     return-void
 .end method
@@ -225,10 +225,10 @@
     return-void
 .end method
 
-.method public G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.method public G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
     .locals 1
 
-    iget-object v0, p0, LEa/d;->m:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LEa/d;->m:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     return-object v0
 .end method
@@ -246,7 +246,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEa/d;->m:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LEa/d;->m:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const/4 v1, 0x3
 
@@ -260,9 +260,9 @@
 
     move-wide v4, p2
 
-    invoke-virtual/range {v2 .. v7}, LEa/a;->E0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+    invoke-virtual/range {v2 .. v7}, LEa/a;->E0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
 
-    iget-object v0, p0, LEa/d;->m:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LEa/d;->m:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const/4 v1, 0x4
 
@@ -270,9 +270,9 @@
 
     const/4 v6, 0x1
 
-    invoke-virtual/range {v2 .. v7}, LEa/a;->F0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+    invoke-virtual/range {v2 .. v7}, LEa/a;->F0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
 
-    iget-object v0, p0, LEa/d;->m:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LEa/d;->m:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const/4 v1, 0x5
 
@@ -280,15 +280,15 @@
 
     const/4 v6, 0x2
 
-    invoke-virtual/range {v2 .. v7}, LEa/a;->G0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+    invoke-virtual/range {v2 .. v7}, LEa/a;->G0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
 
     return-void
 .end method
 
-.method public K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.method public K()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
     .locals 1
 
-    iget-object v0, p0, LEa/d;->n:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LEa/d;->n:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     return-object v0
 .end method
@@ -303,7 +303,7 @@
     return-object v0
 .end method
 
-.method public O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -443,7 +443,7 @@
     return v0
 .end method
 
-.method public y(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public y(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -454,9 +454,9 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_POPUP_DIALOG_THREE_BUTTONS:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_POPUP_DIALOG_THREE_BUTTONS:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p1
 

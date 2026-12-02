@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,23 +23,23 @@
     .locals 1
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/PhysicsComponent;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, v0}, LJAVARuntime/PhysicsComponent;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iput-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iput-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -54,10 +54,10 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/PhysicsComponent;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/PhysicsComponent;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iput-object p1, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
     return-void
 .end method
@@ -99,9 +99,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addForce(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addForce(FFF)V
 
     return-void
 .end method
@@ -135,11 +135,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addForce(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addForce(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -180,13 +180,13 @@
     if-eqz p2, :cond_0
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addForce(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addForce(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 
@@ -246,9 +246,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addVelocity(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addVelocity(FFF)V
 
     return-void
 .end method
@@ -282,11 +282,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addVelocity(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addVelocity(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -326,7 +326,7 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
     invoke-static {}, LJAVARuntime/Time;->deltaTime()F
 
@@ -346,7 +346,7 @@
 
     mul-float/2addr p3, v1
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addVelocity(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addVelocity(FFF)V
 
     return-void
 .end method
@@ -380,11 +380,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
@@ -394,9 +394,9 @@
 
     mul-float/2addr v1, v2
 
-    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
@@ -406,9 +406,9 @@
 
     mul-float/2addr v2, v3
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -418,7 +418,7 @@
 
     mul-float/2addr p1, v3
 
-    invoke-virtual {v0, v1, v2, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addVelocity(FFF)V
+    invoke-virtual {v0, v1, v2, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->addVelocity(FFF)V
 
     return-void
 .end method
@@ -438,9 +438,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->angularDamping:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->angularDamping:F
 
     return v0
 .end method
@@ -460,13 +460,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getAngularVelocity()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getAngularVelocity()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -488,9 +488,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getBounciness()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getBounciness()F
 
     move-result v0
 
@@ -512,9 +512,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->friction:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->friction:F
 
     return v0
 .end method
@@ -532,13 +532,13 @@
         value = "Retorna o multiplicador de gravidade do Rigidbody."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getGravityMultiplier()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getGravityMultiplier()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -560,9 +560,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->linearDamping:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->linearDamping:F
 
     return v0
 .end method
@@ -582,9 +582,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->mass:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->mass:F
 
     return v0
 .end method
@@ -602,25 +602,25 @@
         value = "Retorna a PhysicsLayer do Rigidbody."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->layerReference:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->layerReference:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->e()Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->e()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->layerReference:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->layerReference:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->e()Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->e()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
 
     move-result-object v0
 
@@ -647,13 +647,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getVelocity()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getVelocity()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -675,11 +675,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PX:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PX:Z
 
     return v0
 .end method
@@ -699,11 +699,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PY:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PY:Z
 
     return v0
 .end method
@@ -723,11 +723,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PZ:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PZ:Z
 
     return v0
 .end method
@@ -747,11 +747,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RX:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RX:Z
 
     return v0
 .end method
@@ -771,11 +771,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RY:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RY:Z
 
     return v0
 .end method
@@ -795,11 +795,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RZ:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RZ:Z
 
     return v0
 .end method
@@ -819,9 +819,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->useGravity:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->useGravity:Z
 
     return v0
 .end method
@@ -856,9 +856,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->angularDamping:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->angularDamping:F
 
     return-void
 .end method
@@ -893,11 +893,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->setAngularVelocity(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->setAngularVelocity(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -932,9 +932,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->setBounciness(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->setBounciness(F)V
 
     return-void
 .end method
@@ -969,11 +969,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PX:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PX:Z
 
     return-void
 .end method
@@ -1008,11 +1008,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PY:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PY:Z
 
     return-void
 .end method
@@ -1047,11 +1047,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PZ:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->PZ:Z
 
     return-void
 .end method
@@ -1086,11 +1086,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RX:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RX:Z
 
     return-void
 .end method
@@ -1125,11 +1125,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RY:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RY:Z
 
     return-void
 .end method
@@ -1164,11 +1164,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->freeze:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RZ:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Utils/Freeze;->RZ:Z
 
     return-void
 .end method
@@ -1203,9 +1203,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->friction:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->friction:F
 
     return-void
 .end method
@@ -1240,9 +1240,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->useGravity:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->useGravity:Z
 
     return-void
 .end method
@@ -1279,15 +1279,15 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->Q0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Q0()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->setGravityMultiplier(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->setGravityMultiplier(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 
@@ -1331,9 +1331,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->linearDamping:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->linearDamping:F
 
     return-void
 .end method
@@ -1368,9 +1368,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->mass:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->mass:F
 
     return-void
 .end method
@@ -1405,26 +1405,26 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->layerReference:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->layerReference:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    iget-object p1, p1, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p1, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->guid:LKc/b;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->guid:LKc/b;
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->layerGUID:LKc/b;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->layerGUID:LKc/b;
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object p1, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->layerReference:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->layerReference:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->layerGUID:LKc/b;
+    iput-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->layerGUID:LKc/b;
 
     :goto_0
     return-void
@@ -1465,13 +1465,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getVelocity()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->getVelocity()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
@@ -1508,11 +1508,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
+    iget-object v0, p0, LJAVARuntime/Rigidbody;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->setVelocity(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/Rigidbody;->setVelocity(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method

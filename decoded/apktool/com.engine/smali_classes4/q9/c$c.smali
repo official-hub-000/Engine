@@ -73,7 +73,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -127,7 +127,7 @@
 
     invoke-direct {v3, v2}, LRc/I;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v3}, Lcom/engine/Engines/Engine/World/a;->i(LWb/c;)V
+    invoke-static {v3}, Lcom/itsmagic/engine/Engines/Engine/World/a;->i(LWb/c;)V
 
     goto :goto_0
 

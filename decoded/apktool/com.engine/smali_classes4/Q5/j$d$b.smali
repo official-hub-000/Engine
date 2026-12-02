@@ -59,19 +59,19 @@
 
     iget-object v1, v1, LQ5/j$d;->b:Ljava/lang/String;
 
-    new-instance v2, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;-><init>()V
 
-    iput-object v1, v2, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->file:Ljava/lang/String;
+    iput-object v1, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->file:Ljava/lang/String;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->S1()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->S1()V
 
     return-void
 .end method

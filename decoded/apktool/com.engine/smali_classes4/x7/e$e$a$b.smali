@@ -77,7 +77,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -118,12 +118,12 @@
     move-result-object v1
 
     :cond_0
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->g0(Ljava/lang/String;)V
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g0(Ljava/lang/String;)V
 
     goto :goto_0
 
     :cond_1
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g0(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g0(Ljava/lang/String;)V
 
     :goto_0
     return-void

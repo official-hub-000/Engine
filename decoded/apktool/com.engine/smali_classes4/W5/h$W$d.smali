@@ -59,13 +59,13 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    invoke-interface {p1}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {p1}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object p1
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
@@ -73,7 +73,7 @@
 
     invoke-direct {v1, p1}, LQ5/k;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     return-void
 .end method

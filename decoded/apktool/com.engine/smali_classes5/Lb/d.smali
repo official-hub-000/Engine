@@ -439,7 +439,7 @@
     return-void
 .end method
 
-.method public g(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public g(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -454,14 +454,14 @@
 
     iget-object v0, p0, LLb/d;->a:LLb/d$c;
 
-    invoke-interface {v0, p1, p2}, LLb/d$c;->a(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-interface {v0, p1, p2}, LLb/d$c;->a(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public h(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public h(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -478,7 +478,7 @@
 
     iget-object v0, p0, LLb/d;->a:LLb/d$c;
 
-    invoke-interface {v0, p1, p2, p3}, LLb/d$c;->k(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-interface {v0, p1, p2, p3}, LLb/d$c;->k(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -557,7 +557,7 @@
     return v0
 .end method
 
-.method public m(FFLcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public m(FFLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -640,7 +640,7 @@
 
     float-to-int p2, p2
 
-    invoke-virtual {p0, p1, p2, p3}, LLb/d;->h(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p0, p1, p2, p3}, LLb/d;->h(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -767,7 +767,7 @@
     return-void
 .end method
 
-.method public t(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public t(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -782,19 +782,19 @@
         }
     .end annotation
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v3
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v4
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v5
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v6
 

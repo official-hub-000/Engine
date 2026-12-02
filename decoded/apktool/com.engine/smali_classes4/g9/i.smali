@@ -109,7 +109,7 @@
     .end annotation
 .end method
 
-.method public abstract restore(Lcom/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
+.method public abstract restore(Lcom/itsmagic/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,
@@ -122,7 +122,7 @@
     .end annotation
 .end method
 
-.method public abstract save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/engine/Engines/Utils/Variable;
+.method public abstract save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/itsmagic/engine/Engines/Utils/Variable;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

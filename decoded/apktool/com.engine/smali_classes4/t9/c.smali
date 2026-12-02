@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # direct methods
@@ -18,15 +18,15 @@
 
 
 # virtual methods
-.method public b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Lt9/c;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Lt9/c;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -37,18 +37,18 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
-    iput-object p1, p0, Lt9/c;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lt9/c;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;LJAVARuntime/GizmoObject;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;LJAVARuntime/GizmoObject;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -61,27 +61,27 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getRectangleShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getRectangleShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;->f()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;->f()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getRectangleShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getRectangleShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;->b()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;->b()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getRectangleShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getRectangleShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;->c()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;->c()F
 
     move-result p1
 

@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;II)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;II)V
     .locals 16
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -106,13 +106,13 @@
 
     move-result-object v12
 
-    invoke-virtual {v7, v6}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v7, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v13
 
     mul-int/2addr v13, v0
 
-    invoke-virtual {v1, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v13
 
@@ -128,7 +128,7 @@
 
     move-result-object v12
 
-    invoke-virtual {v7, v6}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v7, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v13
 
@@ -136,7 +136,7 @@
 
     add-int/lit8 v13, v13, 0x2
 
-    invoke-virtual {v1, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v13
 
@@ -151,13 +151,13 @@
 
     add-int v12, v6, v11
 
-    invoke-virtual {v7, v12}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v7, v12}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v12
 
     mul-int/2addr v12, v0
 
-    invoke-virtual {v1, v12}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v12}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v13
 
@@ -175,7 +175,7 @@
 
     move-result-object v13
 
-    invoke-virtual {v1, v12}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v12}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v14
 
@@ -192,7 +192,7 @@
     :goto_2
     add-int/lit8 v13, v12, 0x2
 
-    invoke-virtual {v1, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v14
 
@@ -210,14 +210,14 @@
 
     move-result-object v14
 
-    invoke-virtual {v1, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v15
 
     aput v15, v14, v2
 
     :cond_1
-    invoke-virtual {v1, v12}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v12}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v14
 
@@ -235,14 +235,14 @@
 
     move-result-object v14
 
-    invoke-virtual {v1, v12}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v12}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v12
 
     aput v12, v14, v9
 
     :cond_2
-    invoke-virtual {v1, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v12
 
@@ -260,7 +260,7 @@
 
     move-result-object v12
 
-    invoke-virtual {v1, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v13
 
@@ -298,7 +298,7 @@
 
     move-object/from16 v7, p2
 
-    invoke-virtual/range {v1 .. v7}, LIi/a;->e([LIi/a$b;IIILjava/util/List;Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-virtual/range {v1 .. v7}, LIi/a;->e([LIi/a$b;IIILjava/util/List;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     iput v9, v8, LIi/a;->c:I
 
@@ -328,9 +328,9 @@
 
     if-ltz v3, :cond_6
 
-    iget-object v3, v2, LIi/a$c;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v3, v2, LIi/a$c;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->i()I
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->i()I
 
     move-result v3
 
@@ -340,9 +340,9 @@
 
     if-le v3, v4, :cond_6
 
-    iget-object v2, v2, LIi/a$c;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v2, v2, LIi/a$c;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->i()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->i()I
 
     move-result v2
 
@@ -728,7 +728,7 @@
     return p1
 .end method
 
-.method public final e([LIi/a$b;IIILjava/util/List;Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+.method public final e([LIi/a$b;IIILjava/util/List;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -757,7 +757,7 @@
             "Ljava/util/List<",
             "LIi/a$c;",
             ">;",
-            "Lcom/engine/Engines/Native/Base/NativeIntBuffer;",
+            "Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;",
             ")V"
         }
     .end annotation
@@ -798,13 +798,13 @@
 
     invoke-static {v1, p4}, LIi/a$c;->d(LIi/a$c;I)I
 
-    new-instance p4, Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    new-instance p4, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     mul-int/lit8 v0, v0, 0x3
 
-    invoke-direct {p4, v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
+    invoke-direct {p4, v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
 
-    iput-object p4, v1, LIi/a$c;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object p4, v1, LIi/a$c;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     :goto_0
     if-ge p2, p3, :cond_3
@@ -817,39 +817,39 @@
 
     mul-int/lit8 p4, p4, 0x3
 
-    iget-object p5, v1, LIi/a$c;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object p5, v1, LIi/a$c;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     add-int/lit8 v0, v2, 0x1
 
-    invoke-virtual {p6, p4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {p6, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v3
 
-    invoke-virtual {p5, v2, v3}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {p5, v2, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    iget-object p5, v1, LIi/a$c;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object p5, v1, LIi/a$c;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     add-int/lit8 v3, v2, 0x2
 
     add-int/lit8 v4, p4, 0x1
 
-    invoke-virtual {p6, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {p6, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v4
 
-    invoke-virtual {p5, v0, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {p5, v0, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    iget-object p5, v1, LIi/a$c;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object p5, v1, LIi/a$c;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     add-int/lit8 v2, v2, 0x3
 
     add-int/lit8 p4, p4, 0x2
 
-    invoke-virtual {p6, p4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {p6, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result p4
 
-    invoke-virtual {p5, v3, p4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {p5, v3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
     add-int/lit8 p2, p2, 0x1
 
@@ -949,13 +949,13 @@
 
     move-object v8, p6
 
-    invoke-virtual/range {v2 .. v8}, LIi/a;->e([LIi/a$b;IIILjava/util/List;Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-virtual/range {v2 .. v8}, LIi/a;->e([LIi/a$b;IIILjava/util/List;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     move v4, v0
 
     move v5, p3
 
-    invoke-virtual/range {v2 .. v8}, LIi/a;->e([LIi/a$b;IIILjava/util/List;Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-virtual/range {v2 .. v8}, LIi/a;->e([LIi/a$b;IIILjava/util/List;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     invoke-interface {p5}, Ljava/util/List;->size()I
 

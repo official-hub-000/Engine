@@ -50,7 +50,7 @@
 
 .field public W:Z
 
-.field public final b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
 .field public final c:Ly6/T;
 
@@ -102,7 +102,7 @@
 
 
 # direct methods
-.method public constructor <init>(Landroid/content/Context;Lcom/engine/Engines/Engine/NoCode/NoCodeNode;Ly6/T;)V
+.method public constructor <init>(Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;Ly6/T;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -137,7 +137,7 @@
 
     iput p1, p0, Ly6/E;->R:I
 
-    iput-object p2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iput-object p2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     iput-object p3, p0, Ly6/E;->c:Ly6/T;
 
@@ -162,30 +162,30 @@
     return-void
 .end method
 
-.method public static synthetic A(Ly6/E;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+.method public static synthetic A(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
     .locals 0
 
-    invoke-virtual {p0, p1}, Ly6/E;->Q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Ly6/E;->Q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic B(Ly6/E;Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public static synthetic B(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 0
 
-    invoke-virtual {p0, p1}, Ly6/E;->V0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, p1}, Ly6/E;->V0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic C(Ly6/E;I)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public static synthetic C(Ly6/E;I)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 0
 
-    invoke-virtual {p0, p1}, Ly6/E;->b0(I)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {p0, p1}, Ly6/E;->b0(I)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
@@ -474,10 +474,10 @@
     return-void
 .end method
 
-.method public static synthetic b(Ly6/E;LJAVARuntime/Component;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;Landroid/view/View;)V
+.method public static synthetic b(Ly6/E;LJAVARuntime/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual/range {p0 .. p6}, Ly6/E;->E0(LJAVARuntime/Component;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;Landroid/view/View;)V
+    invoke-virtual/range {p0 .. p6}, Ly6/E;->E0(LJAVARuntime/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;Landroid/view/View;)V
 
     return-void
 .end method
@@ -606,7 +606,7 @@
     return-void
 .end method
 
-.method public static e1(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static e1(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -645,9 +645,9 @@
 
     if-eqz v1, :cond_2
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0, p0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
 
     return-object v0
 
@@ -668,7 +668,7 @@
 
     if-eqz v1, :cond_3
 
-    new-instance p0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     aget v0, v1, v5
 
@@ -678,7 +678,7 @@
 
     aget v1, v1, v2
 
-    invoke-direct {p0, v0, v4, v3, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {p0, v0, v4, v3, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
     return-object p0
 
@@ -691,7 +691,7 @@
 
     if-eqz v1, :cond_4
 
-    new-instance p0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     aget v0, v1, v4
 
@@ -699,7 +699,7 @@
 
     aget v1, v1, v2
 
-    invoke-direct {p0, v5, v0, v3, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {p0, v5, v0, v3, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
     return-object p0
 
@@ -710,7 +710,7 @@
 
     if-eqz p0, :cond_5
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {p0}, Ljava/lang/Float;->floatValue()F
 
@@ -724,16 +724,16 @@
 
     move-result p0
 
-    invoke-direct {v0, v5, v1, v2, p0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {v0, v5, v1, v2, p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
     :cond_5
     return-object v0
 .end method
 
-.method public static synthetic f(Ly6/E;ILcom/engine/Engines/Engine/NoCode/NoCodeSlot;Landroid/view/View;)V
+.method public static synthetic f(Ly6/E;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2, p3}, Ly6/E;->v0(ILcom/engine/Engines/Engine/NoCode/NoCodeSlot;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2, p3}, Ly6/E;->v0(ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Landroid/view/View;)V
 
     return-void
 .end method
@@ -1065,10 +1065,10 @@
     return-void
 .end method
 
-.method public static synthetic r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public static synthetic r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .locals 0
 
-    iget-object p0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     return-object p0
 .end method
@@ -1117,10 +1117,10 @@
     return p0
 .end method
 
-.method public static synthetic x(Ly6/E;I)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static synthetic x(Ly6/E;I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 0
 
-    invoke-virtual {p0, p1}, Ly6/E;->X(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0, p1}, Ly6/E;->X(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
@@ -1152,7 +1152,7 @@
 .method public final synthetic A0(ILJAVARuntime/InputDialog$Type;ILwa/H;Landroid/view/View;)V
     .locals 1
 
-    iget-object p5, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p5, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     sget-object v0, Lwa/H;->INPUT_DIALOG_TYPE:Lwa/H;
 
@@ -1160,11 +1160,11 @@
 
     move-result-object p2
 
-    invoke-static {p1, v0, p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->i(ILwa/H;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, v0, p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->i(ILwa/H;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {p5, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {p5, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     invoke-virtual {p0, p3, p4}, Ly6/E;->i1(ILwa/H;)V
 
@@ -1178,7 +1178,7 @@
 .method public final synthetic B0(ILwa/G;ILwa/H;Landroid/view/View;)V
     .locals 1
 
-    iget-object p5, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p5, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     sget-object v0, Lwa/H;->POPUP_DIALOG_TYPE:Lwa/H;
 
@@ -1186,11 +1186,11 @@
 
     move-result-object p2
 
-    invoke-static {p1, v0, p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->i(ILwa/H;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, v0, p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->i(ILwa/H;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {p5, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {p5, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     invoke-virtual {p0, p3, p4}, Ly6/E;->i1(ILwa/H;)V
 
@@ -1204,17 +1204,17 @@
 .method public final synthetic C0(ILwa/H;ILwa/H;Landroid/view/View;)V
     .locals 2
 
-    iget-object p5, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p5, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     const-string v0, ""
 
     const-string v1, "Owner"
 
-    invoke-static {p1, p2, v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->f(ILwa/H;Ljava/lang/String;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, p2, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->f(ILwa/H;Ljava/lang/String;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {p5, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {p5, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     invoke-virtual {p0, p3, p4}, Ly6/E;->i1(ILwa/H;)V
 
@@ -1353,17 +1353,17 @@
 .method public final synthetic D0(ILwa/H;ILwa/H;Landroid/view/View;)V
     .locals 2
 
-    iget-object p5, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p5, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     const-string v0, ""
 
     const-string v1, "[Pick first]"
 
-    invoke-static {p1, p2, v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->f(ILwa/H;Ljava/lang/String;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, p2, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->f(ILwa/H;Ljava/lang/String;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {p5, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {p5, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     invoke-virtual {p0, p3, p4}, Ly6/E;->i1(ILwa/H;)V
 
@@ -1384,9 +1384,9 @@
     return-void
 
     :cond_0
-    iget-object v1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    iget-boolean v1, v1, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->exposeInInspector:Z
+    iget-boolean v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->exposeInInspector:Z
 
     if-eqz v1, :cond_1
 
@@ -1402,15 +1402,15 @@
 
     if-eqz v1, :cond_2
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
     goto :goto_1
 
     :cond_2
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->ACCENT:LKc/b;
 
     :goto_1
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -1431,28 +1431,28 @@
     return-void
 .end method
 
-.method public final synthetic E0(LJAVARuntime/Component;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;Landroid/view/View;)V
+.method public final synthetic E0(LJAVARuntime/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;Landroid/view/View;)V
     .locals 1
 
     invoke-static {p1}, Lwa/d;->m(LJAVARuntime/Component;)Lwa/H;
 
     move-result-object p6
 
-    invoke-static {p1, p2}, Lwa/d;->d(LJAVARuntime/Component;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+    invoke-static {p1, p2}, Lwa/d;->d(LJAVARuntime/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
 
     move-result-object p2
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-static {p1}, Lwa/d;->p(LJAVARuntime/Component;)Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-static {p3, p6, p2, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->f(ILwa/H;Ljava/lang/String;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p3, p6, p2, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->f(ILwa/H;Ljava/lang/String;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     invoke-virtual {p0, p4, p5}, Ly6/E;->i1(ILwa/H;)V
 
@@ -1466,9 +1466,9 @@
 .method public final F()V
     .locals 3
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    instance-of v0, v0, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;
+    instance-of v0, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;
 
     if-nez v0, :cond_0
 
@@ -1531,13 +1531,13 @@
 .method public final synthetic F0(ILjava/lang/String;ILwa/H;Landroid/view/View;)V
     .locals 0
 
-    iget-object p5, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p5, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-static {p1, p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->h(ILjava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->h(ILjava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {p5, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {p5, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     invoke-virtual {p0, p3, p4}, Ly6/E;->i1(ILwa/H;)V
 
@@ -1561,9 +1561,9 @@
 
     iget-object v0, p0, Ly6/E;->d:Landroid/graphics/drawable/GradientDrawable;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -1595,9 +1595,9 @@
 
     if-eqz v0, :cond_0
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -1629,7 +1629,7 @@
 .method public final synthetic G0(ILnc/a;ILwa/H;Landroid/view/View;)V
     .locals 1
 
-    iget-object p5, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p5, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     sget-object v0, Lwa/H;->BLENDING_MODE:Lwa/H;
 
@@ -1637,11 +1637,11 @@
 
     move-result-object p2
 
-    invoke-static {p1, v0, p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->i(ILwa/H;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, v0, p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->i(ILwa/H;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {p5, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {p5, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     invoke-virtual {p0, p3, p4}, Ly6/E;->i1(ILwa/H;)V
 
@@ -1652,7 +1652,7 @@
     return-void
 .end method
 
-.method public final H(Landroid/widget/TextView;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)V
+.method public final H(Landroid/widget/TextView;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1676,15 +1676,15 @@
     :cond_0
     if-eqz p3, :cond_1
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     iget-object v1, p0, Ly6/E;->c:Ly6/T;
 
-    invoke-virtual {v1}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v1}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1, p4}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->F(Lcom/engine/Engines/Engine/NoCode/NoCodeData;I)I
+    invoke-virtual {v0, v1, p4}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->F(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;I)I
 
     move-result v0
 
@@ -1698,7 +1698,7 @@
     :goto_0
     iget-object v0, p0, Ly6/E;->c:Ly6/T;
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v6
 
@@ -1710,17 +1710,17 @@
 
     move v4, p4
 
-    invoke-virtual/range {v1 .. v6}, Ly6/E;->W0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZIILcom/engine/Engines/Engine/NoCode/NoCodeData;)Lwa/H;
+    invoke-virtual/range {v1 .. v6}, Ly6/E;->W0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZIILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Lwa/H;
 
     move-result-object p4
 
-    invoke-virtual {p0, p2, p4, p3}, Ly6/E;->k0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;Lwa/H;Z)Ljava/lang/String;
+    invoke-virtual {p0, p2, p4, p3}, Ly6/E;->k0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Lwa/H;Z)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    invoke-virtual {p0, p2, p4, p3}, Ly6/E;->l0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;Lwa/H;Z)I
+    invoke-virtual {p0, p2, p4, p3}, Ly6/E;->l0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Lwa/H;Z)I
 
     move-result p2
 
@@ -1783,9 +1783,9 @@
 
     iget-object v14, v0, Ly6/E;->d:Landroid/graphics/drawable/GradientDrawable;
 
-    sget-object v15, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
+    sget-object v15, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
 
-    invoke-static {v15}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v15}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v15
 
@@ -1841,9 +1841,9 @@
 
     invoke-virtual {v2, v14}, Landroid/graphics/Paint;->setColor(I)V
 
-    iget-object v2, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v2, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result v2
 
@@ -1913,9 +1913,9 @@
 
     invoke-virtual {v2, v8}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    iget-object v14, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v14, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v14}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     const/high16 v14, -0x40000000    # -2.0f
 
@@ -1949,19 +1949,19 @@
 
     iget-object v3, v0, Ly6/E;->c:Ly6/T;
 
-    invoke-virtual {v3}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v3}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v3
 
-    iget-object v4, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v4, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v4, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->H(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v4, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->H(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v3
 
-    iget-object v4, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v4, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->X()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->X()Z
 
     move-result v4
 
@@ -1986,9 +1986,9 @@
 
     iput-object v2, v0, Ly6/E;->e:Landroid/graphics/drawable/GradientDrawable;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
@@ -2094,9 +2094,9 @@
 
     iput-object v3, v0, Ly6/E;->k:Landroid/widget/TextView;
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v4
 
@@ -2162,9 +2162,9 @@
 
     invoke-virtual {v1, v4, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object v3, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v3, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->K()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v3
 
@@ -2228,9 +2228,9 @@
     return-void
 
     :cond_3
-    iget-object v3, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v3, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result v3
 
@@ -2252,13 +2252,13 @@
 
     invoke-direct {v3}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    iget-object v10, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v10, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->P()LKc/b;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->P()LKc/b;
 
     move-result-object v10
 
-    invoke-static {v10}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v10}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v10
 
@@ -2308,9 +2308,9 @@
 
     move-result v3
 
-    iget-object v10, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v10, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->v0()Z
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->v0()Z
 
     move-result v10
 
@@ -2352,9 +2352,9 @@
     iput-object v12, v0, Ly6/E;->D:Landroid/view/View;
 
     :goto_1
-    iget-object v10, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v10, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s()Z
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s()Z
 
     move-result v10
 
@@ -2404,9 +2404,9 @@
 
     iput-object v3, v0, Ly6/E;->k:Landroid/widget/TextView;
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v4
 
@@ -2436,9 +2436,9 @@
 
     move-result v3
 
-    iget-object v4, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v4, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->v0()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->v0()Z
 
     move-result v4
 
@@ -2456,9 +2456,9 @@
     :goto_3
     add-int/2addr v4, v3
 
-    iget-object v5, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v5, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s()Z
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s()Z
 
     move-result v5
 
@@ -2507,9 +2507,9 @@
 
     invoke-direct {v5}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    sget-object v10, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v10, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v10}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v10}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v10
 
@@ -2646,9 +2646,9 @@
 
     invoke-virtual {v2, v1, v3}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v4
 
@@ -2694,9 +2694,9 @@
 
     iget-object v4, v0, Ly6/E;->m:Landroid/widget/LinearLayout;
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v6
 
@@ -2742,15 +2742,15 @@
 
     iget-object v1, v0, Ly6/E;->n:Landroid/widget/LinearLayout;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
     invoke-virtual {v1, v3}, Landroid/view/View;->setBackgroundColor(I)V
 
-    iget-object v1, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v1, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result v1
 
@@ -2766,7 +2766,7 @@
 
     iput-object v1, v0, Ly6/E;->l:Landroid/widget/FrameLayout;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
@@ -2816,17 +2816,17 @@
 
     invoke-virtual {v1, v13}, Landroid/view/View;->setClickable(Z)V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v1
 
     if-eqz v1, :cond_9
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v1
 
-    iget-boolean v1, v1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->materialGraphPreviewsEnabled:Z
+    iget-boolean v1, v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->materialGraphPreviewsEnabled:Z
 
     if-eqz v1, :cond_9
 
@@ -2910,9 +2910,9 @@
 .method public final J()V
     .locals 9
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result v0
 
@@ -2929,9 +2929,9 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    iget-boolean v1, v1, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->exposeInInspector:Z
+    iget-boolean v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->exposeInInspector:Z
 
     const/4 v2, 0x0
 
@@ -2956,19 +2956,19 @@
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :cond_1
-    iget-object v1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawNumberNode;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawNumberNode;
 
     if-eqz v4, :cond_2
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawNumberNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawNumberNode;
 
     new-instance v4, LW5/b;
 
     new-instance v5, Ly6/E$e;
 
-    invoke-direct {v5, p0, v1}, Ly6/E$e;-><init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawNumberNode;)V
+    invoke-direct {v5, p0, v1}, Ly6/E$e;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawNumberNode;)V
 
     sget-object v1, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -2983,17 +2983,17 @@
     goto/16 :goto_1
 
     :cond_2
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextNode;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextNode;
 
     if-eqz v4, :cond_3
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextNode;
 
     new-instance v4, LW5/b;
 
     new-instance v5, Ly6/E$f;
 
-    invoke-direct {v5, p0, v1}, Ly6/E$f;-><init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextNode;)V
+    invoke-direct {v5, p0, v1}, Ly6/E$f;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextNode;)V
 
     sget-object v1, LW5/b$a;->SLStringWrap:LW5/b$a;
 
@@ -3008,19 +3008,19 @@
     goto/16 :goto_1
 
     :cond_3
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
 
     const-string v5, ""
 
     if-eqz v4, :cond_4
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
 
     new-instance v2, LW5/b;
 
     new-instance v4, Ly6/E$g;
 
-    invoke-direct {v4, p0, v1}, Ly6/E$g;-><init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;)V
+    invoke-direct {v4, p0, v1}, Ly6/E$g;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;)V
 
     invoke-direct {v2, v4, v5}, LW5/b;-><init>(LX5/k;Ljava/lang/String;)V
 
@@ -3029,17 +3029,17 @@
     goto/16 :goto_1
 
     :cond_4
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawSliderNode;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawSliderNode;
 
     if-eqz v4, :cond_5
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawSliderNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawSliderNode;
 
     new-instance v4, LW5/b;
 
     new-instance v5, Ly6/E$h;
 
-    invoke-direct {v5, p0, v1}, Ly6/E$h;-><init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawSliderNode;)V
+    invoke-direct {v5, p0, v1}, Ly6/E$h;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawSliderNode;)V
 
     sget-object v1, LW5/b$a;->SLFloat01:LW5/b$a;
 
@@ -3054,15 +3054,15 @@
     goto/16 :goto_1
 
     :cond_5
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat2Node;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat2Node;
 
     if-eqz v4, :cond_6
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat2Node;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat2Node;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat2Node;->value:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat2Node;->value:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p0, v5, v1}, Ly6/E;->N(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+    invoke-virtual {p0, v5, v1}, Ly6/E;->N(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
 
     move-result-object v1
 
@@ -3071,15 +3071,15 @@
     goto/16 :goto_1
 
     :cond_6
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat3Node;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat3Node;
 
     if-eqz v4, :cond_7
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat3Node;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat3Node;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat3Node;->value:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat3Node;->value:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p0, v5, v1}, Ly6/E;->O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+    invoke-virtual {p0, v5, v1}, Ly6/E;->O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
 
     move-result-object v1
 
@@ -3088,15 +3088,15 @@
     goto/16 :goto_1
 
     :cond_7
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat4Node;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat4Node;
 
     if-eqz v4, :cond_8
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat4Node;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat4Node;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat4Node;->value:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat4Node;->value:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {p0, v5, v1}, Ly6/E;->P(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+    invoke-virtual {p0, v5, v1}, Ly6/E;->P(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
 
     move-result-object v1
 
@@ -3105,7 +3105,7 @@
     goto/16 :goto_1
 
     :cond_8
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;
 
     const-string v6, "C2"
 
@@ -3115,27 +3115,27 @@
 
     if-eqz v4, :cond_9
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;
 
-    iget-object v2, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;->c0:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;->c0:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p0, v8, v2}, Ly6/E;->O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
-
-    move-result-object v2
-
-    invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    iget-object v2, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;->c1:Lcom/engine/Engines/Engine/Vector/Vector3;
-
-    invoke-virtual {p0, v7, v2}, Ly6/E;->O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+    invoke-virtual {p0, v8, v2}, Ly6/E;->O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
 
     move-result-object v2
 
     invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;->c2:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;->c1:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p0, v6, v1}, Ly6/E;->O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+    invoke-virtual {p0, v7, v2}, Ly6/E;->O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+
+    move-result-object v2
+
+    invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;->c2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-virtual {p0, v6, v1}, Ly6/E;->O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
 
     move-result-object v1
 
@@ -3144,31 +3144,31 @@
     goto/16 :goto_1
 
     :cond_9
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;
 
     if-eqz v4, :cond_a
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;
 
-    iget-object v2, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;->c0:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;->c0:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {p0, v8, v2}, Ly6/E;->P(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
-
-    move-result-object v2
-
-    invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
-
-    iget-object v2, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;->c1:Lcom/engine/Engines/Engine/Vector/Vector4;
-
-    invoke-virtual {p0, v7, v2}, Ly6/E;->P(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+    invoke-virtual {p0, v8, v2}, Ly6/E;->P(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
 
     move-result-object v2
 
     invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-object v2, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;->c2:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;->c1:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {p0, v6, v2}, Ly6/E;->P(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+    invoke-virtual {p0, v7, v2}, Ly6/E;->P(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+
+    move-result-object v2
+
+    invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;->c2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
+
+    invoke-virtual {p0, v6, v2}, Ly6/E;->P(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
 
     move-result-object v2
 
@@ -3176,9 +3176,9 @@
 
     const-string v2, "C3"
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;->c3:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;->c3:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {p0, v2, v1}, Ly6/E;->P(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+    invoke-virtual {p0, v2, v1}, Ly6/E;->P(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
 
     move-result-object v1
 
@@ -3187,17 +3187,17 @@
     goto/16 :goto_1
 
     :cond_a
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
 
     if-eqz v4, :cond_b
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
 
     new-instance v4, LW5/b;
 
     new-instance v5, Ly6/E$i;
 
-    invoke-direct {v5, p0, v1}, Ly6/E$i;-><init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;)V
+    invoke-direct {v5, p0, v1}, Ly6/E$i;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;)V
 
     sget-object v1, LW5/b$a;->Color:LW5/b$a;
 
@@ -3212,17 +3212,17 @@
     goto/16 :goto_1
 
     :cond_b
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextureNode;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextureNode;
 
     if-eqz v4, :cond_c
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextureNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextureNode;
 
     new-instance v4, LW5/b;
 
     new-instance v5, Ly6/E$j;
 
-    invoke-direct {v5, p0, v1}, Ly6/E$j;-><init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextureNode;)V
+    invoke-direct {v5, p0, v1}, Ly6/E$j;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextureNode;)V
 
     sget-object v1, LW5/b$a;->Texture:LW5/b$a;
 
@@ -3237,17 +3237,17 @@
     goto/16 :goto_1
 
     :cond_c
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
 
     if-eqz v4, :cond_d
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
 
     new-instance v4, LW5/b;
 
     new-instance v5, Ly6/E$l;
 
-    invoke-direct {v5, p0, v1}, Ly6/E$l;-><init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;)V
+    invoke-direct {v5, p0, v1}, Ly6/E$l;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;)V
 
     sget-object v1, LW5/b$a;->CubemapOrGallery:LW5/b$a;
 
@@ -3262,17 +3262,17 @@
     goto/16 :goto_1
 
     :cond_d
-    instance-of v4, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectFileNode;
+    instance-of v4, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectFileNode;
 
     if-eqz v4, :cond_e
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectFileNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectFileNode;
 
     new-instance v4, LW5/b;
 
     new-instance v5, Ly6/E$m;
 
-    invoke-direct {v5, p0, v1}, Ly6/E$m;-><init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectFileNode;)V
+    invoke-direct {v5, p0, v1}, Ly6/E$m;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectFileNode;)V
 
     sget-object v1, LW5/b$a;->InputFile:LW5/b$a;
 
@@ -3376,13 +3376,13 @@
     goto :goto_1
 
     :cond_10
-    instance-of v2, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;
+    instance-of v2, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;
 
     if-eqz v2, :cond_11
 
-    check-cast v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;->gradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;->gradient:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
@@ -3392,7 +3392,7 @@
 
     invoke-direct {v4, p0}, Ly6/E$p;-><init>(Ly6/E;)V
 
-    invoke-static {v5, v1, v2, v4}, Lda/a;->b(Ljava/lang/String;Lcom/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
+    invoke-static {v5, v1, v2, v4}, Lda/a;->b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
 
     move-result-object v1
 
@@ -3516,19 +3516,19 @@
 
     iget-object v0, p0, Ly6/E;->c:Ly6/T;
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
-    iget-object v1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->H(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->H(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v1
 
-    iget-object v2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->L(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->L(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v2
 
@@ -3631,9 +3631,9 @@
 
     iget-object v8, p0, Ly6/E;->K:[I
 
-    iget-object v9, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v9, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v9, v0, v6}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->F(Lcom/engine/Engines/Engine/NoCode/NoCodeData;I)I
+    invoke-virtual {v9, v0, v6}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->F(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;I)I
 
     move-result v9
 
@@ -3643,7 +3643,7 @@
 
     iget-object v9, p0, Ly6/E;->m:Landroid/widget/LinearLayout;
 
-    invoke-virtual {p0, v9, v7, v4, v6}, Ly6/E;->M(Landroid/widget/LinearLayout;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)Landroid/view/View;
+    invoke-virtual {p0, v9, v7, v4, v6}, Ly6/E;->M(Landroid/widget/LinearLayout;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)Landroid/view/View;
 
     move-result-object v7
 
@@ -3686,7 +3686,7 @@
 
     iget-object v6, p0, Ly6/E;->n:Landroid/widget/LinearLayout;
 
-    invoke-virtual {p0, v6, v4, v3, v1}, Ly6/E;->M(Landroid/widget/LinearLayout;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)Landroid/view/View;
+    invoke-virtual {p0, v6, v4, v3, v1}, Ly6/E;->M(Landroid/widget/LinearLayout;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)Landroid/view/View;
 
     move-result-object v4
 
@@ -3700,9 +3700,9 @@
     iput-object v5, p0, Ly6/E;->M:[Landroid/widget/TextView;
 
     :cond_5
-    invoke-virtual {p0, v0}, Ly6/E;->T0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-virtual {p0, v0}, Ly6/E;->T0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
-    invoke-virtual {p0, v0}, Ly6/E;->Q0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-virtual {p0, v0}, Ly6/E;->Q0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
     return-void
 .end method
@@ -3738,7 +3738,7 @@
     return v0
 .end method
 
-.method public final L(ILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Landroid/view/View;
+.method public final L(ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Landroid/view/View;
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3758,15 +3758,15 @@
     return-object v0
 
     :cond_0
-    iget-object v1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result v1
 
     if-nez v1, :cond_b
 
-    iget-object v1, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object v1, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     if-eqz v1, :cond_b
 
@@ -3778,7 +3778,7 @@
 
     sget-object v1, Ly6/E$A;->a:[I
 
-    iget-object v2, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object v2, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     invoke-virtual {v2}, Ljava/lang/Enum;->ordinal()I
 
@@ -3830,9 +3830,9 @@
 
     invoke-direct {v7}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    sget-object v8, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v9
 
@@ -3848,9 +3848,9 @@
 
     move-result v9
 
-    sget-object v10, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
+    sget-object v10, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
 
-    invoke-static {v10}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v10}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v10
 
@@ -3864,7 +3864,7 @@
 
     move-result v7
 
-    iget-object v9, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object v9, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     sget-object v10, Lwa/H;->COLOR:Lwa/H;
 
@@ -3965,9 +3965,9 @@
 
     invoke-direct {v7, v9}, Landroid/widget/TextView;-><init>(Landroid/content/Context;)V
 
-    sget-object v9, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object v9, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {v9}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v9}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v9
 
@@ -3987,7 +3987,7 @@
 
     invoke-virtual {v7, v9}, Landroid/widget/TextView;->setEllipsize(Landroid/text/TextUtils$TruncateAt;)V
 
-    iget-object v9, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object v9, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     const/4 v11, -0x2
 
@@ -4009,7 +4009,7 @@
 
     move-result-object v0
 
-    invoke-static {v8}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v8}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
@@ -4153,7 +4153,7 @@
 
     invoke-direct {v3, v5}, Ly6/G;-><init>(Landroid/content/Context;)V
 
-    iget-object v5, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object v5, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     invoke-virtual {v3, v5}, Ly6/G;->setType(Lwa/H;)V
 
@@ -4207,13 +4207,13 @@
     aput-object v3, v0, p1
 
     :cond_a
-    iget-object v0, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     invoke-virtual {p0, p1, v0}, Ly6/E;->i1(ILwa/H;)V
 
     new-instance v0, Ly6/n;
 
-    invoke-direct {v0, p0, p1, p2}, Ly6/n;-><init>(Ly6/E;ILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+    invoke-direct {v0, p0, p1, p2}, Ly6/n;-><init>(Ly6/E;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
 
     invoke-virtual {v4, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -4279,20 +4279,20 @@
 
     move-result v0
 
-    iget-object v1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-virtual {v1, p1, p2, v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->z0(FFFLandroid/content/Context;)V
+    invoke-virtual {v1, p1, p2, v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->z0(FFFLandroid/content/Context;)V
 
     invoke-virtual {p0}, Ly6/E;->P0()V
 
     return-void
 .end method
 
-.method public final M(Landroid/widget/LinearLayout;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)Landroid/view/View;
+.method public final M(Landroid/widget/LinearLayout;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)Landroid/view/View;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4393,7 +4393,7 @@
 
     invoke-virtual {v3, v6, v1, v2, v1}, Landroid/widget/TextView;->setPadding(IIII)V
 
-    invoke-virtual {p0, v3, p2, p3, p4}, Ly6/E;->H(Landroid/widget/TextView;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)V
+    invoke-virtual {p0, v3, p2, p3, p4}, Ly6/E;->H(Landroid/widget/TextView;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)V
 
     if-eqz p3, :cond_2
 
@@ -4414,7 +4414,7 @@
     aput-object v3, p3, p4
 
     :cond_1
-    invoke-virtual {p0, p4, p2}, Ly6/E;->L(ILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Landroid/view/View;
+    invoke-virtual {p0, p4, p2}, Ly6/E;->L(ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Landroid/view/View;
 
     goto :goto_1
 
@@ -4451,7 +4451,7 @@
 .method public M0()V
     .locals 1
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->n()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->n()Ljava/lang/String;
 
     move-result-object v0
 
@@ -4463,16 +4463,16 @@
 
     iget-object v0, p0, Ly6/E;->c:Ly6/T;
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Ly6/E;->T0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-virtual {p0, v0}, Ly6/E;->T0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
     return-void
 .end method
 
-.method public final N(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)LW5/b;
+.method public final N(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)LW5/b;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4501,7 +4501,7 @@
 
     new-instance v2, Ly6/E$q;
 
-    invoke-direct {v2, p0, p2}, Ly6/E$q;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v2, p0, p2}, Ly6/E$q;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     sget-object v3, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -4525,7 +4525,7 @@
 
     new-instance v4, Ly6/E$r;
 
-    invoke-direct {v4, p0, p2}, Ly6/E$r;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v4, p0, p2}, Ly6/E$r;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     const-string p2, "Y"
 
@@ -4540,7 +4540,7 @@
     return-object v0
 .end method
 
-.method public final O(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector3;)LW5/b;
+.method public final O(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LW5/b;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4569,7 +4569,7 @@
 
     new-instance v2, Ly6/E$s;
 
-    invoke-direct {v2, p0, p2}, Ly6/E$s;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v2, p0, p2}, Ly6/E$s;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     sget-object v3, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -4593,7 +4593,7 @@
 
     new-instance v4, Ly6/E$t;
 
-    invoke-direct {v4, p0, p2}, Ly6/E$t;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v4, p0, p2}, Ly6/E$t;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const-string v5, "Y"
 
@@ -4611,7 +4611,7 @@
 
     new-instance v4, Ly6/E$u;
 
-    invoke-direct {v4, p0, p2}, Ly6/E$u;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v4, p0, p2}, Ly6/E$u;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     const-string p2, "Z"
 
@@ -4789,7 +4789,7 @@
     return-void
 .end method
 
-.method public final P(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector4;)LW5/b;
+.method public final P(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)LW5/b;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4818,7 +4818,7 @@
 
     new-instance v2, Ly6/E$w;
 
-    invoke-direct {v2, p0, p2}, Ly6/E$w;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-direct {v2, p0, p2}, Ly6/E$w;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     sget-object v3, LW5/b$a;->SLFloatWrap:LW5/b$a;
 
@@ -4842,7 +4842,7 @@
 
     new-instance v4, Ly6/E$x;
 
-    invoke-direct {v4, p0, p2}, Ly6/E$x;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-direct {v4, p0, p2}, Ly6/E$x;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     const-string v5, "Y"
 
@@ -4860,7 +4860,7 @@
 
     new-instance v4, Ly6/E$y;
 
-    invoke-direct {v4, p0, p2}, Ly6/E$y;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-direct {v4, p0, p2}, Ly6/E$y;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     const-string v5, "Z"
 
@@ -4880,7 +4880,7 @@
 
     new-instance v4, Ly6/E$z;
 
-    invoke-direct {v4, p0, p2}, Ly6/E$z;-><init>(Ly6/E;Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-direct {v4, p0, p2}, Ly6/E$z;-><init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     const-string p2, "W"
 
@@ -4918,21 +4918,21 @@
 
     move-result v2
 
-    iget-object v3, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v3, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v4
 
-    invoke-virtual {v3, v4}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->c0(Landroid/content/Context;)V
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->c0(Landroid/content/Context;)V
 
-    iget-object v3, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v3, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v4
 
-    invoke-virtual {v3, v4}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->z(Landroid/content/Context;)F
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->z(Landroid/content/Context;)F
 
     move-result v3
 
@@ -4942,13 +4942,13 @@
 
     invoke-virtual {p0, v3}, Landroid/view/View;->setX(F)V
 
-    iget-object v1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v3
 
-    invoke-virtual {v1, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->A(Landroid/content/Context;)F
+    invoke-virtual {v1, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->A(Landroid/content/Context;)F
 
     move-result v1
 
@@ -4973,7 +4973,7 @@
     return-void
 .end method
 
-.method public final Q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+.method public final Q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4984,7 +4984,7 @@
         }
     .end annotation
 
-    invoke-static {p1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p1}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -4996,9 +4996,9 @@
 
     :cond_0
     :try_start_0
-    new-instance v0, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     iget-object p1, p0, Ly6/E;->c:Ly6/T;
 
@@ -5006,7 +5006,7 @@
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p1}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {p1}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object p1
 
@@ -5018,16 +5018,16 @@
     :goto_0
     if-eqz p1, :cond_2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
     :cond_2
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->o(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->o(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->q()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->q()V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->r()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->r()Ljava/lang/String;
 
     move-result-object p1
     :try_end_0
@@ -5039,7 +5039,7 @@
     return-object v1
 .end method
 
-.method public Q0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+.method public Q0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5081,7 +5081,7 @@
 
     if-eqz p1, :cond_3
 
-    iget-object v4, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->connections:Ljava/util/List;
+    iget-object v4, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->connections:Ljava/util/List;
 
     if-eqz v4, :cond_3
 
@@ -5100,17 +5100,17 @@
 
     move-result-object v5
 
-    check-cast v5, Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;
+    check-cast v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;
 
     if-eqz v5, :cond_2
 
-    iget-object v6, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v6, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
 
     move-result-object v6
 
-    iget-object v7, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->toNodeId:Ljava/lang/String;
+    iget-object v7, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->toNodeId:Ljava/lang/String;
 
     invoke-virtual {v6, v7}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -5118,7 +5118,7 @@
 
     if-eqz v6, :cond_2
 
-    iget v5, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->toSlot:I
+    iget v5, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->toSlot:I
 
     if-ne v5, v3, :cond_2
 
@@ -5144,9 +5144,9 @@
 
     if-nez v3, :cond_5
 
-    iget-object v2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v2, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->H(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v2, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->H(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v2
 
@@ -5160,7 +5160,7 @@
 
     if-eqz v2, :cond_5
 
-    iget-object v2, v2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     invoke-virtual {p0, v1, v2}, Ly6/E;->i1(ILwa/H;)V
 
@@ -5183,7 +5183,7 @@
 .method public final R()V
     .locals 2
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->n()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->n()Ljava/lang/String;
 
     move-result-object v0
 
@@ -5205,17 +5205,17 @@
 
     iget-object v0, p0, Ly6/E;->c:Ly6/T;
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Ly6/E;->T0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-virtual {p0, v0}, Ly6/E;->T0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
     :cond_0
     return-void
 .end method
 
-.method public final R0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+.method public final R0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5226,9 +5226,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->H(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->H(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
@@ -5258,7 +5258,7 @@
 
     const/4 v4, 0x1
 
-    invoke-virtual {p0, v2, v3, v4, v1}, Ly6/E;->H(Landroid/widget/TextView;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)V
+    invoke-virtual {p0, v2, v3, v4, v1}, Ly6/E;->H(Landroid/widget/TextView;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)V
 
     :cond_1
     iget-object v2, p0, Ly6/E;->x:[Ly6/G;
@@ -5273,9 +5273,9 @@
 
     if-eqz v2, :cond_2
 
-    iget-object v2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v2, p1, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->F(Lcom/engine/Engines/Engine/NoCode/NoCodeData;I)I
+    invoke-virtual {v2, p1, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->F(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;I)I
 
     move-result v6
 
@@ -5287,7 +5287,7 @@
 
     move-object v7, p1
 
-    invoke-virtual/range {v2 .. v7}, Ly6/E;->W0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZIILcom/engine/Engines/Engine/NoCode/NoCodeData;)Lwa/H;
+    invoke-virtual/range {v2 .. v7}, Ly6/E;->W0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZIILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Lwa/H;
 
     move-result-object v2
 
@@ -5306,7 +5306,7 @@
     return-void
 .end method
 
-.method public final S0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+.method public final S0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5317,9 +5317,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->L(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->L(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
@@ -5349,7 +5349,7 @@
 
     aget-object v2, v2, v8
 
-    invoke-virtual {p0, v2, v3, v1, v8}, Ly6/E;->H(Landroid/widget/TextView;Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)V
+    invoke-virtual {p0, v2, v3, v1, v8}, Ly6/E;->H(Landroid/widget/TextView;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZI)V
 
     :cond_1
     iget-object v2, p0, Ly6/E;->y:[Ly6/G;
@@ -5374,7 +5374,7 @@
 
     move-object v7, p1
 
-    invoke-virtual/range {v2 .. v7}, Ly6/E;->W0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZIILcom/engine/Engines/Engine/NoCode/NoCodeData;)Lwa/H;
+    invoke-virtual/range {v2 .. v7}, Ly6/E;->W0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZIILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Lwa/H;
 
     move-result-object v2
 
@@ -5393,7 +5393,7 @@
     return-void
 .end method
 
-.method public T0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+.method public T0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5404,14 +5404,14 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1}, Ly6/E;->R0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-virtual {p0, p1}, Ly6/E;->R0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
-    invoke-virtual {p0, p1}, Ly6/E;->S0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-virtual {p0, p1}, Ly6/E;->S0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
     return-void
 .end method
 
-.method public final U0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;Lwa/H;Ljava/lang/String;)LJAVARuntime/Component;
+.method public final U0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;Lwa/H;Ljava/lang/String;)LJAVARuntime/Component;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5432,7 +5432,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
@@ -5444,7 +5444,7 @@
     :goto_0
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
@@ -5456,12 +5456,12 @@
     :goto_1
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v1
 
     :cond_2
-    invoke-static {p1, v2, v1, p2, p3}, Lwa/d;->v(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Lwa/H;Ljava/lang/String;)LJAVARuntime/Component;
+    invoke-static {p1, v2, v1, p2, p3}, Lwa/d;->v(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;Lwa/H;Ljava/lang/String;)LJAVARuntime/Component;
 
     move-result-object p1
 
@@ -5559,7 +5559,7 @@
     return-object p1
 .end method
 
-.method public final V0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public final V0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5574,7 +5574,7 @@
 
     if-eqz p1, :cond_6
 
-    iget-object v1, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->type:Lwa/H;
+    iget-object v1, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->type:Lwa/H;
 
     sget-object v2, Lwa/H;->GAME_OBJECT:Lwa/H;
 
@@ -5583,7 +5583,7 @@
     goto :goto_3
 
     :cond_0
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->jsonData:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->jsonData:Ljava/lang/String;
 
     if-eqz p1, :cond_1
 
@@ -5611,13 +5611,13 @@
 
     move-result-object v1
 
-    const-class v2, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
+    const-class v2, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
 
     invoke-virtual {v1, p1, v2}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;
 
     if-nez p1, :cond_3
 
@@ -5628,7 +5628,7 @@
 
     if-eqz v1, :cond_4
 
-    invoke-virtual {v1}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v1}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v1
 
@@ -5640,7 +5640,7 @@
     :goto_1
     if-eqz v1, :cond_5
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
@@ -5650,9 +5650,9 @@
     move-object v1, v0
 
     :goto_2
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->o(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->o(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->k()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvObjectReference;->k()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
     :try_end_0
@@ -5677,13 +5677,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0, p1}, Ly6/E;->H0(I)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v0
 
@@ -5697,7 +5697,7 @@
 
     if-eqz v0, :cond_4
 
-    iget-object p1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
+    iget-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
 
     if-eqz p1, :cond_3
 
@@ -5801,7 +5801,7 @@
     return v4
 .end method
 
-.method public final W0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;ZIILcom/engine/Engines/Engine/NoCode/NoCodeData;)Lwa/H;
+.method public final W0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;ZIILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Lwa/H;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5822,7 +5822,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     if-eqz p1, :cond_0
 
@@ -5839,22 +5839,22 @@
     :cond_1
     new-instance v0, Lwa/A;
 
-    invoke-direct {v0, p5}, Lwa/A;-><init>(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+    invoke-direct {v0, p5}, Lwa/A;-><init>(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
 
     if-eqz p2, :cond_2
 
-    iget-object p2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v0, p2, p4}, Lwa/A;->b(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;I)Lwa/H;
+    invoke-virtual {v0, p2, p4}, Lwa/A;->b(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;I)Lwa/H;
 
     move-result-object p2
 
     goto :goto_1
 
     :cond_2
-    iget-object p2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {p2, p3, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->p0(ILwa/D;)Lwa/H;
+    invoke-virtual {p2, p3, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->p0(ILwa/D;)Lwa/H;
 
     move-result-object p2
 
@@ -5867,7 +5867,7 @@
     return-object p1
 .end method
 
-.method public final X(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public final X(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5878,35 +5878,35 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0, p1}, Ly6/E;->H0(I)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->type:Lwa/H;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->type:Lwa/H;
 
     sget-object v2, Lwa/H;->COLOR:Lwa/H;
 
     if-ne v1, v2, :cond_0
 
-    new-instance p1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget v1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->w:F
+    iget v1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->w:F
 
-    iget v2, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
+    iget v2, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
 
-    iget v3, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->y:F
+    iget v3, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->y:F
 
-    iget v0, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->z:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->z:F
 
-    invoke-direct {p1, v1, v2, v3, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {p1, v1, v2, v3, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
     return-object p1
 
@@ -5917,7 +5917,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Ly6/E;->e1(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p1}, Ly6/E;->e1(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
@@ -5926,11 +5926,11 @@
     goto :goto_0
 
     :cond_1
-    new-instance p1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/high16 v0, 0x3f800000    # 1.0f
 
-    invoke-direct {p1, v0, v0, v0, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {p1, v0, v0, v0, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
     :goto_0
     return-object p1
@@ -5939,9 +5939,9 @@
 .method public final X0()V
     .locals 1
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result v0
 
@@ -5981,19 +5981,19 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0, p1}, Ly6/E;->H0(I)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object p1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
+    iget-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
 
     goto :goto_0
 
@@ -6058,19 +6058,19 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0, p1}, Ly6/E;->H0(I)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object p1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
+    iget-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
 
     goto :goto_0
 
@@ -6286,19 +6286,19 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0, p1}, Ly6/E;->H0(I)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget p1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
+    iget p1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
 
     return p1
 
@@ -6397,7 +6397,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
@@ -6409,7 +6409,7 @@
     :goto_0
     if-eqz v0, :cond_3
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
@@ -6423,7 +6423,7 @@
     :goto_1
     if-eqz v0, :cond_4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->i0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v1
 
@@ -6442,13 +6442,13 @@
     const/4 v13, 0x0
 
     :goto_2
-    invoke-static {v15}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v15}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
     if-eqz v0, :cond_6
 
-    invoke-static {v15, v11}, Lwa/d;->f(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lwa/H;)Ljava/util/List;
+    invoke-static {v15, v11}, Lwa/d;->f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lwa/H;)Ljava/util/List;
 
     move-result-object v0
 
@@ -6473,7 +6473,7 @@
 
     if-nez v13, :cond_8
 
-    invoke-static {v15}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v15}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -6601,7 +6601,7 @@
 
     move-object/from16 v6, p3
 
-    invoke-direct/range {v0 .. v6}, Ly6/D;-><init>(Ly6/E;LJAVARuntime/Component;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;)V
+    invoke-direct/range {v0 .. v6}, Ly6/D;-><init>(Ly6/E;LJAVARuntime/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;IILwa/H;)V
 
     invoke-direct {v11, v13, v7}, Lmd/b;-><init>(Ljava/lang/String;Lmd/d;)V
 
@@ -6978,9 +6978,9 @@
 
     invoke-direct {v0}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -7720,7 +7720,7 @@
     return-void
 .end method
 
-.method public final b0(I)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public final b0(I)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -7731,19 +7731,19 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0, p1}, Ly6/E;->H0(I)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v0
 
     if-eqz v0, :cond_3
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->type:Lwa/H;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->type:Lwa/H;
 
     sget-object v2, Lwa/H;->QUATERNION:Lwa/H;
 
@@ -7756,15 +7756,15 @@
     goto :goto_1
 
     :cond_0
-    iget-object v2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     if-eqz v2, :cond_1
 
-    iget-object v3, v2, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->a:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v3, v2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
@@ -7774,11 +7774,11 @@
     const/4 v3, 0x0
 
     :goto_0
-    invoke-static {v2, p1, v1, v0, v3}, Lwa/m;->e(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;ILwa/H;Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/Object;
+    invoke-static {v2, p1, v1, v0, v3}, Lwa/m;->e(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;ILwa/H;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/Object;
 
     move-result-object p1
 
-    invoke-static {p1}, Lwa/m;->W(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p1}, Lwa/m;->W(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p1
 
@@ -7786,17 +7786,17 @@
 
     :cond_2
     :goto_1
-    new-instance p1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    iget v1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->w:F
+    iget v1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->w:F
 
-    iget v2, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
+    iget v2, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
 
-    iget v3, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->y:F
+    iget v3, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->y:F
 
-    iget v0, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->z:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->z:F
 
-    invoke-direct {p1, v1, v2, v3, v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFFF)V
+    invoke-direct {p1, v1, v2, v3, v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFFF)V
 
     return-object p1
 
@@ -7823,7 +7823,7 @@
 
     if-eqz v0, :cond_4
 
-    new-instance p1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     aget v4, v0, v4
 
@@ -7833,7 +7833,7 @@
 
     aget v0, v0, v1
 
-    invoke-direct {p1, v4, v3, v2, v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFFF)V
+    invoke-direct {p1, v4, v3, v2, v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFFF)V
 
     return-object p1
 
@@ -7844,9 +7844,9 @@
 
     if-eqz v0, :cond_5
 
-    new-instance p1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
     aget v3, v0, v3
 
@@ -7854,7 +7854,7 @@
 
     aget v0, v0, v1
 
-    invoke-virtual {p1, v3, v2, v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
+    invoke-virtual {p1, v3, v2, v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
 
     return-object p1
 
@@ -7865,7 +7865,7 @@
 
     if-eqz p1, :cond_6
 
-    new-instance v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     invoke-virtual {p1}, Ljava/lang/Float;->floatValue()F
 
@@ -7883,14 +7883,14 @@
 
     move-result p1
 
-    invoke-direct {v0, v1, v2, v3, p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFFF)V
+    invoke-direct {v0, v1, v2, v3, p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>(FFFF)V
 
     return-object v0
 
     :cond_6
-    new-instance p1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
     return-object p1
 .end method
@@ -7898,9 +7898,9 @@
 .method public final b1()V
     .locals 8
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result v0
 
@@ -8101,23 +8101,23 @@
 
     if-ne p2, v5, :cond_0
 
-    invoke-virtual {p0, p1}, Ly6/E;->b0(I)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {p0, p1}, Ly6/E;->b0(I)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->W()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->W()F
 
     move-result p2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->X()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->X()F
 
     move-result v5
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Y()F
 
     move-result v6
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->V()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->V()F
 
     move-result p1
 
@@ -8144,7 +8144,7 @@
 
     if-eqz p2, :cond_1
 
-    invoke-virtual {p2}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {p2}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object p2
 
@@ -8160,24 +8160,24 @@
 
     if-eqz p2, :cond_2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v5
 
     :cond_2
-    invoke-static {p1, v5}, Lwa/m;->y(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p1, v5}, Lwa/m;->y(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v5
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 
@@ -8217,13 +8217,13 @@
     move v5, v3
 
     :goto_1
-    iget-object v6, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v6, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0, p1}, Ly6/E;->H0(I)I
 
     move-result v7
 
-    invoke-virtual {v6, v7}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v6, v7}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v6
 
@@ -8231,19 +8231,19 @@
 
     if-eqz v6, :cond_6
 
-    iget p1, v6, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
+    iget p1, v6, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
 
     aput p1, v3, v2
 
-    iget p1, v6, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->y:F
+    iget p1, v6, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->y:F
 
     aput p1, v3, v4
 
-    iget p1, v6, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->z:F
+    iget p1, v6, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->z:F
 
     aput p1, v3, v1
 
-    iget p1, v6, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->w:F
+    iget p1, v6, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->w:F
 
     aput p1, v3, v0
 
@@ -8709,10 +8709,10 @@
     return-object v0
 .end method
 
-.method public getNode()Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public getNode()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .locals 1
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     return-object v0
 .end method
@@ -8891,13 +8891,13 @@
 
     move-result-object v4
 
-    iget-object v5, v0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v5, v0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual/range {p0 .. p1}, Ly6/E;->H0(I)I
 
     move-result v6
 
-    invoke-virtual {v5, v6}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-virtual {v5, v6}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->E(I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v5
 
@@ -8929,7 +8929,7 @@
 
     if-eqz v5, :cond_3
 
-    iget-object v8, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
+    iget-object v8, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
 
     goto :goto_1
 
@@ -9000,7 +9000,7 @@
 
     if-ne v4, v8, :cond_9
 
-    invoke-static {v7}, Ly6/E;->e1(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v7}, Ly6/E;->e1(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v8
 
@@ -9201,7 +9201,7 @@
 
     if-eqz v5, :cond_18
 
-    iget-object v8, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
+    iget-object v8, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
 
     goto :goto_c
 
@@ -9211,7 +9211,7 @@
     :goto_c
     if-eqz v5, :cond_19
 
-    iget-object v14, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->jsonData:Ljava/lang/String;
+    iget-object v14, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->jsonData:Ljava/lang/String;
 
     :cond_19
     const-string v9, "[Pick first]"
@@ -9313,7 +9313,7 @@
     goto :goto_10
 
     :cond_1f
-    invoke-virtual {v0, v5, v2, v7}, Ly6/E;->U0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;Lwa/H;Ljava/lang/String;)LJAVARuntime/Component;
+    invoke-virtual {v0, v5, v2, v7}, Ly6/E;->U0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;Lwa/H;Ljava/lang/String;)LJAVARuntime/Component;
 
     move-result-object v2
 
@@ -9398,7 +9398,7 @@
     :pswitch_0
     if-eqz v5, :cond_26
 
-    iget-object v2, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->fileIPP:Ljava/lang/String;
+    iget-object v2, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->fileIPP:Ljava/lang/String;
 
     if-eqz v2, :cond_26
 
@@ -9592,7 +9592,7 @@
     :pswitch_4
     if-eqz v5, :cond_2d
 
-    iget-object v4, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->fileIPP:Ljava/lang/String;
+    iget-object v4, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->fileIPP:Ljava/lang/String;
 
     if-eqz v4, :cond_2d
 
@@ -9675,7 +9675,7 @@
     :pswitch_5
     if-eqz v5, :cond_31
 
-    iget-object v2, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->fileIPP:Ljava/lang/String;
+    iget-object v2, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->fileIPP:Ljava/lang/String;
 
     if-eqz v2, :cond_31
 
@@ -9752,7 +9752,7 @@
     :pswitch_6
     if-eqz v5, :cond_35
 
-    iget-object v2, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->fileIPP:Ljava/lang/String;
+    iget-object v2, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->fileIPP:Ljava/lang/String;
 
     if-eqz v2, :cond_35
 
@@ -9829,7 +9829,7 @@
     :pswitch_7
     if-eqz v5, :cond_39
 
-    iget-object v7, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
+    iget-object v7, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
 
     goto :goto_1d
 
@@ -9892,17 +9892,17 @@
     goto/16 :goto_29
 
     :pswitch_8
-    invoke-virtual {v0, v5}, Ly6/E;->V0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0, v5}, Ly6/E;->V0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
-    invoke-static {v2}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v2}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v4
 
     if-eqz v4, :cond_3e
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object v2
 
@@ -9915,7 +9915,7 @@
 
     if-eqz v5, :cond_3f
 
-    iget-object v7, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
+    iget-object v7, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
 
     goto :goto_20
 
@@ -9981,7 +9981,7 @@
     :pswitch_9
     if-eqz v5, :cond_44
 
-    iget-object v7, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
+    iget-object v7, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->stringValue:Ljava/lang/String;
 
     goto :goto_24
 
@@ -10014,7 +10014,7 @@
     goto/16 :goto_29
 
     :pswitch_a
-    invoke-virtual/range {p0 .. p1}, Ly6/E;->b0(I)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual/range {p0 .. p1}, Ly6/E;->b0(I)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object v1
 
@@ -10022,7 +10022,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->Q()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->Q()F
 
     move-result v4
 
@@ -10034,7 +10034,7 @@
 
     invoke-virtual {v2, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->R()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->R()F
 
     move-result v4
 
@@ -10046,7 +10046,7 @@
 
     invoke-virtual {v2, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->S()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->S()F
 
     move-result v1
 
@@ -10259,28 +10259,28 @@
     :pswitch_f
     if-eqz v5, :cond_49
 
-    iget-object v2, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->type:Lwa/H;
+    iget-object v2, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->type:Lwa/H;
 
     sget-object v4, Lwa/H;->COLOR:Lwa/H;
 
     if-ne v2, v4, :cond_49
 
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget v4, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->w:F
+    iget v4, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->w:F
 
-    iget v7, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
+    iget v7, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
 
-    iget v8, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->y:F
+    iget v8, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->y:F
 
-    iget v5, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->z:F
+    iget v5, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->z:F
 
-    invoke-direct {v2, v4, v7, v8, v5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {v2, v4, v7, v8, v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
     goto :goto_27
 
     :cond_49
-    invoke-virtual/range {p0 .. p1}, Ly6/E;->X(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual/range {p0 .. p1}, Ly6/E;->X(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v2
 
@@ -10310,7 +10310,7 @@
 
     invoke-virtual {v6, v1}, Landroid/widget/ImageView;->setImageResource(I)V
 
-    iget v1, v2, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v1, v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-static {v1}, Landroid/content/res/ColorStateList;->valueOf(I)Landroid/content/res/ColorStateList;
 
@@ -10340,7 +10340,7 @@
     :pswitch_11
     if-eqz v5, :cond_4b
 
-    iget v1, v5, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
+    iget v1, v5, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->x:F
 
     goto :goto_28
 
@@ -10400,7 +10400,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     instance-of v1, v0, Lwa/F;
 
@@ -10474,7 +10474,7 @@
     return-void
 .end method
 
-.method public final k0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;Lwa/H;Z)Ljava/lang/String;
+.method public final k0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Lwa/H;Z)Ljava/lang/String;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -10496,7 +10496,7 @@
     return-object v0
 
     :cond_0
-    iget-object v1, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->name:Ljava/lang/String;
+    iget-object v1, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->name:Ljava/lang/String;
 
     if-eqz v1, :cond_1
 
@@ -10506,21 +10506,21 @@
     move-object v1, v0
 
     :goto_0
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v2
 
     if-eqz v2, :cond_2
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v2
 
-    iget-boolean v2, v2, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->translateNoCodeV2:Z
+    iget-boolean v2, v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->translateNoCodeV2:Z
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->a()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->a()Ljava/lang/String;
 
     move-result-object p1
 
@@ -10691,7 +10691,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -10843,7 +10843,7 @@
     return-void
 .end method
 
-.method public final l0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;Lwa/H;Z)I
+.method public final l0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Lwa/H;Z)I
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -10864,7 +10864,7 @@
 
     const-string p3, "item"
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->name:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->name:Ljava/lang/String;
 
     invoke-virtual {p3, p1}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
 
@@ -10885,9 +10885,9 @@
     return p1
 
     :cond_0
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result p1
 
@@ -10897,9 +10897,9 @@
 .method public l1()V
     .locals 2
 
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result v0
 
@@ -10907,17 +10907,17 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->materialGraphPreviewsEnabled:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->materialGraphPreviewsEnabled:Z
 
     if-eqz v0, :cond_0
 
@@ -11067,38 +11067,38 @@
     :cond_0
     iget-object v0, p0, Ly6/E;->c:Ly6/T;
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
     iget-object v1, p0, Ly6/E;->k:Landroid/widget/TextView;
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v2
 
     if-eqz v2, :cond_1
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v2
 
-    iget-boolean v2, v2, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->translateNoCodeV2:Z
+    iget-boolean v2, v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->translateNoCodeV2:Z
 
     if-eqz v2, :cond_1
 
-    iget-object v2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->y(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->y(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
 
     move-result-object v0
 
     goto :goto_0
 
     :cond_1
-    iget-object v2, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v2, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {v2, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+    invoke-virtual {v2, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -11220,13 +11220,13 @@
     return-void
 
     :cond_0
-    iget-object v0, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object v0, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     invoke-virtual {p0}, Landroid/view/View;->getContext()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->J(Landroid/content/Context;)Ljava/util/List;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->J(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object v0
 
@@ -11253,9 +11253,9 @@
 
     invoke-virtual {v1, v2}, Landroid/widget/LinearLayout;->setOrientation(I)V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
@@ -11896,9 +11896,9 @@
     :cond_0
     if-eqz p1, :cond_1
 
-    iget-object p1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Y()Z
 
     move-result p1
 
@@ -11940,13 +11940,13 @@
 .method public final synthetic t0(Landroid/view/View;)V
     .locals 1
 
-    iget-object p1, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p1, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
-    iget-boolean v0, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->exposeInInspector:Z
+    iget-boolean v0, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->exposeInInspector:Z
 
     xor-int/lit8 v0, v0, 0x1
 
-    iput-boolean v0, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->exposeInInspector:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->exposeInInspector:Z
 
     invoke-virtual {p0}, Ly6/E;->E()V
 
@@ -12099,7 +12099,7 @@
     return v1
 .end method
 
-.method public final synthetic v0(ILcom/engine/Engines/Engine/NoCode/NoCodeSlot;Landroid/view/View;)V
+.method public final synthetic v0(ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Landroid/view/View;)V
     .locals 2
 
     iget-object v0, p0, Ly6/E;->J:[Z
@@ -12119,7 +12119,7 @@
     return-void
 
     :cond_0
-    iget-object p2, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     invoke-virtual {p0, p3, p1, p2}, Ly6/E;->a1(Landroid/view/View;ILwa/H;)V
 
@@ -12201,7 +12201,7 @@
 .method public final synthetic z0(ILlc/e;ILwa/H;Landroid/view/View;)V
     .locals 1
 
-    iget-object p5, p0, Ly6/E;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    iget-object p5, p0, Ly6/E;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     sget-object v0, Lwa/H;->UV_SOURCE:Lwa/H;
 
@@ -12209,11 +12209,11 @@
 
     move-result-object p2
 
-    invoke-static {p1, v0, p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->i(ILwa/H;Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {p1, v0, p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->i(ILwa/H;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {p5, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {p5, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     invoke-virtual {p0, p3, p4}, Ly6/E;->i1(ILwa/H;)V
 

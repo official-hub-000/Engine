@@ -56,7 +56,7 @@
 
     invoke-direct {v0}, LQb/c$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     new-instance v0, Ljava/lang/Object;
 
@@ -180,9 +180,9 @@
     throw p0
 
     :cond_1
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 .end method
@@ -294,7 +294,7 @@
     return-object p0
 .end method
 
-.method public static D(I)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static D(I)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -318,7 +318,7 @@
 
     check-cast p0, LSb/c;
 
-    invoke-virtual {p0}, LSb/c;->b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p0}, LSb/c;->b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
@@ -352,7 +352,7 @@
     return-object v0
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -365,7 +365,7 @@
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
@@ -382,7 +382,7 @@
     :try_start_0
     sget-object v1, LQb/c;->c:Ljava/util/Map;
 
-    iget-object v2, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v2, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-interface {v1, v2}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
 
@@ -392,9 +392,9 @@
 
     new-instance v2, LSb/c;
 
-    iget-object v3, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v3, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
-    invoke-direct {v2, p0, v3}, LSb/c;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;)V
+    invoke-direct {v2, p0, v3}, LSb/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;)V
 
     sget-object p0, LQb/c;->b:Ljava/util/List;
 
@@ -445,7 +445,7 @@
     throw p0
 .end method
 
-.method public static d(Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static d(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -473,15 +473,15 @@
     monitor-enter v0
 
     :try_start_0
-    invoke-static {p1}, LQb/c;->g(Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-static {p1}, LQb/c;->g(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
 
     move-result v1
 
     if-nez v1, :cond_0
 
-    iput-object p0, p1, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iput-object p0, p1, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
-    invoke-static {p1}, LQb/c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1}, LQb/c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_0
 
@@ -504,9 +504,9 @@
     throw p0
 
     :cond_1
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 
@@ -520,7 +520,7 @@
     throw p0
 .end method
 
-.method public static e(Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public static e(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -548,9 +548,9 @@
     monitor-enter v0
 
     :try_start_0
-    iput-object p0, p1, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iput-object p0, p1, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
-    invoke-static {p1}, LQb/c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p1}, LQb/c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     monitor-exit v0
 
@@ -566,9 +566,9 @@
     throw p0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 
@@ -643,7 +643,7 @@
     throw p0
 .end method
 
-.method public static g(Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+.method public static g(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -656,7 +656,7 @@
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
@@ -673,7 +673,7 @@
     :try_start_0
     sget-object v1, LQb/c;->c:Ljava/util/Map;
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-interface {v1, p0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -715,9 +715,9 @@
     throw p0
 
     :cond_1
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 
@@ -759,7 +759,7 @@
     throw v1
 .end method
 
-.method public static i(Lcom/engine/Engines/Engine/Vertex/Vertex;)LSb/c;
+.method public static i(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)LSb/c;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -772,7 +772,7 @@
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
@@ -789,7 +789,7 @@
     :try_start_0
     sget-object v1, LQb/c;->c:Ljava/util/Map;
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-interface {v1, p0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -829,9 +829,9 @@
     throw p0
 
     :cond_1
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 
@@ -845,7 +845,7 @@
     throw p0
 .end method
 
-.method public static j(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static j(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -889,7 +889,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {p0}, LSb/c;->b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p0}, LSb/c;->b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
@@ -917,14 +917,14 @@
     throw p0
 
     :cond_1
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 .end method
 
-.method public static k(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static k(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -967,9 +967,9 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;-><init>()V
 
     throw p0
 
@@ -984,7 +984,7 @@
 
     invoke-direct {p2}, LQb/c$b;-><init>()V
 
-    invoke-static {p0, p1, p2}, LQb/c;->s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, p1, p2}, LQb/c;->s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p2
 
@@ -1006,7 +1006,7 @@
 
     invoke-direct {p2}, LQb/c$c;-><init>()V
 
-    invoke-static {v0, p1, p2}, LQb/c;->s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0, p1, p2}, LQb/c;->s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p2
 
@@ -1021,9 +1021,9 @@
 
     move-result-object p0
 
-    iput-object p0, p2, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iput-object p0, p2, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
-    invoke-static {p2}, LQb/c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {p2}, LQb/c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1038,7 +1038,7 @@
     throw p1
 .end method
 
-.method public static l(Ljava/io/File;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static l(Ljava/io/File;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1053,14 +1053,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0, p1}, LQb/c;->k(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, v0, p1}, LQb/c;->k(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static m(Ljava/lang/String;ZLandroid/content/Context;ZLQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static m(Ljava/lang/String;ZLandroid/content/Context;ZLQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1138,13 +1138,13 @@
     if-nez p3, :cond_3
 
     :try_start_0
-    invoke-static {v0}, LQb/c;->j(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, LQb/c;->j(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v3
 
     if-eqz v3, :cond_2
 
-    invoke-static {v3, p4}, LQb/c;->y(Lcom/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
+    invoke-static {v3, p4}, LQb/c;->y(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
 
     monitor-exit v2
 
@@ -1164,13 +1164,13 @@
 
     if-nez v3, :cond_3
 
-    invoke-static {p0}, LQb/c;->j(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0}, LQb/c;->j(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v3
 
     if-eqz v3, :cond_3
 
-    invoke-static {v3, p4}, LQb/c;->y(Lcom/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
+    invoke-static {v3, p4}, LQb/c;->y(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
 
     monitor-exit v2
 
@@ -1182,7 +1182,7 @@
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :try_start_1
-    invoke-static {v0, p1, p2, p4, p5}, LQb/c;->r(Ljava/lang/String;ZLandroid/content/Context;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0, p1, p2, p4, p5}, LQb/c;->r(Ljava/lang/String;ZLandroid/content/Context;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v2
     :try_end_1
@@ -1205,7 +1205,7 @@
     if-eqz p0, :cond_4
 
     :try_start_2
-    invoke-static {p0, p1, p2, p4, p5}, LQb/c;->r(Ljava/lang/String;ZLandroid/content/Context;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, p1, p2, p4, p5}, LQb/c;->r(Ljava/lang/String;ZLandroid/content/Context;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v2
     :try_end_2
@@ -1230,7 +1230,7 @@
     :goto_1
     if-eqz v2, :cond_7
 
-    invoke-static {v2, p4}, LQb/c;->y(Lcom/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
+    invoke-static {v2, p4}, LQb/c;->y(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
 
     if-nez p3, :cond_6
 
@@ -1239,13 +1239,13 @@
     monitor-enter p0
 
     :try_start_3
-    invoke-static {v0}, LQb/c;->j(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, LQb/c;->j(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
     if-eqz p1, :cond_5
 
-    invoke-static {p1, p4}, LQb/c;->y(Lcom/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
+    invoke-static {p1, p4}, LQb/c;->y(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
 
     monitor-exit p0
 
@@ -1257,9 +1257,9 @@
     goto :goto_2
 
     :cond_5
-    iput-object v0, v2, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iput-object v0, v2, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
-    invoke-static {v2}, LQb/c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {v2}, LQb/c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     monitor-exit p0
 
@@ -1293,21 +1293,21 @@
     throw p0
 
     :cond_9
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 
     :cond_a
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 .end method
 
-.method public static n(Ljava/lang/String;ZLandroid/content/Context;ZLQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static n(Ljava/lang/String;ZLandroid/content/Context;ZLQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1338,14 +1338,14 @@
 
     move-object v5, p4
 
-    invoke-static/range {v0 .. v5}, LQb/c;->m(Ljava/lang/String;ZLandroid/content/Context;ZLQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static/range {v0 .. v5}, LQb/c;->m(Ljava/lang/String;ZLandroid/content/Context;ZLQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static o(Ljava/lang/String;ZZLQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static o(Ljava/lang/String;ZZLQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1378,14 +1378,14 @@
 
     move-object v5, p4
 
-    invoke-static/range {v0 .. v5}, LQb/c;->m(Ljava/lang/String;ZLandroid/content/Context;ZLQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static/range {v0 .. v5}, LQb/c;->m(Ljava/lang/String;ZLandroid/content/Context;ZLQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static p(Ljava/lang/String;ZZLQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static p(Ljava/lang/String;ZZLQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1416,14 +1416,14 @@
 
     move-object v5, p3
 
-    invoke-static/range {v0 .. v5}, LQb/c;->m(Ljava/lang/String;ZLandroid/content/Context;ZLQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static/range {v0 .. v5}, LQb/c;->m(Ljava/lang/String;ZLandroid/content/Context;ZLQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static q(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static q(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1449,7 +1449,7 @@
 
     invoke-direct {p2}, LQb/c$d;-><init>()V
 
-    invoke-static {p0, p1, p2}, LQb/c;->t(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, p1, p2}, LQb/c;->t(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
@@ -1461,9 +1461,9 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;-><init>()V
 
     throw p0
     :try_end_0
@@ -1477,7 +1477,7 @@
     throw p1
 .end method
 
-.method public static r(Ljava/lang/String;ZLandroid/content/Context;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static r(Ljava/lang/String;ZLandroid/content/Context;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1515,15 +1515,15 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/UnsupportedFileException;-><init>()V
 
     throw p0
 
     :cond_1
     :goto_0
-    invoke-static {p2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1543,7 +1543,7 @@
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1571,7 +1571,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, p3, p4}, LQb/c;->t(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, p3, p4}, LQb/c;->t(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
@@ -1596,7 +1596,7 @@
 
     move-result-object p0
 
-    invoke-static {p0, p3, p4}, LQb/c;->t(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, p3, p4}, LQb/c;->t(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
@@ -1611,7 +1611,7 @@
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -1648,14 +1648,14 @@
 
     invoke-direct {p1, p0}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1, p3, p4}, LQb/c;->s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p1, p3, p4}, LQb/c;->s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1686,7 +1686,7 @@
     move-object v1, v0
 
     :goto_0
-    invoke-static {p0, p1, v1}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->g(Ljava/io/File;LQb/a;Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer$b;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, p1, v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->g(Ljava/io/File;LQb/a;Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer$b;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
@@ -1698,14 +1698,14 @@
     return-object v0
 
     :cond_2
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 .end method
 
-.method public static t(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static t(Ljava/io/InputStream;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1734,7 +1734,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    invoke-static {p0, p1, v0}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->i(Ljava/io/InputStream;LQb/a;Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer$b;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0, p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->i(Ljava/io/InputStream;LQb/a;Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer$b;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
@@ -1752,9 +1752,9 @@
     throw p0
 
     :cond_2
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 .end method
@@ -2024,11 +2024,11 @@
 
     if-eqz v3, :cond_0
 
-    invoke-virtual {v2}, LSb/c;->b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v2}, LSb/c;->b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C1()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C1()Z
 
     move-result v3
 
@@ -2064,7 +2064,7 @@
     throw v1
 .end method
 
-.method public static y(Lcom/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
+.method public static y(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LQb/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2088,19 +2088,19 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result p1
 
     if-nez p1, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->A1()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->A1()Z
 
     move-result p1
 
     if-nez p1, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->apply()V
 
     goto :goto_0
 
@@ -2109,31 +2109,31 @@
 
     if-eqz p1, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m0()Lcom/engine/Engines/Engine/Vector/AABB;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m0()Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
     goto :goto_0
 
     :cond_2
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result p1
 
     if-nez p1, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->A1()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->A1()Z
 
     move-result p1
 
     if-nez p1, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->apply()V
 
     :cond_3
     :goto_0
     return-void
 .end method
 
-.method public static z(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public static z(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2146,7 +2146,7 @@
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
@@ -2163,7 +2163,7 @@
     :try_start_0
     sget-object v1, LQb/c;->c:Ljava/util/Map;
 
-    iget-object v2, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object v2, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-interface {v1, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -2179,7 +2179,7 @@
 
     if-eqz v3, :cond_0
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     invoke-interface {v1, p0}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -2208,9 +2208,9 @@
     throw p0
 
     :cond_1
-    new-instance p0, Lcom/engine/Engines/Utils/InvalidFilePath;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Utils/InvalidFilePath;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Utils/InvalidFilePath;-><init>()V
 
     throw p0
 

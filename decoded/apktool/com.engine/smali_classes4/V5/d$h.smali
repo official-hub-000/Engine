@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LV5/d;->n(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)LW5/d;
+    value = LV5/d;->n(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)LW5/d;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 .field public final synthetic b:LV5/d;
 
 
 # direct methods
-.method public constructor <init>(LV5/d;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public constructor <init>(LV5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LV5/d$h;->b:LV5/d;
 
-    iput-object p2, p0, LV5/d$h;->a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p2, p0, LV5/d$h;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -54,14 +54,14 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object v1, p0, LV5/d$h;->a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v1, p0, LV5/d$h;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v1
 
@@ -71,12 +71,12 @@
 
     const-string v2, ""
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -91,7 +91,7 @@
 
     new-instance v0, LV5/d$h$a;
 
-    invoke-direct {v0, p0, p1}, LV5/d$h$a;-><init>(LV5/d$h;Lcom/engine/Engines/Utils/Variable;)V
+    invoke-direct {v0, p0, p1}, LV5/d$h$a;-><init>(LV5/d$h;Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     invoke-static {v0}, Lb9/a;->H(Ljava/lang/Runnable;)V
 

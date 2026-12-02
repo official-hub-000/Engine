@@ -79,7 +79,7 @@
 
     iget-object p1, p1, LO5/c$k;->b:LO5/c;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     iget-object p1, p0, LO5/c$k$a;->a:Lcn/pedant/SweetAlert/SweetAlertDialog;
 

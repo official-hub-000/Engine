@@ -1,5 +1,5 @@
 .class public Lda/a$a$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/Gradient/Gradient;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
 .field public final synthetic c:Landroid/widget/ImageView;
 
@@ -23,7 +23,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lda/a$a;Lcom/engine/Engines/Engine/Gradient/Gradient;Landroid/widget/ImageView;)V
+.method public constructor <init>(Lda/a$a;Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Landroid/widget/ImageView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -40,11 +40,11 @@
 
     iput-object p1, p0, Lda/a$a$a;->d:Lda/a$a;
 
-    iput-object p2, p0, Lda/a$a$a;->b:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iput-object p2, p0, Lda/a$a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     iput-object p3, p0, Lda/a$a$a;->c:Landroid/widget/ImageView;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -76,19 +76,19 @@
 
     new-instance v2, LN5/j;
 
-    iget-object v3, p0, Lda/a$a$a;->b:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v3, p0, Lda/a$a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     iget-object v6, p0, Lda/a$a$a;->d:Lda/a$a;
 
     iget-object v6, v6, Lda/a$a;->b:Lda/a$b;
 
-    invoke-direct {v2, v3, v6}, LN5/j;-><init>(Lcom/engine/Engines/Engine/Gradient/Gradient;Lda/a$b;)V
+    invoke-direct {v2, v3, v6}, LN5/j;-><init>(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Lda/a$b;)V
 
     new-instance v3, Lda/a$a$a$a;
 
     invoke-direct {v3, p0}, Lda/a$a$a$a;-><init>(Lda/a$a$a;)V
 
-    invoke-virtual {v2, v3}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a1(LI4/c;)Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->a1(LI4/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     sget-object v3, LL4/a$e;->Left:LL4/a$e;
 
@@ -98,7 +98,7 @@
 
     move-object v1, p1
 
-    invoke-static/range {v1 .. v6}, LL4/a;->i(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FFLL4/a$f;)V
+    invoke-static/range {v1 .. v6}, LL4/a;->i(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FFLL4/a$f;)V
 
     return-void
 .end method

@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+.field public final g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
 .field public h:Z
 
@@ -14,7 +14,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,7 +35,7 @@
 
     iput v0, p0, LB5/a;->i:F
 
-    iput-object p1, p0, LB5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object p1, p0, LB5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     return-void
 .end method
@@ -48,10 +48,10 @@
     return-object p1
 .end method
 
-.method public static synthetic H(LB5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+.method public static synthetic H(LB5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
     .locals 0
 
-    iget-object p0, p0, LB5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object p0, p0, LB5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     return-object p0
 .end method
@@ -75,22 +75,22 @@
 
     new-instance v0, Lk5/b;
 
-    iget-object v1, p0, LB5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v1, p0, LB5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     new-instance v2, LB5/a$c;
 
     invoke-direct {v2, p0}, LB5/a$c;-><init>(LB5/a;)V
 
-    invoke-direct {v0, v1, v2}, Lk5/b;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;Lj5/a;)V
+    invoke-direct {v0, v1, v2}, Lk5/b;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;Lj5/a;)V
 
     iput-object v0, p0, LB5/a;->j:Lk5/b;
 
     :cond_0
     iget-object v0, p0, LB5/a;->j:Lk5/b;
 
-    iget-object v1, p0, LB5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v1, p0, LB5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iput-object v1, v0, Lk5/b;->h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object v1, v0, Lk5/b;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     invoke-static {}, LU3/c;->b()Lj5/b;
 
@@ -159,25 +159,25 @@
 
     if-nez v0, :cond_2
 
-    iget-object v0, p0, LB5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LB5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->a1:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->a1:Z
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, LB5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LB5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->e1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->e1()Z
 
     move-result v0
 
@@ -211,10 +211,10 @@
     return-void
 .end method
 
-.method public g()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
+.method public g()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;->S:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;->S:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
 
     return-object v0
 .end method
@@ -227,7 +227,7 @@
     return-object v0
 .end method
 
-.method public o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -249,12 +249,12 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lz5/d;->o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-super {p0, p1, p2, p3}, Lz5/d;->o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     new-instance p3, Lc8/k;
 
@@ -430,9 +430,9 @@
 
     sget-object p3, LB5/a$b;->a:[I
 
-    iget-object v1, p0, LB5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v1, p0, LB5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -523,7 +523,7 @@
     return-void
 .end method
 
-.method public p(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public p(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -545,19 +545,19 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
-    invoke-static {p1, p2, p3}, LF5/a;->f(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-static {p1, p2, p3}, LF5/a;->f(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     return-void
 .end method
 
-.method public r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -579,12 +579,12 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     new-instance p3, Lc8/k;
 
@@ -877,7 +877,7 @@
     return-void
 .end method
 
-.method public s(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public s(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -890,13 +890,13 @@
         }
     .end annotation
 
-    iget-object p1, p0, LB5/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object p1, p0, LB5/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     if-eqz p1, :cond_0
 
     const/4 p2, 0x0
 
-    iput-boolean p2, p1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->a1:Z
+    iput-boolean p2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->a1:Z
 
     :cond_0
     iget-object p1, p0, LB5/a;->j:Lk5/b;
@@ -922,7 +922,7 @@
     return-void
 .end method
 
-.method public u(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public u(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -935,11 +935,11 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Disable:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Disable:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     const/4 v0, 0x1
 
-    invoke-virtual {p2, p1, v0, v0}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->P1(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;ZZ)V
+    invoke-virtual {p2, p1, v0, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->P1(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;ZZ)V
 
     return-void
 .end method

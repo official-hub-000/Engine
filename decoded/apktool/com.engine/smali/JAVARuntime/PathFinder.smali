@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,16 +30,16 @@
     .locals 1
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/PathFinder;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;)V
+    invoke-direct {p0, v0}, LJAVARuntime/PathFinder;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -54,13 +54,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iput-object p1, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -92,12 +92,12 @@
     return p1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
     return-object v0
 .end method
@@ -109,9 +109,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->searchDelay:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->searchDelay:F
 
     return v0
 .end method
@@ -123,13 +123,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->E:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->E:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -146,9 +146,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->getTargetDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->getTargetDistance()F
 
     move-result v0
 
@@ -160,9 +160,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->getTargetPathDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->getTargetPathDistance()F
 
     move-result v0
 
@@ -174,9 +174,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->hasPath()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->hasPath()Z
 
     move-result v0
 
@@ -188,9 +188,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->hasTarget()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->hasTarget()Z
 
     move-result v0
 
@@ -219,9 +219,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->searchDelay:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->searchDelay:F
 
     return-void
 .end method
@@ -250,7 +250,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object v0, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
     iget-object p1, p1, LJAVARuntime/SpatialObject;->instance:Ljava/lang/ref/WeakReference;
 
@@ -258,18 +258,18 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->setTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->setTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/PathFinder;->component:Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
+    iget-object p1, p0, LJAVARuntime/PathFinder;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->setTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PathFinder/PathFinder;->setTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     :goto_0
     return-void

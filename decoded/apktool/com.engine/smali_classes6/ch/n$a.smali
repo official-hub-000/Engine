@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/Texture/Data/a$b;
+.implements Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;
 
 
 # annotations
@@ -82,9 +82,9 @@
 
     invoke-static {v0, v1}, Lch/n;->c(Lch/n;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     const/4 v1, 0x0
 
@@ -114,9 +114,9 @@
 
     move-result v4
 
-    invoke-virtual {v0, v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v4
 
@@ -132,7 +132,7 @@
 
     move-result-object v4
 
-    invoke-virtual {v4, v2, v3, v0}, LLb/d;->t(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v4, v2, v3, v0}, LLb/d;->t(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :cond_1
     add-int/lit8 v3, v3, 0x1

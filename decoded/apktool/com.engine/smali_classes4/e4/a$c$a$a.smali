@@ -71,19 +71,19 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    check-cast v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-boolean v1, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
+    iget-boolean v1, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
 
     if-nez v1, :cond_0
 
-    iget-boolean v1, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
+    iget-boolean v1, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
 
     if-nez v1, :cond_0
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
 
     goto :goto_0
 

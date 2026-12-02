@@ -80,7 +80,7 @@
 
     iget-object v0, v0, Lo4/a$e;->a:Lo4/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->A()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->A()V
 
     const-string v0, "Cache"
 

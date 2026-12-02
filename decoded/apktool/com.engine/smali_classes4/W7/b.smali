@@ -71,9 +71,9 @@
 
     invoke-direct {p1, p2}, Landroid/widget/FrameLayout;-><init>(Landroid/content/Context;)V
 
-    new-instance v0, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
-    invoke-direct {v0, p2}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;-><init>(Landroid/content/Context;)V
 
     invoke-virtual {p1, v0}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
@@ -163,27 +163,27 @@
 
     int-to-float p2, p2
 
-    invoke-virtual {v0, v1, p4}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->p(FF)V
+    invoke-virtual {v0, v1, p4}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->p(FF)V
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setValue(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setValue(F)V
 
     const-string p1, "%.2f"
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setFormatStr(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setFormatStr(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p2}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopLeft(F)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopLeft(F)V
 
-    invoke-virtual {v0, p2}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopRight(F)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopRight(F)V
 
-    invoke-virtual {v0, p2}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomLeft(F)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomLeft(F)V
 
-    invoke-virtual {v0, p2}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomRight(F)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomRight(F)V
 
     new-instance p1, LW7/b$a;
 
     invoke-direct {p1, p0}, LW7/b$a;-><init>(LW7/b;)V
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setOnValueChangeListener(Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setOnValueChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;)V
 
     return-void
 .end method

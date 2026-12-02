@@ -114,7 +114,7 @@
 
     iget-object v1, p0, LQ5/c$J;->c:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -199,9 +199,9 @@
 
     if-eqz v0, :cond_2
 
-    new-instance v0, Lcom/engine/Engines/Engine/Animation/AnimationData;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Animation/AnimationData;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;-><init>()V
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -215,7 +215,7 @@
 
     iget-object v4, p0, LQ5/c$J;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 

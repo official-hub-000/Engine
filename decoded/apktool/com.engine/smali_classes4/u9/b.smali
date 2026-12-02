@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract getGameObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public abstract getGameObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 .end method
 
 .method public abstract scheduleReloadPoints()V

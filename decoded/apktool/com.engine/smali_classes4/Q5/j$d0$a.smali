@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LQ5/j$d0;->a(Lcom/engine/Engines/Sound/Imported/AudioConfig;)V
+    value = LQ5/j$d0;->a(Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Sound/Imported/AudioConfig;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;
 
 .field public final synthetic c:LG7/a;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(LQ5/j$d0;Lcom/engine/Engines/Sound/Imported/AudioConfig;LG7/a;)V
+.method public constructor <init>(LQ5/j$d0;Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;LG7/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,7 +49,7 @@
 
     iput-object p1, p0, LQ5/j$d0$a;->d:LQ5/j$d0;
 
-    iput-object p2, p0, LQ5/j$d0$a;->b:Lcom/engine/Engines/Sound/Imported/AudioConfig;
+    iput-object p2, p0, LQ5/j$d0$a;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;
 
     iput-object p3, p0, LQ5/j$d0$a;->c:LG7/a;
 
@@ -68,15 +68,15 @@
 
     iget-object v0, v0, LQ5/j$d0;->a:Ljava/io/File;
 
-    iget-object v1, p0, LQ5/j$d0$a;->b:Lcom/engine/Engines/Sound/Imported/AudioConfig;
+    iget-object v1, p0, LQ5/j$d0$a;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;
 
-    invoke-static {v0, v1}, Lcom/engine/Engines/Sound/Imported/AudioConfig;->g(Ljava/io/File;Lcom/engine/Engines/Sound/Imported/AudioConfig;)Z
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;->g(Ljava/io/File;Lcom/itsmagic/engine/Engines/Sound/Imported/AudioConfig;)Z
 
     iget-object v0, p0, LQ5/j$d0$a;->d:LQ5/j$d0;
 
     iget-object v0, v0, LQ5/j$d0;->a:Ljava/io/File;
 
-    invoke-static {v0}, Lcom/engine/Engines/Sound/Imported/d;->l(Ljava/io/File;)Lcom/engine/Engines/Sound/Imported/d$b;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->l(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
     iget-object v0, p0, LQ5/j$d0$a;->d:LQ5/j$d0;
 

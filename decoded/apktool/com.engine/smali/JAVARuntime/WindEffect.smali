@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/WindEffect;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
+    invoke-direct {p0, v0}, LJAVARuntime/WindEffect;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/WindEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+    iput-object p1, p0, LJAVARuntime/WindEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/WindEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+    iget-object v0, p0, LJAVARuntime/WindEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->getIntensity()F
 
     move-result v0
 
@@ -118,9 +118,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/WindEffect;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+    iget-object v0, p0, LJAVARuntime/WindEffect;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;->setIntensity(F)V
 
     return-void
 .end method

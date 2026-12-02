@@ -49,7 +49,7 @@
 
     iget-object v0, v0, LT5/a$f;->a:LT5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v0
 
@@ -71,7 +71,7 @@
 
     iget-object v0, v0, LT5/a$f;->a:LT5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
 
     return-void
 .end method

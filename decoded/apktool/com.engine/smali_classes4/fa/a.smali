@@ -16,7 +16,7 @@
 
 .field public static final b:Z = false
 
-.field public static c:Lcom/engine/Engines/Engine/ImGUI/ImGui; = null
+.field public static c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui; = null
 
 .field public static final d:Lla/q;
 
@@ -48,7 +48,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Comparator<",
-            "Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;",
+            "Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;",
             ">;"
         }
     .end annotation
@@ -145,7 +145,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    const-class v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     invoke-static {v1}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -164,23 +164,23 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    iget-object v4, v3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v4, v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v4}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
-
-    move-result v4
-
-    if-eqz v4, :cond_1
-
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isRenderOutputRequested()Z
+    invoke-static {v4}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v4
 
     if-eqz v4, :cond_1
 
-    invoke-static {v3}, Lcom/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->afterFrame(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isRenderOutputRequested()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    invoke-static {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->afterFrame(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     :cond_1
     add-int/lit8 v2, v2, 0x1
@@ -193,7 +193,7 @@
     return-void
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 14
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -230,9 +230,9 @@
     move-object v3, v4
 
     :goto_0
-    sget-object v5, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v5, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->p()Z
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->p()Z
 
     move-result v5
 
@@ -259,9 +259,9 @@
     move-object v5, v4
 
     :goto_1
-    sget-object v6, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v6, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->p()Z
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->p()Z
 
     move-result v6
 
@@ -271,11 +271,11 @@
 
     if-eqz v6, :cond_5
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferW()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferW()I
 
     move-result v6
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferH()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferH()I
 
     move-result v9
 
@@ -288,22 +288,22 @@
     if-eq v10, v9, :cond_4
 
     :cond_3
-    sget-object v10, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v10, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v10, v6, v9}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->t(II)V
+    invoke-virtual {v10, v6, v9}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->t(II)V
 
     sput v6, Lfa/a;->k:I
 
     sput v9, Lfa/a;->l:I
 
     :cond_4
-    sget-object v6, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v6, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getPxSize()F
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getPxSize()F
 
     move-result v9
 
-    invoke-virtual {v6, v9}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->J(F)V
+    invoke-virtual {v6, v9}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->J(F)V
 
     move v6, v7
 
@@ -341,7 +341,7 @@
     move-object v5, v4
 
     :goto_3
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->onGuiStart()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->onGuiStart()V
 
     invoke-static {v5}, LI6/d;->G1(LI6/g;)V
 
@@ -363,9 +363,9 @@
     move-object v5, v4
 
     :goto_4
-    iget-object v6, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v6, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v9
 
@@ -374,17 +374,17 @@
     :goto_5
     if-ge v10, v9, :cond_9
 
-    invoke-virtual {v6, v10}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v6, v10}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v11
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
 
     move-result v12
 
     if-eqz v12, :cond_8
 
-    invoke-static {v11, p0}, Lfa/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v11, p0}, Lfa/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     :cond_8
     add-int/lit8 v10, v10, 0x1
@@ -412,13 +412,13 @@
     move-object v5, v4
 
     :goto_6
-    iget-object v6, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v6, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getLayoutCacheContext()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getLayoutCacheContext()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;
 
     move-result-object v9
 
-    invoke-virtual {v9}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;->a()V
+    invoke-virtual {v9}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;->a()V
 
     sget-object v10, Lfa/a;->o:[Z
 
@@ -441,7 +441,7 @@
 
     add-int/lit8 v7, v7, 0x1
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v10
 
@@ -450,11 +450,11 @@
     :goto_7
     if-ge v11, v10, :cond_b
 
-    invoke-virtual {v6, v11}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v6, v11}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v12
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
 
     move-result v13
 
@@ -462,7 +462,7 @@
 
     sget-object v13, Lfa/a;->o:[Z
 
-    invoke-static {v12, p0, v13, v6, v9}, Lfa/a;->e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;[ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;)Ljava/util/List;
+    invoke-static {v12, p0, v13, v6, v9}, Lfa/a;->e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;[ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;)Ljava/util/List;
 
     move-result-object v12
 
@@ -476,7 +476,7 @@
     :cond_d
     if-eqz v11, :cond_e
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->markUIDirty()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->markUIDirty()V
 
     :cond_e
     invoke-static {v5}, LI6/d;->G1(LI6/g;)V
@@ -499,9 +499,9 @@
     move-object v5, v4
 
     :goto_8
-    iget-object v6, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v6, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v7
 
@@ -510,17 +510,17 @@
     :goto_9
     if-ge v9, v7, :cond_11
 
-    invoke-virtual {v6, v9}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v6, v9}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v10
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
 
     move-result v11
 
     if-eqz v11, :cond_10
 
-    invoke-static {v10, p0}, Lfa/a;->q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v10, p0}, Lfa/a;->q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     :cond_10
     add-int/lit8 v9, v9, 0x1
@@ -530,7 +530,7 @@
     :cond_11
     invoke-static {v5}, LI6/d;->G1(LI6/g;)V
 
-    invoke-static {p0}, Lfa/a;->f(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {p0}, Lfa/a;->f(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     invoke-static {}, LI6/d;->B1()Z
 
@@ -550,7 +550,7 @@
     move-object v5, v4
 
     :goto_a
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->onGuiEnd()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->onGuiEnd()V
 
     invoke-static {v5}, LI6/d;->G1(LI6/g;)V
     :try_end_0
@@ -572,13 +572,13 @@
     move-object v2, v4
 
     :goto_b
-    sget-object v5, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v5, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->z()V
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->z()V
 
     invoke-static {v2}, LI6/d;->G1(LI6/g;)V
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isRenderOutputRequested()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isRenderOutputRequested()Z
 
     move-result v2
 
@@ -600,9 +600,9 @@
     move-object v1, v4
 
     :goto_c
-    sget-object v2, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v2, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v2, v8}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->v(Z)V
+    invoke-virtual {v2, v8}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->v(Z)V
 
     invoke-static {v1}, LI6/d;->G1(LI6/g;)V
 
@@ -617,7 +617,7 @@
     move-result-object v4
 
     :cond_15
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->extractTo(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->extractTo(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     invoke-static {v4}, LI6/d;->G1(LI6/g;)V
 
@@ -640,13 +640,13 @@
     move-object v2, v4
 
     :goto_e
-    sget-object v5, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v5, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->z()V
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->z()V
 
     invoke-static {v2}, LI6/d;->G1(LI6/g;)V
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isRenderOutputRequested()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isRenderOutputRequested()Z
 
     move-result v2
 
@@ -668,9 +668,9 @@
     move-object v1, v4
 
     :goto_f
-    sget-object v2, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v2, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v2, v8}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->v(Z)V
+    invoke-virtual {v2, v8}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->v(Z)V
 
     invoke-static {v1}, LI6/d;->G1(LI6/g;)V
 
@@ -685,7 +685,7 @@
     move-result-object v4
 
     :cond_18
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->extractTo(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->extractTo(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     invoke-static {v4}, LI6/d;->G1(LI6/g;)V
 
@@ -699,7 +699,7 @@
     return-void
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -710,11 +710,11 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v1
 
@@ -723,34 +723,34 @@
     :goto_0
     if-ge v2, v1, :cond_2
 
-    invoke-virtual {p0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v3
 
-    instance-of v4, v3, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    instance-of v4, v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
     if-eqz v4, :cond_0
 
-    iget-object v4, v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->a:Ljava/util/ArrayList;
+    iget-object v4, v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->a:Ljava/util/ArrayList;
 
     move-object v5, v3
 
-    check-cast v5, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    check-cast v5, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
     invoke-virtual {v4, v5}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
 
     :cond_0
-    iget-object v4, v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->c:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v4, v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-nez v4, :cond_1
 
-    instance-of v4, v3, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    instance-of v4, v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-eqz v4, :cond_1
 
-    check-cast v3, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    iput-object v3, v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->c:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iput-object v3, v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     :cond_1
     add-int/lit8 v2, v2, 0x1
@@ -758,7 +758,7 @@
     goto :goto_0
 
     :cond_2
-    iget-object p0, v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->a:Ljava/util/ArrayList;
+    iget-object p0, v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->a:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->isEmpty()Z
 
@@ -766,13 +766,13 @@
 
     if-nez p0, :cond_3
 
-    iget-object p0, v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->b:Ljava/util/ArrayList;
+    iget-object p0, v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->b:Ljava/util/ArrayList;
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->a:Ljava/util/ArrayList;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->a:Ljava/util/ArrayList;
 
     invoke-virtual {p0, v1}, Ljava/util/ArrayList;->addAll(Ljava/util/Collection;)Z
 
-    iget-object p0, v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->b:Ljava/util/ArrayList;
+    iget-object p0, v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->b:Ljava/util/ArrayList;
 
     invoke-virtual {p0}, Ljava/util/ArrayList;->size()I
 
@@ -782,7 +782,7 @@
 
     if-le p0, v1, :cond_3
 
-    iget-object p0, v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->b:Ljava/util/ArrayList;
+    iget-object p0, v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->b:Ljava/util/ArrayList;
 
     sget-object v1, Lfa/a;->m:Ljava/util/Comparator;
 
@@ -792,7 +792,7 @@
     return-object v0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -810,30 +810,30 @@
     move v1, v0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v2
 
     if-ge v1, v2, :cond_2
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v3
 
     if-eqz v3, :cond_1
 
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
 
     if-eqz v3, :cond_1
 
     :try_start_0
-    check-cast v2, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     move-result-object v3
 
@@ -842,7 +842,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-virtual {v2, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->calculateInternalSizeStart(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v2, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->calculateInternalSizeStart(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -864,23 +864,23 @@
 
     :goto_2
     :try_start_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v2
 
     if-ge v1, v2, :cond_4
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
 
     move-result v3
 
     if-eqz v3, :cond_3
 
-    invoke-static {v2, p1}, Lfa/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v2, p1}, Lfa/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -902,30 +902,30 @@
 
     :cond_4
     :goto_5
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v1
 
     if-ge v0, v1, :cond_7
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v2
 
     if-eqz v2, :cond_6
 
-    instance-of v2, v1, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+    instance-of v2, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
 
     if-eqz v2, :cond_6
 
     :try_start_2
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     move-result-object v2
 
@@ -934,7 +934,7 @@
     goto :goto_6
 
     :cond_5
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->calculateInternalSizeEnd(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->calculateInternalSizeEnd(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -955,7 +955,7 @@
     return-void
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;[ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;)Ljava/util/List;
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;[ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;)Ljava/util/List;
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -977,11 +977,11 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
-            "Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;",
             "[Z",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
-            "Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;",
             ")",
             "Ljava/util/List<",
             "Lma/a;",
@@ -991,60 +991,60 @@
 
     const/16 v0, 0x10
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/JavaPool/ListJP;->acquire(I)Ljava/util/ArrayList;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/ListJP;->acquire(I)Ljava/util/ArrayList;
 
     move-result-object v0
 
-    iget-object v1, p4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;->a:Ljava/util/HashMap;
+    iget-object v1, p4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;->a:Ljava/util/HashMap;
 
     invoke-virtual {v1, p0}, Ljava/util/HashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;
 
     if-nez v1, :cond_2
 
-    iget-object v1, p4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;->b:Ljava/util/WeakHashMap;
+    iget-object v1, p4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;->b:Ljava/util/WeakHashMap;
 
     invoke-virtual {v1, p0}, Ljava/util/WeakHashMap;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I0()I
 
     move-result v2
 
     if-eqz v1, :cond_0
 
-    iget v3, v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->d:I
+    iget v3, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->d:I
 
     if-eq v3, v2, :cond_1
 
     :cond_0
-    invoke-static {p0}, Lfa/a;->c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;
+    invoke-static {p0}, Lfa/a;->c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;
 
     move-result-object v1
 
-    iput v2, v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->d:I
+    iput v2, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->d:I
 
-    iget-object v2, p4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;->b:Ljava/util/WeakHashMap;
+    iget-object v2, p4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;->b:Ljava/util/WeakHashMap;
 
     invoke-virtual {v2, p0, v1}, Ljava/util/WeakHashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_1
-    iget-object v2, p4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;->a:Ljava/util/HashMap;
+    iget-object v2, p4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;->a:Ljava/util/HashMap;
 
     invoke-virtual {v2, p0, v1}, Ljava/util/HashMap;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
     :cond_2
-    iget-object v2, v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->c:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-eqz v2, :cond_3
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v3
 
@@ -1059,13 +1059,13 @@
 
     if-eqz v2, :cond_5
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getParent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getParent()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     move-result-object v5
 
     if-eqz v5, :cond_4
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLayoutStamp()I
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLayoutStamp()I
 
     move-result v5
 
@@ -1075,17 +1075,17 @@
     move v5, v4
 
     :goto_0
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLayoutStampSnapshot()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLayoutStampSnapshot()I
 
     move-result v6
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLayoutStamp()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLayoutStamp()I
 
     move-result v7
 
     if-ne v6, v7, :cond_5
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getParentLayoutStampSnapshot()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getParentLayoutStampSnapshot()I
 
     move-result v6
 
@@ -1093,13 +1093,13 @@
 
     const-class p0, Lma/a;
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
     check-cast p0, Lma/a;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getBoundRect()Lma/b;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getBoundRect()Lma/b;
 
     move-result-object p1
 
@@ -1137,7 +1137,7 @@
     if-eqz v2, :cond_6
 
     :try_start_0
-    invoke-virtual {v2, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->alignToParentLeft(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v2, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->alignToParentLeft(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1150,7 +1150,7 @@
 
     :cond_6
     :goto_1
-    iget-object v5, v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->a:Ljava/util/ArrayList;
+    iget-object v5, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->a:Ljava/util/ArrayList;
 
     move v6, v4
 
@@ -1165,9 +1165,9 @@
 
     move-result-object v7
 
-    check-cast v7, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    check-cast v7, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v8
 
@@ -1177,7 +1177,7 @@
 
     :cond_7
     :try_start_1
-    invoke-virtual {v7, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->startChildInfluence(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v7, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->startChildInfluence(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -1194,7 +1194,7 @@
     goto :goto_2
 
     :cond_8
-    iget-object v1, v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$q;->b:Ljava/util/ArrayList;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$q;->b:Ljava/util/ArrayList;
 
     move v5, v4
 
@@ -1209,9 +1209,9 @@
 
     move-result-object v6
 
-    check-cast v6, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    check-cast v6, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v7
 
@@ -1221,9 +1221,9 @@
 
     :cond_9
     :try_start_2
-    invoke-virtual {v6, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->internalOnLayout(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v6, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->internalOnLayout(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
-    invoke-virtual {v6, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->onLayout(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v6, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->onLayout(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -1245,30 +1245,30 @@
     move v1, v4
 
     :goto_6
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v5
 
     if-ge v1, v5, :cond_c
 
-    invoke-virtual {p3, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p3, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v5
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v6
 
     if-eqz v6, :cond_b
 
-    instance-of v6, v5, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    instance-of v6, v5, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
     if-eqz v6, :cond_b
 
     :try_start_3
-    check-cast v5, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    check-cast v5, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
-    invoke-virtual {v5, p1, v2}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->onChildInfluence(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+    invoke-virtual {v5, p1, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->onChildInfluence(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
 
@@ -1290,23 +1290,23 @@
 
     :goto_8
     :try_start_4
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v1
 
     if-ge p3, v1, :cond_e
 
-    invoke-virtual {p0, p3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, p3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
 
     move-result v5
 
     if-eqz v5, :cond_d
 
-    invoke-static {v1, p1, p2, p0, p4}, Lfa/a;->e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;[ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$p;)Ljava/util/List;
+    invoke-static {v1, p1, p2, p0, p4}, Lfa/a;->e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;[ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$p;)Ljava/util/List;
 
     move-result-object v1
 
@@ -1334,13 +1334,13 @@
 
     :cond_e
     :try_start_5
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->calculateInnerBounds()Lma/a;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->calculateInnerBounds()Lma/a;
 
     move-result-object p0
 
     invoke-interface {v0, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v2, p1, v0, p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->applyBounds(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;Ljava/util/List;Lma/a;)Z
+    invoke-virtual {v2, p1, v0, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->applyBounds(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;Ljava/util/List;Lma/a;)Z
 
     move-result p0
 
@@ -1362,7 +1362,7 @@
     return-object v0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1395,26 +1395,26 @@
 
     sput v1, Lfa/a;->f:I
 
-    iget-object v2, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v3
 
     :goto_1
     if-ge v1, v3, :cond_2
 
-    invoke-virtual {v2, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
 
     move-result v5
 
     if-eqz v5, :cond_1
 
-    invoke-static {v4, p0}, Lfa/a;->t(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v4, p0}, Lfa/a;->t(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     :cond_1
     add-int/lit8 v1, v1, 0x1
@@ -1443,7 +1443,7 @@
     return-object v0
 .end method
 
-.method public static i(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static i(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1454,9 +1454,9 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lfa/a;->f(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {p0}, Lfa/a;->f(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
-    invoke-static {p0}, Lfa/a;->r(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {p0}, Lfa/a;->r(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     return-void
 .end method
@@ -1500,13 +1500,13 @@
 .method public static l()V
     .locals 1
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/ImGui;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;-><init>()V
 
-    sput-object v0, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sput-object v0, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->I()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->I()Z
 
     sget-object v0, Lfa/a;->d:Lla/q;
 
@@ -1518,7 +1518,7 @@
 
     sput v0, Lfa/a;->l:I
 
-    invoke-static {}, Lcom/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->initialize()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->initialize()V
 
     return-void
 .end method
@@ -1577,14 +1577,14 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
     :cond_1
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/ListJP;->release(Ljava/util/List;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/ListJP;->release(Ljava/util/List;)V
 
     return-void
 .end method
@@ -1609,7 +1609,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/ListJP;->release(Ljava/util/List;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/ListJP;->release(Ljava/util/List;)V
 
     return-void
 .end method
@@ -1617,7 +1617,7 @@
 .method public static p()V
     .locals 7
 
-    sget-boolean v0, Lcom/engine/Activities/Editor/Utils/D;->Z:Z
+    sget-boolean v0, Lcom/itsmagic/engine/Activities/Editor/Utils/D;->Z:Z
 
     if-eqz v0, :cond_0
 
@@ -1644,15 +1644,15 @@
     move-object v0, v1
 
     :goto_0
-    sget-object v2, Lfa/a;->c:Lcom/engine/Engines/Engine/ImGUI/ImGui;
+    sget-object v2, Lfa/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->p()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->p()Z
 
     move-result v2
 
     if-eqz v2, :cond_5
 
-    const-class v2, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     invoke-static {v2}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -1673,29 +1673,29 @@
 
     move-result-object v5
 
-    check-cast v5, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v5, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    iget-object v6, v5, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v6, v5, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v6}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
-
-    move-result v6
-
-    if-eqz v6, :cond_2
-
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-static {v6}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v6
 
     if-eqz v6, :cond_2
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isRenderOutputRequested()Z
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v6
 
     if-eqz v6, :cond_2
 
-    invoke-static {v5}, Lcom/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->renderTo(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isRenderOutputRequested()Z
+
+    move-result v6
+
+    if-eqz v6, :cond_2
+
+    invoke-static {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->renderTo(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     :cond_2
     add-int/lit8 v4, v4, 0x1
@@ -1733,9 +1733,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-static {v1}, Lfa/a;->r(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v1}, Lfa/a;->r(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     add-int/lit8 v3, v3, 0x1
 
@@ -1747,7 +1747,7 @@
     return-void
 .end method
 
-.method public static q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1765,30 +1765,30 @@
     move v1, v0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v2
 
     if-ge v1, v2, :cond_2
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v3
 
     if-eqz v3, :cond_1
 
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
 
     if-eqz v3, :cond_1
 
     :try_start_0
-    check-cast v2, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     move-result-object v3
 
@@ -1797,7 +1797,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-virtual {v2, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->onGuiStart(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v2, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->onGuiStart(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -1819,23 +1819,23 @@
 
     :goto_2
     :try_start_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v2
 
     if-ge v1, v2, :cond_4
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
 
     move-result v3
 
     if-eqz v3, :cond_3
 
-    invoke-static {v2, p1}, Lfa/a;->q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v2, p1}, Lfa/a;->q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -1857,30 +1857,30 @@
 
     :cond_4
     :goto_5
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v1
 
     if-ge v0, v1, :cond_8
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v2
 
     if-eqz v2, :cond_7
 
-    instance-of v2, v1, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+    instance-of v2, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
 
     if-eqz v2, :cond_6
 
     :try_start_2
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     move-result-object v2
 
@@ -1889,7 +1889,7 @@
     goto :goto_6
 
     :cond_5
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->onGuiEnd(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->onGuiEnd(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -1903,14 +1903,14 @@
     goto :goto_6
 
     :cond_6
-    instance-of v2, v1, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    instance-of v2, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
     if-eqz v2, :cond_7
 
     :try_start_3
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->postRender(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->postRender(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_3
     .catch Ljava/lang/Exception; {:try_start_3 .. :try_end_3} :catch_3
 
@@ -1931,7 +1931,7 @@
     return-void
 .end method
 
-.method public static r(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static r(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1942,23 +1942,23 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-static {v0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v1
 
@@ -1967,17 +1967,17 @@
     :goto_0
     if-ge v2, v1, :cond_1
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isHierarchyActive()Z
 
     move-result v4
 
     if-eqz v4, :cond_0
 
-    invoke-static {v3, p0}, Lfa/a;->s(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v3, p0}, Lfa/a;->s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     :cond_0
     add-int/lit8 v2, v2, 0x1
@@ -1988,7 +1988,7 @@
     return-void
 .end method
 
-.method public static s(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2006,30 +2006,30 @@
     move v1, v0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v2
 
     if-ge v1, v2, :cond_1
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v3
 
     if-eqz v3, :cond_0
 
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;
 
     if-eqz v3, :cond_0
 
     :try_start_0
-    check-cast v2, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->afterTouchUpdate()V
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->afterTouchUpdate()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -2049,23 +2049,23 @@
     :cond_1
     :goto_2
     :try_start_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v1
 
     if-ge v0, v1, :cond_3
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
 
     move-result v2
 
     if-eqz v2, :cond_2
 
-    invoke-static {v1, p1}, Lfa/a;->s(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v1, p1}, Lfa/a;->s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -2089,7 +2089,7 @@
     return-void
 .end method
 
-.method public static t(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static t(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2107,32 +2107,32 @@
     move v1, v0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v2
 
     if-ge v1, v2, :cond_1
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v3
 
     if-eqz v3, :cond_0
 
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     if-eqz v3, :cond_0
 
     :try_start_0
-    check-cast v2, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     sget v3, Lfa/a;->f:I
 
-    invoke-virtual {v2, p1, v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->updateTouch(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;I)V
+    invoke-virtual {v2, p1, v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->updateTouch(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;I)V
 
     sget v2, Lfa/a;->f:I
 
@@ -2158,23 +2158,23 @@
     :cond_1
     :goto_2
     :try_start_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v1
 
     if-ge v0, v1, :cond_3
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
 
     move-result v2
 
     if-eqz v2, :cond_2
 
-    invoke-static {v1, p1}, Lfa/a;->t(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-static {v1, p1}, Lfa/a;->t(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -2198,7 +2198,7 @@
     return-void
 .end method
 
-.method public static u(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public static u(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2227,7 +2227,7 @@
     const/4 v0, 0x0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isDrawToScreen()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isDrawToScreen()Z
 
     move-result v1
 
@@ -2247,13 +2247,13 @@
     :cond_2
     if-eqz v1, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->allowScreenDraw()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->allowScreenDraw()Z
 
     move-result v1
 
     if-eqz v1, :cond_3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getImageToScreen()Loc/b;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getImageToScreen()Loc/b;
 
     move-result-object p0
 

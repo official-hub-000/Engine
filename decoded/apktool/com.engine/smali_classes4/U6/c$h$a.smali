@@ -63,7 +63,7 @@
 
     iget v1, p0, LU6/c$h$a;->b:I
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->addError(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->addError(I)V
 
     return-void
 .end method

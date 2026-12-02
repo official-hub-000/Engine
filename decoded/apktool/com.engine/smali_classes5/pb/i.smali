@@ -59,10 +59,10 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;",
             "Lpb/h;",
             ")Z"
@@ -86,7 +86,7 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     iget-object v4, p0, Lpb/i;->a:Ljava/lang/Class;
 
@@ -123,7 +123,7 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     iget-object v2, p0, Lpb/i;->a:Ljava/lang/Class;
 
@@ -152,9 +152,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-interface {p3, p1}, Lpb/h;->c(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
+    invoke-interface {p3, p1}, Lpb/h;->c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
 
     move-result p1
 
@@ -185,11 +185,11 @@
 
     invoke-virtual {p2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-interface {p3}, Lpb/h;->a()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {p3}, Lpb/h;->a()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->W0()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->W0()Ljava/lang/String;
 
     move-result-object v1
 
@@ -243,7 +243,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;)Z"
         }
     .end annotation
@@ -263,7 +263,7 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     iget-object v3, p0, Lpb/i;->a:Ljava/lang/Class;
 
@@ -290,7 +290,7 @@
     return v0
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

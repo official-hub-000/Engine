@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain$S;
+.implements Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain$S;
 
 
 # annotations
@@ -94,7 +94,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     iget-object v0, p0, LD5/c$c$b;->b:LD5/c$c;
 

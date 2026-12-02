@@ -124,7 +124,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Utils/d;->b(Ljava/util/Date;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/d;->b(Ljava/util/Date;)Ljava/lang/String;
 
     move-result-object v0
     :try_end_0

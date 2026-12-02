@@ -69,7 +69,7 @@
 
     iget-object v1, p0, Lrd/a$a;->b:Ljava/lang/String;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -283,7 +283,7 @@
 
     iget-object v2, p0, Lrd/a$a;->b:Ljava/lang/String;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 

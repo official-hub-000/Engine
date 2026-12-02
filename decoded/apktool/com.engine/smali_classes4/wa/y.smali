@@ -103,7 +103,7 @@
 
     invoke-direct {v1}, Lwa/y$a;-><init>()V
 
-    const-class v2, Lcom/engine/Engines/Engine/Vector/Vector2;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     invoke-static {v2, v0, v1}, Lwa/y;->f(Ljava/lang/Class;Lwa/y$j;Lwa/y$i;)V
 
@@ -115,7 +115,7 @@
 
     invoke-direct {v1}, Lwa/y$b;-><init>()V
 
-    const-class v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     invoke-static {v2, v0, v1}, Lwa/y;->f(Ljava/lang/Class;Lwa/y$j;Lwa/y$i;)V
 
@@ -127,7 +127,7 @@
 
     invoke-direct {v1}, Lwa/y$c;-><init>()V
 
-    const-class v2, Lcom/engine/Engines/Engine/Vector/Vector4;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     invoke-static {v2, v0, v1}, Lwa/y;->f(Ljava/lang/Class;Lwa/y$j;Lwa/y$i;)V
 
@@ -139,7 +139,7 @@
 
     invoke-direct {v1}, Lwa/y$d;-><init>()V
 
-    const-class v2, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     invoke-static {v2, v0, v1}, Lwa/y;->f(Ljava/lang/Class;Lwa/y$j;Lwa/y$i;)V
 
@@ -151,7 +151,7 @@
 
     invoke-direct {v1}, Lwa/y$e;-><init>()V
 
-    const-class v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-static {v2, v0, v1}, Lwa/y;->f(Ljava/lang/Class;Lwa/y$j;Lwa/y$i;)V
 

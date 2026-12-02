@@ -27,7 +27,7 @@
     .end annotation
 .end field
 
-.field public final c:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
+.field public final c:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
 
 
 # direct methods
@@ -48,11 +48,11 @@
 
     iput-object v0, p0, Lc6/a;->b:Ljava/util/Map;
 
-    new-instance v0, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
+    new-instance v0, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
 
-    invoke-direct {v0}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;-><init>()V
 
-    iput-object v0, p0, Lc6/a;->c:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
+    iput-object v0, p0, Lc6/a;->c:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
 
     return-void
 .end method
@@ -113,13 +113,13 @@
 
     invoke-interface {v0, p1, p2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v0, p0, Lc6/a;->c:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
+    iget-object v0, p0, Lc6/a;->c:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
 
-    new-instance v1, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
+    new-instance v1, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
 
-    invoke-direct {v1, p1, p2}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, p1, p2}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->a(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->a(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;)V
 
     return-void
 .end method

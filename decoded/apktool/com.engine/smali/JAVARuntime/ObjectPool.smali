@@ -17,16 +17,16 @@
     .locals 1
 
     .line 2
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/PoolComponent;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
+    invoke-direct {p0, v0}, LJAVARuntime/PoolComponent;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -41,7 +41,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/PoolComponent;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
+    invoke-direct {p0, p1}, LJAVARuntime/PoolComponent;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
 
     return-void
 .end method

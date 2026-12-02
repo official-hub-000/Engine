@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LL4/a;->i(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FFLL4/a$f;)V
+    value = LL4/a;->i(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FFLL4/a$f;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -32,13 +32,13 @@
 
 .field public final synthetic h:Landroid/graphics/Rect;
 
-.field public final synthetic i:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.field public final synthetic i:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
 .field public final synthetic j:LL4/a$f;
 
 
 # direct methods
-.method public constructor <init>(Landroid/graphics/Rect;LL4/a$e;IFIFLandroid/graphics/Rect;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$f;)V
+.method public constructor <init>(Landroid/graphics/Rect;LL4/a$e;IFIFLandroid/graphics/Rect;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$f;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -85,7 +85,7 @@
 
     iput-object p7, p0, LL4/a$c;->h:Landroid/graphics/Rect;
 
-    iput-object p8, p0, LL4/a$c;->i:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iput-object p8, p0, LL4/a$c;->i:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     iput-object p9, p0, LL4/a$c;->j:LL4/a$f;
 
@@ -300,13 +300,13 @@
 
     sub-float/2addr v1, v3
 
-    new-instance v3, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    new-instance v3, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     iget v5, p0, LL4/a$c;->e:F
 
     iget v7, p0, LL4/a$c;->g:F
 
-    invoke-direct {v3, v0, v1, v5, v7}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;-><init>(FFFF)V
+    invoke-direct {v3, v0, v1, v5, v7}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;-><init>(FFFF)V
 
     iget-object v0, p0, LL4/a$c;->c:LL4/a$e;
 
@@ -327,29 +327,29 @@
     goto :goto_3
 
     :cond_4
-    invoke-virtual {v3, v6, v6, v6, v1}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->L0(ZZZZ)V
+    invoke-virtual {v3, v6, v6, v6, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->L0(ZZZZ)V
 
     goto :goto_3
 
     :cond_5
-    invoke-virtual {v3, v6, v6, v1, v6}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->L0(ZZZZ)V
+    invoke-virtual {v3, v6, v6, v1, v6}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->L0(ZZZZ)V
 
     :goto_3
-    iget-object v0, p0, LL4/a$c;->i:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LL4/a$c;->i:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v3, v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->g(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {v3, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->g(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0, v3}, Lcom/engine/Activities/Editor/Interface/PanelsController;->t(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-virtual {v0, v3}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->t(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
     iget-object v0, p0, LL4/a$c;->j:LL4/a$f;
 
     if-eqz v0, :cond_6
 
-    invoke-interface {v0, v3}, LL4/a$f;->a(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-interface {v0, v3}, LL4/a$f;->a(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
     :cond_6
     return-void

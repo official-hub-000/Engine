@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Lwa/y$i<",
-        "Lcom/engine/Engines/Engine/Vector/Vector3;",
+        "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
         ">;"
     }
 .end annotation
@@ -48,14 +48,14 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p0, p1}, Lwa/y$b;->b(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p0, p1}, Lwa/y$b;->b(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -68,7 +68,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method

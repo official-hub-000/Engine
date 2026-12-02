@@ -197,7 +197,7 @@
 
     move-result-object v0
 
-    invoke-virtual {v0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v3
 
@@ -213,7 +213,7 @@
 
     iget-object v7, p0, Lorg/ITsMagic/Atlas/b$b;->b:Lorg/ITsMagic/Atlas/c$b;
 
-    invoke-static/range {v2 .. v7}, Lorg/ITsMagic/Atlas/b;->c(LGb/p;Lcom/engine/Engines/Engine/Texture/ColorTexture;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/util/concurrent/atomic/AtomicReference;Lorg/ITsMagic/Atlas/c$b;)V
+    invoke-static/range {v2 .. v7}, Lorg/ITsMagic/Atlas/b;->c(LGb/p;Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/util/concurrent/atomic/AtomicReference;Lorg/ITsMagic/Atlas/c$b;)V
 
     return-void
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/p$f$k;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$k;
 
 
 # annotations
@@ -133,9 +133,9 @@
 
     new-instance p2, Landroid/text/SpannableString;
 
-    sget-object p3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->THIS_EMAIL_CORRECT:LKc/b;
+    sget-object p3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->THIS_EMAIL_CORRECT:LKc/b;
 
-    invoke-static {p3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p3
 

@@ -47,7 +47,7 @@
 
     iget-object v0, p0, LN5/j$f;->b:LN5/j;
 
-    invoke-static {v0}, LN5/j;->s1(LN5/j;)Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-static {v0}, LN5/j;->s1(LN5/j;)Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object v0
 
@@ -57,7 +57,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->H(Landroid/graphics/Bitmap;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->H(Landroid/graphics/Bitmap;)V
 
     iget-object v0, p0, LN5/j$f;->b:LN5/j;
 
@@ -65,7 +65,7 @@
 
     invoke-direct {v1, p0}, LN5/j$f$a;-><init>(LN5/j$f;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->S0(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->S0(Ljava/lang/Runnable;)V
 
     return-void
 .end method

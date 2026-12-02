@@ -10,11 +10,11 @@
 
 .field public o:Z
 
-.field public p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.field public p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-.field public q:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.field public q:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-.field public r:Lcom/engine/Engines/Engine/Texture/Data/a;
+.field public r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
 
 # direct methods
@@ -100,7 +100,7 @@
     throw p1
 .end method
 
-.method public constructor <init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+.method public constructor <init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -131,12 +131,12 @@
     if-eqz v0, :cond_1
 
     .line 12
-    iput-object p2, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-eqz p2, :cond_0
 
     .line 13
-    iput-object p2, p0, LGb/g;->q:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->q:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_0
     const/4 p2, 0x1
@@ -193,7 +193,7 @@
     throw p1
 .end method
 
-.method public constructor <init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+.method public constructor <init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -228,12 +228,12 @@
     if-eqz v0, :cond_2
 
     .line 22
-    iput-object p2, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-eqz p2, :cond_0
 
     .line 23
-    iput-object p2, p0, LGb/g;->q:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->q:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_0
     const/4 p2, 0x1
@@ -429,7 +429,7 @@
     throw p1
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -454,12 +454,12 @@
     iput-object p1, p0, LGb/g;->m:Ljava/lang/String;
 
     .line 39
-    iput-object p2, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-eqz p2, :cond_0
 
     .line 40
-    iput-object p2, p0, LGb/g;->q:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->q:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_0
     if-eqz p1, :cond_1
@@ -489,7 +489,7 @@
     throw p1
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -516,12 +516,12 @@
     iput-object p1, p0, LGb/g;->m:Ljava/lang/String;
 
     .line 47
-    iput-object p2, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-eqz p2, :cond_0
 
     .line 48
-    iput-object p2, p0, LGb/g;->q:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->q:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_0
     if-eqz p1, :cond_1
@@ -549,7 +549,7 @@
     throw p1
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -578,12 +578,12 @@
     iput-object p1, p0, LGb/g;->m:Ljava/lang/String;
 
     .line 55
-    iput-object p2, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-eqz p2, :cond_0
 
     .line 56
-    iput-object p2, p0, LGb/g;->q:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p2, p0, LGb/g;->q:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_0
     if-eqz p1, :cond_2
@@ -684,18 +684,18 @@
     return-object p0
 .end method
 
-.method public static synthetic E0(LGb/g;)Lcom/engine/Engines/Engine/Texture/Data/a;
+.method public static synthetic E0(LGb/g;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
     .locals 0
 
-    iget-object p0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object p0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     return-object p0
 .end method
 
-.method public static synthetic F0(LGb/g;Lcom/engine/Engines/Engine/Texture/Data/a;)Lcom/engine/Engines/Engine/Texture/Data/a;
+.method public static synthetic F0(LGb/g;Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
     .locals 0
 
-    iput-object p1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object p1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     return-object p1
 .end method
@@ -735,9 +735,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->J(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->J(II)F
 
     move-result p1
 
@@ -755,9 +755,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Texture/Data/a;->j0(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->j0(Z)V
 
     return-void
 .end method
@@ -777,9 +777,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->K(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->K(II)F
 
     move-result p1
 
@@ -789,22 +789,22 @@
 .method public D()J
     .locals 2
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->L()J
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->L()J
 
     move-result-wide v0
 
     return-wide v0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string v1, "Texture not renderable"
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -824,9 +824,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->M(II)I
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->M(II)I
 
     move-result p1
 
@@ -848,9 +848,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->N(II)I
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->N(II)I
 
     move-result p1
 
@@ -872,28 +872,28 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->O(II)I
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->O(II)I
 
     move-result p1
 
     return p1
 .end method
 
-.method public G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.method public G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
     .locals 3
 
-    iget-object v0, p0, LGb/g;->q:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, LGb/g;->q:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-eqz v0, :cond_0
 
-    iput-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     return-object v0
 
     :cond_0
-    iget-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-nez v0, :cond_1
 
@@ -905,25 +905,25 @@
 
     iget-boolean v2, p0, LGb/g;->o:Z
 
-    invoke-static {v0, v1, v2}, LLb/b;->n(Ljava/lang/String;Landroid/content/Context;Z)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v0, v1, v2}, LLb/b;->n(Ljava/lang/String;Landroid/content/Context;Z)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
-    iput-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_1
-    iget-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-nez v0, :cond_2
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
-    iput-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_2
-    iget-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     return-object v0
 .end method
@@ -943,9 +943,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->P(II)I
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->P(II)I
 
     move-result p1
 
@@ -962,25 +962,25 @@
     return-object v0
 .end method
 
-.method public I()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+.method public I()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
     .locals 2
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->Q()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->Q()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object v0
 
     return-object v0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string v1, "Texture is not loaded"
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -1017,7 +1017,7 @@
     if-nez v0, :cond_1
 
     :cond_0
-    invoke-virtual {p0}, LGb/g;->L0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->L0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     :cond_1
     iget-object v0, p0, LGb/g;->n:Ljava/lang/String;
@@ -1045,9 +1045,9 @@
 
     iput-object v0, p0, LGb/g;->n:Ljava/lang/String;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_3
 
@@ -1066,14 +1066,14 @@
     :goto_0
     const/4 v0, 0x0
 
-    iput-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     :cond_3
     sget-object v0, LGb/g$d;->a:[I
 
-    iget-object v1, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v1, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->k()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->k()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object v1
 
@@ -1105,7 +1105,7 @@
 
     iget-object v1, p0, LGb/g;->m:Ljava/lang/String;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
@@ -1113,11 +1113,11 @@
 
     move-result-object v3
 
-    invoke-static {v0, v1, p1, v2, v3}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->T0(Landroid/content/Context;Ljava/lang/String;ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    invoke-static {v0, v1, p1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->T0(Landroid/content/Context;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     move-result-object p1
 
-    iput-object p1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object p1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     goto/16 :goto_1
 
@@ -1128,7 +1128,7 @@
 
     iget-object v1, p0, LGb/g;->m:Ljava/lang/String;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
@@ -1136,11 +1136,11 @@
 
     move-result-object v3
 
-    invoke-static {v0, v1, p1, v2, v3}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->V0(Landroid/content/Context;Ljava/lang/String;ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    invoke-static {v0, v1, p1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->V0(Landroid/content/Context;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     move-result-object p1
 
-    iput-object p1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object p1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     goto/16 :goto_1
 
@@ -1155,9 +1155,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v1, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->k()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->k()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object v1
 
@@ -1182,7 +1182,7 @@
 
     iget-object v1, p0, LGb/g;->m:Ljava/lang/String;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
@@ -1190,11 +1190,11 @@
 
     move-result-object v3
 
-    invoke-static {v0, v1, p1, v2, v3}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGBA8;->a1(Landroid/content/Context;Ljava/lang/String;ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGBA8;
+    invoke-static {v0, v1, p1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGBA8;->a1(Landroid/content/Context;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGBA8;
 
     move-result-object p1
 
-    iput-object p1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object p1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     goto :goto_1
 
@@ -1205,7 +1205,7 @@
 
     iget-object v1, p0, LGb/g;->m:Ljava/lang/String;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
@@ -1213,11 +1213,11 @@
 
     move-result-object v3
 
-    invoke-static {v0, v1, p1, v2, v3}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGBA8;->c1(Landroid/content/Context;Ljava/lang/String;ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGBA8;
+    invoke-static {v0, v1, p1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGBA8;->c1(Landroid/content/Context;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGBA8;
 
     move-result-object p1
 
-    iput-object p1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object p1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     goto :goto_1
 
@@ -1232,7 +1232,7 @@
 
     iget-object v1, p0, LGb/g;->m:Ljava/lang/String;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
@@ -1240,11 +1240,11 @@
 
     move-result-object v3
 
-    invoke-static {v0, v1, p1, v2, v3}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;->P0(Landroid/content/Context;Ljava/lang/String;ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;
+    invoke-static {v0, v1, p1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;->P0(Landroid/content/Context;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;
 
     move-result-object p1
 
-    iput-object p1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object p1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     goto :goto_1
 
@@ -1255,7 +1255,7 @@
 
     iget-object v1, p0, LGb/g;->m:Ljava/lang/String;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
@@ -1263,21 +1263,21 @@
 
     move-result-object v3
 
-    invoke-static {v0, v1, p1, v2, v3}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;->R0(Landroid/content/Context;Ljava/lang/String;ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR8;
+    invoke-static {v0, v1, p1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;->R0(Landroid/content/Context;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Ljava/lang/Runnable;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR8;
 
     move-result-object p1
 
-    iput-object p1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object p1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     :cond_a
     :goto_1
     return-void
 .end method
 
-.method public J()Lcom/engine/Engines/Engine/Texture/Data/a;
+.method public J()Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
     .locals 1
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     return-object v0
 .end method
@@ -1314,7 +1314,7 @@
     throw p1
 .end method
 
-.method public L(IIIILcom/engine/Engines/Engine/Texture/Data/a$b;)V
+.method public L(IIIILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1333,7 +1333,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
@@ -1347,7 +1347,7 @@
 
     move-object v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Texture/Data/a;->m0(IIIILcom/engine/Engines/Engine/Texture/Data/a$b;)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->m0(IIIILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;)V
 
     return-void
 
@@ -1361,23 +1361,23 @@
     throw p1
 .end method
 
-.method public L0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.method public L0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
     .locals 1
 
-    iget-object v0, p0, LGb/g;->q:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, LGb/g;->q:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     if-eqz v0, :cond_0
 
-    iput-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     return-object v0
 
     :cond_0
     const/4 v0, 0x0
 
-    iput-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
@@ -1389,9 +1389,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, LGb/g;->p:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LGb/g;->p:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     iput-object v0, p0, LGb/g;->n:Ljava/lang/String;
 
@@ -1405,13 +1405,13 @@
 .method public N()Z
     .locals 1
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->w()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->w()Z
 
     move-result v0
 
@@ -1426,7 +1426,7 @@
 .method public final N0()V
     .locals 2
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
@@ -1447,9 +1447,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->S()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->S()Z
 
     move-result v0
 
@@ -1459,11 +1459,11 @@
 .method public U()Z
     .locals 1
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->T()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->T()Z
 
     move-result v0
 
@@ -1483,9 +1483,9 @@
 .method public V()Z
     .locals 1
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->U()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->U()Z
 
     move-result v0
 
@@ -1495,11 +1495,11 @@
 .method public W()Z
     .locals 1
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->V()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->V()Z
 
     move-result v0
 
@@ -1519,7 +1519,7 @@
 .method public a0()Z
     .locals 1
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-nez v0, :cond_0
 
@@ -1528,7 +1528,7 @@
     return v0
 
     :cond_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->W()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->W()Z
 
     move-result v0
 
@@ -1542,7 +1542,7 @@
 
     invoke-virtual {p0, v0}, LGb/g;->I0(Z)V
 
-    iget-object v1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v1, :cond_1
 
@@ -1554,13 +1554,13 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     invoke-virtual {p0}, LGb/g;->H0()Ljava/lang/Runnable;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Texture/Data/a;->B(Ljava/lang/Runnable;)Z
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->B(Ljava/lang/Runnable;)Z
 
     goto :goto_0
 
@@ -1575,11 +1575,11 @@
     return-void
 
     :cond_1
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string v1, "Can\'t apply a unloaded texture"
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -1587,7 +1587,7 @@
 .method public destroyImmediate()V
     .locals 1
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
@@ -1626,11 +1626,11 @@
 
     invoke-virtual {p0, v0}, LGb/g;->I0(Z)V
 
-    iget-object v1, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v1, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {p1}, LGb/p;->J()Lcom/engine/Engines/Engine/Texture/Data/a;
+    invoke-virtual {p1}, LGb/p;->J()Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     move-result-object v2
 
@@ -1642,16 +1642,16 @@
 
     move v6, p5
 
-    invoke-virtual/range {v1 .. v6}, Lcom/engine/Engines/Engine/Texture/Data/a;->X(Lcom/engine/Engines/Engine/Texture/Data/a;IIII)V
+    invoke-virtual/range {v1 .. v6}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->X(Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;IIII)V
 
     return-void
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string p2, "Can\'t paint a unloaded texture"
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 
@@ -1678,9 +1678,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->getHeight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->getHeight()I
 
     move-result v0
 
@@ -1692,9 +1692,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->getWidth()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->getWidth()I
 
     move-result v0
 
@@ -1716,16 +1716,16 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string p2, "Can\'t resize textures loaded from a file, copy pixels to a new resized texture"
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
 
-.method public k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1742,9 +1742,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->c0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->c0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -1766,9 +1766,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->d0(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->d0(IIF)V
 
     return-void
 .end method
@@ -1790,9 +1790,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->f0(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->f0(IIF)V
 
     return-void
 .end method
@@ -1814,9 +1814,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->h0(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->h0(IIF)V
 
     return-void
 .end method
@@ -1838,9 +1838,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->k0(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->k0(IIF)V
 
     return-void
 .end method
@@ -1866,7 +1866,7 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     move v1, p1
 
@@ -1878,7 +1878,7 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Texture/Data/a;->Y(IIFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->Y(IIFFF)V
 
     return-void
 .end method
@@ -1906,7 +1906,7 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     move v1, p1
 
@@ -1920,12 +1920,12 @@
 
     move v6, p6
 
-    invoke-virtual/range {v0 .. v6}, Lcom/engine/Engines/Engine/Texture/Data/a;->Z(IIFFFF)V
+    invoke-virtual/range {v0 .. v6}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->Z(IIFFFF)V
 
     return-void
 .end method
 
-.method public t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+.method public t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1946,28 +1946,28 @@
 
     if-nez v0, :cond_1
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->V()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->V()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->C(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->C(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
 
     return-void
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string p2, "Texture not renderable"
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 
@@ -2005,14 +2005,14 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->e0(III)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->e0(III)V
 
     return-void
 .end method
 
-.method public u(Ljava/io/File;ILcom/engine/Engines/Engine/Texture/Data/a$a;)V
+.method public u(Ljava/io/File;ILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2027,20 +2027,20 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->D(Ljava/io/File;ILcom/engine/Engines/Engine/Texture/Data/a$a;)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->D(Ljava/io/File;ILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;)V
 
     return-void
 
     :cond_0
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;
 
     const-string p2, "Texture not loaded yet!"
 
-    invoke-direct {p1, p2}, Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
+    invoke-direct {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/UnsupportedTextureOperation;-><init>(Ljava/lang/String;)V
 
     throw p1
 .end method
@@ -2062,14 +2062,14 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->g0(III)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->g0(III)V
 
     return-void
 .end method
 
-.method public v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2084,9 +2084,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->E(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->E(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
@@ -2110,14 +2110,14 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->i0(III)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->i0(III)V
 
     return-void
 .end method
 
-.method public w(IILcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public w(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2134,9 +2134,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->F(IILcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->F(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
@@ -2160,21 +2160,21 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->l0(III)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->l0(III)V
 
     return-void
 .end method
 
-.method public x()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+.method public x()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
     .locals 1
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->G()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->G()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
 
     move-result-object v0
 
@@ -2207,7 +2207,7 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     move v1, p1
 
@@ -2219,7 +2219,7 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/Texture/Data/a;->a0(IIIII)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->a0(IIIII)V
 
     return-void
 .end method
@@ -2239,9 +2239,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->H(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->H(II)F
 
     move-result p1
 
@@ -2271,7 +2271,7 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     move v1, p1
 
@@ -2285,7 +2285,7 @@
 
     move v6, p6
 
-    invoke-virtual/range {v0 .. v6}, Lcom/engine/Engines/Engine/Texture/Data/a;->b0(IIIIII)V
+    invoke-virtual/range {v0 .. v6}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->b0(IIIIII)V
 
     return-void
 .end method
@@ -2305,9 +2305,9 @@
 
     invoke-virtual {p0}, LGb/g;->N0()V
 
-    iget-object v0, p0, LGb/g;->r:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/g;->r:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->I(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->I(II)F
 
     move-result p1
 
@@ -2325,13 +2325,13 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r0(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r0(Z)V
 
     :cond_0
     return-void

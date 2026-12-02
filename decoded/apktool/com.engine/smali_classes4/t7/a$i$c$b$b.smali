@@ -55,7 +55,7 @@
 
     const-string v0, "EDITOR_TOP_BAR_WORLD_SETTINGS_BUTTON"
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     const/16 v0, 0x17c
 
@@ -77,7 +77,7 @@
 
     sget-object v3, LL4/a$e;->Right:LL4/a$e;
 
-    invoke-static {p1, v2, v3, v1, v0}, LL4/a;->g(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1, v2, v3, v1, v0}, LL4/a;->g(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

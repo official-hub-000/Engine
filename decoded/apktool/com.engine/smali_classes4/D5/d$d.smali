@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LD5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LD5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -57,37 +57,37 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INTENSITY:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INTENSITY:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p1
 
     iget-object p2, p0, LD5/d$d;->a:LD5/d;
 
-    invoke-static {p2}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {p2}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object p2
 
-    iget p2, p2, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushIntensity:F
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushIntensity:F
 
     iget-object p3, p0, LD5/d$d;->a:LD5/d;
 
-    invoke-static {p3}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {p3}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object p3
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getBrushIntensityMinSliderValue()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getBrushIntensityMinSliderValue()F
 
     move-result p3
 
     iget-object v0, p0, LD5/d$d;->a:LD5/d;
 
-    invoke-static {v0}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getBrushIntensityMaxSliderValue()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getBrushIntensityMaxSliderValue()F
 
     move-result v0
 

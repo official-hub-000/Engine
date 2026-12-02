@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract a()Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public abstract a()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 .end method
 
 .method public abstract b()Ljava/lang/Class;
@@ -13,7 +13,7 @@
             "()",
             "Ljava/lang/Class<",
             "+",
-            "Lcom/engine/Engines/Engine/NoCode/NoCodeNode;",
+            "Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;",
             ">;"
         }
     .end annotation
@@ -22,7 +22,7 @@
 .method public abstract c()Ljava/lang/String;
 .end method
 
-.method public abstract d(Lcom/google/gson/JsonObject;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public abstract d(Lcom/google/gson/JsonObject;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

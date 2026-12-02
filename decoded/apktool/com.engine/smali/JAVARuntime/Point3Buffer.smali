@@ -35,7 +35,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
     new-instance v0, LEc/n;
@@ -65,7 +65,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/Point3Buffer;->buffer:LEc/n;
@@ -91,7 +91,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     if-eqz p1, :cond_1
 
@@ -107,9 +107,9 @@
     .line 13
     new-instance v0, LEc/n;
 
-    iget-object p1, p1, LJAVARuntime/NativeIntBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeIntBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-direct {v0, p1}, LEc/n;-><init>(Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-direct {v0, p1}, LEc/n;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     iput-object v0, p0, LJAVARuntime/Point3Buffer;->buffer:LEc/n;
 
@@ -154,7 +154,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -236,11 +236,11 @@
 
     iget-object v0, p0, LJAVARuntime/Point3Buffer;->buffer:LEc/n;
 
-    invoke-virtual {v0}, LEc/n;->g()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v0}, LEc/n;->g()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->q0()LJAVARuntime/NativeIntBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->q0()LJAVARuntime/NativeIntBuffer;
 
     move-result-object v0
 

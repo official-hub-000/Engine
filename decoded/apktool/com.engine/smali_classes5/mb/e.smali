@@ -10,7 +10,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;"
         }
     .end annotation
@@ -91,7 +91,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;F)V"
         }
     .end annotation
@@ -134,7 +134,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;ZF)V"
         }
     .end annotation
@@ -198,7 +198,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;"
         }
     .end annotation
@@ -255,10 +255,10 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;)",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;"
         }
     .end annotation
@@ -310,17 +310,17 @@
 
     if-ge v1, v2, :cond_0
 
-    invoke-virtual {p0, v1}, Lmb/c;->k(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p0, v1}, Lmb/c;->k(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v2
 
     add-int/lit8 v1, v1, 0x1
 
-    invoke-virtual {p0, v1}, Lmb/c;->k(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p0, v1}, Lmb/c;->k(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v3
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/Vector/Vector2;->Q(Lcom/engine/Engines/Engine/Vector/Vector2;)F
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->Q(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)F
 
     move-result v2
 

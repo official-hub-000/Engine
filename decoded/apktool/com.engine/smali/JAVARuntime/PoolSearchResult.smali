@@ -71,11 +71,11 @@
 
     iget-object v0, p0, LJAVARuntime/PoolSearchResult;->instance:LB9/d;
 
-    invoke-virtual {v0}, LB9/d;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v0}, LB9/d;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
 
     move-result-object v0
 

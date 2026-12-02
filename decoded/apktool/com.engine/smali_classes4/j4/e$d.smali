@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/World/a$k;
+.implements Lcom/itsmagic/engine/Engines/Engine/World/a$k;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lj4/e;->f(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;ZLj4/e$e;)V
+    value = Lj4/e;->f(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;ZLj4/e$e;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -48,7 +48,7 @@
 
 
 # virtual methods
-.method public onFailed()Lcom/engine/Engines/Engine/World/World;
+.method public onFailed()Lcom/itsmagic/engine/Engines/Engine/World/World;
     .locals 2
 
     new-instance v0, Ljava/lang/StringBuilder;

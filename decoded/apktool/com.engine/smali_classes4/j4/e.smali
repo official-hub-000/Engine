@@ -60,7 +60,7 @@
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;Lj4/e$e;)V
+.method public static a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;Lj4/e$e;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -142,7 +142,7 @@
     goto/16 :goto_1
 
     :cond_1
-    invoke-static {p0, p1, v3, p3}, Lj4/e;->a(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;Lj4/e$e;)V
+    invoke-static {p0, p1, v3, p3}, Lj4/e;->a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;Lj4/e$e;)V
 
     goto/16 :goto_1
 
@@ -185,7 +185,7 @@
 
     move-result-object v4
 
-    invoke-virtual {p1, v4}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, v4}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     if-eqz p3, :cond_3
 
@@ -196,15 +196,15 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Lcom/engine/Engines/Engine/World/World;->h(Ljava/lang/String;)Lcom/engine/Engines/Engine/World/World;
+    invoke-static {v4}, Lcom/itsmagic/engine/Engines/Engine/World/World;->h(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     move-result-object v4
 
     if-eqz v4, :cond_8
 
-    invoke-virtual {v4, p1}, Lcom/engine/Engines/Engine/World/World;->v(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-virtual {v4, p1}, Lcom/itsmagic/engine/Engines/Engine/World/World;->v(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
-    invoke-static {v4, v3, v0}, Lcom/engine/Engines/Engine/World/a;->T(Lcom/engine/Engines/Engine/World/World;Ljava/io/File;Landroid/content/Context;)Z
+    invoke-static {v4, v3, v0}, Lcom/itsmagic/engine/Engines/Engine/World/a;->T(Lcom/itsmagic/engine/Engines/Engine/World/World;Ljava/io/File;Landroid/content/Context;)Z
 
     move-result v3
 
@@ -222,7 +222,7 @@
 
     move-result-object v3
 
-    invoke-virtual {p1, v3}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     goto/16 :goto_1
 
@@ -257,7 +257,7 @@
 
     move-result-object v4
 
-    invoke-virtual {p1, v4}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, v4}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     if-eqz p3, :cond_5
 
@@ -270,15 +270,15 @@
 
     const/4 v5, 0x1
 
-    invoke-static {v4, v5, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->c0(Ljava/lang/String;ZZ)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v4, v5, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->c0(Ljava/lang/String;ZZ)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
     if-eqz v4, :cond_8
 
-    invoke-virtual {v4, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->reloadFilesPaths(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-virtual {v4, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->reloadFilesPaths(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->A1()Lcom/google/gson/JsonElement;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->A1()Lcom/google/gson/JsonElement;
 
     move-result-object v4
 
@@ -321,7 +321,7 @@
 
     move-result-object v4
 
-    invoke-virtual {p1, v4}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, v4}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     if-eqz p3, :cond_7
 
@@ -332,15 +332,15 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Lcom/engine/Engines/Engine/Material/Material;->z(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->z(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v4
 
     if-eqz v4, :cond_8
 
-    invoke-virtual {v4, p1}, Lcom/engine/Engines/Engine/Material/Material;->reloadFilesPaths(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-virtual {v4, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->reloadFilesPaths(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
-    invoke-virtual {v4, v0}, Lcom/engine/Engines/Engine/Material/Material;->g0(Landroid/content/Context;)Ljava/lang/String;
+    invoke-virtual {v4, v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->g0(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -412,7 +412,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v1
 
@@ -513,7 +513,7 @@
     return-void
 .end method
 
-.method public static f(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;ZLj4/e$e;)V
+.method public static f(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;ZLj4/e$e;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -538,7 +538,7 @@
 
     if-eqz p3, :cond_1
 
-    sget-object p3, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object p3, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-eqz p3, :cond_1
 
@@ -546,9 +546,9 @@
 
     invoke-direct {p3}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    iget-object v2, v2, Lcom/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
 
     invoke-virtual {p3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -556,9 +556,9 @@
 
     invoke-virtual {p3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v3, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    iget-object v3, v3, Lcom/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
+    iget-object v3, v3, Lcom/itsmagic/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
 
     invoke-virtual {p3, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -570,13 +570,13 @@
 
     move-result-object p3
 
-    invoke-virtual {p1, p3}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->f(Ljava/lang/String;)Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
+    invoke-virtual {p1, p3}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->f(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;
 
     move-result-object p3
 
     if-eqz p3, :cond_0
 
-    invoke-virtual {p3}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;->b()Ljava/lang/String;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDicFile;->b()Ljava/lang/String;
 
     move-result-object p3
 
@@ -587,9 +587,9 @@
     goto :goto_0
 
     :cond_0
-    sget-object p3, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object p3, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-virtual {p3, p1}, Lcom/engine/Engines/Engine/World/World;->v(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-virtual {p3, p1}, Lcom/itsmagic/engine/Engines/Engine/World/World;->v(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
     new-instance p3, Ljava/io/File;
 
@@ -599,17 +599,17 @@
 
     invoke-virtual {v3, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v4, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    iget-object v4, v4, Lcom/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v2, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    iget-object v2, v2, Lcom/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
 
     invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -619,13 +619,13 @@
 
     invoke-direct {p3, v2}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    sget-object v2, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
     move-result-object v3
 
-    invoke-static {v2, p3, v3}, Lcom/engine/Engines/Engine/World/a;->T(Lcom/engine/Engines/Engine/World/World;Ljava/io/File;Landroid/content/Context;)Z
+    invoke-static {v2, p3, v3}, Lcom/itsmagic/engine/Engines/Engine/World/a;->T(Lcom/itsmagic/engine/Engines/Engine/World/World;Ljava/io/File;Landroid/content/Context;)Z
 
     move-result p3
 
@@ -641,7 +641,7 @@
 
     move-result-object p3
 
-    invoke-virtual {p1, p3}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, p3}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     :cond_1
     const/4 p3, 0x0
@@ -697,7 +697,7 @@
 
     move-result-object v4
 
-    invoke-virtual {p1, v4}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, v4}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     if-eqz p4, :cond_2
 
@@ -708,19 +708,19 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Lcom/engine/Engines/Engine/World/World;->h(Ljava/lang/String;)Lcom/engine/Engines/Engine/World/World;
+    invoke-static {v4}, Lcom/itsmagic/engine/Engines/Engine/World/World;->h(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     move-result-object v4
 
     if-eqz v4, :cond_3
 
-    invoke-virtual {v4, p1}, Lcom/engine/Engines/Engine/World/World;->v(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-virtual {v4, p1}, Lcom/itsmagic/engine/Engines/Engine/World/World;->v(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
     move-result-object v7
 
-    invoke-static {v4, v3, v7}, Lcom/engine/Engines/Engine/World/a;->T(Lcom/engine/Engines/Engine/World/World;Ljava/io/File;Landroid/content/Context;)Z
+    invoke-static {v4, v3, v7}, Lcom/itsmagic/engine/Engines/Engine/World/a;->T(Lcom/itsmagic/engine/Engines/Engine/World/World;Ljava/io/File;Landroid/content/Context;)Z
 
     move-result v3
 
@@ -736,7 +736,7 @@
 
     move-result-object v3
 
-    invoke-virtual {p1, v3}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     :cond_3
     new-instance v3, Ljava/io/File;
@@ -783,7 +783,7 @@
 
     move-result-object v4
 
-    invoke-virtual {p1, v4}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, v4}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     if-eqz p4, :cond_4
 
@@ -794,19 +794,19 @@
 
     move-result-object v4
 
-    invoke-static {v4}, Lcom/engine/Engines/Engine/World/World;->h(Ljava/lang/String;)Lcom/engine/Engines/Engine/World/World;
+    invoke-static {v4}, Lcom/itsmagic/engine/Engines/Engine/World/World;->h(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     move-result-object v4
 
     if-eqz v4, :cond_5
 
-    invoke-virtual {v4, p1}, Lcom/engine/Engines/Engine/World/World;->v(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    invoke-virtual {v4, p1}, Lcom/itsmagic/engine/Engines/Engine/World/World;->v(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
     move-result-object v5
 
-    invoke-static {v4, v3, v5}, Lcom/engine/Engines/Engine/World/a;->T(Lcom/engine/Engines/Engine/World/World;Ljava/io/File;Landroid/content/Context;)Z
+    invoke-static {v4, v3, v5}, Lcom/itsmagic/engine/Engines/Engine/World/a;->T(Lcom/itsmagic/engine/Engines/Engine/World/World;Ljava/io/File;Landroid/content/Context;)Z
 
     move-result v3
 
@@ -822,10 +822,10 @@
 
     move-result-object v1
 
-    invoke-virtual {p1, v1}, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;->h(Ljava/lang/String;)V
 
     :cond_5
-    invoke-static {p0, p1, p2, p4}, Lj4/e;->a(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;Lj4/e$e;)V
+    invoke-static {p0, p1, p2, p4}, Lj4/e;->a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;Lj4/e$e;)V
 
     if-eqz p3, :cond_6
 
@@ -833,7 +833,7 @@
 
     invoke-direct {p0, v2}, Lj4/e$d;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v2, v0, p0}, Lcom/engine/Engines/Engine/World/a;->H(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {v2, v0, p0}, Lcom/itsmagic/engine/Engines/Engine/World/a;->H(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
 
     :cond_6
     return-void

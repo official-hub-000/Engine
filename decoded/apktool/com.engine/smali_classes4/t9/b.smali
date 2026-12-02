@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -28,7 +28,7 @@
     return-void
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 3
 
     new-instance v0, Ljava/lang/RuntimeException;
@@ -60,7 +60,7 @@
     throw v0
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -74,7 +74,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;LJAVARuntime/GizmoObject;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;LJAVARuntime/GizmoObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

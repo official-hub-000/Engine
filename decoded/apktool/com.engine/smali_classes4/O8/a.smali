@@ -12,7 +12,7 @@
 
 .field public d:Ljava/io/File;
 
-.field public e:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+.field public e:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
 .field public f:Ljava/lang/String;
 
@@ -70,7 +70,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;IJLjava/io/File;Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;)V
+.method public constructor <init>(Ljava/lang/String;IJLjava/io/File;Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -105,7 +105,7 @@
     iput-object p5, p0, LO8/a;->d:Ljava/io/File;
 
     .line 12
-    iput-object p6, p0, LO8/a;->e:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iput-object p6, p0, LO8/a;->e:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     return-void
 .end method
@@ -120,10 +120,10 @@
     return-object v0
 .end method
 
-.method public b()Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+.method public b()Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
     .locals 1
 
-    iget-object v0, p0, LO8/a;->e:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, LO8/a;->e:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     return-object v0
 .end method
@@ -168,7 +168,7 @@
     return-void
 .end method
 
-.method public g(Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;)V
+.method public g(Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -179,7 +179,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LO8/a;->e:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iput-object p1, p0, LO8/a;->e:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     return-void
 .end method

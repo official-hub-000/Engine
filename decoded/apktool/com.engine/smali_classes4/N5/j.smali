@@ -1,24 +1,24 @@
 .class public LN5/j;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
 # static fields
 .field public static final g0:Ljava/lang/String; = "GradientEditor"
 
-.field public static h0:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static h0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public static i0:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static i0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public static j0:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static j0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public static k0:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static k0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public static l0:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static l0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 
 # instance fields
-.field public W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+.field public W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
 .field public X:Landroid/graphics/Bitmap;
 
@@ -43,43 +43,43 @@
 .method static constructor <clinit>()V
     .locals 2
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const-string v1, "#10b178"
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
 
-    sput-object v0, LN5/j;->h0:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v0, LN5/j;->h0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(Ljava/lang/String;)V
 
-    sput-object v0, LN5/j;->i0:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v0, LN5/j;->i0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v1, 0x14
 
-    invoke-direct {v0, v1, v1, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v0, v1, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    sput-object v0, LN5/j;->j0:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v0, LN5/j;->j0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1, v1, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v0, v1, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    sput-object v0, LN5/j;->k0:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v0, LN5/j;->k0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v1, 0x1e
 
-    invoke-direct {v0, v1, v1, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v0, v1, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    sput-object v0, LN5/j;->l0:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v0, LN5/j;->l0:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -92,27 +92,27 @@
     .line 1
     const-string v1, "Gradient Editor"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 2
-    new-instance v0, Lcom/engine/Engines/Engine/Gradient/Gradient;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;-><init>()V
 
-    iput-object v0, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iput-object v0, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     .line 3
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->A()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->A()V
 
     const/4 v0, 0x0
 
     .line 4
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Gradient/Gradient;Lda/a$b;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Lda/a$b;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -130,7 +130,7 @@
     .line 5
     const-string v1, "Gradient Editor"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     .line 6
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -138,10 +138,10 @@
     const/4 v0, 0x0
 
     .line 7
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     .line 8
-    iput-object p1, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iput-object p1, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     .line 9
     iput-object p2, p0, LN5/j;->f0:Lda/a$b;
@@ -197,10 +197,10 @@
     return-object p0
 .end method
 
-.method public static synthetic s1(LN5/j;)Lcom/engine/Engines/Engine/Gradient/Gradient;
+.method public static synthetic s1(LN5/j;)Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
     .locals 0
 
-    iget-object p0, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object p0, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     return-object p0
 .end method
@@ -213,10 +213,10 @@
     return-void
 .end method
 
-.method public static synthetic u1(LN5/j;Lcom/engine/Engines/Engine/Gradient/Entry;)V
+.method public static synthetic u1(LN5/j;Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, LN5/j;->z1(Lcom/engine/Engines/Engine/Gradient/Entry;)V
+    invoke-virtual {p0, p1}, LN5/j;->z1(Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
 
     return-void
 .end method
@@ -250,7 +250,7 @@
 .method public A0()Landroid/view/View;
     .locals 4
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c00c3
 
@@ -266,11 +266,11 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
-    iget-object v1, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v1, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     if-nez v1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     return-object v0
 
@@ -368,16 +368,16 @@
     return-void
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 3
 
     new-instance v0, LN5/j;
 
-    iget-object v1, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v1, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     iget-object v2, p0, LN5/j;->f0:Lda/a$b;
 
-    invoke-direct {v0, v1, v2}, LN5/j;-><init>(Lcom/engine/Engines/Engine/Gradient/Gradient;Lda/a$b;)V
+    invoke-direct {v0, v1, v2}, LN5/j;-><init>(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Lda/a$b;)V
 
     return-object v0
 .end method
@@ -385,7 +385,7 @@
 .method public k1()V
     .locals 2
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
 
     iget-object v0, p0, LN5/j;->Z:Landroid/widget/FrameLayout;
 
@@ -442,17 +442,17 @@
 
     sub-int v8, v2, v0
 
-    iget-object v2, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v2, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Gradient/Gradient;->w()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->w()I
 
     move-result v2
 
     if-nez v2, :cond_1
 
-    iget-object v2, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v2, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Gradient/Gradient;->A()V
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->A()V
 
     :cond_1
     const/4 v2, 0x0
@@ -460,23 +460,23 @@
     move v9, v2
 
     :goto_0
-    iget-object v2, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v2, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Gradient/Gradient;->w()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->w()I
 
     move-result v2
 
     if-ge v9, v2, :cond_2
 
-    iget-object v2, p0, LN5/j;->W:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v2, p0, LN5/j;->W:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v2, v9}, Lcom/engine/Engines/Engine/Gradient/Gradient;->v(I)Lcom/engine/Engines/Engine/Gradient/Entry;
+    invoke-virtual {v2, v9}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->v(I)Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
     move-result-object v7
 
     new-instance v10, Landroid/widget/ImageView;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -494,7 +494,7 @@
 
     int-to-float v3, v8
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Gradient/Entry;->d()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->d()F
 
     move-result v4
 
@@ -514,15 +514,15 @@
 
     invoke-static {v10, v2}, Led/e;->U(Landroid/widget/ImageView;I)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Gradient/Entry;->c()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->c()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v3
 
-    invoke-static {v10, v2, v3}, Led/e;->y(Landroid/widget/ImageView;Landroid/content/Context;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-static {v10, v2, v3}, Led/e;->y(Landroid/widget/ImageView;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     new-instance v11, LN5/j$c;
 
@@ -536,7 +536,7 @@
 
     move v6, v1
 
-    invoke-direct/range {v2 .. v7}, LN5/j$c;-><init>(LN5/j;Landroid/widget/ImageView;IILcom/engine/Engines/Engine/Gradient/Entry;)V
+    invoke-direct/range {v2 .. v7}, LN5/j$c;-><init>(LN5/j;Landroid/widget/ImageView;IILcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
 
     invoke-virtual {v10, v11}, Landroid/view/View;->setOnTouchListener(Landroid/view/View$OnTouchListener;)V
 
@@ -548,7 +548,7 @@
     return-void
 .end method
 
-.method public final z1(Lcom/engine/Engines/Engine/Gradient/Entry;)V
+.method public final z1(Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -567,11 +567,11 @@
 
     iget-object v0, p0, LN5/j;->b0:Landroid/widget/ImageView;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Gradient/Entry;->c()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->c()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setBackgroundColor(I)V
 
@@ -579,7 +579,7 @@
 
     new-instance v1, LN5/j$d;
 
-    invoke-direct {v1, p0, p1}, LN5/j$d;-><init>(LN5/j;Lcom/engine/Engines/Engine/Gradient/Entry;)V
+    invoke-direct {v1, p0, p1}, LN5/j$d;-><init>(LN5/j;Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -589,7 +589,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Gradient/Entry;->d()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->d()F
 
     move-result v2
 
@@ -609,7 +609,7 @@
 
     new-instance v1, LN5/j$e;
 
-    invoke-direct {v1, p0, p1}, LN5/j$e;-><init>(LN5/j;Lcom/engine/Engines/Engine/Gradient/Entry;)V
+    invoke-direct {v1, p0, p1}, LN5/j$e;-><init>(LN5/j;Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UICheckBox;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UICheckBox;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iput-object p1, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->getCheckedTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->getCheckedTexture()LGb/p;
 
     move-result-object v0
 
@@ -115,15 +115,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -142,9 +142,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->getUncheckedTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->getUncheckedTexture()LGb/p;
 
     move-result-object v0
 
@@ -169,9 +169,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->isChecked()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->isChecked()Z
 
     move-result v0
 
@@ -185,9 +185,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->isDown()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->isDown()Z
 
     move-result v0
 
@@ -201,9 +201,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->isPressed()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->isPressed()Z
 
     move-result v0
 
@@ -217,9 +217,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->isUp()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->isUp()Z
 
     move-result v0
 
@@ -248,9 +248,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setChecked(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setChecked(Z)V
 
     return-void
 .end method
@@ -279,11 +279,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setCheckedTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setCheckedTexture(LGb/p;)V
 
     return-void
 
@@ -321,11 +321,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -363,11 +363,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
+    iget-object v0, p0, LJAVARuntime/UICheckBox;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setUncheckedTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UICheckBox;->setUncheckedTexture(LGb/p;)V
 
     return-void
 

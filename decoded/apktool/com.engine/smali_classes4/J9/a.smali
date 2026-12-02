@@ -34,7 +34,7 @@
 
     iget v1, p0, LJ9/a;->b:I
 
-    invoke-static {v0, v1, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/a;->a([FIII)F
+    invoke-static {v0, v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/a;->a([FIII)F
 
     move-result p1
 

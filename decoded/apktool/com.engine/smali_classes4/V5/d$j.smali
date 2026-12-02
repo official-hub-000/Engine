@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$d;
+.implements Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$d;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LV5/d;->n(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)LW5/d;
+    value = LV5/d;->n(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)LW5/d;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 .field public final synthetic b:LV5/d;
 
 
 # direct methods
-.method public constructor <init>(LV5/d;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public constructor <init>(LV5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LV5/d$j;->b:LV5/d;
 
-    iput-object p2, p0, LV5/d$j;->a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p2, p0, LV5/d$j;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -59,9 +59,9 @@
 
     iget-object v0, p0, LV5/d$j;->b:LV5/d;
 
-    iget-object v1, p0, LV5/d$j;->a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v1, p0, LV5/d$j;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-virtual {v0, v1}, LV5/d;->s(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, v1}, LV5/d;->s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     return-void
 .end method

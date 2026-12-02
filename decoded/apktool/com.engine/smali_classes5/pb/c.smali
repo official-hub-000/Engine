@@ -12,7 +12,7 @@
 
 .field public e:Lpb/d;
 
-.field public g:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 
 # direct methods

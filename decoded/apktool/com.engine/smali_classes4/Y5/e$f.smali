@@ -85,7 +85,7 @@
 
     iget-object p1, p0, LY5/e$f;->b:Landroid/view/View;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object p1
 
@@ -100,7 +100,7 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, "temp"
 
@@ -112,9 +112,9 @@
 
     move-result-wide v3
 
-    invoke-direct {v1, v2, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
+    invoke-direct {v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;D)V
 
-    invoke-interface {v0, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v0, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

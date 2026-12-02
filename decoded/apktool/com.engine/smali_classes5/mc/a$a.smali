@@ -1,5 +1,5 @@
 .class public Lmc/a$a;
-.super Lcom/engine/Engines/Engine/Modules/UpdateModule;
+.super Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, Lmc/a$a;->d:Lmc/a;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Modules/UpdateModule;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;-><init>()V
 
     return-void
 .end method

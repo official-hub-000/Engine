@@ -1,5 +1,5 @@
 .class public abstract LEa/a;
-.super Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.super Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 .source "SourceFile"
 
 
@@ -31,7 +31,7 @@
 .method public constructor <init>()V
     .locals 1
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
 
     const/4 v0, -0x1
 
@@ -94,9 +94,9 @@
 .method public A0()V
     .locals 2
 
-    invoke-super {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->A0()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->A0()V
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Z()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Z()Z
 
     move-result v0
 
@@ -113,7 +113,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->K()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
@@ -121,14 +121,14 @@
 
     aget-object v0, v0, v1
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->v(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->v(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
 
     :cond_1
     :goto_0
     return-void
 .end method
 
-.method public final D0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
+.method public final D0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -154,7 +154,7 @@
     goto :goto_1
 
     :cond_0
-    invoke-virtual {p0, p5}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+    invoke-virtual {p0, p5}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
 
     move-result-object p5
 
@@ -211,7 +211,7 @@
     return-void
 .end method
 
-.method public final E0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+.method public final E0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -240,12 +240,12 @@
 
     move-object v5, p5
 
-    invoke-virtual/range {v0 .. v6}, LEa/a;->D0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
+    invoke-virtual/range {v0 .. v6}, LEa/a;->D0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
 
     return-void
 .end method
 
-.method public final F0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+.method public final F0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -274,12 +274,12 @@
 
     move-object v5, p5
 
-    invoke-virtual/range {v0 .. v6}, LEa/a;->D0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
+    invoke-virtual/range {v0 .. v6}, LEa/a;->D0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
 
     return-void
 .end method
 
-.method public final G0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+.method public final G0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -308,7 +308,7 @@
 
     move-object v5, p5
 
-    invoke-virtual/range {v0 .. v6}, LEa/a;->D0(LJAVARuntime/PopupDialog;JILcom/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
+    invoke-virtual/range {v0 .. v6}, LEa/a;->D0(LJAVARuntime/PopupDialog;JILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;LEa/a$b;)V
 
     return-void
 .end method
@@ -477,7 +477,7 @@
     :cond_0
     iget-wide v3, p0, LEa/a;->i:J
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v1
 
@@ -485,7 +485,7 @@
 
     aget-object v1, v1, v5
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -493,7 +493,7 @@
 
     move-result-object v1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v5
 
@@ -501,7 +501,7 @@
 
     aget-object v5, v5, v6
 
-    invoke-virtual {p0, v5}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+    invoke-virtual {p0, v5}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
 
     move-result-object v5
 
@@ -509,13 +509,13 @@
 
     move-result-object v5
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v6
 
     aget-object v0, v6, v0
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
 
     move-result-object v0
 

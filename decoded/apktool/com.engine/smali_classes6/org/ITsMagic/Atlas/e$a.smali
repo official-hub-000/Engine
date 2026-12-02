@@ -79,21 +79,21 @@
 
     iget-object v1, p0, Lorg/ITsMagic/Atlas/e$a;->e:Lorg/ITsMagic/Atlas/e;
 
-    invoke-static {v1}, Lorg/ITsMagic/Atlas/e;->a(Lorg/ITsMagic/Atlas/e;)Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    invoke-static {v1}, Lorg/ITsMagic/Atlas/e;->a(Lorg/ITsMagic/Atlas/e;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v1
 
     iget-object v2, p0, Lorg/ITsMagic/Atlas/e$a;->e:Lorg/ITsMagic/Atlas/e;
 
-    invoke-static {v2}, Lorg/ITsMagic/Atlas/e;->a(Lorg/ITsMagic/Atlas/e;)Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    invoke-static {v2}, Lorg/ITsMagic/Atlas/e;->a(Lorg/ITsMagic/Atlas/e;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     move-result-object v2
 
-    iget-object v2, v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     iget-object v3, p0, Lorg/ITsMagic/Atlas/e$a;->e:Lorg/ITsMagic/Atlas/e;
 
@@ -101,7 +101,7 @@
 
     move-result-object v3
 
-    invoke-virtual {v0, v1, v2, v3}, Lorg/ITsMagic/Atlas/XAtlas;->a(Lcom/engine/Engines/Engine/Vertex/Vertex;Lcom/engine/Engines/Engine/Material/Material;[F)V
+    invoke-virtual {v0, v1, v2, v3}, Lorg/ITsMagic/Atlas/XAtlas;->a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Lcom/itsmagic/engine/Engines/Engine/Material/Material;[F)V
 
     new-instance v0, Ljava/lang/Thread;
 

@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/PointLight;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;)V
+    invoke-direct {p0, v0}, LJAVARuntime/PointLight;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iput-object p1, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,15 +87,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -114,9 +114,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getFalloffRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getFalloffRadius()F
 
     move-result v0
 
@@ -130,9 +130,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getLumens()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getLumens()F
 
     move-result v0
 
@@ -146,9 +146,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getShadowBias()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getShadowBias()F
 
     move-result v0
 
@@ -162,9 +162,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getShadowFarDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getShadowFarDistance()F
 
     move-result v0
 
@@ -178,9 +178,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getShadowNormalBias()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getShadowNormalBias()F
 
     move-result v0
 
@@ -194,9 +194,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getShadowResolutionIDV2()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->getShadowResolutionIDV2()I
 
     move-result v0
 
@@ -210,9 +210,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->isAllowShadow()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->isAllowShadow()Z
 
     move-result v0
 
@@ -241,9 +241,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setAllowShadow(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setAllowShadow(Z)V
 
     return-void
 .end method
@@ -272,11 +272,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -312,9 +312,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setFalloffRadius(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setFalloffRadius(F)V
 
     return-void
 .end method
@@ -341,9 +341,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setLumens(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setLumens(F)V
 
     return-void
 .end method
@@ -370,9 +370,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setShadowBias(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setShadowBias(F)V
 
     return-void
 .end method
@@ -399,9 +399,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setShadowFarDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setShadowFarDistance(F)V
 
     return-void
 .end method
@@ -428,9 +428,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setShadowNormalBias(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setShadowNormalBias(F)V
 
     return-void
 .end method
@@ -457,9 +457,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;
+    iget-object v0, p0, LJAVARuntime/PointLight;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setShadowResolutionIDV2(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/PointLight;->setShadowResolutionIDV2(I)V
 
     return-void
 .end method

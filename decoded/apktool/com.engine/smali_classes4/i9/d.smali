@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -80,7 +80,7 @@
 
     check-cast v1, Lpb/c;
 
-    iget-object v2, v1, Lpb/c;->g:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v2, v1, Lpb/c;->g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-ne v2, p0, :cond_0
 
@@ -114,7 +114,7 @@
     return-void
 .end method
 
-.method public static b(Lpb/c;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static b(Lpb/c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -129,7 +129,7 @@
 
     if-eqz p0, :cond_0
 
-    iput-object p1, p0, Lpb/c;->g:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p1, p0, Lpb/c;->g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     sget-object p1, Li9/d;->a:Ljava/util/List;
 

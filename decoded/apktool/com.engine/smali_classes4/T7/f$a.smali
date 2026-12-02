@@ -1,5 +1,5 @@
 .class public LT7/f$a;
-.super Lcom/engine/Engines/Engine/Modules/UpdateModule;
+.super Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
 .source "SourceFile"
 
 
@@ -18,7 +18,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Modules/UpdateModule;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;-><init>()V
 
     return-void
 .end method

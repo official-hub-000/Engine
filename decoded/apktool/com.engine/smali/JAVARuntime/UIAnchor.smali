@@ -20,7 +20,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -31,11 +31,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIAnchor;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIAnchor;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
 
     return-void
 .end method
@@ -60,7 +60,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -75,18 +75,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iput-object p1, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)LJAVARuntime/UIAnchor$HorizontalConstraintTarget;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)LJAVARuntime/UIAnchor$HorizontalConstraintTarget;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -109,7 +109,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)LJAVARuntime/UIAnchor$VerticalConstraintTarget;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)LJAVARuntime/UIAnchor$VerticalConstraintTarget;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -132,7 +132,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/UIAnchor$HorizontalConstraintTarget;)Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
+.method private static ENUMCONVERT(LJAVARuntime/UIAnchor$HorizontalConstraintTarget;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -148,14 +148,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/UIAnchor$VerticalConstraintTarget;)Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+.method private static ENUMCONVERT(LJAVARuntime/UIAnchor$VerticalConstraintTarget;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -171,7 +171,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
 
     move-result-object p0
 
@@ -187,13 +187,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomAnchor()Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomAnchor()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIAnchor;->ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)LJAVARuntime/UIAnchor$VerticalConstraintTarget;
+    invoke-static {v0}, LJAVARuntime/UIAnchor;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)LJAVARuntime/UIAnchor$VerticalConstraintTarget;
 
     move-result-object v0
 
@@ -207,9 +207,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomOffset()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomOffset()I
 
     move-result v0
 
@@ -223,15 +223,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomTarget()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomTarget()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -250,13 +250,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftAnchor()Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftAnchor()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIAnchor;->ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)LJAVARuntime/UIAnchor$HorizontalConstraintTarget;
+    invoke-static {v0}, LJAVARuntime/UIAnchor;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)LJAVARuntime/UIAnchor$HorizontalConstraintTarget;
 
     move-result-object v0
 
@@ -270,9 +270,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftOffset()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftOffset()I
 
     move-result v0
 
@@ -286,15 +286,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftTarget()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftTarget()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -313,13 +313,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightAnchor()Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightAnchor()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIAnchor;->ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)LJAVARuntime/UIAnchor$HorizontalConstraintTarget;
+    invoke-static {v0}, LJAVARuntime/UIAnchor;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)LJAVARuntime/UIAnchor$HorizontalConstraintTarget;
 
     move-result-object v0
 
@@ -333,9 +333,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightOffset()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightOffset()I
 
     move-result v0
 
@@ -349,15 +349,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightTarget()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightTarget()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -376,13 +376,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopAnchor()Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopAnchor()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIAnchor;->ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)LJAVARuntime/UIAnchor$VerticalConstraintTarget;
+    invoke-static {v0}, LJAVARuntime/UIAnchor;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)LJAVARuntime/UIAnchor$VerticalConstraintTarget;
 
     move-result-object v0
 
@@ -396,9 +396,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopOffset()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopOffset()I
 
     move-result v0
 
@@ -412,15 +412,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopTarget()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopTarget()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
 
     move-result-object v0
 
@@ -439,9 +439,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->isExpandH()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->isExpandH()Z
 
     move-result v0
 
@@ -455,9 +455,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->isExpandW()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->isExpandW()Z
 
     move-result v0
 
@@ -486,13 +486,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-static {p1}, LJAVARuntime/UIAnchor;->ENUMCONVERT(LJAVARuntime/UIAnchor$VerticalConstraintTarget;)Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    invoke-static {p1}, LJAVARuntime/UIAnchor;->ENUMCONVERT(LJAVARuntime/UIAnchor$VerticalConstraintTarget;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomAnchor(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomAnchor(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
 
     return-void
 .end method
@@ -519,9 +519,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomOffset(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomOffset(I)V
 
     return-void
 .end method
@@ -550,7 +550,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     iget-object p1, p1, LJAVARuntime/SpatialObject;->instance:Ljava/lang/ref/WeakReference;
 
@@ -558,9 +558,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setBottomTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 
@@ -596,9 +596,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setExpandH(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setExpandH(Z)V
 
     return-void
 .end method
@@ -625,9 +625,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setExpandW(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setExpandW(Z)V
 
     return-void
 .end method
@@ -654,13 +654,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-static {p1}, LJAVARuntime/UIAnchor;->ENUMCONVERT(LJAVARuntime/UIAnchor$HorizontalConstraintTarget;)Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
+    invoke-static {p1}, LJAVARuntime/UIAnchor;->ENUMCONVERT(LJAVARuntime/UIAnchor$HorizontalConstraintTarget;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setLeftAnchor(Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setLeftAnchor(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)V
 
     return-void
 .end method
@@ -687,9 +687,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setLeftOffset(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setLeftOffset(I)V
 
     return-void
 .end method
@@ -718,7 +718,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     iget-object p1, p1, LJAVARuntime/SpatialObject;->instance:Ljava/lang/ref/WeakReference;
 
@@ -726,9 +726,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setLeftTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setLeftTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 
@@ -764,13 +764,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-static {p1}, LJAVARuntime/UIAnchor;->ENUMCONVERT(LJAVARuntime/UIAnchor$HorizontalConstraintTarget;)Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
+    invoke-static {p1}, LJAVARuntime/UIAnchor;->ENUMCONVERT(LJAVARuntime/UIAnchor$HorizontalConstraintTarget;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setRightAnchor(Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setRightAnchor(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)V
 
     return-void
 .end method
@@ -797,9 +797,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setRightOffset(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setRightOffset(I)V
 
     return-void
 .end method
@@ -828,7 +828,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     iget-object p1, p1, LJAVARuntime/SpatialObject;->instance:Ljava/lang/ref/WeakReference;
 
@@ -836,9 +836,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setRightTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setRightTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 
@@ -874,13 +874,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-static {p1}, LJAVARuntime/UIAnchor;->ENUMCONVERT(LJAVARuntime/UIAnchor$VerticalConstraintTarget;)Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    invoke-static {p1}, LJAVARuntime/UIAnchor;->ENUMCONVERT(LJAVARuntime/UIAnchor$VerticalConstraintTarget;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopAnchor(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopAnchor(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
 
     return-void
 .end method
@@ -907,9 +907,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopOffset(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopOffset(I)V
 
     return-void
 .end method
@@ -938,7 +938,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iget-object v0, p0, LJAVARuntime/UIAnchor;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     iget-object p1, p1, LJAVARuntime/SpatialObject;->instance:Ljava/lang/ref/WeakReference;
 
@@ -946,9 +946,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->setTopTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 

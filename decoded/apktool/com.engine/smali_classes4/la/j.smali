@@ -4,11 +4,11 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
-.field public b:Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
-.field public c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 
 # direct methods
@@ -21,7 +21,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -40,44 +40,44 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 3
-    iput-object p1, p0, Lla/j;->a:Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    iput-object p1, p0, Lla/j;->a:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     .line 4
-    iput-object p2, p0, Lla/j;->b:Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    iput-object p2, p0, Lla/j;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     .line 5
-    iput-object p3, p0, Lla/j;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p3, p0, Lla/j;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
     .locals 1
 
-    iget-object v0, p0, Lla/j;->a:Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    iget-object v0, p0, Lla/j;->a:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     return-object v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 1
 
-    iget-object v0, p0, Lla/j;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Lla/j;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     return-object v0
 .end method
 
-.method public c()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+.method public c()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
     .locals 1
 
-    iget-object v0, p0, Lla/j;->b:Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    iget-object v0, p0, Lla/j;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     return-object v0
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -88,12 +88,12 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lla/j;->a:Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    iput-object p1, p0, Lla/j;->a:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     return-void
 .end method
 
-.method public e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -104,12 +104,12 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lla/j;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, p0, Lla/j;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     return-void
 .end method
 
-.method public f(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)V
+.method public f(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -120,7 +120,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lla/j;->b:Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    iput-object p1, p0, Lla/j;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     return-void
 .end method

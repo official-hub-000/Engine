@@ -16,7 +16,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
     .locals 19
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
 
     move-object/from16 v2, p0
 
-    invoke-virtual {v0, v2, v15, v1}, Lorg/ITsMagic/Atlas/XAtlas;->a(Lcom/engine/Engines/Engine/Vertex/Vertex;Lcom/engine/Engines/Engine/Material/Material;[F)V
+    invoke-virtual {v0, v2, v15, v1}, Lorg/ITsMagic/Atlas/XAtlas;->a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Lcom/itsmagic/engine/Engines/Engine/Material/Material;[F)V
 
     :try_start_0
     new-instance v1, Lorg/ITsMagic/Atlas/BakeOptions;
@@ -116,7 +116,7 @@
 
     check-cast v1, Lch/k;
 
-    invoke-virtual {v1}, Lch/k;->d()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v1}, Lch/k;->d()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v1
 
@@ -153,47 +153,47 @@
 
     move-result-object v1
 
-    invoke-virtual {v1}, LEc/q;->k()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v1}, LEc/q;->k()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->destroyImmediate()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->destroyImmediate()V
 
     invoke-virtual {v0}, Lch/g;->g()LEc/n;
 
     move-result-object v1
 
-    invoke-virtual {v1}, LEc/n;->g()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v1}, LEc/n;->g()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->destroyImmediate()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->destroyImmediate()V
 
     invoke-virtual {v0}, Lch/g;->c()LEc/q;
 
     move-result-object v1
 
-    invoke-virtual {v1}, LEc/q;->k()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v1}, LEc/q;->k()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->destroyImmediate()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->destroyImmediate()V
 
     invoke-virtual {v0}, Lch/g;->e()LEc/p;
 
     move-result-object v1
 
-    invoke-virtual {v1}, LEc/p;->h()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v1}, LEc/p;->h()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->destroyImmediate()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->destroyImmediate()V
 
     invoke-virtual {v0}, Lch/g;->a()LEc/p;
 
     move-result-object v0
 
-    invoke-virtual {v0}, LEc/p;->h()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LEc/p;->h()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
     :try_end_1

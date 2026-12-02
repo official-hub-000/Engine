@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -36,7 +36,7 @@
     throw v0
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -51,13 +51,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object p1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -89,15 +89,15 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->add(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->add(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
 
     move-result-object p1
 
@@ -155,11 +155,11 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object p1, p1, LJAVARuntime/PooledObject;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object p1, p1, LJAVARuntime/PooledObject;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->delete(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->delete(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
 
     return-void
 .end method
@@ -231,9 +231,9 @@
 
     .line 5
     :cond_0
-    iget-object p1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object p1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->deleteHPOs(Ljava/util/List;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->deleteHPOs(Ljava/util/List;)V
 
     return-void
 .end method
@@ -281,11 +281,11 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->findInCircle(Lcom/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
+    invoke-virtual {v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->findInCircle(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
 
     move-result-object p1
 
@@ -361,11 +361,11 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->findInSphere(Lcom/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
+    invoke-virtual {v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->findInSphere(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
 
     move-result-object p1
 
@@ -442,13 +442,13 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    iget-object v1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v1, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p2, p2, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p2, p2, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->findInSquare(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;)Ljava/util/List;
+    invoke-virtual {v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->findInSquare(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Ljava/util/List;
 
     move-result-object p1
 
@@ -491,21 +491,21 @@
         value = "Retorna se o sistema de impostor est\u00e1 habilitado para este pool."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getEnableImpostorSystem()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getEnableImpostorSystem()Z
 
     move-result v0
 
     return v0
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     return-object v0
 .end method
@@ -520,9 +520,9 @@
         value = "Retorna a dist\u00e2ncia inicial do impostor."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getImpostorStartDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getImpostorStartDistance()F
 
     move-result v0
 
@@ -539,9 +539,9 @@
         value = "Retorna o identificador de resolu\u00e7\u00e3o da textura do impostor."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getImpostorTextureResolutionID()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getImpostorTextureResolutionID()I
 
     move-result v0
 
@@ -558,9 +558,9 @@
         value = "Retorna a intensidade do wind effect do impostor."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getImpostorWindEffect()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getImpostorWindEffect()F
 
     move-result v0
 
@@ -584,13 +584,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getObjectAt(I)Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getObjectAt(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->E()LJAVARuntime/PooledObject;
 
     move-result-object p1
 
@@ -622,11 +622,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object p1, p1, LJAVARuntime/PooledObject;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object p1, p1, LJAVARuntime/PooledObject;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->notifyObjectChanged(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->notifyObjectChanged(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)V
 
     return-void
 .end method
@@ -641,9 +641,9 @@
         value = "Retorna a quantidade de objetos no HPOP atual."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getHPOCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->getHPOCount()I
 
     move-result v0
 
@@ -675,9 +675,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->setEnableImpostorSystem(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->setEnableImpostorSystem(Z)V
 
     return-void
 .end method
@@ -707,9 +707,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->setImpostorStartDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->setImpostorStartDistance(F)V
 
     return-void
 .end method
@@ -739,9 +739,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->setImpostorTextureResolutionID(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->setImpostorTextureResolutionID(I)V
 
     return-void
 .end method
@@ -771,9 +771,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, LJAVARuntime/PoolComponent;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->setImpostorWindEffect(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->setImpostorWindEffect(F)V
 
     return-void
 .end method

@@ -72,11 +72,11 @@
     :cond_0
     iget-object v0, p0, LO5/e$j;->a:LO5/e;
 
-    invoke-static {v0}, LO5/e;->y1(LO5/e;)Lcom/engine/Activities/Editor/Panels/Files/PFSettings;
+    invoke-static {v0}, LO5/e;->y1(LO5/e;)Lcom/itsmagic/engine/Activities/Editor/Panels/Files/PFSettings;
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Lcom/engine/Activities/Editor/Panels/Files/a;->a(Ljava/io/File;Lcom/engine/Activities/Editor/Panels/Files/PFSettings;)Z
+    invoke-static {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/a;->a(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Panels/Files/PFSettings;)Z
 
     move-result p1
 

@@ -28,7 +28,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
+.method public a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -47,7 +47,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p1, p2, p3, v0, v1}, Lj4/e;->f(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;ZLj4/e$e;)V
+    invoke-static {p1, p2, p3, v0, v1}, Lj4/e;->f(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;ZLj4/e$e;)V
 
     return-void
 .end method

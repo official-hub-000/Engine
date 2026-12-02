@@ -111,7 +111,7 @@
 
     if-eqz v0, :cond_3
 
-    invoke-static {p1}, Lcom/engine/Core/Components/ProjectController/a;->O(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->O(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 

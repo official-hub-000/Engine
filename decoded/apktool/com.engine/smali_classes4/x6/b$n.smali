@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Landroid/view/View;)V
+.method public a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Landroid/view/View;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -62,7 +62,7 @@
     :cond_0
     const/4 p2, 0x0
 
-    invoke-static {p2, p1}, Lx6/e;->z1(LI4/a;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p2, p1}, Lx6/e;->z1(LI4/a;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

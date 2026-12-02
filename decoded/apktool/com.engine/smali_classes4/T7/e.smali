@@ -214,11 +214,11 @@
     return-void
 
     :cond_0
-    new-instance v0, Lcom/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;
 
-    invoke-direct {v0}, Lcom/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;-><init>()V
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;->b()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;->b()V
 
     iget-object v1, p0, LT7/e$d;->a:Ljava/io/File;
 
@@ -226,7 +226,7 @@
 
     move-result-object v1
 
-    invoke-static {v1, v0}, LU7/f;->b(Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;)V
+    invoke-static {v1, v0}, LU7/f;->b(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;)V
 
     iget-object v0, p0, LT7/e$d;->b:Ljava/lang/ref/WeakReference;
 
@@ -279,7 +279,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v0
 
@@ -379,7 +379,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->O(Ljava/lang/String;)Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->O(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     move-result-object p0
     :try_end_0
@@ -402,27 +402,27 @@
     return v1
 
     :cond_0
-    new-instance v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     const/4 v3, 0x1
 
-    iput-boolean v3, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean v3, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
-    iput-boolean v1, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean v1, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     new-instance v3, LGb/n;
 
     const/16 v4, 0x100
 
-    invoke-direct {v3, v4, v4, v2}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {v3, v4, v4, v2}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     new-instance v2, LT7/e$c;
 
     invoke-direct {v2}, LT7/e$c;-><init>()V
 
-    invoke-virtual {p0, v3, v2}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->x0(LGb/n;Lka/c;)Z
+    invoke-virtual {p0, v3, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->x0(LGb/n;Lka/c;)Z
 
     const/high16 p0, 0x10000
 
@@ -442,11 +442,11 @@
 
     add-int/lit8 v7, v2, 0x1
 
-    invoke-virtual {v3, v5, p0}, LGb/n;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v3, v5, p0}, LGb/n;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v8
 
-    iget v8, v8, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v8, v8, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     aput v8, v6, v2
 

@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,26 +23,26 @@
     .locals 1
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/PhysicsComponent;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, v0}, LJAVARuntime/PhysicsComponent;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
 
-    iput-object v0, p0, LJAVARuntime/AreaTrigger;->component:Lcom/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
+    iput-object v0, p0, LJAVARuntime/AreaTrigger;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;)V
     .locals 0
     .annotation runtime LJAVARuntime/MethodArgs;
         value = {
@@ -63,13 +63,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/PhysicsComponent;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/PhysicsComponent;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/AreaTrigger;->component:Lcom/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
+    iput-object p1, p0, LJAVARuntime/AreaTrigger;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/AreaTrigger;
 
     return-void
 .end method
@@ -104,21 +104,21 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     :try_start_0
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionCount()I
 
     move-result v0
 
     if-le v0, p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionAt(I)Ly9/a;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionAt(I)Ly9/a;
 
     move-result-object p1
 
@@ -180,21 +180,21 @@
     const/4 v1, 0x0
 
     :goto_0
-    iget-object v2, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v2, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionCount()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionCount()I
 
     move-result v2
 
     if-ge v1, v2, :cond_0
 
-    iget-object v2, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v2, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
-    invoke-virtual {v2, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionAt(I)Ly9/a;
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionAt(I)Ly9/a;
 
     move-result-object v2
 
@@ -225,11 +225,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     :try_start_0
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->collisionCount()I
 
     move-result v0
     :try_end_0
@@ -259,11 +259,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->isColliding()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->isColliding()Z
 
     move-result v0
 
@@ -297,11 +297,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->colliderWith(Ljava/lang/String;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Physics/PhysicsComponent;->colliderWith(Ljava/lang/String;)Z
 
     move-result p1
 

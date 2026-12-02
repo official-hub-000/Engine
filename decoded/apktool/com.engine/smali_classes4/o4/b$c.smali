@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 1
 
     const/4 v0, 0x0
@@ -62,7 +62,7 @@
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -80,7 +80,7 @@
     goto :goto_0
 
     :cond_0
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     :goto_0
     if-lez p1, :cond_2
@@ -96,7 +96,7 @@
     goto :goto_1
 
     :cond_1
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
@@ -108,24 +108,24 @@
 
     check-cast p1, Ljava/lang/String;
 
-    iput-object p1, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->githubSelectedOrganization:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->githubSelectedOrganization:Ljava/lang/String;
 
     goto :goto_2
 
     :cond_2
     :goto_1
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object p1
 
     const-string v0, ""
 
-    iput-object v0, p1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->githubSelectedOrganization:Ljava/lang/String;
+    iput-object v0, p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->githubSelectedOrganization:Ljava/lang/String;
 
     :goto_2
     iget-object p1, p0, Lo4/b$c;->b:Lo4/b;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->B()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->B()V
 
     return-void
 .end method

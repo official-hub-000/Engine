@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "LV7/k<",
-        "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+        "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
         ">;"
     }
 .end annotation
@@ -70,9 +70,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
-    invoke-virtual {p0, p1, p2}, Lm4/a$b;->h(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Lm4/a$b;->h(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;Landroid/view/View;)V
 
     return-void
 .end method
@@ -83,7 +83,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
             ">;"
         }
     .end annotation
@@ -110,9 +110,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
-    invoke-virtual {p0, p1, p2}, Lm4/a$b;->i(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;Z)V
+    invoke-virtual {p0, p1, p2}, Lm4/a$b;->i(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;Z)V
 
     return-void
 .end method
@@ -128,9 +128,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
-    invoke-virtual {p0, p1}, Lm4/a$b;->g(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)Ljava/util/List;
+    invoke-virtual {p0, p1}, Lm4/a$b;->g(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)Ljava/util/List;
 
     move-result-object p1
 
@@ -148,14 +148,14 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
-    invoke-virtual {p0, p1}, Lm4/a$b;->j(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)V
+    invoke-virtual {p0, p1}, Lm4/a$b;->j(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)V
 
     return-void
 .end method
 
-.method public g(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)Ljava/util/List;
+.method public g(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)Ljava/util/List;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -169,15 +169,15 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
             ")",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
             ">;"
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
 
     move-result-object v0
 
@@ -194,9 +194,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    check-cast v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
 
     move-result-object v3
 
@@ -224,7 +224,7 @@
     return-object v0
 .end method
 
-.method public h(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;Landroid/view/View;)V
+.method public h(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;Landroid/view/View;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -240,7 +240,7 @@
     return-void
 .end method
 
-.method public i(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;Z)V
+.method public i(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;Z)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -256,7 +256,7 @@
     return-void
 .end method
 
-.method public j(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)V
+.method public j(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -269,7 +269,7 @@
 
     iget-object v0, p0, Lm4/a$b;->a:Lm4/a;
 
-    invoke-static {v0, p1}, Lm4/a;->n1(Lm4/a;Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)V
+    invoke-static {v0, p1}, Lm4/a;->n1(Lm4/a;Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)V
 
     return-void
 .end method

@@ -94,19 +94,19 @@
     :cond_0
     iget-object p2, p0, LN5/f$i;->a:LN5/f;
 
-    invoke-static {p2}, LN5/f;->s1(LN5/f;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p2}, LN5/f;->s1(LN5/f;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p2
 
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->h0(Ljava/lang/String;)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->h0(Ljava/lang/String;)V
 
     iget-object p1, p0, LN5/f$i;->a:LN5/f;
 
-    invoke-static {p1}, LN5/f;->s1(LN5/f;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p1}, LN5/f;->s1(LN5/f;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p2
 
-    iget p2, p2, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     const/4 v0, 0x1
 

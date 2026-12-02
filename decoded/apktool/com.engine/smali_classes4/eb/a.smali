@@ -1,5 +1,5 @@
 .class public Leb/a;
-.super Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.super Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 .source "SourceFile"
 
 
@@ -11,7 +11,7 @@
 .method public constructor <init>()V
     .locals 1
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
 
     const-string v0, ""
 
@@ -54,12 +54,12 @@
     return-void
 .end method
 
-.method public G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.method public G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
     .locals 1
 
     const/4 v0, 0x0
 
-    new-array v0, v0, [Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-array v0, v0, [Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     return-object v0
 .end method
@@ -72,7 +72,7 @@
     return-object v0
 .end method
 
-.method public O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

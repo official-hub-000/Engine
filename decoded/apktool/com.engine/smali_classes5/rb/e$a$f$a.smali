@@ -61,26 +61,26 @@
 
     iget-object p2, p2, Lrb/e$a$f;->b:Lrb/e$a;
 
-    iget-object p2, p2, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v0, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     :cond_0
     iget-object p2, p0, Lrb/e$a$f$a;->a:Lrb/e$a$f;
 
     iget-object p2, p2, Lrb/e$a$f;->b:Lrb/e$a;
 
-    iget-object p2, p2, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p2, p2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->objectsPanelColor:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
@@ -92,7 +92,7 @@
 
     invoke-direct {v2, p0, p3}, Lrb/e$a$f$a$a;-><init>(Lrb/e$a$f$a;Lc8/c;)V
 
-    invoke-static {p2, p1, v0, v1, v2}, LN5/f;->I1(Lcom/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
+    invoke-static {p2, p1, v0, v1, v2}, LN5/f;->I1(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
 
     return-void
 .end method

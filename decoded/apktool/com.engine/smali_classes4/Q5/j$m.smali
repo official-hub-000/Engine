@@ -73,7 +73,7 @@
 
     iget-object v2, p0, LQ5/j$m;->b:Landroid/content/Context;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -103,14 +103,14 @@
 
     sget-object v1, LL4/a$e;->Right:LL4/a$e;
 
-    invoke-static {p1, v1, v0}, Lf7/a;->D1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1, v1, v0}, Lf7/a;->D1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     goto :goto_0
 
     :cond_0
     sget-object v1, LL4/a$e;->Right:LL4/a$e;
 
-    invoke-static {p1, v1, v0}, Lf7/c;->X1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1, v1, v0}, Lf7/c;->X1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     :goto_0
     return-void

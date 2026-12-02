@@ -10,7 +10,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "Ljava/util/Map<",
             "LJAVARuntime/GizmoElement$RenderMode;",
             "Ljava/util/Deque<",
@@ -24,7 +24,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "Ljava/util/Map<",
             "LJAVARuntime/GizmoElement$RenderMode;",
             "Ljava/util/Deque<",
@@ -38,7 +38,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "Ljava/util/Map<",
             "LJAVARuntime/GizmoElement$RenderMode;",
             "Ljava/util/Deque<",
@@ -52,7 +52,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "Ljava/util/Map<",
             "LJAVARuntime/GizmoElement$RenderMode;",
             "Ljava/util/Deque<",
@@ -130,7 +130,7 @@
     return-void
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)Ljava/util/Deque;
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)Ljava/util/Deque;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -150,7 +150,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "Z",
             "LJAVARuntime/GizmoElement$RenderMode;",
             "Z)",
@@ -160,7 +160,7 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p3}, Lec/c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;ZZ)Ljava/util/Map;
+    invoke-static {p0, p1, p3}, Lec/c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZZ)Ljava/util/Map;
 
     move-result-object p0
 
@@ -182,7 +182,7 @@
     return-object p1
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/Vertex/Vertex;ZZ)Ljava/util/Map;
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZZ)Ljava/util/Map;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -200,7 +200,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "ZZ)",
             "Ljava/util/Map<",
             "LJAVARuntime/GizmoElement$RenderMode;",
@@ -249,7 +249,7 @@
         value = {
             "(ZZ)",
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "Ljava/util/Map<",
             "LJAVARuntime/GizmoElement$RenderMode;",
             "Ljava/util/Deque<",
@@ -286,7 +286,7 @@
     return-object p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -303,14 +303,14 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p0, p1, v0, v1}, Lec/c;->k(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, p1, v0, v1}, Lec/c;->k(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -327,14 +327,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, p2, v0}, Lec/c;->k(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, p1, p2, v0}, Lec/c;->k(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static g(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+.method public static g(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -351,14 +351,14 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2, p3}, Lec/c;->k(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, p1, p2, p3}, Lec/c;->k(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+.method public static h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -375,14 +375,14 @@
 
     const/4 v1, 0x0
 
-    invoke-static {p0, p1, v0, v1}, Lec/c;->j(Lcom/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, p1, v0, v1}, Lec/c;->j(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static i(Lcom/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
+.method public static i(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -399,14 +399,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, p2, v0}, Lec/c;->j(Lcom/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, p1, p2, v0}, Lec/c;->j(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static j(Lcom/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+.method public static j(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -423,18 +423,18 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p0
 
-    invoke-static {p0, p1, p2, p3}, Lec/c;->k(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, p1, p2, p3}, Lec/c;->k(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static k(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+.method public static k(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -458,7 +458,7 @@
     sget-object p2, LJAVARuntime/GizmoElement$RenderMode;->Triangles:LJAVARuntime/GizmoElement$RenderMode;
 
     :cond_0
-    invoke-static {p0, p1, p2, p3}, Lec/c;->b(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)Ljava/util/Deque;
+    invoke-static {p0, p1, p2, p3}, Lec/c;->b(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)Ljava/util/Deque;
 
     move-result-object v0
 
@@ -472,7 +472,7 @@
 
     new-instance v0, LJAVARuntime/GizmoObject;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object p0
 
@@ -535,7 +535,7 @@
 
     if-eqz v0, :cond_3
 
-    iget-object v0, v0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, v0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-nez v0, :cond_1
 
@@ -559,7 +559,7 @@
 
     move-result v3
 
-    invoke-static {v0, v1, v2, v3}, Lec/c;->b(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)Ljava/util/Deque;
+    invoke-static {v0, v1, v2, v3}, Lec/c;->b(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;Z)Ljava/util/Deque;
 
     move-result-object v0
 

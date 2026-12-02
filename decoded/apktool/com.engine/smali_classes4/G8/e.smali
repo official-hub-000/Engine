@@ -36,7 +36,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lmd/b;
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lmd/b;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -82,7 +82,7 @@
 
     new-instance v6, LG8/e$a;
 
-    invoke-direct {v6, p0, p1}, LG8/e$a;-><init>(LG8/e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v6, p0, p1}, LG8/e$a;-><init>(LG8/e;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-direct {v4, v5, v6}, Lmd/b;-><init>(Ljava/lang/String;Lmd/d;)V
 
@@ -101,7 +101,7 @@
 
     new-instance v7, LG8/e$b;
 
-    invoke-direct {v7, p0, p1}, LG8/e$b;-><init>(LG8/e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v7, p0, p1}, LG8/e$b;-><init>(LG8/e;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-direct {v6, v5, v7}, Lmd/b;-><init>(Ljava/lang/String;Lmd/d;)V
 

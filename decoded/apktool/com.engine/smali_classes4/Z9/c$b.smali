@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LZ9/c;->b(Ljava/lang/String;Lcom/engine/Engines/Engine/Curve/Curve;Landroid/content/Context;)LW5/b;
+    value = LZ9/c;->b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;Landroid/content/Context;)LW5/b;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -65,7 +65,7 @@
 
     iget-object p2, p3, LW5/b;->h:Ljava/lang/Object;
 
-    check-cast p2, Lcom/engine/Engines/Engine/Curve/Curve;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     const p3, 0x7f090171
 
@@ -73,7 +73,7 @@
 
     move-result-object p3
 
-    check-cast p3, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    check-cast p3, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
     const v0, 0x7f09051e
 
@@ -89,7 +89,7 @@
 
     new-instance p1, LZ9/e;
 
-    invoke-direct {p1, p2, p3}, LZ9/e;-><init>(Lcom/engine/Engines/Engine/Curve/Curve;Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;)V
+    invoke-direct {p1, p2, p3}, LZ9/e;-><init>(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;)V
 
     return-void
 .end method

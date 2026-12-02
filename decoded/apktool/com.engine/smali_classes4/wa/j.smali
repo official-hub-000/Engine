@@ -30,7 +30,7 @@
 
     check-cast p1, Ljava/util/Map$Entry;
 
-    invoke-static {v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->a(Ljava/lang/Long;Ljava/util/Map$Entry;)Z
+    invoke-static {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->a(Ljava/lang/Long;Ljava/util/Map$Entry;)Z
 
     move-result p1
 

@@ -1277,11 +1277,11 @@
     return-object v0
 
     :cond_0
-    new-instance v1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
 
     const-string v2, "Can\'t invert a singular matrix"
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
 
     throw v1
 .end method
@@ -1989,7 +1989,7 @@
     return-object p0
 .end method
 
-.method public s(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/i;
+.method public s(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/i;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2002,7 +2002,7 @@
 
     iget-object v0, p0, Lnb/i;->b:[F
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
 
     const/4 v1, 0x0
 

@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,13 +30,13 @@
     .locals 2
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;->Box:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;->Box:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Collider;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Collider;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;)V
 
     return-void
 .end method
@@ -59,27 +59,27 @@
     .end annotation
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-static {p1}, LJAVARuntime/Collider;->ENUMCONVERT(LJAVARuntime/Collider$Shape;)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
+    invoke-static {p1}, LJAVARuntime/Collider;->ENUMCONVERT(LJAVARuntime/Collider$Shape;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 6
-    iget-object p1, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object p1, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast p1, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    iput-object p1, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object p1, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;)V
     .locals 0
     .annotation runtime LJAVARuntime/MethodArgs;
         value = {
@@ -100,18 +100,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object p1, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)LJAVARuntime/Collider$Shape;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)LJAVARuntime/Collider$Shape;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -134,7 +134,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/Collider$Shape;)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
+.method private static ENUMCONVERT(LJAVARuntime/Collider$Shape;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -150,7 +150,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
 
     move-result-object p0
 
@@ -186,9 +186,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->colliderWith(Ljava/lang/String;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->colliderWith(Ljava/lang/String;)Z
 
     move-result p1
 
@@ -255,17 +255,17 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     :try_start_0
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionCount()I
 
     move-result v0
 
     if-le v0, p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionAt(I)Ly9/a;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionAt(I)Ly9/a;
 
     move-result-object p1
 
@@ -327,17 +327,17 @@
     const/4 v1, 0x0
 
     :goto_0
-    iget-object v2, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v2, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionCount()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionCount()I
 
     move-result v2
 
     if-ge v1, v2, :cond_0
 
-    iget-object v2, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v2, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v2, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionAt(I)Ly9/a;
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionAt(I)Ly9/a;
 
     move-result-object v2
 
@@ -368,9 +368,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     :try_start_0
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->collisionCount()I
 
     move-result v0
     :try_end_0
@@ -388,12 +388,12 @@
     return v0
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     return-object v0
 .end method
@@ -410,13 +410,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getShape()Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getShape()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/Collider;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)LJAVARuntime/Collider$Shape;
+    invoke-static {v0}, LJAVARuntime/Collider;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)LJAVARuntime/Collider$Shape;
 
     move-result-object v0
 
@@ -438,15 +438,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getCollisionVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getCollisionVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object v0
 
@@ -470,9 +470,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->isColliding()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->isColliding()Z
 
     move-result v0
 
@@ -511,20 +511,20 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setConvexVertex(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setConvexVertex(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object p1, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setConvexVertex(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setConvexVertex(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     :goto_0
     return-void
@@ -557,13 +557,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    invoke-static {p1}, LJAVARuntime/Collider;->ENUMCONVERT(LJAVARuntime/Collider$Shape;)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
+    invoke-static {p1}, LJAVARuntime/Collider;->ENUMCONVERT(LJAVARuntime/Collider$Shape;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setShape(Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setShape(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider$o;)V
 
     return-void
 .end method
@@ -600,20 +600,20 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setVertex(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setVertex(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object p1, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setVertex(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setVertex(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     :goto_0
     return-void
@@ -649,13 +649,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iget-object v0, p0, LJAVARuntime/Collider;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     invoke-virtual {p1}, Lub/a;->getFilePath()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setModelFile(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->setModelFile(Ljava/lang/String;)V
 
     return-void
 .end method

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lg9/f;->A(Ljava/lang/Class;Ljava/lang/Object;Landroid/content/Context;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZLg9/p;)Ljava/util/List;
+    value = Lg9/f;->A(Ljava/lang/Class;Ljava/lang/Object;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZLg9/p;)Ljava/util/List;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

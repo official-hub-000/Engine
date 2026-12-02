@@ -9,9 +9,9 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-.field public final b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
 
 # direct methods
@@ -20,11 +20,11 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;-><init>()V
 
-    iput-object v0, p0, Ln9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iput-object v0, p0, Ln9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     return-void
 .end method
@@ -44,13 +44,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ln9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object v0, p0, Ln9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     if-nez v0, :cond_1
 
     if-eqz p2, :cond_1
 
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     invoke-virtual {p2}, LU8/b;->b()Ljava/lang/String;
 
@@ -62,31 +62,31 @@
 
     move-result-object v2
 
-    invoke-direct {v0, v1, v2, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>(Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v2, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;-><init>(Ljava/lang/String;Ljava/lang/Boolean;Ljava/lang/String;)V
 
-    iput-object v0, p0, Ln9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iput-object v0, p0, Ln9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setCastShadow(Z)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setCastShadow(Z)V
 
-    new-instance v0, Lcom/engine/Engines/Engine/Material/Material;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Material/Material;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;-><init>()V
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Material/Material;->e:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->e:Z
 
     iget-object p1, p2, LU8/b;->c:Ljava/lang/String;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
 
     const-string p1, "Color"
 
-    iget-object v1, p2, LU8/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v1, p2, LU8/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, v1}, Lcom/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1, v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object p1, p2, LU8/b;->d:Ljava/lang/String;
 
@@ -94,22 +94,22 @@
 
     const-string p2, "Texture"
 
-    invoke-virtual {v0, p2, p1}, Lcom/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->n0(Ljava/lang/String;Ljava/lang/String;)V
 
     :cond_0
-    iget-object p1, p0, Ln9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object p1, p0, Ln9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-static {v0}, Lta/g;->d(Lcom/engine/Engines/Engine/Material/Material;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {v0}, Lta/g;->d(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object p2
 
-    iput-object p2, p1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iget-object p1, p0, Ln9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object p1, p0, Ln9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    iget-object p2, p1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object p2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Material/Material;->t(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->t(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
 
     :cond_1
     return-void
@@ -118,21 +118,21 @@
 .method public b()V
     .locals 1
 
-    iget-object v0, p0, Ln9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object v0, p0, Ln9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->onDetach()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->onDetach()V
 
     :cond_0
     const/4 v0, 0x0
 
-    iput-object v0, p0, Ln9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iput-object v0, p0, Ln9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     return-void
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;[F)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;[F)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -145,25 +145,25 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ln9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object v0, p0, Ln9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     if-eqz v0, :cond_0
 
     if-eqz p1, :cond_0
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz v1, :cond_0
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setRenderMatrix([F)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setRenderMatrix([F)V
 
     :cond_0
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -174,38 +174,38 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ln9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object v0, p0, Ln9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     if-eqz v0, :cond_0
 
     if-eqz p1, :cond_0
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz v1, :cond_0
 
     if-eqz v1, :cond_0
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p1, p0, Ln9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p0, Ln9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->H1()[F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->H1()[F
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setRenderMatrix([F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setRenderMatrix([F)V
 
     :cond_0
     return-void
 .end method
 
-.method public e()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public e()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
 
-    iget-object v0, p0, Ln9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p0, Ln9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->k1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->k1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
@@ -228,9 +228,9 @@
     .end annotation
 
     :try_start_0
-    iget-object v0, p0, Ln9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p0, Ln9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setPosition(FFF)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -245,7 +245,7 @@
     return-void
 .end method
 
-.method public g(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public g(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -257,9 +257,9 @@
     .end annotation
 
     :try_start_0
-    iget-object v0, p0, Ln9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p0, Ln9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->A3(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->A3(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -274,7 +274,7 @@
     return-void
 .end method
 
-.method public h(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public h(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -286,9 +286,9 @@
     .end annotation
 
     :try_start_0
-    iget-object v0, p0, Ln9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p0, Ln9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->I3(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->I3(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -315,9 +315,9 @@
     .end annotation
 
     :try_start_0
-    iget-object v0, p0, Ln9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p0, Ln9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(F)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -348,9 +348,9 @@
     .end annotation
 
     :try_start_0
-    iget-object v0, p0, Ln9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p0, Ln9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->setScale(FFF)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -365,7 +365,7 @@
     return-void
 .end method
 
-.method public k(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public k(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -377,15 +377,15 @@
     .end annotation
 
     :try_start_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 

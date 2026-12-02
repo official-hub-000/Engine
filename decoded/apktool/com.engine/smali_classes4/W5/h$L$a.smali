@@ -114,9 +114,9 @@
     invoke-virtual {p0, v0}, Ljava/util/AbstractCollection;->add(Ljava/lang/Object;)Z
 
     :cond_2
-    iget-object v0, p1, LW5/h$L;->e:Lcom/engine/Engines/Utils/Variable;
+    iget-object v0, p1, LW5/h$L;->e:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const-string v1, "Remove texture"
 

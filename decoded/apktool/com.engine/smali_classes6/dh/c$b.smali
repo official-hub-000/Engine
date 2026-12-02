@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$u;
+.implements Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$u;
 
 
 # annotations
@@ -60,7 +60,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
+.method public a(Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -79,7 +79,7 @@
 
     new-instance v2, Ldh/c$b$a;
 
-    invoke-direct {v2, p0, p1}, Ldh/c$b$a;-><init>(Ldh/c$b;Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
+    invoke-direct {v2, p0, p1}, Ldh/c$b$a;-><init>(Ldh/c$b;Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
 
     invoke-virtual {v0, v1, v2}, Lr8/f;->f(Landroid/app/Activity;Lr8/g;)V
 

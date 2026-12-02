@@ -40,17 +40,17 @@
     return-void
 .end method
 
-.method public static synthetic g(LU5/a$c;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public static synthetic g(LU5/a$c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, LU5/a$c;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p0, p1}, LU5/a$c;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -65,7 +65,7 @@
 
     new-instance v0, LU5/a$c$b;
 
-    invoke-direct {v0, p0, p1}, LU5/a$c$b;-><init>(LU5/a$c;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {v0, p0, p1}, LU5/a$c$b;-><init>(LU5/a$c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     invoke-static {v0}, Ld8/c;->h0(Ljava/lang/Runnable;)V
 
@@ -78,7 +78,7 @@
 
     iget-object v0, p0, LU5/a$c;->a:LU5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v0
 
@@ -96,7 +96,7 @@
 
     iget-object v0, p0, LU5/a$c;->a:LU5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v0
 
@@ -109,7 +109,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -122,13 +122,13 @@
 
     iget-object v0, p0, LU5/a$c;->a:LU5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v0
 
     new-instance v1, LU5/b;
 
-    invoke-direct {v1, p0, p1}, LU5/b;-><init>(LU5/a$c;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v1, p0, p1}, LU5/b;-><init>(LU5/a$c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-virtual {v0, v1}, Landroid/app/Activity;->runOnUiThread(Ljava/lang/Runnable;)V
 
@@ -140,7 +140,7 @@
 
     iget-object v0, p0, LU5/a$c;->a:LU5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
 
     return-void
 .end method
@@ -163,18 +163,18 @@
     return-object v0
 .end method
 
-.method public final synthetic h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public final synthetic h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
 
     iget-object v0, p0, LU5/a$c;->a:LU5/a;
 
-    invoke-virtual {v0, p1}, LU5/a;->x1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, LU5/a;->x1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object p1
 
-    iget-boolean p1, p1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->focusOnPropertiesAfterObjectSelection:Z
+    iget-boolean p1, p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->focusOnPropertiesAfterObjectSelection:Z
 
     if-eqz p1, :cond_0
 
@@ -197,7 +197,7 @@
 
     iget-object v0, p0, LU5/a$c;->a:LU5/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v0
 

@@ -55,7 +55,7 @@
 
     const/4 p1, 0x1
 
-    invoke-static {p1}, LJ5/b;->x1(Z)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1}, LJ5/b;->x1(Z)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

@@ -17,13 +17,13 @@
 # instance fields
 .field public a:Lbc/c;
 
-.field public b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.field public b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
 .field public d:Lbc/d;
 
-.field public e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.field public e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
 .field public f:LGb/p;
 
@@ -47,18 +47,18 @@
     return-void
 .end method
 
-.method public static synthetic a(Lch/n$b;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+.method public static synthetic a(Lch/n$b;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
     .locals 0
 
-    iget-object p0, p0, Lch/n$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    iget-object p0, p0, Lch/n$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     return-object p0
 .end method
 
-.method public static synthetic b(Lch/n$b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+.method public static synthetic b(Lch/n$b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
     .locals 0
 
-    iput-object p1, p0, Lch/n$b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    iput-object p1, p0, Lch/n$b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     return-object p1
 .end method
@@ -79,18 +79,18 @@
     return-object p1
 .end method
 
-.method public static synthetic e(Lch/n$b;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public static synthetic e(Lch/n$b;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
     .locals 0
 
-    iget-object p0, p0, Lch/n$b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object p0, p0, Lch/n$b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     return-object p0
 .end method
 
-.method public static synthetic f(Lch/n$b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public static synthetic f(Lch/n$b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
     .locals 0
 
-    iput-object p1, p0, Lch/n$b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object p1, p0, Lch/n$b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     return-object p1
 .end method
@@ -111,18 +111,18 @@
     return-object p1
 .end method
 
-.method public static synthetic i(Lch/n$b;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.method public static synthetic i(Lch/n$b;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
     .locals 0
 
-    iget-object p0, p0, Lch/n$b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object p0, p0, Lch/n$b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     return-object p0
 .end method
 
-.method public static synthetic j(Lch/n$b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.method public static synthetic j(Lch/n$b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
     .locals 0
 
-    iput-object p1, p0, Lch/n$b;->b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object p1, p0, Lch/n$b;->b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     return-object p1
 .end method

@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "LZ5/c$m0<",
-        "Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;",
+        "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;",
         ">;"
     }
 .end annotation
@@ -47,7 +47,7 @@
 
 
 # virtual methods
-.method public d(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
+.method public d(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -58,17 +58,17 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iput-object p1, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->orientation:Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;
+    iput-object p1, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->orientation:Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;
 
     iget-object v0, p0, Lp4/a$f;->a:Lp4/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->B()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->B()V
 
-    invoke-static {p1}, Ld8/c;->c(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
+    invoke-static {p1}, Ld8/c;->c(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
 
     return-void
 .end method
@@ -84,9 +84,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;
 
-    invoke-virtual {p0, p1}, Lp4/a$f;->d(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
+    invoke-virtual {p0, p1}, Lp4/a$f;->d(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
 
     return-void
 .end method

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LC4/b$a$a;->a(LH4/f;Lcom/engine/Activities/Editor/Interface/PanelsController;)Z
+    value = LC4/b$a$a;->a(LH4/f;Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;)Z
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;
 
 .field public final synthetic c:LH4/f;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(LC4/b$a$a;Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;LH4/f;)V
+.method public constructor <init>(LC4/b$a$a;Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;LH4/f;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,7 +49,7 @@
 
     iput-object p1, p0, LC4/b$a$a$a;->d:LC4/b$a$a;
 
-    iput-object p2, p0, LC4/b$a$a$a;->b:Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;
+    iput-object p2, p0, LC4/b$a$a$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;
 
     iput-object p3, p0, LC4/b$a$a$a;->c:LH4/f;
 
@@ -63,11 +63,11 @@
 .method public run()V
     .locals 2
 
-    iget-object v0, p0, LC4/b$a$a$a;->b:Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;
+    iget-object v0, p0, LC4/b$a$a$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;
 
     iget-object v1, p0, LC4/b$a$a$a;->c:LH4/f;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;->o0(LH4/f;)Z
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;->o0(LH4/f;)Z
 
     return-void
 .end method

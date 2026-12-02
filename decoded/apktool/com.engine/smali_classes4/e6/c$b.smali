@@ -73,7 +73,7 @@
 
     invoke-direct {v1, p0}, Le6/c$b$a;-><init>(Le6/c$b;)V
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Utils/p$b;->a(Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/p$b$d;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$b;->a(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/p$b$d;)V
 
     return-void
 .end method

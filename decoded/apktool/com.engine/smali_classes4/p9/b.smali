@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public b:F
 
@@ -22,7 +22,7 @@
 
 
 # virtual methods
-.method public final a(Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;)V
+.method public final a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -33,13 +33,13 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;->getOuterConeAngle()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;->getOuterConeAngle()F
 
     move-result v0
 
     iput v0, p0, Lp9/b;->b:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;->getFalloffRadius()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;->getFalloffRadius()F
 
     move-result v3
 
@@ -59,24 +59,24 @@
 
     invoke-direct/range {v1 .. v6}, LRb/b;-><init>(FFIIF)V
 
-    invoke-virtual {p1}, LRb/b;->c()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p1}, LRb/b;->c()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
-    iput-object p1, p0, Lp9/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lp9/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Lp9/b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Lp9/b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -87,12 +87,12 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1}, Lp9/b;->a(Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;)V
+    invoke-virtual {p0, p1}, Lp9/b;->a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;)V
 
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;LJAVARuntime/GizmoObject;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;LJAVARuntime/GizmoObject;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -109,31 +109,31 @@
 
     invoke-virtual {p2, v0}, LJAVARuntime/GizmoTransform;->setScale(F)V
 
-    const-class v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    iget-object v1, p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->P0(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->P0(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
 
     move-result-object v1
 
     invoke-virtual {p2, v1}, LJAVARuntime/GizmoTransform;->setRotation(LJAVARuntime/Quaternion;)V
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
     iget p2, p0, Lp9/b;->b:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;->getOuterConeAngle()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;->getOuterConeAngle()F
 
     move-result v0
 
@@ -143,7 +143,7 @@
 
     iget p2, p0, Lp9/b;->c:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;->getFalloffRadius()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;->getFalloffRadius()F
 
     move-result v0
 
@@ -152,7 +152,7 @@
     if-eqz p2, :cond_1
 
     :cond_0
-    invoke-virtual {p0, p1}, Lp9/b;->a(Lcom/engine/Engines/Engine/ComponentsV2/Light/SpotLight;)V
+    invoke-virtual {p0, p1}, Lp9/b;->a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SpotLight;)V
 
     :cond_1
     return-void

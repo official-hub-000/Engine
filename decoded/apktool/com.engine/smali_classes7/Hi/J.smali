@@ -79,7 +79,7 @@
 
     check-cast v5, LIi/e;
 
-    invoke-virtual {v5}, LIi/e;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v5}, LIi/e;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v14
 
@@ -132,9 +132,9 @@
 
     check-cast v5, LIi/a$c;
 
-    iget-object v5, v5, LIi/a$c;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v5, v5, LIi/a$c;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->i()I
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->i()I
 
     move-result v6
 
@@ -152,7 +152,7 @@
 
     move/from16 v10, v16
 
-    invoke-static/range {v6 .. v11}, LHi/m;->f(LHi/N;FLcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;ILHi/a;)[I
+    invoke-static/range {v6 .. v11}, LHi/m;->f(LHi/N;FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;ILHi/a;)[I
 
     move-result-object v8
 
@@ -168,16 +168,16 @@
 
     move-object/from16 v11, p2
 
-    invoke-static/range {v5 .. v11}, LHi/G;->f(LHi/h;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;[IIILHi/N;)V
+    invoke-static/range {v5 .. v11}, LHi/G;->f(LHi/h;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;[IIILHi/N;)V
 
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v5}, LIi/e;->b()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {v5}, LIi/e;->b()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object v15
 
-    invoke-virtual {v15}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->i()I
+    invoke-virtual {v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->i()I
 
     move-result v5
 
@@ -195,7 +195,7 @@
 
     move/from16 v10, v16
 
-    invoke-static/range {v6 .. v11}, LHi/m;->f(LHi/N;FLcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;ILHi/a;)[I
+    invoke-static/range {v6 .. v11}, LHi/m;->f(LHi/N;FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;ILHi/a;)[I
 
     move-result-object v8
 
@@ -211,7 +211,7 @@
 
     move-object/from16 v11, p2
 
-    invoke-static/range {v5 .. v11}, LHi/G;->f(LHi/h;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;[IIILHi/N;)V
+    invoke-static/range {v5 .. v11}, LHi/G;->f(LHi/h;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;[IIILHi/N;)V
 
     goto/16 :goto_0
 

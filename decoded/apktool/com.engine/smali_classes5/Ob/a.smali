@@ -14,7 +14,7 @@
     .end annotation
 .end field
 
-.field public b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # direct methods
@@ -44,7 +44,7 @@
     return-object v0
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public b(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -55,18 +55,18 @@
         }
     .end annotation
 
-    iget-object v0, p0, LOb/a;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LOb/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-nez v0, :cond_0
 
-    invoke-static {p1}, LTb/l;->j(Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p1}, LTb/l;->j(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p1
 
-    iput-object p1, p0, LOb/a;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, LOb/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     :cond_0
-    iget-object p1, p0, LOb/a;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p0, LOb/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object p1
 .end method

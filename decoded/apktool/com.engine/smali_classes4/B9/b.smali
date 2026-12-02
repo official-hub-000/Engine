@@ -6,13 +6,13 @@
 # instance fields
 .field public b:Lbc/c;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
 .field public d:Lbc/c;
 
-.field public e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.field public e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-.field public g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+.field public g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
 .field public final i:[F
 

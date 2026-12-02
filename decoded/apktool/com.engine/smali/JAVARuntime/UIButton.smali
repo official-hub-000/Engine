@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIButton;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIButton;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iput-object p1, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getBorder()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getBorder()F
 
     move-result v0
 
@@ -104,9 +104,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getFontFile()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getFontFile()Ljava/lang/String;
 
     move-result-object v0
 
@@ -127,15 +127,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getNormalColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getNormalColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -154,9 +154,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getNormalTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getNormalTexture()LGb/p;
 
     move-result-object v0
 
@@ -181,15 +181,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getPadding()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getPadding()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -208,15 +208,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getPressedColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getPressedColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -235,9 +235,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getPressedTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getPressedTexture()LGb/p;
 
     move-result-object v0
 
@@ -262,9 +262,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getResolution()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getResolution()I
 
     move-result v0
 
@@ -278,9 +278,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getText()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getText()Ljava/lang/String;
 
     move-result-object v0
 
@@ -301,15 +301,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getTextNormalColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getTextNormalColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -328,15 +328,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getTextPressedColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getTextPressedColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -355,9 +355,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getTextSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->getTextSize()F
 
     move-result v0
 
@@ -371,9 +371,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->isDown()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->isDown()Z
 
     move-result v0
 
@@ -387,9 +387,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->isPressed()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->isPressed()Z
 
     move-result v0
 
@@ -403,9 +403,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->isUp()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->isUp()Z
 
     move-result v0
 
@@ -434,9 +434,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setBorder(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setBorder(F)V
 
     return-void
 .end method
@@ -465,11 +465,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setNormalColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setNormalColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -507,11 +507,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setNormalTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setNormalTexture(LGb/p;)V
 
     return-void
 
@@ -549,11 +549,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setPadding(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setPadding(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 
@@ -591,11 +591,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setPressedColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setPressedColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -633,11 +633,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setPressedTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setPressedTexture(LGb/p;)V
 
     return-void
 
@@ -673,9 +673,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setResolution(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setResolution(I)V
 
     return-void
 .end method
@@ -710,9 +710,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setText(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setText(Ljava/lang/String;)V
 
     return-void
 
@@ -750,11 +750,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setTextNormalColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setTextNormalColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -792,11 +792,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setTextPressedColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setTextPressedColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -832,9 +832,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;
+    iget-object v0, p0, LJAVARuntime/UIButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setTextSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIButton;->setTextSize(F)V
 
     return-void
 .end method

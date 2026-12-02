@@ -46,7 +46,7 @@
 
     invoke-direct {v0}, Lta/g$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     new-instance v0, Ljava/util/ArrayList;
 
@@ -101,7 +101,7 @@
     return-object v0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/Material/Material;)Lcom/engine/Engines/Engine/Material/Material;
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -114,7 +114,7 @@
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
@@ -124,22 +124,22 @@
 
     if-nez v0, :cond_1
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-static {v0}, Lcd/b;->o(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     sget-object v0, Lta/g;->a:Ljava/util/List;
 
     monitor-enter v0
 
     :try_start_0
-    iget-object v1, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
-    invoke-static {v1}, Lta/g;->i(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {v1}, Lta/g;->i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v1
 
@@ -155,11 +155,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Lta/g;->e(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-static {p0}, Lta/g;->e(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     const/4 v1, 0x1
 
-    iput-boolean v1, p0, Lcom/engine/Engines/Engine/Material/Material;->q:Z
+    iput-boolean v1, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->q:Z
 
     monitor-exit v0
 
@@ -191,7 +191,7 @@
     throw p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -204,7 +204,7 @@
 
     if-eqz p0, :cond_7
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     if-eqz v0, :cond_6
 
@@ -214,13 +214,13 @@
 
     if-nez v0, :cond_6
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-static {v0}, Lcd/b;->o(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     sget-object v1, Lta/g;->b:Ljava/util/Map;
 
@@ -232,7 +232,7 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-interface {v1, v0}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -276,7 +276,7 @@
 
     check-cast v0, Lta/h;
 
-    invoke-virtual {v0}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v0}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v0
 
@@ -295,7 +295,7 @@
 
     invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -305,7 +305,7 @@
 
     sget-object v1, Lta/g;->b:Ljava/util/Map;
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-interface {v1, p0}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
 
@@ -324,7 +324,7 @@
     :cond_3
     new-instance v1, Lta/h;
 
-    invoke-direct {v1, p0}, Lta/h;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {v1, p0}, Lta/h;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -336,7 +336,7 @@
 
     invoke-interface {v0, v2, v1}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v1, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-interface {v0, v1}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
 
@@ -357,7 +357,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -378,7 +378,7 @@
 
     invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v2, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -520,13 +520,13 @@
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v2}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v2}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v2
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v2, p0}, Lcom/engine/Engines/Engine/Material/Material;->A(Lta/b;)V
+    invoke-virtual {v2, p0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->A(Lta/b;)V
 
     goto :goto_1
 
@@ -554,7 +554,7 @@
     throw p0
 .end method
 
-.method public static h(Lcom/engine/Engines/Engine/Material/Material;)Z
+.method public static h(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -565,7 +565,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     const/4 v1, 0x0
 
@@ -577,13 +577,13 @@
 
     if-nez v0, :cond_2
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-static {v0}, Lcd/b;->o(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
-    iput-object v0, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     sget-object v0, Lta/g;->a:Ljava/util/List;
 
@@ -615,7 +615,7 @@
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {v3}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v3}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v3
 
@@ -656,7 +656,7 @@
     return v1
 .end method
 
-.method public static i(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+.method public static i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -692,7 +692,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {p0}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {p0}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object p0
 
@@ -720,7 +720,7 @@
     throw p0
 .end method
 
-.method public static j(Lcom/engine/Engines/Engine/Material/Material;)Lcom/engine/Engines/Engine/Material/Material;
+.method public static j(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -736,13 +736,13 @@
     monitor-enter v0
 
     :try_start_0
-    iget-object v1, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-static {v1}, Lcd/b;->o(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
-    iput-object v1, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     if-eqz v1, :cond_0
 
@@ -765,7 +765,7 @@
 
     move-result-object v1
 
-    iput-object v1, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     :cond_1
     const/4 v1, 0x0
@@ -793,7 +793,7 @@
 
     if-eqz v3, :cond_2
 
-    invoke-virtual {v2}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v2}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v2
 
@@ -813,7 +813,7 @@
     :cond_3
     sget-object v1, Lta/g;->b:Ljava/util/Map;
 
-    iget-object v2, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v2, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-interface {v1, v2}, Ljava/util/Map;->containsKey(Ljava/lang/Object;)Z
 
@@ -821,7 +821,7 @@
 
     if-eqz v2, :cond_4
 
-    iget-object v2, p0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v2, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-interface {v1, v2}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -837,7 +837,7 @@
 
     if-eqz v2, :cond_4
 
-    invoke-virtual {v1}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v1}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object p0
 
@@ -846,11 +846,11 @@
     return-object p0
 
     :cond_4
-    invoke-static {p0}, Lta/g;->e(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-static {p0}, Lta/g;->e(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     const/4 v1, 0x1
 
-    iput-boolean v1, p0, Lcom/engine/Engines/Engine/Material/Material;->q:Z
+    iput-boolean v1, p0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->q:Z
 
     monitor-exit v0
 
@@ -880,7 +880,7 @@
     return-object v0
 .end method
 
-.method public static l(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+.method public static l(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -928,7 +928,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lta/g;->i(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {p0}, Lta/g;->i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v1
 
@@ -960,23 +960,23 @@
 
     if-nez v2, :cond_2
 
-    invoke-static {v1}, Lcom/engine/Engines/Engine/Material/Material;->z(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->z(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v1
 
     if-eqz v1, :cond_1
 
-    iput-object p0, v1, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object p0, v1, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     const/4 p0, 0x1
 
-    iput-boolean p0, v1, Lcom/engine/Engines/Engine/Material/Material;->e:Z
+    iput-boolean p0, v1, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->e:Z
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Material/Material;->Z()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->Z()V
 
-    invoke-static {v1}, Lta/g;->e(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-static {v1}, Lta/g;->e(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
-    iput-boolean p0, v1, Lcom/engine/Engines/Engine/Material/Material;->q:Z
+    iput-boolean p0, v1, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->q:Z
 
     monitor-exit v0
 
@@ -1187,7 +1187,7 @@
     goto :goto_4
 
     :cond_0
-    invoke-virtual {v5}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v5}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v3
 
@@ -1211,13 +1211,13 @@
     goto :goto_4
 
     :cond_2
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Material/Material;->I()Lmc/l;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->I()Lmc/l;
 
     move-result-object v4
 
     iput-object v4, v5, Lta/h;->d:Lmc/l;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Material/Material;->X()V
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->X()V
 
     :goto_4
     add-int/lit8 v2, v2, 0x1
@@ -1434,11 +1434,11 @@
 
     if-eqz v4, :cond_0
 
-    invoke-virtual {v3}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v3}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v4
 
-    iget-object v5, v4, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v5, v4, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     const-string v6, "@"
 
@@ -1448,7 +1448,7 @@
 
     if-nez v5, :cond_0
 
-    iget-object v5, v4, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v5, v4, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     const-string v6, "_EDITOR"
 
@@ -1458,7 +1458,7 @@
 
     if-nez v5, :cond_0
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Material/Material;->Q()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->Q()Z
 
     move-result v4
 
@@ -1575,17 +1575,17 @@
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v2}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v2}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v2
 
     if-eqz v2, :cond_1
 
-    iget-boolean v3, v2, Lcom/engine/Engines/Engine/Material/Material;->e:Z
+    iget-boolean v3, v2, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->e:Z
 
     if-eqz v3, :cond_1
 
-    iget-object v3, v2, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v3, v2, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     const-string v4, "/storage/emulated/0"
 
@@ -1599,14 +1599,14 @@
 
     move-result-object v3
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/Material/Material;->g0(Landroid/content/Context;)Ljava/lang/String;
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->g0(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
     :try_start_1
-    iget-object v4, v2, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v4, v2, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
@@ -1626,7 +1626,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1636,7 +1636,7 @@
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v5, v2, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v5, v2, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1711,7 +1711,7 @@
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v5, v2, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v5, v2, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v4, v5}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1738,7 +1738,7 @@
 
     invoke-virtual {v5, v6}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, v2, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v5, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1769,7 +1769,7 @@
     throw v1
 .end method
 
-.method public static t(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+.method public static t(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1781,7 +1781,7 @@
     .end annotation
 
     :try_start_0
-    invoke-static {p0}, Lta/g;->l(Ljava/lang/String;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {p0}, Lta/g;->l(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object p0
     :try_end_0
@@ -1837,13 +1837,13 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v1}, Lta/h;->t()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v1}, Lta/h;->t()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v1
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Material/Material;->s0()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->s0()V
 
     :cond_0
     add-int/lit8 v0, v0, 0x1

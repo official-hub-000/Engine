@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 1
 
     const/4 v0, 0x0
@@ -62,7 +62,7 @@
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -75,7 +75,7 @@
 
     if-eqz p1, :cond_0
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     :try_start_0
     iget-object v0, p0, Lf7/c$W;->a:Ljava/util/List;
@@ -88,15 +88,15 @@
 
     iget-object v0, p0, Lf7/c$W;->b:Lf7/c;
 
-    invoke-static {v0}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v0}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     iget-object p1, p0, Lf7/c$W;->b:Lf7/c;
 

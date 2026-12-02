@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
 .field public b:Ldc/a;
 
@@ -95,21 +95,21 @@
 
     move-result v0
 
-    iget-object v1, p0, Lk9/b;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v1, p0, Lk9/b;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getNearPlane()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getNearPlane()F
 
     move-result v1
 
-    iget-object v2, p0, Lk9/b;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v2, p0, Lk9/b;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFarPlane()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFarPlane()F
 
     move-result v2
 
-    iget-object v3, p0, Lk9/b;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v3, p0, Lk9/b;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderDistance()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderDistance()F
 
     sub-float v3, v2, v1
 
@@ -198,11 +198,11 @@
 
     iget-object v0, p0, Lk9/b;->b:Ldc/a;
 
-    invoke-virtual {v0}, Ldc/a;->r()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;
+    invoke-virtual {v0}, Ldc/a;->r()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;->t()Lcom/google/android/filament/RenderTarget;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;->t()Lcom/google/android/filament/RenderTarget;
 
     move-result-object v2
 
@@ -227,7 +227,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -250,9 +250,9 @@
 
     if-eqz v0, :cond_1
 
-    iput-object p1, p0, Lk9/b;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iput-object p1, p0, Lk9/b;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageBuffer()Ldc/a;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getImageBuffer()Ldc/a;
 
     move-result-object p1
 
@@ -260,7 +260,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Ldc/a;->r()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;
+    invoke-virtual {p1}, Ldc/a;->r()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderTarget;
 
     move-result-object p1
 

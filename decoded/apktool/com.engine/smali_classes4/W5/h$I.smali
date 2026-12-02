@@ -1,5 +1,5 @@
 .class public LW5/h$I;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -44,7 +44,7 @@
 
     iput-object p3, p0, LW5/h$I;->d:Landroid/widget/ImageView;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -67,11 +67,11 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    invoke-interface {v0}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v0}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->color_value:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->color_value:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     iget-object v1, p0, LW5/h$I;->c:Landroid/content/Context;
 
@@ -81,7 +81,7 @@
 
     invoke-direct {v3, p0}, LW5/h$I$a;-><init>(LW5/h$I;)V
 
-    invoke-static {v0, p1, v1, v2, v3}, LN5/f;->I1(Lcom/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
+    invoke-static {v0, p1, v1, v2, v3}, LN5/f;->I1(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

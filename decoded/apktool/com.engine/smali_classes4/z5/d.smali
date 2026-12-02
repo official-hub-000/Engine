@@ -31,15 +31,15 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->SEMI_CARD:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->SEMI_CARD:LKc/b;
 
     sput-object v0, Lz5/d;->b:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
 
     sput-object v0, Lz5/d;->c:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BUTTON_OUTLINE:LKc/b;
 
     sput-object v0, Lz5/d;->d:LKc/b;
 
@@ -109,7 +109,7 @@
     return-void
 .end method
 
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -171,7 +171,7 @@
     return p1
 .end method
 
-.method public g()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
+.method public g()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
     .locals 1
 
     const/4 v0, 0x0
@@ -179,14 +179,14 @@
     return-object v0
 .end method
 
-.method public h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+.method public h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
     .locals 1
 
     iget-object v0, p0, Lz5/d;->a:Lz5/d$a;
 
     if-eqz v0, :cond_0
 
-    invoke-interface {v0}, Lz5/d$a;->a()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-interface {v0}, Lz5/d$a;->a()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v0
 
@@ -235,7 +235,7 @@
 
     sget-object v0, Lz5/d;->d:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -247,7 +247,7 @@
 
     sget-object v0, Lz5/d;->e:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -257,9 +257,9 @@
 .method public l()I
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_TEXT_COLOR:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -271,14 +271,14 @@
 
     sget-object v0, Lz5/d;->b:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
     return v0
 .end method
 
-.method public n(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public n(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -300,7 +300,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -308,7 +308,7 @@
     return-void
 .end method
 
-.method public o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -330,7 +330,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -338,7 +338,7 @@
     return-void
 .end method
 
-.method public p(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public p(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -360,7 +360,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -368,7 +368,7 @@
     return-void
 .end method
 
-.method public q(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public q(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -390,7 +390,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -398,7 +398,7 @@
     return-void
 .end method
 
-.method public r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -420,7 +420,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -428,7 +428,7 @@
     return-void
 .end method
 
-.method public s(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public s(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -450,7 +450,7 @@
     return-void
 .end method
 
-.method public u(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public u(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -472,7 +472,7 @@
     return-void
 .end method
 
-.method public w()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
     const/4 v0, 0x0
@@ -480,7 +480,7 @@
     return-object v0
 .end method
 
-.method public x()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public x()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
     const/4 v0, 0x0
@@ -488,7 +488,7 @@
     return-object v0
 .end method
 
-.method public y()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public y()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
     const/4 v0, 0x0

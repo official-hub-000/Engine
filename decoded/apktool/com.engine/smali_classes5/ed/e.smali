@@ -48,7 +48,7 @@
     return-void
 .end method
 
-.method public static A(Landroid/widget/LinearLayout;Landroid/content/Context;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public static A(Landroid/widget/LinearLayout;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -67,7 +67,7 @@
 
     if-eqz p1, :cond_0
 
-    iget p1, p2, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-virtual {p0, p1}, Landroid/view/View;->setBackgroundColor(I)V
 
@@ -3080,7 +3080,7 @@
     return-object p0
 .end method
 
-.method public static q(Landroid/view/View;Landroid/content/Context;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public static q(Landroid/view/View;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3099,7 +3099,7 @@
 
     if-eqz p1, :cond_1
 
-    iget p2, p2, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     if-nez p2, :cond_0
 
@@ -3348,7 +3348,7 @@
     return-void
 .end method
 
-.method public static y(Landroid/widget/ImageView;Landroid/content/Context;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public static y(Landroid/widget/ImageView;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3369,7 +3369,7 @@
 
     if-eqz p2, :cond_1
 
-    iget p2, p2, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     if-nez p2, :cond_0
 

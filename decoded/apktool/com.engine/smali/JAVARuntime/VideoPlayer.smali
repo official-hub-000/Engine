@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,23 +24,23 @@
     .locals 1
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    iput-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iput-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -55,10 +55,10 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iput-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     return-void
 .end method
@@ -90,12 +90,12 @@
     return p1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     return-object v0
 .end method
@@ -107,9 +107,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->loop:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->loop:Z
 
     return v0
 .end method
@@ -121,9 +121,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->isPaused()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->isPaused()Z
 
     move-result v0
 
@@ -137,9 +137,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->isPlaying()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->isPlaying()Z
 
     move-result v0
 
@@ -153,9 +153,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->isStopped()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->isStopped()Z
 
     move-result v0
 
@@ -167,9 +167,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->pause()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->pause()V
 
     return-void
 .end method
@@ -179,9 +179,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->play()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->play()V
 
     return-void
 .end method
@@ -205,9 +205,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->seekTo(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->seekTo(I)V
 
     return-void
 .end method
@@ -234,9 +234,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->loop:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->loop:Z
 
     return-void
 .end method
@@ -267,23 +267,23 @@
     if-nez p1, :cond_0
 
     .line 4
-    iget-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->outTextureFile:Ljava/lang/String;
+    iput-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->outTextureFile:Ljava/lang/String;
 
     goto :goto_0
 
     .line 5
     :cond_0
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     invoke-virtual {p1}, LJAVARuntime/File;->getAbsolutePath()Ljava/lang/String;
 
     move-result-object p1
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->outTextureFile:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->outTextureFile:Ljava/lang/String;
 
     :goto_0
     return-void
@@ -313,13 +313,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     invoke-virtual {p1}, Lub/a;->getFilePath()Ljava/lang/String;
 
     move-result-object p1
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->outTextureFile:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->outTextureFile:Ljava/lang/String;
 
     return-void
 .end method
@@ -350,30 +350,30 @@
     if-nez p1, :cond_0
 
     .line 5
-    iget-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->videoFile:Ljava/lang/String;
+    iput-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->videoFile:Ljava/lang/String;
 
     goto :goto_0
 
     .line 6
     :cond_0
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     invoke-virtual {p1}, LJAVARuntime/File;->getAbsolutePath()Ljava/lang/String;
 
     move-result-object p1
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->videoFile:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->videoFile:Ljava/lang/String;
 
     .line 7
-    iget-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p1, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->D:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->D:Z
 
     :goto_0
     return-void
@@ -403,20 +403,20 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     invoke-virtual {p1}, Lub/a;->getFilePath()Ljava/lang/String;
 
     move-result-object p1
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->videoFile:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->videoFile:Ljava/lang/String;
 
     .line 3
-    iget-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object p1, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p1, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->D:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->D:Z
 
     return-void
 .end method
@@ -426,9 +426,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->stop()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->stop()V
 
     return-void
 .end method
@@ -438,9 +438,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+    iget-object v0, p0, LJAVARuntime/VideoPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->resume()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->resume()V
 
     return-void
 .end method

@@ -1,5 +1,5 @@
 .class public LJ5/b;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -8,7 +8,7 @@
 
 
 # instance fields
-.field public W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+.field public W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
 .field public X:Landroid/widget/EditText;
 
@@ -16,11 +16,11 @@
 
 .field public Z:Landroid/widget/EditText;
 
-.field public a0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+.field public a0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-.field public b0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+.field public b0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-.field public c0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+.field public c0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
 
 # direct methods
@@ -39,34 +39,34 @@
 
     const-string v1, "ExportAdvancedPanel"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->c(Landroid/content/Context;)Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 
-    iput-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->c(Landroid/content/Context;)Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+
+    move-result-object v0
+
+    iput-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-direct {v0}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;-><init>()V
 
-    iput-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iput-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     :cond_0
     if-eqz p1, :cond_1
 
-    iget-object p1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     const/4 v0, 0x2
 
-    iput v0, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
+    iput v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
 
     :cond_1
     return-void
@@ -100,26 +100,26 @@
     return p0
 .end method
 
-.method public static synthetic p1(LJ5/b;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+.method public static synthetic p1(LJ5/b;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
     .locals 0
 
-    iget-object p0, p0, LJ5/b;->a0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object p0, p0, LJ5/b;->a0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     return-object p0
 .end method
 
-.method public static synthetic q1(LJ5/b;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+.method public static synthetic q1(LJ5/b;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
     .locals 0
 
-    iget-object p0, p0, LJ5/b;->b0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object p0, p0, LJ5/b;->b0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     return-object p0
 .end method
 
-.method public static synthetic r1(LJ5/b;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+.method public static synthetic r1(LJ5/b;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
     .locals 0
 
-    iget-object p0, p0, LJ5/b;->c0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object p0, p0, LJ5/b;->c0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     return-object p0
 .end method
@@ -148,7 +148,7 @@
     return-object p0
 .end method
 
-.method public static x1(Z)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static x1(Z)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -167,15 +167,15 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1, v1, p0, p0}, LL4/a;->n(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FFFF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, v1, v1, p0, p0}, LL4/a;->n(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;FFFF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
 
     return-object p0
 .end method
@@ -185,7 +185,7 @@
 .method public A0()Landroid/view/View;
     .locals 6
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c00aa
 
@@ -225,7 +225,7 @@
 
     check-cast v2, Landroid/widget/ImageView;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v3
 
@@ -249,9 +249,9 @@
 
     check-cast v2, Landroid/widget/TextView;
 
-    iget-object v3, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v3, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v3, v3, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object v3, v3, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     invoke-virtual {v2, v3}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -283,9 +283,9 @@
 
     check-cast v3, Landroid/widget/TextView;
 
-    iget-object v4, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v4, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget v4, v4, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
+    iget v4, v4, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
 
     if-eqz v4, :cond_2
 
@@ -343,25 +343,25 @@
 
     check-cast v2, Landroid/widget/TextView;
 
-    iget-object v3, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v3, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->d()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->d()Z
 
     move-result v3
 
     if-eqz v3, :cond_3
 
-    iget-object v3, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v3, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->c()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->c()Z
 
     move-result v3
 
@@ -374,13 +374,13 @@
     goto :goto_1
 
     :cond_3
-    iget-object v3, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v3, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->c()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->c()Z
 
     move-result v3
 
@@ -393,13 +393,13 @@
     goto :goto_1
 
     :cond_4
-    iget-object v3, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v3, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->d()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->d()Z
 
     move-result v3
 
@@ -425,9 +425,9 @@
 
     check-cast v1, Landroid/widget/Button;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_EXPORT_BUTTON:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_EXPORT_BUTTON:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -437,11 +437,11 @@
 
     invoke-direct {v2, p0}, LJ5/b$o;-><init>(LJ5/b;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v3
 
-    invoke-static {v3}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->Y(Landroid/content/Context;)Z
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->Y(Landroid/content/Context;)Z
 
     move-result v3
 
@@ -449,9 +449,9 @@
 
     sget-object v3, Lm8/b;->f:LT8/a;
 
-    iget-object v3, v3, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object v3, v3, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
-    invoke-virtual {v3}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
 
     move-result v3
 
@@ -484,9 +484,9 @@
 .method public final A1()Z
     .locals 3
 
-    iget-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->companyName:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->companyName:Ljava/lang/String;
 
     const-string v1, "package company name"
 
@@ -498,9 +498,9 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appNameP:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appNameP:Ljava/lang/String;
 
     const-string v1, "package app name"
 
@@ -512,9 +512,9 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appName:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appName:Ljava/lang/String;
 
     const-string v1, "launcher name"
 
@@ -563,15 +563,15 @@
 
     check-cast p1, Landroid/widget/EditText;
 
-    iget-object v1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionCode:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionCode:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionName:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionName:Ljava/lang/String;
 
     invoke-virtual {p1, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -629,9 +629,9 @@
 
     check-cast v1, Landroid/widget/TextView;
 
-    iget-object v2, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v2, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v2, v2, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keyStorePath:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keyStorePath:Ljava/lang/String;
 
     invoke-virtual {v1, v2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -647,15 +647,15 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    iput-object v0, p0, LJ5/b;->a0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iput-object v0, p0, LJ5/b;->a0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    iget-object v1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystorePassowrd:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystorePassowrd:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setText(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setText(Ljava/lang/String;)V
 
     const v0, 0x7f090093
 
@@ -663,15 +663,15 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    iput-object v0, p0, LJ5/b;->b0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iput-object v0, p0, LJ5/b;->b0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    iget-object v1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystoreAlias:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystoreAlias:Ljava/lang/String;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setText(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setText(Ljava/lang/String;)V
 
     const v0, 0x7f090094
 
@@ -679,15 +679,15 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    iput-object p1, p0, LJ5/b;->c0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iput-object p1, p0, LJ5/b;->c0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    iget-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystoreAliasPassword:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystoreAliasPassword:Ljava/lang/String;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setText(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setText(Ljava/lang/String;)V
 
     new-instance p1, LJ5/b$a;
 
@@ -701,49 +701,49 @@
 
     invoke-direct {v1, p0}, LJ5/b$c;-><init>(LJ5/b;)V
 
-    iget-object v2, p0, LJ5/b;->a0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object v2, p0, LJ5/b;->a0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     invoke-virtual {v2, v0}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
 
-    iget-object v2, p0, LJ5/b;->a0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object v2, p0, LJ5/b;->a0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    invoke-virtual {v2, p1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
+    invoke-virtual {v2, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
 
-    iget-object v2, p0, LJ5/b;->a0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object v2, p0, LJ5/b;->a0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    invoke-virtual {v2, v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->a(Landroid/text/TextWatcher;)V
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->a(Landroid/text/TextWatcher;)V
 
-    iget-object v2, p0, LJ5/b;->b0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
-
-    invoke-virtual {v2, v0}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
-
-    iget-object v2, p0, LJ5/b;->b0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
-
-    invoke-virtual {v2, p1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
-
-    iget-object v2, p0, LJ5/b;->b0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
-
-    invoke-virtual {v2, v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->a(Landroid/text/TextWatcher;)V
-
-    iget-object v2, p0, LJ5/b;->c0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object v2, p0, LJ5/b;->b0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     invoke-virtual {v2, v0}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
 
-    iget-object v0, p0, LJ5/b;->c0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object v2, p0, LJ5/b;->b0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
+    invoke-virtual {v2, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
 
-    iget-object p1, p0, LJ5/b;->c0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object v2, p0, LJ5/b;->b0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->a(Landroid/text/TextWatcher;)V
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->a(Landroid/text/TextWatcher;)V
+
+    iget-object v2, p0, LJ5/b;->c0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+
+    invoke-virtual {v2, v0}, Landroid/view/View;->setOnFocusChangeListener(Landroid/view/View$OnFocusChangeListener;)V
+
+    iget-object v0, p0, LJ5/b;->c0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setOnEditorActionListener(Landroid/widget/TextView$OnEditorActionListener;)V
+
+    iget-object p1, p0, LJ5/b;->c0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->a(Landroid/text/TextWatcher;)V
 
     return-void
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 1
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v0
 
@@ -771,9 +771,9 @@
 
     iput-object v0, p0, LJ5/b;->X:Landroid/widget/EditText;
 
-    iget-object v1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appName:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appName:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -787,9 +787,9 @@
 
     iput-object v0, p0, LJ5/b;->Y:Landroid/widget/EditText;
 
-    iget-object v1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->companyName:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->companyName:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -803,9 +803,9 @@
 
     iput-object p1, p0, LJ5/b;->Z:Landroid/widget/EditText;
 
-    iget-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appNameP:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appNameP:Ljava/lang/String;
 
     invoke-virtual {p1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
@@ -865,21 +865,21 @@
 
     sget-object v0, Lm8/b;->f:LT8/a;
 
-    iget-object v0, v0, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object v0, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->d(Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;Landroid/content/Context;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->d(Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;Landroid/content/Context;)V
 
     :cond_0
     return-void
@@ -984,89 +984,89 @@
 
     check-cast p1, Landroid/widget/TextView;
 
-    sget-object v10, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_TITTLE:LKc/b;
+    sget-object v10, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_TITTLE:LKc/b;
 
-    invoke-static {v10}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v10}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v10
 
     invoke-virtual {v0, v10}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_ICON_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_ICON_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v1, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_LAUNCHER_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_LAUNCHER_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v2, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_COMPANY_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_COMPANY_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v3, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_APP_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_APP_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v4, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_VERSION_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_VERSION_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v5, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_VERSION_CODE_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_VERSION_CODE_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v6, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_VERSION_NAME_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_VERSION_NAME_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v7, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_FORMAT_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_FORMAT_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v8, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_ORIENTATION_TITTLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EXPORT_ADVANCED_ORIENTATION_TITTLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {v9, v0}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE2_SELECT_WORLD:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_STAGE2_SELECT_WORLD:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1086,9 +1086,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget v0, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
+    iget v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
 
     const/4 v1, 0x2
 
@@ -1104,13 +1104,13 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v1, Lm8/b;->b:Lcom/engine/Core/Components/ProjectController/a;
+    sget-object v1, Lm8/b;->b:Lcom/itsmagic/engine/Core/Components/ProjectController/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1120,9 +1120,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keyStorePath:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keyStorePath:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1138,9 +1138,9 @@
 
     if-eqz p1, :cond_3
 
-    iget-object p1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystorePassowrd:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystorePassowrd:Ljava/lang/String;
 
     const-string v0, "Please configure"
 
@@ -1152,9 +1152,9 @@
 
     if-nez p1, :cond_2
 
-    iget-object p1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystoreAlias:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystoreAlias:Ljava/lang/String;
 
     if-eqz p1, :cond_1
 
@@ -1164,9 +1164,9 @@
 
     if-nez p1, :cond_1
 
-    iget-object p1, p0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystoreAliasPassword:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keystoreAliasPassword:Ljava/lang/String;
 
     if-eqz p1, :cond_0
 
@@ -1179,23 +1179,23 @@
     return v2
 
     :cond_0
-    iget-object p1, p0, LJ5/b;->c0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object p1, p0, LJ5/b;->c0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
 
     goto :goto_0
 
     :cond_1
-    iget-object p1, p0, LJ5/b;->b0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object p1, p0, LJ5/b;->b0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
 
     goto :goto_0
 
     :cond_2
-    iget-object p1, p0, LJ5/b;->a0:Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    iget-object p1, p0, LJ5/b;->a0:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
 
     goto :goto_0
 

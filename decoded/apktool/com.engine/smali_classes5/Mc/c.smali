@@ -16,7 +16,7 @@
 
 .field public c:Lcom/jme3/bullet/PhysicsSpace;
 
-.field public d:Lcom/engine/Engines/Engine/World/World;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
 .field public final e:LRc/a;
 
@@ -100,10 +100,10 @@
     return-void
 .end method
 
-.method public static synthetic a(LMc/c;)Lcom/engine/Engines/Engine/World/World;
+.method public static synthetic a(LMc/c;)Lcom/itsmagic/engine/Engines/Engine/World/World;
     .locals 0
 
-    iget-object p0, p0, LMc/c;->d:Lcom/engine/Engines/Engine/World/World;
+    iget-object p0, p0, LMc/c;->d:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     return-object p0
 .end method
@@ -166,7 +166,7 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     check-cast v2, Lw9/a;
 
@@ -187,7 +187,7 @@
     return-void
 .end method
 
-.method public e(Lcom/engine/Engines/Engine/World/World;)V
+.method public e(Lcom/itsmagic/engine/Engines/Engine/World/World;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -198,7 +198,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->b0()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->b0()Z
 
     move-result v0
 
@@ -207,7 +207,7 @@
     return-void
 
     :cond_0
-    iput-object p1, p0, LMc/c;->d:Lcom/engine/Engines/Engine/World/World;
+    iput-object p1, p0, LMc/c;->d:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     iget-object p1, p0, LMc/c;->f:Ljava/util/concurrent/atomic/AtomicBoolean;
 

@@ -61,9 +61,9 @@
 
     invoke-virtual {v0}, LG7/a;->m1()V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SOMETHING_WENT_WRONG:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SOMETHING_WENT_WRONG:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -76,7 +76,7 @@
     .locals 2
 
     :try_start_0
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/x;->c()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->c()V
 
     iget-object v0, p0, LQ5/j$O$a$a;->b:LQ5/j$O$a;
 

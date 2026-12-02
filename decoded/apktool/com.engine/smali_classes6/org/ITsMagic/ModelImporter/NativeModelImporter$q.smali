@@ -21,7 +21,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/function/BiConsumer<",
         "Ljava/lang/String;",
-        "Lcom/engine/Engines/Engine/Material/Material;",
+        "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
         ">;"
     }
 .end annotation
@@ -38,7 +38,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;Lcom/engine/Engines/Engine/Material/Material;)V
+.method public a(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,7 +51,7 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Material/Material;->f0()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->f0()Ljava/lang/String;
 
     move-result-object p2
 
@@ -63,7 +63,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -103,9 +103,9 @@
 
     check-cast p1, Ljava/lang/String;
 
-    check-cast p2, Lcom/engine/Engines/Engine/Material/Material;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {p0, p1, p2}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$q;->a(Ljava/lang/String;Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {p0, p1, p2}, Lorg/ITsMagic/ModelImporter/NativeModelImporter$q;->a(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     return-void
 .end method

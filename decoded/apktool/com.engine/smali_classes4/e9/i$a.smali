@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)I
+.method public abstract a(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)I
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -26,7 +26,7 @@
     .end annotation
 .end method
 
-.method public abstract b(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;[F)[F
+.method public abstract b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;[F)[F
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,
@@ -39,7 +39,7 @@
     .end annotation
 .end method
 
-.method public abstract c(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
+.method public abstract c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

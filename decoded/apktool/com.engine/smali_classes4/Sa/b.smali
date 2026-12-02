@@ -1,5 +1,5 @@
 .class public LSa/b;
-.super Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.super Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 .source "SourceFile"
 
 # interfaces
@@ -19,15 +19,15 @@
 
 
 # instance fields
-.field public final g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.field public final g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
-.field public final h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.field public final h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
 .field public i:Z
 
-.field public j:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public k:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public k:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public l:F
 
@@ -48,87 +48,87 @@
 .method public constructor <init>()V
     .locals 6
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     sget-object v1, Lwa/H;->COLOR:Lwa/H;
 
     const-string v2, "From"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_FROM:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_FROM:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
-    new-instance v2, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v3, "To"
 
-    invoke-direct {v2, v3, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v2, v3, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_TO:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_TO:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v2
 
-    new-instance v3, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v4, "Seconds"
 
     sget-object v5, Lwa/H;->NUMBER:Lwa/H;
 
-    invoke-direct {v3, v4, v5}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v3, v4, v5}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_SECONDS:LKc/b;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_SECONDS:LKc/b;
 
-    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v4
 
-    invoke-virtual {v3, v4}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v3
 
-    filled-new-array {v0, v2, v3}, [Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    filled-new-array {v0, v2, v3}, [Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
-    iput-object v0, p0, LSa/b;->g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iput-object v0, p0, LSa/b;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const-string v2, "Out"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_OUT:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_OUT:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
-    filled-new-array {v0}, [Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    filled-new-array {v0}, [Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
-    iput-object v0, p0, LSa/b;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iput-object v0, p0, LSa/b;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const/4 v0, 0x0
 
@@ -136,7 +136,7 @@
 
     const-string v0, "ColorTransition"
 
-    iput-object v0, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
 
     return-void
 .end method
@@ -146,7 +146,7 @@
 .method public A0()V
     .locals 4
 
-    invoke-super {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->A0()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->A0()V
 
     iget-boolean v0, p0, LSa/b;->i:Z
 
@@ -155,13 +155,13 @@
     return-void
 
     :cond_0
-    iget-object v0, p0, LSa/b;->g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LSa/b;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const/4 v1, 0x2
 
     aget-object v0, v0, v1
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -189,21 +189,21 @@
 
     iput v1, p0, LSa/b;->l:F
 
-    iget-object v0, p0, LSa/b;->j:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LSa/b;->j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object v3, p0, LSa/b;->k:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v3, p0, LSa/b;->k:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, v3, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->t(Lcom/engine/Engines/Engine/Color/ColorINT;F)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, v3, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->t(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    iget-object v1, p0, LSa/b;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v1, p0, LSa/b;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const/4 v3, 0x0
 
     aget-object v1, v1, v3
 
-    invoke-virtual {p0, v1, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->u0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;Ljava/lang/Object;)V
+    invoke-virtual {p0, v1, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->u0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Ljava/lang/Object;)V
 
     iget v0, p0, LSa/b;->l:F
 
@@ -214,27 +214,27 @@
     iput-boolean v3, p0, LSa/b;->i:Z
 
     :cond_1
-    iget-object v0, p0, LSa/b;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LSa/b;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     aget-object v0, v0, v3
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->v(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->v(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
 
     return-void
 .end method
 
-.method public G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.method public G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
     .locals 1
 
-    iget-object v0, p0, LSa/b;->g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LSa/b;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     return-object v0
 .end method
 
-.method public K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.method public K()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
     .locals 1
 
-    iget-object v0, p0, LSa/b;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, LSa/b;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     return-object v0
 .end method
@@ -247,7 +247,7 @@
     return-object v0
 .end method
 
-.method public O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -301,35 +301,35 @@
 
     iput-boolean v0, p0, LSa/b;->i:Z
 
-    iget-object v1, p0, LSa/b;->g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v1, p0, LSa/b;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const/4 v2, 0x0
 
     aget-object v1, v1, v2
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
 
     move-result-object v1
 
-    invoke-static {v1}, Lwa/m;->K(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v1}, Lwa/m;->K(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v1
 
-    iput-object v1, p0, LSa/b;->j:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v1, p0, LSa/b;->j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object v1, p0, LSa/b;->g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v1, p0, LSa/b;->g:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     aget-object v0, v1, v0
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
 
     move-result-object v0
 
-    invoke-static {v0}, Lwa/m;->K(Ljava/lang/Object;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v0}, Lwa/m;->K(Ljava/lang/Object;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    iput-object v0, p0, LSa/b;->k:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LSa/b;->k:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -346,7 +346,7 @@
     return v0
 
     :cond_0
-    invoke-super {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->o()Z
+    invoke-super {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->o()Z
 
     move-result v0
 
@@ -379,7 +379,7 @@
     return v0
 .end method
 
-.method public y(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public y(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -390,9 +390,9 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_COLOR_TRANSITION:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_COLOR_TRANSITION:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p1
 

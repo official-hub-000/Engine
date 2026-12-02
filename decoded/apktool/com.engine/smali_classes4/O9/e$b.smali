@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;)V
+.method public a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,7 +57,7 @@
 
     iget-object v0, p0, LO9/e$b;->a:LO9/e;
 
-    invoke-static {v0, p1}, LO9/e;->a(LO9/e;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-static {v0, p1}, LO9/e;->a(LO9/e;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     iget-object p1, p0, LO9/e$b;->a:LO9/e;
 

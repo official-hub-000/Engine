@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView$e;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView$e;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LY4/i;->z1(Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;)V
+    value = LY4/i;->z1(Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -86,7 +86,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-static {v0}, LY4/a;->a(Lu8/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LY4/a;->a(Lu8/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 

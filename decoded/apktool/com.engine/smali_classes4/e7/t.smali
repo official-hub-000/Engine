@@ -9,7 +9,7 @@
 # instance fields
 .field public final synthetic b:Le7/v;
 
-.field public final synthetic c:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
 
 .field public final synthetic d:Ljava/lang/String;
 
@@ -17,14 +17,14 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Le7/v;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;Ljava/lang/String;J)V
+.method public synthetic constructor <init>(Le7/v;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;Ljava/lang/String;J)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     iput-object p1, p0, Le7/t;->b:Le7/v;
 
-    iput-object p2, p0, Le7/t;->c:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
+    iput-object p2, p0, Le7/t;->c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
 
     iput-object p3, p0, Le7/t;->d:Ljava/lang/String;
 
@@ -40,13 +40,13 @@
 
     iget-object v0, p0, Le7/t;->b:Le7/v;
 
-    iget-object v1, p0, Le7/t;->c:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
+    iget-object v1, p0, Le7/t;->c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
 
     iget-object v2, p0, Le7/t;->d:Ljava/lang/String;
 
     iget-wide v3, p0, Le7/t;->e:J
 
-    invoke-static {v0, v1, v2, v3, v4}, Le7/v;->b(Le7/v;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;Ljava/lang/String;J)V
+    invoke-static {v0, v1, v2, v3, v4}, Le7/v;->b(Le7/v;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;Ljava/lang/String;J)V
 
     return-void
 .end method

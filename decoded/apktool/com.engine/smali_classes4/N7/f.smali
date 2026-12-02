@@ -42,9 +42,9 @@
 
 .field public l:F
 
-.field public m:Lcom/engine/Activities/Editor/Utils/G;
+.field public m:Lcom/itsmagic/engine/Activities/Editor/Utils/G;
 
-.field public n:Lcom/engine/Activities/Editor/Utils/F;
+.field public n:Lcom/itsmagic/engine/Activities/Editor/Utils/F;
 
 .field public o:F
 
@@ -1341,7 +1341,7 @@
     return p1
 .end method
 
-.method public z(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+.method public z(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1352,53 +1352,53 @@
         }
     .end annotation
 
-    iget-object v0, p0, LN7/f;->m:Lcom/engine/Activities/Editor/Utils/G;
+    iget-object v0, p0, LN7/f;->m:Lcom/itsmagic/engine/Activities/Editor/Utils/G;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Activities/Editor/Utils/G;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Utils/G;
 
-    invoke-direct {v0, p1}, Lcom/engine/Activities/Editor/Utils/G;-><init>(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/G;-><init>(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
-    iput-object v0, p0, LN7/f;->m:Lcom/engine/Activities/Editor/Utils/G;
+    iput-object v0, p0, LN7/f;->m:Lcom/itsmagic/engine/Activities/Editor/Utils/G;
 
     :cond_0
-    iget-object v0, p0, LN7/f;->n:Lcom/engine/Activities/Editor/Utils/F;
+    iget-object v0, p0, LN7/f;->n:Lcom/itsmagic/engine/Activities/Editor/Utils/F;
 
     if-nez v0, :cond_1
 
-    new-instance v0, Lcom/engine/Activities/Editor/Utils/F;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Utils/F;
 
-    invoke-direct {v0, p1}, Lcom/engine/Activities/Editor/Utils/F;-><init>(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/F;-><init>(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
-    iput-object v0, p0, LN7/f;->n:Lcom/engine/Activities/Editor/Utils/F;
+    iput-object v0, p0, LN7/f;->n:Lcom/itsmagic/engine/Activities/Editor/Utils/F;
 
     :cond_1
-    iget-object p1, p0, LN7/f;->n:Lcom/engine/Activities/Editor/Utils/F;
+    iget-object p1, p0, LN7/f;->n:Lcom/itsmagic/engine/Activities/Editor/Utils/F;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Utils/F;->c()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/F;->c()V
 
-    iget-object p1, p0, LN7/f;->m:Lcom/engine/Activities/Editor/Utils/G;
+    iget-object p1, p0, LN7/f;->m:Lcom/itsmagic/engine/Activities/Editor/Utils/G;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Utils/G;->c()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/G;->c()V
 
-    iget-object p1, p0, LN7/f;->m:Lcom/engine/Activities/Editor/Utils/G;
+    iget-object p1, p0, LN7/f;->m:Lcom/itsmagic/engine/Activities/Editor/Utils/G;
 
-    iget-boolean v0, p1, Lcom/engine/Activities/Editor/Utils/G;->a:Z
+    iget-boolean v0, p1, Lcom/itsmagic/engine/Activities/Editor/Utils/G;->a:Z
 
     if-eqz v0, :cond_2
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Utils/G;->b:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Utils/G;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result p1
 
-    iget-object v0, p0, LN7/f;->m:Lcom/engine/Activities/Editor/Utils/G;
+    iget-object v0, p0, LN7/f;->m:Lcom/itsmagic/engine/Activities/Editor/Utils/G;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Utils/G;->b:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Utils/G;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result v0
 

@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract b(Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;)Z
+.method public abstract b(Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -42,7 +42,7 @@
     .end annotation
 .end method
 
-.method public abstract f(Lcom/engine/Activities/Editor/Interface/Panel/Panel;)Lcom/engine/Activities/Editor/Interface/Panel/Panel;
+.method public abstract f(Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;)Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -53,7 +53,7 @@
     .end annotation
 .end method
 
-.method public abstract g(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
+.method public abstract g(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -78,7 +78,7 @@
     .end annotation
 .end method
 
-.method public abstract j(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
+.method public abstract j(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -89,7 +89,7 @@
     .end annotation
 .end method
 
-.method public abstract k(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
+.method public abstract k(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -100,7 +100,7 @@
     .end annotation
 .end method
 
-.method public abstract l(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
+.method public abstract l(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -111,7 +111,7 @@
     .end annotation
 .end method
 
-.method public abstract m(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/engine/Activities/Editor/Interface/Panel/Panel;
+.method public abstract m(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -122,7 +122,7 @@
     .end annotation
 .end method
 
-.method public abstract n(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+.method public abstract n(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -154,7 +154,7 @@
     .end annotation
 .end method
 
-.method public abstract p(Lcom/engine/Activities/Editor/Interface/Panel/Panel;)Z
+.method public abstract p(Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -165,7 +165,7 @@
     .end annotation
 .end method
 
-.method public abstract q(Lcom/engine/Activities/Editor/Interface/Panel/Panel;)Z
+.method public abstract q(Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

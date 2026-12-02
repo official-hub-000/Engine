@@ -27,7 +27,7 @@
     .end annotation
 .end field
 
-.field private final transient textInterface:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+.field private final transient textInterface:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -44,13 +44,13 @@
 
     invoke-direct {p0}, LJAVARuntime/ScriptingExtension;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
-    invoke-direct {p0}, LJAVARuntime/TextScriptingExtension;->newInterface()Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    invoke-direct {p0}, LJAVARuntime/TextScriptingExtension;->newInterface()Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
     move-result-object v0
 
-    iput-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    iput-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
     const/4 v0, 0x0
 
@@ -77,10 +77,10 @@
     return-object p0
 .end method
 
-.method public static synthetic access$300(LJAVARuntime/TextScriptingExtension;)Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+.method public static synthetic access$300(LJAVARuntime/TextScriptingExtension;)Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
     .locals 0
 
-    invoke-direct {p0}, LJAVARuntime/TextScriptingExtension;->newInterface()Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    invoke-direct {p0}, LJAVARuntime/TextScriptingExtension;->newInterface()Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
     move-result-object p0
 
@@ -111,7 +111,7 @@
     return-object p0
 .end method
 
-.method private newInterface()Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+.method private newInterface()Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
     .locals 1
 
     new-instance v0, LJAVARuntime/TextScriptingExtension$1;
@@ -177,7 +177,7 @@
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    iget-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
     return-object v0
 .end method
@@ -185,9 +185,9 @@
 .method public getText()Ljava/lang/String;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    iget-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getText()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->getText()Ljava/lang/String;
 
     move-result-object v0
 
@@ -408,9 +408,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    iget-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setText(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setText(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -432,13 +432,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    iget-object v0, p0, LJAVARuntime/TextScriptingExtension;->textInterface:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
     invoke-virtual {p1}, LJAVARuntime/TextScriptingTheme;->convertInternal()Lorg/blacksquircle/ui/language/base/model/ColorScheme;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setColorTheme(Lorg/blacksquircle/ui/language/base/model/ColorScheme;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->setColorTheme(Lorg/blacksquircle/ui/language/base/model/ColorScheme;)V
 
     iput-object p1, p0, LJAVARuntime/TextScriptingExtension;->theme:LJAVARuntime/TextScriptingTheme;
 

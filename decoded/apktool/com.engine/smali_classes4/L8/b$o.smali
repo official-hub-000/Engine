@@ -47,11 +47,11 @@
 
     sget-object v0, Lm8/b;->g:LL8/c;
 
-    iget-object v0, v0, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v0, v0, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     if-eqz v0, :cond_0
 
-    iget v0, v0, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
+    iget v0, v0, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
 
     const/4 v1, 0x2
 

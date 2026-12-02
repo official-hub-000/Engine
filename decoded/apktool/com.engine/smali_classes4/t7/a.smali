@@ -87,7 +87,7 @@
 
     invoke-direct {v0}, Lt7/a$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     return-void
 .end method
@@ -261,7 +261,7 @@
 
     invoke-interface {v0, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/PackageManager/g;->X1()Lc8/b;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g;->X1()Lc8/b;
 
     move-result-object v2
 
@@ -334,7 +334,7 @@
 
     invoke-direct {v0, v3, v4, v2, p1}, Lc8/e;-><init>(ILjava/lang/String;Lc8/f;Landroid/content/Context;)V
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
     invoke-virtual {v0, p1}, Lc8/e;->a0(LKc/b;)Lc8/e;
 
@@ -421,7 +421,7 @@
 
     const-string p1, ".world"
 
-    invoke-static {p0, p1, v0}, Lcom/engine/Activities/Editor/Utils/x;->i(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$j;)V
+    invoke-static {p0, p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->i(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$j;)V
 
     return-void
 .end method
@@ -451,9 +451,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECTS:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECTS:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -551,9 +551,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECTS:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->OBJECTS:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -732,7 +732,7 @@
     return-object p0
 .end method
 
-.method public static n(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
+.method public static n(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -746,7 +746,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ")",
             "Ljava/util/List<",
             "Lmd/b;",
@@ -756,7 +756,7 @@
 
     new-instance v0, Lt7/a$j;
 
-    invoke-direct {v0, p0}, Lt7/a$j;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v0, p0}, Lt7/a$j;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-object v0
 .end method
@@ -804,19 +804,19 @@
 .method public final I()V
     .locals 6
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->y()Z
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->y()Z
 
     move-result v0
 
     invoke-virtual {p0}, Lt7/a;->J()V
 
-    const-class v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    const-class v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
-    invoke-static {v1}, Lcom/engine/Engines/Engine/World/a;->k(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Engine/World/a;->k(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    check-cast v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
     const/4 v2, 0x1
 
@@ -830,7 +830,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->isBaking()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->isBaking()Z
 
     move-result v5
 
@@ -873,7 +873,7 @@
 
     if-eqz v1, :cond_5
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->isBaking()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->isBaking()Z
 
     move-result v0
 
@@ -893,7 +893,7 @@
 
     iget-object v0, p0, Lt7/a;->r:Lc8/i;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getBakeProgress()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getBakeProgress()F
 
     move-result v2
 
@@ -905,7 +905,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getBakeStep()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getBakeStep()Ljava/lang/String;
 
     move-result-object v3
 
@@ -915,7 +915,7 @@
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getBakeProgress()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getBakeProgress()F
 
     move-result v1
 
@@ -981,19 +981,19 @@
 
     if-eqz v0, :cond_2
 
-    const-class v0, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    const-class v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/World/a;->k(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/World/a;->k(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
     if-eqz v0, :cond_2
 
     sget-object v1, Lt7/a$p;->a:[I
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getMode()Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->getMode()Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;
 
     move-result-object v0
 
@@ -1041,7 +1041,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->d()Z
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->d()Z
 
     move-result v0
 
@@ -1132,11 +1132,11 @@
     move v0, v1
 
     :goto_2
-    sget-object v3, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-eqz v3, :cond_3
 
-    iget-boolean v3, v3, Lcom/engine/Engines/Engine/World/World;->isArea:Z
+    iget-boolean v3, v3, Lcom/itsmagic/engine/Engines/Engine/World/World;->isArea:Z
 
     if-eqz v3, :cond_3
 
@@ -1223,9 +1223,9 @@
 
     if-eqz v0, :cond_0
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BACKGROUND:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BACKGROUND:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -1258,7 +1258,7 @@
 
     invoke-direct {v0, v2, v3, v1, p1}, Lc8/e;-><init>(ILjava/lang/String;Lc8/f;Landroid/content/Context;)V
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
     invoke-virtual {v0, p1}, Lc8/e;->a0(LKc/b;)Lc8/e;
 

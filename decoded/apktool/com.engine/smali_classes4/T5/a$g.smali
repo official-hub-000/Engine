@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/ObjectOriented/Components/a$h;
+.implements Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/a$h;
 
 
 # annotations
@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;I)Z
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;I)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,11 +57,11 @@
         }
     .end annotation
 
-    instance-of p1, p2, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    instance-of p1, p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     if-eqz p1, :cond_0
 
-    check-cast p2, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     iget-object p1, p0, LT5/a$g;->a:LT5/a;
 
@@ -69,7 +69,7 @@
 
     move-result p1
 
-    iput-boolean p1, p2, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->Y:Z
+    iput-boolean p1, p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->Y:Z
 
     :cond_0
     const/4 p1, 0x0

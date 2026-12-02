@@ -10,7 +10,7 @@
 
 .field public c:Z
 
-.field public d:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.field public d:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
 
 # direct methods

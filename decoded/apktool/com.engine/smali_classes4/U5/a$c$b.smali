@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LU5/a$c;->a(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    value = LU5/a$c;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 .field public final synthetic c:LU5/a$c;
 
 
 # direct methods
-.method public constructor <init>(LU5/a$c;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public constructor <init>(LU5/a$c;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LU5/a$c$b;->c:LU5/a$c;
 
-    iput-object p2, p0, LU5/a$c$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p2, p0, LU5/a$c$b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -89,9 +89,9 @@
 
     check-cast v0, LV5/c;
 
-    iget-object v1, p0, LU5/a$c$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v1, p0, LU5/a$c$b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-virtual {v0, v1}, LV5/c;->s(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, v1}, LV5/c;->s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     :cond_0
     return-void

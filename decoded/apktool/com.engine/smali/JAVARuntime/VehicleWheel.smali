@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,16 +30,16 @@
     .locals 1
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/VehicleWheel;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;)V
+    invoke-direct {p0, v0}, LJAVARuntime/VehicleWheel;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -54,13 +54,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iput-object p1, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -92,12 +92,12 @@
     return p1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     return-object v0
 .end method
@@ -109,9 +109,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->frictionSlip:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->frictionSlip:F
 
     return v0
 .end method
@@ -123,13 +123,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->getModelPosition()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->getModelPosition()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -143,13 +143,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->getModelRotation()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->getModelRotation()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->d1()LJAVARuntime/Quaternion;
 
     move-result-object v0
 
@@ -178,9 +178,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->radius:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->radius:F
 
     return v0
 .end method
@@ -192,9 +192,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->getRotation()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->getRotation()F
 
     move-result v0
 
@@ -208,9 +208,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->getSkidding()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->getSkidding()F
 
     move-result v0
 
@@ -224,9 +224,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->suspensionRestLength:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->suspensionRestLength:F
 
     return v0
 .end method
@@ -250,9 +250,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->incrementRotation(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->incrementRotation(F)V
 
     return-void
 .end method
@@ -264,9 +264,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->isGrounded()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->isGrounded()Z
 
     move-result v0
 
@@ -293,13 +293,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     invoke-static {p1}, LRc/A;->b(F)F
 
     move-result p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->X:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->X:F
 
     return-void
 .end method
@@ -323,13 +323,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     invoke-static {p1}, LRc/A;->b(F)F
 
     move-result p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setBrake(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setBrake(F)V
 
     return-void
 .end method
@@ -356,13 +356,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     invoke-static {p1}, LRc/A;->b(F)F
 
     move-result p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->frictionSlip:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->frictionSlip:F
 
     return-void
 .end method
@@ -417,13 +417,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     invoke-static {p1}, LRc/A;->b(F)F
 
     move-result p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->radius:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->radius:F
 
     return-void
 .end method
@@ -450,9 +450,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setRotation(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setRotation(F)V
 
     return-void
 .end method
@@ -476,13 +476,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     invoke-static {p1}, LRc/A;->b(F)F
 
     move-result p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setSteering(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setSteering(F)V
 
     return-void
 .end method
@@ -509,13 +509,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     invoke-static {p1}, LRc/A;->b(F)F
 
     move-result p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->suspensionRestLength:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->suspensionRestLength:F
 
     return-void
 .end method
@@ -539,13 +539,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
+    iget-object v0, p0, LJAVARuntime/VehicleWheel;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;
 
     invoke-static {p1}, LRc/A;->b(F)F
 
     move-result p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setTorque(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Vehicle/VehicleWheel;->setTorque(F)V
 
     return-void
 .end method

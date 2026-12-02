@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIHoverButton;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIHoverButton;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iput-object p1, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getBorder()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getBorder()F
 
     move-result v0
 
@@ -104,15 +104,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getClickedColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getClickedColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -131,9 +131,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getClickedTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getClickedTexture()LGb/p;
 
     move-result-object v0
 
@@ -158,9 +158,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getFontFile()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getFontFile()Ljava/lang/String;
 
     move-result-object v0
 
@@ -181,9 +181,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getHoverTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getHoverTexture()LGb/p;
 
     move-result-object v0
 
@@ -208,15 +208,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getNormalColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getNormalColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -235,9 +235,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getNormalTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getNormalTexture()LGb/p;
 
     move-result-object v0
 
@@ -262,15 +262,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getPadding()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getPadding()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -289,9 +289,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getResolution()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getResolution()I
 
     move-result v0
 
@@ -305,9 +305,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getText()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getText()Ljava/lang/String;
 
     move-result-object v0
 
@@ -328,15 +328,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getTextClickedColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getTextClickedColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -355,15 +355,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getTextHoverColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getTextHoverColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -382,15 +382,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getTextNormalColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getTextNormalColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -409,9 +409,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getTextSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->getTextSize()F
 
     move-result v0
 
@@ -425,9 +425,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->isClicked()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->isClicked()Z
 
     move-result v0
 
@@ -441,9 +441,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->isHover()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->isHover()Z
 
     move-result v0
 
@@ -457,9 +457,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->isJustBeginHover()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->isJustBeginHover()Z
 
     move-result v0
 
@@ -488,9 +488,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setBorder(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setBorder(F)V
 
     return-void
 .end method
@@ -519,11 +519,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setClickedColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setClickedColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -561,11 +561,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setClickedTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setClickedTexture(LGb/p;)V
 
     return-void
 
@@ -603,11 +603,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setHoverColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setHoverColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -645,11 +645,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setHoverTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setHoverTexture(LGb/p;)V
 
     return-void
 
@@ -687,11 +687,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setNormalColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setNormalColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -729,11 +729,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setNormalTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setNormalTexture(LGb/p;)V
 
     return-void
 
@@ -771,11 +771,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setPadding(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setPadding(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 
@@ -811,9 +811,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setResolution(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setResolution(I)V
 
     return-void
 .end method
@@ -848,9 +848,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setText(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setText(Ljava/lang/String;)V
 
     return-void
 
@@ -888,11 +888,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setTextClickedColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setTextClickedColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -930,11 +930,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setTextHoverColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setTextHoverColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -972,11 +972,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setTextNormalColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setTextNormalColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1012,9 +1012,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
+    iget-object v0, p0, LJAVARuntime/UIHoverButton;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setTextSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIHoverButton;->setTextSize(F)V
 
     return-void
 .end method

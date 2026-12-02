@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/JavaPool/JP$b;
+.implements Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP$b;
 
 
 # direct methods
@@ -20,9 +20,9 @@
 .method public final a()Ljava/lang/Object;
     .locals 1
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     return-object v0
 .end method

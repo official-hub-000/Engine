@@ -15,7 +15,7 @@
 
     invoke-direct {v0}, Lrc/F0$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/p;->a(Lcom/engine/Engines/Graphics/ShaderGraph/q;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/p;->a(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/q;)V
 
     return-void
 .end method
@@ -29,7 +29,7 @@
 
     const-string v0, "NotEqual"
 
-    iput-object v0, p0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->serializedNodeType:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->serializedNodeType:Ljava/lang/String;
 
     return-void
 .end method

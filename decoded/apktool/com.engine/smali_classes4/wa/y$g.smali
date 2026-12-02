@@ -81,24 +81,24 @@
     goto :goto_0
 
     :cond_0
-    iget-object v0, v0, Lqa/d;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v0, Lqa/d;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object v0, p1, Lqa/c;->b:Lqa/d;
 
-    iget-object v0, v0, Lqa/d;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v0, Lqa/d;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v2, 0x3f800000    # 1.0f
 
-    invoke-virtual {v0, v1, v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v1, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_0
     iput v1, p1, Lqa/c;->c:F
 
     const/4 v0, 0x0
 
-    iput-object v0, p1, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object v0, p1, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     return-void
 .end method

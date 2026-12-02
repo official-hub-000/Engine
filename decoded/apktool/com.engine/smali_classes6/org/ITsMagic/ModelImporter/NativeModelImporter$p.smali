@@ -240,35 +240,35 @@
     move v1, v4
 
     :goto_1
-    new-instance v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     iget-object v5, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$p;->c:Ldh/b;
 
-    iget-object v5, v5, Ldh/b;->c:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v5, v5, Ldh/b;->c:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
-    iget v6, v5, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->maxResolutionID:I
+    iget v6, v5, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->maxResolutionID:I
 
-    iput v6, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iput v6, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
-    iput-boolean v1, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->gammaCorrection:Z
+    iput-boolean v1, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->gammaCorrection:Z
 
-    iget-object v1, v5, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->filter:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    iget-object v1, v5, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->filter:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
-    invoke-virtual {v2, v1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v2, v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     iget-object v1, p0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$p;->c:Ldh/b;
 
-    iget-object v1, v1, Ldh/b;->c:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+    iget-object v1, v1, Ldh/b;->c:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
-    iget-boolean v5, v1, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->generateNormalMaps:Z
+    iget-boolean v5, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->generateNormalMaps:Z
 
-    iput-boolean v5, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->autoGenNormalMap:Z
+    iput-boolean v5, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->autoGenNormalMap:Z
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->normalMapBias:I
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->normalMapBias:I
 
-    iput v1, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->autoGenNormalMapBias:I
+    iput v1, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->autoGenNormalMapBias:I
 
     invoke-static {}, Ln8/a;->m()Lcom/google/gson/Gson;
 
@@ -280,7 +280,7 @@
 
     invoke-static {v1, v3}, LRc/o;->e(Ljava/lang/String;Ljava/io/File;)V
 
-    invoke-static {p1}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -293,7 +293,7 @@
 
     invoke-static {v3, p1, v1}, LLb/b;->k(Landroid/content/Context;Ljava/lang/String;LLb/b$a;)Z
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureNeedsImport; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureNeedsImport; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_2
 
@@ -320,7 +320,7 @@
 
     if-nez v3, :cond_3
 
-    iget-boolean v3, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->autoGenNormalMap:Z
+    iget-boolean v3, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->autoGenNormalMap:Z
 
     if-eqz v3, :cond_2
 
@@ -352,7 +352,7 @@
 
     move-result-object v6
 
-    invoke-static {v6}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v6}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -384,7 +384,7 @@
 
     move-result-object p1
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->b()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->b()I
 
     move-result v2
 

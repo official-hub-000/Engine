@@ -59,7 +59,7 @@
 
     const/4 p2, 0x0
 
-    invoke-static {p2}, Lt7/a;->n(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
+    invoke-static {p2}, Lt7/a;->n(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
 
     move-result-object p2
 

@@ -57,7 +57,7 @@
 
     iget-object p1, p1, LL8/c$a$a;->a:Lp7/g;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     iget-object p1, p0, LL8/c$a$a$a;->a:LL8/c$a$a;
 
@@ -65,9 +65,9 @@
 
     iget-object v0, p1, LL8/c$a;->c:LL8/c;
 
-    iget-object p1, p1, LL8/c$a;->b:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p1, LL8/c$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     invoke-virtual {v0, p1}, LL8/c;->a(Ljava/lang/String;)V
 
@@ -89,7 +89,7 @@
 
     iget-object v0, v0, LL8/c$a$a;->a:Lp7/g;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     new-instance v0, Ljava/lang/StringBuilder;
 

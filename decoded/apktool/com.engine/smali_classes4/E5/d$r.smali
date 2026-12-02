@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LE5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LE5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -59,15 +59,15 @@
 
     iget-object p3, p0, LE5/d$r;->a:LE5/d;
 
-    invoke-static {p3}, LE5/d;->J(LE5/d;)Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-static {p3}, LE5/d;->J(LE5/d;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object p3
 
     if-eqz p3, :cond_0
 
-    iget-object p2, p3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {p2}, Lh4/a;->l(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
+    invoke-static {p2}, Lh4/a;->l(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
 
     move-result-object p2
 

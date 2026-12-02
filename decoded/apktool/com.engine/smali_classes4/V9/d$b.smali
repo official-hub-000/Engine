@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LV9/d;->a(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FLV9/d$c;)V
+    value = LV9/d;->a(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLV9/d$c;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,9 +18,9 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final synthetic b:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public final synthetic c:F
 
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FLV9/d$c;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLV9/d$c;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,9 +51,9 @@
         }
     .end annotation
 
-    iput-object p1, p0, LV9/d$b;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p1, p0, LV9/d$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iput-object p2, p0, LV9/d$b;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p2, p0, LV9/d$b;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iput p3, p0, LV9/d$b;->c:F
 
@@ -86,23 +86,23 @@
     if-nez v0, :cond_0
 
     :try_start_1
-    invoke-static {p2}, LS9/a;->c(I)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    invoke-static {p2}, LS9/a;->c(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     move-result-object p2
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->isReady()Z
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->isReady()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p2, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->R:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->R:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_0
 
-    invoke-static {p1, p2, v0}, LV9/d;->b(LV9/d$d;Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;Lcom/engine/Engines/Engine/Vertex/Vertex;)Lqa/a;
+    invoke-static {p1, p2, v0}, LV9/d;->b(LV9/d$d;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lqa/a;
 
     move-result-object p2
 
@@ -187,13 +187,13 @@
 
     new-instance v0, Lqa/c;
 
-    iget-object v1, p0, LV9/d$b;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, LV9/d$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v2, p0, LV9/d$b;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p0, LV9/d$b;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget v3, p0, LV9/d$b;->c:F
 
-    invoke-direct {v0, v1, v2, v3}, Lqa/c;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-direct {v0, v1, v2, v3}, Lqa/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
     iput-object v0, p1, LV9/d$d;->a:Lqa/c;
 

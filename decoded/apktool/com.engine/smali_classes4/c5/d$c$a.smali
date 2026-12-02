@@ -1,5 +1,5 @@
 .class public Lc5/d$c$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -38,7 +38,7 @@
 
     iput-object p2, p0, Lc5/d$c$a;->b:Lc5/e;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -104,7 +104,7 @@
 
     sget-object v3, LL4/a$e;->Right:LL4/a$e;
 
-    invoke-static {v0, v1, v2, p1, v3}, Lc5/c;->q1(Lc5/d;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, v1, v2, p1, v3}, Lc5/c;->q1(Lc5/d;Ljava/lang/String;Ljava/lang/String;Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

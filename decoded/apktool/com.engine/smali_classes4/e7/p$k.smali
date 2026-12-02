@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Le7/p;-><init>(Landroid/content/Context;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;Le7/H;)V
+    value = Le7/p;-><init>(Landroid/content/Context;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;Le7/H;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

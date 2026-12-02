@@ -20,7 +20,7 @@
 .method public final a(J)V
     .locals 0
 
-    invoke-static {p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureR32F;->n0(J)V
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureR32F;->n0(J)V
 
     return-void
 .end method

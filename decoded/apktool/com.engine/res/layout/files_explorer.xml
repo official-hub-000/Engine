@@ -15,13 +15,13 @@
         <LinearLayout android:orientation="vertical" android:id="@id/leftPanel" android:background="@color/theme_background" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="2.0">
             <HorizontalScrollView android:layout_width="match_parent" android:layout_height="match_parent">
                 <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent">
-                    <com.engine.Activities.Editor.Utils.ExceptionSafeRecyclerView android:id="@id/leftPanelRecycler" android:layout_width="10000.0dp" android:layout_height="match_parent" />
+                    <com.itsmagic.engine.Activities.Editor.Utils.ExceptionSafeRecyclerView android:id="@id/leftPanelRecycler" android:layout_width="10000.0dp" android:layout_height="match_parent" />
                 </LinearLayout>
             </HorizontalScrollView>
         </LinearLayout>
         <LinearLayout android:orientation="vertical" android:id="@id/rightPanel" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
             <LinearLayout android:orientation="vertical" android:id="@id/contentView" android:background="@color/mp_back" android:visibility="visible" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
-                <com.engine.Activities.Editor.Utils.ExceptionSafeRecyclerView android:id="@id/contentViewRecycler" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" />
+                <com.itsmagic.engine.Activities.Editor.Utils.ExceptionSafeRecyclerView android:id="@id/contentViewRecycler" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="4.0dp" android:paddingEnd="4.0dp" />
             </LinearLayout>
             <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/blankSlate" android:background="@color/mp_back" android:padding="0.0dp" android:visibility="visible" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
                 <ImageView android:id="@id/emptyIcon" android:layout_width="48.0dp" android:layout_height="48.0dp" android:src="@drawable/folder_v3" android:contentDescription="No data" />

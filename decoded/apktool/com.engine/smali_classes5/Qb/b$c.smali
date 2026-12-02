@@ -19,7 +19,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             ">;"
         }
     .end annotation
@@ -50,7 +50,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -85,7 +85,7 @@
 
     iput-object v0, p0, LQb/b$c;->a:Ljava/lang/ref/WeakReference;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->b:Ljava/lang/String;
 
     iput-object p1, p0, LQb/b$c;->d:Ljava/lang/String;
 
@@ -110,7 +110,7 @@
 
 
 # virtual methods
-.method public c()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public c()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
     iget-object v0, p0, LQb/b$c;->a:Ljava/lang/ref/WeakReference;
@@ -119,7 +119,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/Vertex/Vertex;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method

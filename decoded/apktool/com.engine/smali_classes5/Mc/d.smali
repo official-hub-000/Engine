@@ -103,7 +103,7 @@
     return-void
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/World/World;)V
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/World/World;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -118,13 +118,13 @@
 
     if-eqz p0, :cond_5
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->b0()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->b0()Z
 
     move-result p0
 
     if-eqz p0, :cond_5
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object p0
 
@@ -133,11 +133,11 @@
     return-void
 
     :cond_0
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object p0
 
@@ -152,7 +152,7 @@
 
     sget v1, LMc/d;->d:I
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
 
     move-result v2
 
@@ -163,7 +163,7 @@
 
     sput-boolean v1, LMc/d;->c:Z
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
 
     move-result v2
 
@@ -181,17 +181,17 @@
     if-ge v2, v3, :cond_6
 
     :try_start_0
-    invoke-virtual {p0, v2}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->i(I)Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->i(I)Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v3
 
-    iput v2, v3, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->b:I
+    iput v2, v3, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->b:I
 
     invoke-static {}, Lb9/a;->j()I
 
     move-result v4
 
-    iput v4, v3, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->c:I
+    iput v4, v3, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->c:I
 
     move v4, v1
 
@@ -200,11 +200,11 @@
 
     if-ge v4, v5, :cond_4
 
-    invoke-virtual {p0, v4}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->i(I)Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {p0, v4}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->i(I)Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v5
 
-    invoke-virtual {v3, v5}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->C(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)Z
+    invoke-virtual {v3, v5}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->C(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;)Z
 
     move-result v5
 

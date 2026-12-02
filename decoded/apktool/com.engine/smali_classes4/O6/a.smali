@@ -239,7 +239,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p1}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -272,7 +272,7 @@
 
     iget-object v2, p0, LO6/a;->d:Landroid/content/Context;
 
-    invoke-static {p1, v2}, Lcom/engine/Core/Components/ProjectController/a;->X(Ljava/lang/String;Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p1, v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->X(Ljava/lang/String;Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -499,7 +499,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->h(Landroid/view/View;Z)V
+    invoke-static {v0, v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->h(Landroid/view/View;Z)V
 
     iput v3, v1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 
@@ -522,7 +522,7 @@
 
     move-result-object v0
 
-    invoke-static {v0, v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->h(Landroid/view/View;Z)V
+    invoke-static {v0, v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->h(Landroid/view/View;Z)V
 
     iput p2, v1, Landroid/view/ViewGroup$MarginLayoutParams;->leftMargin:I
 

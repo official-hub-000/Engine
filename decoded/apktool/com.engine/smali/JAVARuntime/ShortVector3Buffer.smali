@@ -35,7 +35,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
     new-instance v0, LEc/o;
@@ -65,7 +65,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/ShortVector3Buffer;->buffer:LEc/o;
@@ -91,7 +91,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     if-eqz p1, :cond_1
 
@@ -107,9 +107,9 @@
     .line 13
     new-instance v0, LEc/o;
 
-    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-direct {v0, p1}, LEc/o;-><init>(Lcom/engine/Engines/Native/Base/NativeShortBuffer;)V
+    invoke-direct {v0, p1}, LEc/o;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;)V
 
     iput-object v0, p0, LJAVARuntime/ShortVector3Buffer;->buffer:LEc/o;
 
@@ -154,7 +154,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -240,11 +240,11 @@
 
     iget-object v0, p0, LJAVARuntime/ShortVector3Buffer;->buffer:LEc/o;
 
-    invoke-virtual {v0, p1}, LEc/o;->h(I)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1}, LEc/o;->h(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p1
 
@@ -256,11 +256,11 @@
 
     iget-object v0, p0, LJAVARuntime/ShortVector3Buffer;->buffer:LEc/o;
 
-    invoke-virtual {v0}, LEc/o;->k()Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    invoke-virtual {v0}, LEc/o;->k()Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
 
     move-result-object v0
 
@@ -438,9 +438,9 @@
     .line 1
     iget-object v0, p0, LJAVARuntime/ShortVector3Buffer;->buffer:LEc/o;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, LEc/o;->u(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, LEc/o;->u(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -502,9 +502,9 @@
     .line 1
     iget-object v0, p0, LJAVARuntime/ShortVector3Buffer;->buffer:LEc/o;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, LEc/o;->C(ILcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1, p2}, LEc/o;->C(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method

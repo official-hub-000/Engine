@@ -55,7 +55,7 @@
 
     const-string p1, "EDITOR_TOP_BAR_UI_PROFILER_BUTTON"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     invoke-static {}, LM6/l;->J1()V
 

@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/Texture/Data/a$b;
+.implements Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/ITsMagic/Atlas/b;->k(LGb/p;Lcom/engine/Engines/Engine/Texture/ColorTexture;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/util/concurrent/atomic/AtomicReference;Lorg/ITsMagic/Atlas/c$b;)V
+    value = Lorg/ITsMagic/Atlas/b;->k(LGb/p;Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;Ljava/lang/Runnable;Ljava/lang/Runnable;Ljava/util/concurrent/atomic/AtomicReference;Lorg/ITsMagic/Atlas/c$b;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

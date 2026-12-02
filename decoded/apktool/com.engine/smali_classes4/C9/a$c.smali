@@ -15,17 +15,17 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+.field public a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-.field public b:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+.field public b:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentCamera;
 
 .field public d:Ldc/a;
 
-.field public e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
+.field public e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentIndirectLight;
 
-.field public f:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
+.field public f:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentLight;
 
 
 # direct methods

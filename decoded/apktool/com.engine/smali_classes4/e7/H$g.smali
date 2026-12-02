@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Graphics/ShaderGraph/z;
+.implements Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/z;
 
 
 # annotations
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+.field public final a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,22 +35,22 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Le7/H$g;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iput-object p1, p0, Le7/H$g;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+.method public a()Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
     .locals 1
 
-    iget-object v0, p0, Le7/H$g;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v0, p0, Le7/H$g;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     return-object v0
 .end method
 
-.method public b(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;I)Lcom/engine/Engines/Graphics/ShaderGraph/C;
+.method public b(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;I)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,19 +63,19 @@
         }
     .end annotation
 
-    iget-object v0, p0, Le7/H$g;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v0, p0, Le7/H$g;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->j()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->j()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {p0, v0, v1, p2}, Le7/H$g;->c(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;Ljava/lang/String;I)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;
+    invoke-virtual {p0, v0, v1, p2}, Le7/H$g;->c(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;Ljava/lang/String;I)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;
 
     move-result-object v0
 
     if-nez v0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->m()[Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSlot;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->m()[Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSlot;
 
     move-result-object p1
 
@@ -89,41 +89,41 @@
 
     aget-object p1, p1, p2
 
-    iget-object p1, p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSlot;->type:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSlot;->type:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     return-object p1
 
     :cond_0
-    sget-object p1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     return-object p1
 
     :cond_1
-    iget-object p1, p0, Le7/H$g;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object p1, p0, Le7/H$g;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
-    iget-object p2, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;->fromNodeId:Ljava/lang/String;
+    iget-object p2, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;->fromNodeId:Ljava/lang/String;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->f(Ljava/lang/String;)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->f(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;
 
     move-result-object p1
 
     if-nez p1, :cond_2
 
-    sget-object p1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     return-object p1
 
     :cond_2
-    iget p2, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;->fromSlot:I
+    iget p2, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;->fromSlot:I
 
-    invoke-virtual {p1, p2, p0}, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->D(ILcom/engine/Engines/Graphics/ShaderGraph/z;)Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    invoke-virtual {p1, p2, p0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->D(ILcom/itsmagic/engine/Engines/Graphics/ShaderGraph/z;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public final c(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;Ljava/lang/String;I)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;
+.method public final c(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;Ljava/lang/String;I)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -138,7 +138,7 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->connections:Ljava/util/List;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->connections:Ljava/util/List;
 
     const/4 v0, 0x0
 
@@ -162,9 +162,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;
 
-    iget-object v2, v1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;->toNodeId:Ljava/lang/String;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;->toNodeId:Ljava/lang/String;
 
     invoke-virtual {p2, v2}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -172,7 +172,7 @@
 
     if-eqz v2, :cond_1
 
-    iget v2, v1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;->toSlot:I
+    iget v2, v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;->toSlot:I
 
     if-ne v2, p3, :cond_1
 

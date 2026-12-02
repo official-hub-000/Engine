@@ -4,13 +4,13 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;
 
 .field public final b:Ljava/lang/String;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -25,7 +25,7 @@
     invoke-direct {p0}, LH4/f;-><init>()V
 
     .line 2
-    iput-object p1, p0, LH4/d;->a:Lcom/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;
+    iput-object p1, p0, LH4/d;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;
 
     const/4 p1, 0x0
 
@@ -52,7 +52,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-object v0, p0, LH4/d;->a:Lcom/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;
+    iput-object v0, p0, LH4/d;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Components/NoCodeExecutor;
 
     .line 6
     iput-object p1, p0, LH4/d;->b:Ljava/lang/String;

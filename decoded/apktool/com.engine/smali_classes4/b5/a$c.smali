@@ -1,5 +1,5 @@
 .class public Lb5/a$c;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, Lb5/a$c;->b:Lb5/a;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
 
     iget-object p1, p0, Lb5/a$c;->b:Lb5/a;
 
-    invoke-static {p1}, Lb5/a;->m1(Lb5/a;)Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    invoke-static {p1}, Lb5/a;->m1(Lb5/a;)Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     move-result-object p1
 
@@ -60,16 +60,16 @@
 
     iget-object p1, p0, Lb5/a$c;->b:Lb5/a;
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->A()Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->A()Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Lb5/a;->n1(Lb5/a;Lcom/engine/Activities/Editor/Extensions/CloudSync/a;)Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    invoke-static {p1, v0}, Lb5/a;->n1(Lb5/a;Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;)Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     :cond_0
     iget-object p1, p0, Lb5/a$c;->b:Lb5/a;
 
-    invoke-static {p1}, Lb5/a;->m1(Lb5/a;)Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    invoke-static {p1}, Lb5/a;->m1(Lb5/a;)Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     move-result-object p1
 
@@ -80,25 +80,25 @@
     :cond_1
     iget-object p1, p0, Lb5/a$c;->b:Lb5/a;
 
-    invoke-static {p1}, Lb5/a;->m1(Lb5/a;)Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    invoke-static {p1}, Lb5/a;->m1(Lb5/a;)Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->y()Lcom/engine/Activities/Editor/Extensions/CloudSync/Settings;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->y()Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/Settings;
 
     move-result-object p1
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p1, Lcom/engine/Activities/Editor/Extensions/CloudSync/Settings;->enableCloudSync:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/Settings;->enableCloudSync:Z
 
     iget-object p1, p0, Lb5/a$c;->b:Lb5/a;
 
-    invoke-static {p1}, Lb5/a;->m1(Lb5/a;)Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    invoke-static {p1}, Lb5/a;->m1(Lb5/a;)Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->J()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->J()V
 
     iget-object p1, p0, Lb5/a$c;->b:Lb5/a;
 

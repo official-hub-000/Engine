@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LE5/d;->R(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
+    value = LE5/d;->R(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,15 +20,15 @@
 # instance fields
 .field public final synthetic b:LE5/b;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-.field public final synthetic d:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+.field public final synthetic d:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
 .field public final synthetic e:LE5/d;
 
 
 # direct methods
-.method public constructor <init>(LE5/d;LE5/b;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+.method public constructor <init>(LE5/d;LE5/b;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -55,9 +55,9 @@
 
     iput-object p2, p0, LE5/d$o;->b:LE5/b;
 
-    iput-object p3, p0, LE5/d$o;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p3, p0, LE5/d$o;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iput-object p4, p0, LE5/d$o;->d:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iput-object p4, p0, LE5/d$o;->d:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -71,11 +71,11 @@
 
     iget-object v0, p0, LE5/d$o;->b:LE5/b;
 
-    iget-object v1, p0, LE5/d$o;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, LE5/d$o;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v2, p0, LE5/d$o;->d:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v2, p0, LE5/d$o;->d:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, v1, v2}, LE5/b;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+    invoke-virtual {v0, v1, v2}, LE5/b;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
 
     return-void
 .end method

@@ -53,7 +53,7 @@
         }
     .end annotation
 
-    invoke-static {}, LJ5/a;->s1()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, LJ5/a;->s1()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->values()[Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->values()[Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, LA5/a$g;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Disable:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Disable:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, LA5/a$g;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Position:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Position:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, LA5/a$g;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Rotation:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Rotation:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -81,7 +81,7 @@
     :try_start_3
     sget-object v0, LA5/a$g;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Scale:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Scale:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

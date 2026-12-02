@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UITouchTrigger;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UITouchTrigger;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iput-object p1, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v0, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getSelectedTouch()LCc/h;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getSelectedTouch()LCc/h;
 
     move-result-object v0
 
@@ -113,9 +113,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v0, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isDown()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isDown()Z
 
     move-result v0
 
@@ -127,9 +127,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v0, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isPressed()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isPressed()Z
 
     move-result v0
 
@@ -141,9 +141,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v0, p0, LJAVARuntime/UITouchTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isUp()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isUp()Z
 
     move-result v0
 

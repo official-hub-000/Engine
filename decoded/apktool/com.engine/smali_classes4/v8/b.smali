@@ -19,7 +19,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/Class;)V
+.method public a(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/Class;)V
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -34,7 +34,7 @@
 
     const-string v0, "]"
 
-    invoke-static {}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
 
     move-result v1
 
@@ -223,7 +223,7 @@
 
     iput-object v3, v4, Lt8/e;->a:Ljava/lang/String;
 
-    iget-object v3, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object v3, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     invoke-interface {v3, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
     :try_end_0

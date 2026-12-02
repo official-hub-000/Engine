@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+.method public synthetic constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lr9/e;->b:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iput-object p1, p0, Lr9/e;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     return-void
 .end method
@@ -26,9 +26,9 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, Lr9/e;->b:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object v0, p0, Lr9/e;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->t(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->t(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
 
     return-void
 .end method

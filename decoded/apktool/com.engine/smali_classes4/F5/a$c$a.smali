@@ -62,11 +62,11 @@
 
     iget-object p1, p1, Lq8/a;->a:Lq8/b;
 
-    iget-object p1, p1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     new-instance v0, LF5/a$c$a$a;
 
-    invoke-direct {v0, p0, p1}, LF5/a$c$a$a;-><init>(LF5/a$c$a;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v0, p0, p1}, LF5/a$c$a$a;-><init>(LF5/a$c$a;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-static {v0}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
@@ -74,7 +74,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lr8/f;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v0}, Lr8/f;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     iget-object p1, p0, LF5/a$c$a;->a:Lc8/c;
 

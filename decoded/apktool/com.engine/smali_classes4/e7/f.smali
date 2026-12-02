@@ -1,20 +1,20 @@
 .class public Le7/f;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
 # instance fields
 .field public final W:Le7/H;
 
-.field public final X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+.field public final X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
-.field public Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.field public Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
 .field public Z:Landroid/widget/LinearLayout;
 
 .field public a0:Landroid/widget/ImageView;
 
-.field public b0:Lcom/engine/Activities/Editor/Utils/DragPanelView;
+.field public b0:Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;
 
 .field public c0:Landroid/widget/ImageView;
 
@@ -22,7 +22,7 @@
 
 
 # direct methods
-.method public constructor <init>(Le7/H;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
+.method public constructor <init>(Le7/H;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,25 +35,25 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PROPERTIES:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PROPERTIES:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    invoke-direct {p0, v1, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     iput-object p1, p0, Le7/f;->W:Le7/H;
 
-    iput-object p2, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iput-object p2, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     const/4 p1, 0x0
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Y0(Z)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->Y0(Z)V
 
     return-void
 .end method
@@ -70,29 +70,29 @@
     :cond_0
     invoke-virtual {v0}, Landroid/view/ViewGroup;->removeAllViews()V
 
-    iget-object v0, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v0, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     if-nez v0, :cond_1
 
     return-void
 
     :cond_1
-    iget-object v1, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
     if-nez v1, :cond_2
 
-    new-instance v1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;-><init>()V
 
-    iput-object v1, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iput-object v1, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
     :cond_2
-    iget-object v0, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v0, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
-    iget-object v0, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
-    iget-object v1, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
 
     if-nez v1, :cond_3
 
@@ -100,18 +100,18 @@
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    iput-object v1, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
+    iput-object v1, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
 
     :cond_3
-    iget-object v0, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v0, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
-    iget-object v1, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
-    iget-boolean v1, v1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->isPostProcessing:Z
+    iget-boolean v1, v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->isPostProcessing:Z
 
     if-eqz v1, :cond_4
 
-    invoke-static {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/A;->i(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)Z
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/A;->i(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)Z
 
     move-result v0
 
@@ -124,7 +124,7 @@
     invoke-virtual {v0}, Le7/H;->b0()V
 
     :cond_4
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 
@@ -132,11 +132,11 @@
 
     move-result-object v0
 
-    iget-object v1, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v1, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
-    iget-object v1, v1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
-    iget-object v1, v1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
 
     invoke-interface {v1}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -153,7 +153,7 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;
 
     if-nez v2, :cond_5
 
@@ -204,31 +204,31 @@
 
     if-eqz v4, :cond_6
 
-    iget-object v9, v2, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;->name:Ljava/lang/String;
+    iget-object v9, v2, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;->name:Ljava/lang/String;
 
     invoke-virtual {v4, v9}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :cond_6
     if-eqz v6, :cond_7
 
-    iget-object v4, v2, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;->type:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iget-object v4, v2, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;->type:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
-    invoke-static {v4}, Le7/f;->F1(Lcom/engine/Engines/Graphics/ShaderGraph/C;)Ljava/lang/String;
+    invoke-static {v4}, Le7/f;->F1(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)Ljava/lang/String;
 
     move-result-object v4
 
     invoke-virtual {v6, v4}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :cond_7
-    iget-object v4, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v4, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
-    iget-object v4, v4, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->isPostProcessing:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->isPostProcessing:Z
 
     if-eqz v4, :cond_8
 
-    invoke-static {v2}, Lcom/engine/Engines/Graphics/ShaderGraph/A;->k(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)Z
+    invoke-static {v2}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/A;->k(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)Z
 
     move-result v4
 
@@ -250,7 +250,7 @@
     :cond_9
     new-instance v4, Le7/d;
 
-    invoke-direct {v4, p0, v2}, Le7/d;-><init>(Le7/f;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
+    invoke-direct {v4, p0, v2}, Le7/d;-><init>(Le7/f;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
 
     invoke-virtual {v7, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -260,7 +260,7 @@
 
     new-instance v4, Le7/e;
 
-    invoke-direct {v4, p0, v2}, Le7/e;-><init>(Le7/f;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
+    invoke-direct {v4, p0, v2}, Le7/e;-><init>(Le7/f;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
 
     invoke-virtual {v8, v4}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -283,7 +283,7 @@
     return-void
 .end method
 
-.method private C1(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+.method private C1(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -294,12 +294,12 @@
         }
     .end annotation
 
-    iput-object p1, p0, Le7/f;->Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iput-object p1, p0, Le7/f;->Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method
 
-.method public static D1(Landroid/view/View;LL4/a$e;Le7/H;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static D1(Landroid/view/View;LL4/a$e;Le7/H;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -318,7 +318,7 @@
 
     new-instance v0, Le7/f;
 
-    invoke-direct {v0, p2, p3}, Le7/f;-><init>(Le7/H;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
+    invoke-direct {v0, p2, p3}, Le7/f;-><init>(Le7/H;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
 
     const/16 p2, 0xfa
 
@@ -332,21 +332,21 @@
 
     move-result p3
 
-    invoke-static {p0, v0, p1, p2, p3}, LL4/a;->k(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, v0, p1, p2, p3}, LL4/a;->k(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
-    invoke-direct {v0, p0}, Le7/f;->C1(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-direct {v0, p0}, Le7/f;->C1(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     const/4 p1, 0x1
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
 
     const/4 p1, 0x0
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->C1(Z)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->C1(Z)V
 
     return-object p0
 .end method
@@ -362,7 +362,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v0, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     if-nez v0, :cond_0
 
@@ -476,7 +476,7 @@
     return-void
 .end method
 
-.method public static F1(Lcom/engine/Engines/Graphics/ShaderGraph/C;)Ljava/lang/String;
+.method public static F1(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)Ljava/lang/String;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -494,7 +494,7 @@
     return-object p0
 
     :cond_0
-    sget-object v0, Lcom/engine/Engines/Graphics/ShaderGraph/C;->NUMBER01:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->NUMBER01:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     if-ne p0, v0, :cond_1
 
@@ -503,7 +503,7 @@
     return-object p0
 
     :cond_1
-    sget-object v0, Lcom/engine/Engines/Graphics/ShaderGraph/C;->COLOR:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->COLOR:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     if-ne p0, v0, :cond_2
 
@@ -519,10 +519,10 @@
     return-object p0
 .end method
 
-.method public static synthetic m1(Le7/f;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
+.method public static synthetic m1(Le7/f;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Le7/f;->y1(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Le7/f;->y1(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
 
     return-void
 .end method
@@ -553,26 +553,26 @@
     return-void
 .end method
 
-.method public static synthetic q1(Le7/f;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
+.method public static synthetic q1(Le7/f;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Le7/f;->z1(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
+    invoke-virtual {p0, p1, p2}, Le7/f;->z1(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
 
     return-void
 .end method
 
-.method public static synthetic r1(Le7/f;Landroid/view/View;Lcom/engine/Engines/Graphics/ShaderGraph/C;)V
+.method public static synthetic r1(Le7/f;Landroid/view/View;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, Le7/f;->A1(Landroid/view/View;Lcom/engine/Engines/Graphics/ShaderGraph/C;)V
+    invoke-virtual {p0, p1, p2}, Le7/f;->A1(Landroid/view/View;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
 
     return-void
 .end method
 
-.method public static synthetic s1(Le7/f;)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+.method public static synthetic s1(Le7/f;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
     .locals 0
 
-    iget-object p0, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object p0, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     return-object p0
 .end method
@@ -621,7 +621,7 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
@@ -668,9 +668,9 @@
 
     invoke-direct {v4}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->CARD:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v5
 
@@ -699,9 +699,9 @@
 
     invoke-direct {v4}, Landroid/graphics/drawable/GradientDrawable;-><init>()V
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v5
 
@@ -776,9 +776,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Utils/DragPanelView;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;
 
-    iput-object v0, p0, Le7/f;->b0:Lcom/engine/Activities/Editor/Utils/DragPanelView;
+    iput-object v0, p0, Le7/f;->b0:Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;
 
     const v0, 0x7f0900b8
 
@@ -802,9 +802,9 @@
 
     if-eqz v0, :cond_3
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PROPERTIES:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PROPERTIES:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -822,15 +822,15 @@
     invoke-virtual {v0, v1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     :cond_4
-    iget-object v0, p0, Le7/f;->Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iget-object v0, p0, Le7/f;->Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     if-eqz v0, :cond_5
 
-    iget-object v1, p0, Le7/f;->b0:Lcom/engine/Activities/Editor/Utils/DragPanelView;
+    iget-object v1, p0, Le7/f;->b0:Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;
 
     if-eqz v1, :cond_5
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->F1(Lcom/engine/Activities/Editor/Utils/DragPanelView;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->F1(Lcom/itsmagic/engine/Activities/Editor/Utils/DragPanelView;)V
 
     :cond_5
     iget-object v0, p0, Le7/f;->c0:Landroid/widget/ImageView;
@@ -849,7 +849,7 @@
     return-object v2
 .end method
 
-.method public final A1(Landroid/view/View;Lcom/engine/Engines/Graphics/ShaderGraph/C;)V
+.method public final A1(Landroid/view/View;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -862,23 +862,23 @@
         }
     .end annotation
 
-    iget-object v0, p0, Le7/f;->X:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v0, p0, Le7/f;->X:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     if-nez v0, :cond_0
 
     return-void
 
     :cond_0
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->TEXTURE:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->TEXTURE:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     if-eq p2, v1, :cond_1
 
-    sget-object v1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->CUBEMAP:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->CUBEMAP:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     if-ne p2, v1, :cond_2
 
     :cond_1
-    invoke-static {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/A;->a(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)Z
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/A;->a(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)Z
 
     move-result v0
 
@@ -888,9 +888,9 @@
 
     invoke-direct {p1}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SHADER_GRAPH_MAX_TEXTURES_LIMIT_REACHED:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SHADER_GRAPH_MAX_TEXTURES_LIMIT_REACHED:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -921,7 +921,7 @@
 
     new-instance v1, Le7/f$j;
 
-    invoke-direct {v1, p0, p2}, Le7/f$j;-><init>(Le7/f;Lcom/engine/Engines/Graphics/ShaderGraph/C;)V
+    invoke-direct {v1, p0, p2}, Le7/f$j;-><init>(Le7/f;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
 
     const-string p2, "Attribute name"
 
@@ -935,12 +935,12 @@
 .method public final synthetic x1(Landroid/view/View;)V
     .locals 0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     return-void
 .end method
 
-.method public final synthetic y1(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
+.method public final synthetic y1(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
     .locals 1
 
     new-instance p2, Ljava/lang/StringBuilder;
@@ -951,7 +951,7 @@
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v0, p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;->name:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;->name:Ljava/lang/String;
 
     invoke-virtual {p2, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -965,7 +965,7 @@
 
     new-instance v0, Le7/f$a;
 
-    invoke-direct {v0, p0, p1}, Le7/f$a;-><init>(Le7/f;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
+    invoke-direct {v0, p0, p1}, Le7/f$a;-><init>(Le7/f;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
 
     const-string p1, "Delete"
 
@@ -974,16 +974,16 @@
     return-void
 .end method
 
-.method public final synthetic z1(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
+.method public final synthetic z1(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;Landroid/view/View;)V
     .locals 0
 
     iget-object p2, p0, Le7/f;->W:Le7/H;
 
     if-eqz p2, :cond_0
 
-    invoke-virtual {p2, p1}, Le7/H;->p(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
+    invoke-virtual {p2, p1}, Le7/H;->p(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :cond_0
     return-void

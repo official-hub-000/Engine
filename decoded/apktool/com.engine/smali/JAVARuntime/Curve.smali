@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/Curve/Curve;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -32,23 +32,23 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/Curve/Curve;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Curve/Curve;-><init>(Landroid/content/Context;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;-><init>(Landroid/content/Context;)V
 
-    iput-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iput-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Curve/Curve;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -66,10 +66,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iput-object p1, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     return-void
 .end method
@@ -132,9 +132,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Curve/Curve;->t(FF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->t(FF)V
 
     return-void
 .end method
@@ -142,9 +142,9 @@
 .method public apply()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->apply()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->apply()V
 
     return-void
 .end method
@@ -152,9 +152,9 @@
 .method public clear()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->clear()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->clear()V
 
     return-void
 .end method
@@ -180,9 +180,9 @@
 
     move-result p1
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Curve/Curve;->C(F)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->C(F)F
 
     move-result p1
 
@@ -210,11 +210,11 @@
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Lcom/engine/Engines/Engine/Curve/Curve;->F(Ljava/lang/String;Landroid/content/Context;)Lcom/engine/Engines/Engine/Curve/Curve;
+    invoke-static {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->F(Ljava/lang/String;Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
 
     move-result-object p1
 
@@ -224,13 +224,13 @@
 .method public getWrapMode()LJAVARuntime/Curve$WrapMode;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->G()Lcom/engine/Engines/Engine/Curve/Curve$a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->G()Lcom/itsmagic/engine/Engines/Engine/Curve/Curve$a;
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->y(Lcom/engine/Engines/Engine/Curve/Curve$a;)LJAVARuntime/Curve$WrapMode;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->y(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve$a;)LJAVARuntime/Curve$WrapMode;
 
     move-result-object v0
 
@@ -289,15 +289,15 @@
     if-eqz p2, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    iget-object p2, p2, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p2, p2, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Curve/Curve;->M(ILcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->M(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object p1
 
@@ -317,9 +317,9 @@
 .method public pointsCount()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->N()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->N()I
 
     move-result v0
 
@@ -349,9 +349,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Curve/Curve;->R(IFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->R(IFF)V
 
     return-void
 .end method
@@ -373,13 +373,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Curve/Curve;->z(LJAVARuntime/Curve$WrapMode;)Lcom/engine/Engines/Engine/Curve/Curve$a;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->z(LJAVARuntime/Curve$WrapMode;)Lcom/itsmagic/engine/Engines/Engine/Curve/Curve$a;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Curve/Curve;->S(Lcom/engine/Engines/Engine/Curve/Curve$a;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->S(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve$a;)V
 
     return-void
 .end method
@@ -387,13 +387,13 @@
 .method public toJson()Ljava/lang/String;
     .locals 2
 
-    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Curve/Curve;->W(Landroid/content/Context;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->W(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 

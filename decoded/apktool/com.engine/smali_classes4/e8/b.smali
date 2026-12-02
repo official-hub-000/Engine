@@ -50,7 +50,7 @@
 
     move-object v5, p2
 
-    invoke-static/range {v0 .. v5}, Lcom/engine/Activities/Share/ShareImportActivity;->g(IIIILandroid/view/View;Landroidx/core/view/WindowInsetsCompat;)Landroidx/core/view/WindowInsetsCompat;
+    invoke-static/range {v0 .. v5}, Lcom/itsmagic/engine/Activities/Share/ShareImportActivity;->g(IIIILandroid/view/View;Landroidx/core/view/WindowInsetsCompat;)Landroidx/core/view/WindowInsetsCompat;
 
     move-result-object p1
 

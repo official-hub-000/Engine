@@ -450,11 +450,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyColorGrading"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -515,11 +515,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyIndexBuffer"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -580,11 +580,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyIndirectLight"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -645,11 +645,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyMaterial"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -710,11 +710,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyMaterialInstance"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -775,11 +775,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyRenderTarget"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -840,11 +840,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyScene"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -905,11 +905,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroySkinningBuffer"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -970,11 +970,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroySkybox"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -1035,11 +1035,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyTexture"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -1100,11 +1100,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyVertexBuffer"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0
@@ -1165,11 +1165,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;
 
     const-string p1, "nDestroyView"
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FailedDestructionOfFilamentInstanceException;-><init>(Ljava/lang/String;)V
 
     throw p0
     :try_end_0

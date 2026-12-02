@@ -1,11 +1,11 @@
 .class public Lc5/c$d$b$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lc5/c$d$b;->a(Ljava/lang/String;Lcom/engine/Core/Components/GIAP/b$b;Lcom/engine/Core/Components/GIAP/b;Lcom/engine/Core/Components/GIAP/b$a;)V
+    value = Lc5/c$d$b;->a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/GIAP/b$b;Lcom/itsmagic/engine/Core/Components/GIAP/b;Lcom/itsmagic/engine/Core/Components/GIAP/b$a;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -15,15 +15,15 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Core/Components/GIAP/b;
+.field public final synthetic b:Lcom/itsmagic/engine/Core/Components/GIAP/b;
 
-.field public final synthetic c:Lcom/engine/Core/Components/GIAP/b$a;
+.field public final synthetic c:Lcom/itsmagic/engine/Core/Components/GIAP/b$a;
 
 .field public final synthetic d:Lc5/c$d$b;
 
 
 # direct methods
-.method public constructor <init>(Lc5/c$d$b;Lcom/engine/Core/Components/GIAP/b;Lcom/engine/Core/Components/GIAP/b$a;)V
+.method public constructor <init>(Lc5/c$d$b;Lcom/itsmagic/engine/Core/Components/GIAP/b;Lcom/itsmagic/engine/Core/Components/GIAP/b$a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -40,11 +40,11 @@
 
     iput-object p1, p0, Lc5/c$d$b$a;->d:Lc5/c$d$b;
 
-    iput-object p2, p0, Lc5/c$d$b$a;->b:Lcom/engine/Core/Components/GIAP/b;
+    iput-object p2, p0, Lc5/c$d$b$a;->b:Lcom/itsmagic/engine/Core/Components/GIAP/b;
 
-    iput-object p3, p0, Lc5/c$d$b$a;->c:Lcom/engine/Core/Components/GIAP/b$a;
+    iput-object p3, p0, Lc5/c$d$b$a;->c:Lcom/itsmagic/engine/Core/Components/GIAP/b$a;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -64,13 +64,13 @@
 
     sget-object p1, Lm8/b;->f:LT8/a;
 
-    iget-object p1, p1, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object p1, p1, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
     const-string v0, "BUY["
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
 
     move-result p1
 
@@ -82,9 +82,9 @@
 
     invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v0, p0, Lc5/c$d$b$a;->b:Lcom/engine/Core/Components/GIAP/b;
+    iget-object v0, p0, Lc5/c$d$b$a;->b:Lcom/itsmagic/engine/Core/Components/GIAP/b;
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/GIAP/b;->d()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/GIAP/b;->d()Ljava/lang/String;
 
     move-result-object v0
 
@@ -98,17 +98,17 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     invoke-static {}, Ld8/c;->o()Landroid/app/Activity;
 
     move-result-object p1
 
-    iget-object v0, p0, Lc5/c$d$b$a;->b:Lcom/engine/Core/Components/GIAP/b;
+    iget-object v0, p0, Lc5/c$d$b$a;->b:Lcom/itsmagic/engine/Core/Components/GIAP/b;
 
-    iget-object v1, p0, Lc5/c$d$b$a;->c:Lcom/engine/Core/Components/GIAP/b$a;
+    iget-object v1, p0, Lc5/c$d$b$a;->c:Lcom/itsmagic/engine/Core/Components/GIAP/b$a;
 
-    invoke-static {p1, v0, v1}, Lcom/engine/Core/Components/GIAP/GIAP;->T(Landroid/app/Activity;Lcom/engine/Core/Components/GIAP/b;Lcom/engine/Core/Components/GIAP/b$a;)V
+    invoke-static {p1, v0, v1}, Lcom/itsmagic/engine/Core/Components/GIAP/GIAP;->T(Landroid/app/Activity;Lcom/itsmagic/engine/Core/Components/GIAP/b;Lcom/itsmagic/engine/Core/Components/GIAP/b$a;)V
 
     goto :goto_0
 
@@ -119,9 +119,9 @@
 
     invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v0, p0, Lc5/c$d$b$a;->b:Lcom/engine/Core/Components/GIAP/b;
+    iget-object v0, p0, Lc5/c$d$b$a;->b:Lcom/itsmagic/engine/Core/Components/GIAP/b;
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/GIAP/b;->d()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/GIAP/b;->d()Ljava/lang/String;
 
     move-result-object v0
 
@@ -135,17 +135,17 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     invoke-static {}, Ld8/c;->o()Landroid/app/Activity;
 
     move-result-object p1
 
-    iget-object v0, p0, Lc5/c$d$b$a;->b:Lcom/engine/Core/Components/GIAP/b;
+    iget-object v0, p0, Lc5/c$d$b$a;->b:Lcom/itsmagic/engine/Core/Components/GIAP/b;
 
-    iget-object v1, p0, Lc5/c$d$b$a;->c:Lcom/engine/Core/Components/GIAP/b$a;
+    iget-object v1, p0, Lc5/c$d$b$a;->c:Lcom/itsmagic/engine/Core/Components/GIAP/b$a;
 
-    invoke-static {p1, v0, v1}, Lcom/engine/Core/Components/GIAP/GIAP;->T(Landroid/app/Activity;Lcom/engine/Core/Components/GIAP/b;Lcom/engine/Core/Components/GIAP/b$a;)V
+    invoke-static {p1, v0, v1}, Lcom/itsmagic/engine/Core/Components/GIAP/GIAP;->T(Landroid/app/Activity;Lcom/itsmagic/engine/Core/Components/GIAP/b;Lcom/itsmagic/engine/Core/Components/GIAP/b$a;)V
 
     :goto_0
     iget-object p1, p0, Lc5/c$d$b$a;->d:Lc5/c$d$b;
@@ -158,7 +158,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     iget-object p1, p0, Lc5/c$d$b$a;->d:Lc5/c$d$b;
 
@@ -166,7 +166,7 @@
 
     iget-object p1, p1, Lc5/c$d;->a:Lc5/c;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     return-void
 .end method

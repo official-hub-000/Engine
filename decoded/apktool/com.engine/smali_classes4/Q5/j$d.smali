@@ -81,7 +81,7 @@
 
     invoke-direct {v0, p0}, LQ5/j$d$a;-><init>(LQ5/j$d;)V
 
-    invoke-static {p1, v1, v0}, Lcom/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/b$g;)V
+    invoke-static {p1, v1, v0}, Lcom/itsmagic/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/b$g;)V
 
     goto :goto_0
 

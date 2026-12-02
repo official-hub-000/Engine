@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 .field public b:I
 
@@ -19,7 +19,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;I)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;I)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,7 +36,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 3
-    iput-object p1, p0, LZc/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p1, p0, LZc/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     .line 4
     iput p2, p0, LZc/b;->b:I

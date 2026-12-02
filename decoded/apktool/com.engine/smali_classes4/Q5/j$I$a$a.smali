@@ -102,7 +102,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -170,27 +170,27 @@
 
     iget-object v0, v0, LQ5/j$I;->a:Ljava/lang/String;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->G1(Ljava/lang/String;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->G1(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
     new-instance v2, LTb/c;
 
-    invoke-direct {v2, v0}, LTb/c;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-direct {v2, v0}, LTb/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
-    invoke-virtual {v2}, LTb/c;->e()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v2}, LTb/c;->e()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    invoke-static {v1}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->l(Ljava/io/File;)Ljava/io/File;
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->l(Ljava/io/File;)Ljava/io/File;
 
     move-result-object v1
 
-    invoke-static {v1, v0}, Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer;->q(Ljava/io/File;Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-static {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer;->q(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUCCESS:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUCCESS:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -214,9 +214,9 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FAILED_PREFIX:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->FAILED_PREFIX:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 

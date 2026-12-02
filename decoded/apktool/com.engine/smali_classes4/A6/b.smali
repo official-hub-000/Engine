@@ -20,11 +20,11 @@
 .method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
     .locals 0
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast p2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-static {p1, p2}, LA6/c;->b(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)I
+    invoke-static {p1, p2}, LA6/c;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)I
 
     move-result p1
 

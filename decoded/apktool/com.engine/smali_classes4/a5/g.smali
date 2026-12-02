@@ -1,5 +1,5 @@
 .class public La5/g;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -12,7 +12,7 @@
 
 .field public X:Ljava/lang/Object;
 
-.field public Y:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+.field public Y:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
 .field public Z:Landroidx/recyclerview/widget/RecyclerView;
 
@@ -41,15 +41,15 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    new-instance p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     const/4 v0, 0x1
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;-><init>(Z)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;-><init>(Z)V
 
-    iput-object p1, p0, La5/g;->Y:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iput-object p1, p0, La5/g;->Y:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     iput-object p2, p0, La5/g;->W:Ljava/lang/Class;
 
@@ -103,7 +103,7 @@
 
     new-instance v1, LW5/c;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -119,7 +119,7 @@
 
     new-instance v1, La5/g$b;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -168,7 +168,7 @@
 .method public A0()Landroid/view/View;
     .locals 3
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0048
 
@@ -202,12 +202,12 @@
     return-void
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 5
 
     new-instance v0, La5/g;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->X()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->X()Ljava/lang/String;
 
     move-result-object v1
 
@@ -227,15 +227,15 @@
 
     new-instance v0, LW5/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->X()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->X()Ljava/lang/String;
 
     move-result-object v1
 
-    iget-object v2, p0, La5/g;->Y:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iget-object v2, p0, La5/g;->Y:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     const/4 v3, 0x1
 
-    invoke-direct {v0, v1, v3, v2}, LW5/a;-><init>(Ljava/lang/String;ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-direct {v0, v1, v3, v2}, LW5/a;-><init>(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     iget-object v1, v0, LW5/a;->o:Ljava/util/List;
 
@@ -243,7 +243,7 @@
 
     iget-object v4, p0, La5/g;->X:Ljava/lang/Object;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v5
 
@@ -267,7 +267,7 @@
 
     sget-object v3, LW5/d$a;->Component:LW5/d$a;
 
-    invoke-direct {v1, v2, v3, v0, v2}, LW5/d;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LW5/d$a;LW5/a;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {v1, v2, v3, v0, v2}, LW5/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LW5/d$a;LW5/a;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     return-object v1
 .end method

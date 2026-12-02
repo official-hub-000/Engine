@@ -10,7 +10,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -20,7 +20,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -30,7 +30,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -40,7 +40,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -50,7 +50,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Lea/a<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -62,7 +62,7 @@
             "Ljava/util/Map<",
             "Ljava/lang/Class;",
             "LVc/k<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;>;"
         }
     .end annotation
@@ -136,7 +136,7 @@
     return-object v0
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -158,13 +158,13 @@
 
     invoke-interface {v1, p0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-static {p0}, Li9/f;->f(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-static {p0}, Li9/f;->e(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-static {p0}, Li9/f;->g(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->g(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-static {p0}, Li9/f;->d(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -177,7 +177,7 @@
 
     if-eq v1, v2, :cond_3
 
-    const-class v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eq v1, v2, :cond_3
 
@@ -258,7 +258,7 @@
     goto :goto_0
 
     :cond_3
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v1
 
@@ -369,7 +369,7 @@
     throw p0
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -387,7 +387,7 @@
     monitor-enter v0
 
     :try_start_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v1
 
@@ -506,7 +506,7 @@
     throw p0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -519,7 +519,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireLowTaskMethod()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireLowTaskMethod()Z
 
     move-result v0
 
@@ -542,7 +542,7 @@
     throw p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -555,7 +555,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireODFMethod()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireODFMethod()Z
 
     move-result v0
 
@@ -578,7 +578,7 @@
     throw p0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -591,7 +591,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireParallelMethod()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireParallelMethod()Z
 
     move-result v0
 
@@ -614,7 +614,7 @@
     throw p0
 .end method
 
-.method public static g(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static g(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -627,7 +627,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireUpdateMethod()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireUpdateMethod()Z
 
     move-result v0
 
@@ -667,7 +667,7 @@
             "Ljava/lang/Class;",
             ")",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -711,7 +711,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;)V"
         }
     .end annotation
@@ -750,7 +750,7 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-interface {p0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -762,7 +762,7 @@
     return-void
 .end method
 
-.method public static j(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public static j(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -779,7 +779,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     return-object p0
 .end method
@@ -796,7 +796,7 @@
     return v0
 .end method
 
-.method public static l(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public static l(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -813,7 +813,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     return-object p0
 .end method
@@ -857,7 +857,7 @@
         value = {
             "(",
             "Lea/a$b<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;)V"
         }
     .end annotation
@@ -869,7 +869,7 @@
     return-void
 .end method
 
-.method public static p(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static p(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -887,13 +887,13 @@
     monitor-enter v0
 
     :try_start_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->invalidateAttachedMethodRequirements()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->invalidateAttachedMethodRequirements()V
 
     sget-object v1, Li9/f;->f:Lea/a;
 
     invoke-virtual {v1, p0}, Lea/a;->remove(Ljava/lang/Object;)Z
 
-    invoke-static {p0}, Li9/f;->f(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     monitor-exit v0
 
@@ -918,7 +918,7 @@
     throw p0
 .end method
 
-.method public static q(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -940,13 +940,13 @@
 
     invoke-interface {v1, p0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 
-    invoke-static {p0}, Li9/f;->u(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->u(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-static {p0}, Li9/f;->t(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->t(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-static {p0}, Li9/f;->v(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->v(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
-    invoke-static {p0}, Li9/f;->s(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p0}, Li9/f;->s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     invoke-virtual {p0}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
@@ -959,7 +959,7 @@
 
     if-eq v1, v2, :cond_2
 
-    const-class v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    const-class v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eq v1, v2, :cond_2
 
@@ -1019,7 +1019,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v1
 
@@ -1109,7 +1109,7 @@
     throw p0
 .end method
 
-.method public static r(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static r(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1127,7 +1127,7 @@
     monitor-enter v0
 
     :try_start_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v1
 
@@ -1225,7 +1225,7 @@
     throw p0
 .end method
 
-.method public static s(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static s(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1238,7 +1238,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireLowTaskMethod()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireLowTaskMethod()Z
 
     move-result v0
 
@@ -1261,7 +1261,7 @@
     throw p0
 .end method
 
-.method public static t(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static t(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1274,7 +1274,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireODFMethod()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireODFMethod()Z
 
     move-result v0
 
@@ -1297,7 +1297,7 @@
     throw p0
 .end method
 
-.method public static u(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static u(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1310,7 +1310,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireParallelMethod()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireParallelMethod()Z
 
     move-result v0
 
@@ -1318,7 +1318,7 @@
 
     new-instance v0, Li9/f$a;
 
-    invoke-direct {v0, p0}, Li9/f$a;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {v0, p0}, Li9/f$a;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     invoke-static {v0}, Lb9/a;->A(Ljava/lang/Runnable;)V
 
@@ -1335,7 +1335,7 @@
     throw p0
 .end method
 
-.method public static v(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public static v(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1348,7 +1348,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireUpdateMethod()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isRequireUpdateMethod()Z
 
     move-result v0
 
@@ -1371,7 +1371,7 @@
     throw p0
 .end method
 
-.method public static w(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public static w(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1388,7 +1388,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     return-object p0
 .end method
@@ -1405,7 +1405,7 @@
     return v0
 .end method
 
-.method public static y(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public static y(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1422,7 +1422,7 @@
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     return-object p0
 .end method

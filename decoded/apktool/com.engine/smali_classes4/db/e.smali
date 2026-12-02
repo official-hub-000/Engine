@@ -1,5 +1,5 @@
 .class public Ldb/e;
-.super Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.super Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 .source "SourceFile"
 
 
@@ -20,7 +20,7 @@
 # instance fields
 .field public g:I
 
-.field public transient h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.field public transient h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
 .field public transient i:Ljava/util/HashMap;
     .annotation system Ldalvik/annotation/Signature;
@@ -50,7 +50,7 @@
 .method public constructor <init>()V
     .locals 1
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
 
     const/4 v0, 0x2
 
@@ -64,15 +64,15 @@
 
     const-string v0, "FirstWins"
 
-    iput-object v0, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
 
     return-void
 .end method
 
-.method public static synthetic C0(Ljava/lang/String;ILcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;)Z
+.method public static synthetic C0(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;)Z
     .locals 0
 
-    invoke-static {p0, p1, p2}, Ldb/e;->I0(Ljava/lang/String;ILcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;)Z
+    invoke-static {p0, p1, p2}, Ldb/e;->I0(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;)Z
 
     move-result p0
 
@@ -109,12 +109,12 @@
     return-object p0
 .end method
 
-.method public static synthetic I0(Ljava/lang/String;ILcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;)Z
+.method public static synthetic I0(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;)Z
     .locals 1
 
     if-eqz p2, :cond_0
 
-    iget-object v0, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;->toNodeId:Ljava/lang/String;
+    iget-object v0, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;->toNodeId:Ljava/lang/String;
 
     invoke-virtual {p0, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -122,7 +122,7 @@
 
     if-eqz p0, :cond_0
 
-    iget p0, p2, Lcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;->toSlot:I
+    iget p0, p2, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;->toSlot:I
 
     const/4 p2, -0x1
 
@@ -165,17 +165,17 @@
     return-void
 .end method
 
-.method public G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.method public G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
     .locals 1
 
-    invoke-virtual {p0}, Ldb/e;->G0()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p0}, Ldb/e;->G0()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
     return-object v0
 .end method
 
-.method public final G0()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.method public final G0()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
     .locals 7
 
     const/4 v0, 0x1
@@ -186,7 +186,7 @@
 
     move-result v0
 
-    iget-object v1, p0, Ldb/e;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v1, p0, Ldb/e;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     if-eqz v1, :cond_0
 
@@ -197,18 +197,18 @@
     return-object v1
 
     :cond_0
-    new-array v1, v0, [Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-array v1, v0, [Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
-    iput-object v1, p0, Ldb/e;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iput-object v1, p0, Ldb/e;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     const/4 v1, 0x0
 
     :goto_0
     if-ge v1, v0, :cond_1
 
-    iget-object v2, p0, Ldb/e;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v2, p0, Ldb/e;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
-    new-instance v3, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     new-instance v4, Ljava/lang/StringBuilder;
 
@@ -228,11 +228,11 @@
 
     sget-object v6, Lwa/H;->BRANCH:Lwa/H;
 
-    invoke-direct {v3, v4, v6}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+    invoke-direct {v3, v4, v6}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_IN:LKc/b;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_IN:LKc/b;
 
-    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -248,7 +248,7 @@
 
     move-result-object v4
 
-    invoke-virtual {v3, v4}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v3
 
@@ -259,7 +259,7 @@
     goto :goto_0
 
     :cond_1
-    iget-object v0, p0, Ldb/e;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iget-object v0, p0, Ldb/e;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     return-object v0
 .end method
@@ -313,7 +313,7 @@
     return-object p1
 .end method
 
-.method public final J0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;I)V
+.method public final J0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;I)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -326,18 +326,18 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->branchConnections:Ljava/util/List;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->branchConnections:Ljava/util/List;
 
     if-nez v0, :cond_0
 
     return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
 
     move-result-object v0
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->branchConnections:Ljava/util/List;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->branchConnections:Ljava/util/List;
 
     new-instance v1, Ldb/c;
 
@@ -376,19 +376,19 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Ldb/e;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    iput-object v0, p0, Ldb/e;->h:[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     invoke-virtual {p0}, Ldb/e;->F0()V
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->B()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->B()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p0, v0, p1}, Ldb/e;->J0(Lcom/engine/Engines/Engine/NoCode/NoCodeData;I)V
+    invoke-virtual {p0, v0, p1}, Ldb/e;->J0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;I)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->C0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->C0()V
 
     :cond_1
     return-void
@@ -402,7 +402,7 @@
     return-object v0
 .end method
 
-.method public O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -421,7 +421,7 @@
 .method public P()LKc/b;
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_SEMAPHORE_TOPBAR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->NODEGRAPH_SEMAPHORE_TOPBAR:LKc/b;
 
     return-object v0
 .end method
@@ -429,7 +429,7 @@
 .method public f0()V
     .locals 0
 
-    invoke-super {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->f0()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->f0()V
 
     invoke-virtual {p0}, Ldb/e;->F0()V
 
@@ -439,18 +439,18 @@
 .method public i0()V
     .locals 6
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->B()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->B()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
 
     return-void
 
     :cond_0
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->b0(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;)Ljava/util/Set;
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->b0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;)Ljava/util/Set;
 
     move-result-object v1
 
@@ -460,12 +460,12 @@
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
 
     return-void
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->Q()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->Q()I
 
     move-result v2
 
@@ -484,7 +484,7 @@
     goto :goto_0
 
     :cond_2
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->c0(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;)Ljava/lang/Long;
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->c0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;)Ljava/lang/Long;
 
     move-result-object v3
 
@@ -552,20 +552,20 @@
     :cond_6
     if-nez v2, :cond_7
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->u()V
 
     return-void
 
     :cond_7
     if-eqz v1, :cond_8
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->j0(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;)I
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->j0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;)I
 
     move-result v0
 
     if-gtz v0, :cond_8
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->t()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->t()V
 
     :cond_8
     :goto_0
@@ -588,7 +588,7 @@
     return v0
 .end method
 
-.method public y(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public y(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -599,9 +599,9 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_FIRST_WINS:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_FIRST_WINS:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p1
 

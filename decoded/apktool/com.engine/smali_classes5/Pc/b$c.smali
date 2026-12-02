@@ -18,7 +18,7 @@
 .method public abstract a()V
 .end method
 
-.method public abstract b(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)I
+.method public abstract b(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)I
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

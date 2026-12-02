@@ -60,7 +60,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/Vertex/Vertex;)LPb/a;
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)LPb/a;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -73,13 +73,13 @@
 
     if-eqz p0, :cond_2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->q1()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->q1()I
 
     move-result v0
 
     if-lez v0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e1()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->e1()I
 
     move-result v0
 
@@ -116,7 +116,7 @@
 
     move-result v3
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->o0()I
 
     move-result v4
 
@@ -138,9 +138,9 @@
     :cond_0
     new-instance v2, LTb/c;
 
-    invoke-direct {v2, p0}, LTb/c;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-direct {v2, p0}, LTb/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
-    invoke-virtual {v2}, LTb/c;->e()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v2}, LTb/c;->e()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v3
 
@@ -152,7 +152,7 @@
 
     invoke-direct {v4}, LPb/a;-><init>()V
 
-    invoke-virtual {v4, v3}, LPb/a;->d(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-virtual {v4, v3}, LPb/a;->d(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     invoke-static {v2}, Ljava/util/Collections;->singletonList(Ljava/lang/Object;)Ljava/util/List;
 
@@ -162,11 +162,11 @@
 
     new-instance v2, LPb/c;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o0()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->o0()I
 
     move-result v3
 
-    invoke-direct {v2, p0, v4, v3}, LPb/c;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;LPb/a;I)V
+    invoke-direct {v2, p0, v4, v3}, LPb/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LPb/a;I)V
 
     invoke-virtual {p0}, LRc/m;->hashCode()I
 

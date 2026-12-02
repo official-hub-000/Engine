@@ -93,9 +93,9 @@
 
     sget-object p1, Lm8/b;->f:LT8/a;
 
-    iget-object p1, p1, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object p1, p1, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
-    invoke-virtual {p1}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
 
     move-result p1
 
@@ -109,11 +109,11 @@
 
     iget-object v0, v0, LJ5/b$k;->c:LJ5/b;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 

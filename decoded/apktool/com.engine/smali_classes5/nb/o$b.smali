@@ -317,11 +317,11 @@
     return-void
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
 
     const-string v1, "Cannot remove between a call to hasNext() and next()."
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method

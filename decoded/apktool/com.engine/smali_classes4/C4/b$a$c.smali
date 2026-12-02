@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(LH4/f;Lcom/engine/Activities/Editor/Interface/PanelsController;)Z
+.method public a(LH4/f;Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -61,58 +61,58 @@
 
     check-cast p1, LH4/e;
 
-    const-class v0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
+    const-class v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
 
-    invoke-virtual {p2, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->G(Ljava/lang/Class;)Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->G(Ljava/lang/Class;)Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
 
     const/4 v1, 0x1
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->M0(LH4/f;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->M0(LH4/f;)Z
 
-    invoke-virtual {p2, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->u0(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->u0(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
     return v1
 
     :cond_0
-    new-instance p2, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
+    new-instance p2, Lcom/itsmagic/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
 
-    invoke-direct {p2}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;-><init>()V
 
     iget-object v0, p1, LH4/e;->b:Ljava/lang/String;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p2, v0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->p1(Ljava/lang/String;)V
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->p1(Ljava/lang/String;)V
 
     goto :goto_0
 
     :cond_1
-    iget-object p1, p1, LH4/e;->a:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object p1, p1, LH4/e;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {p2, p1}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->q1(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->q1(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     :goto_0
-    new-instance p1, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    new-instance p1, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     const v0, 0x3dcccccd    # 0.1f
 
     const v2, 0x3f4ccccd    # 0.8f
 
-    invoke-direct {p1, v0, v0, v2, v2}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;-><init>(FFFF)V
+    invoke-direct {p1, v0, v0, v2, v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;-><init>(FFFF)V
 
-    invoke-virtual {p1, p2}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->g(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->g(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p2
 
-    invoke-virtual {p2, p1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->t(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->t(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
     return v1
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Core/Components/GIAP/a;
+.implements Lcom/itsmagic/engine/Core/Components/GIAP/a;
 
 
 # annotations

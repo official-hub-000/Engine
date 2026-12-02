@@ -75,9 +75,9 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    check-cast v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v4, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object v4, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     invoke-interface {v4}, Ljava/util/List;->isEmpty()Z
 
@@ -99,7 +99,7 @@
 
     move-result-object v4
 
-    iget-object v5, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v5, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     const-string v6, "_JContainer"
 
@@ -125,7 +125,7 @@
 
     move-result-object v4
 
-    iget-object v3, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object v3, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     invoke-interface {v3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 
@@ -188,7 +188,7 @@
 
     invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v4, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {v5, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -200,7 +200,7 @@
 
     move-result-object v4
 
-    iget-object v3, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object v3, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     invoke-interface {v3}, Ljava/util/List;->iterator()Ljava/util/Iterator;
 

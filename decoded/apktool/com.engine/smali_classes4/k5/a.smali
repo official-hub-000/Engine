@@ -4,30 +4,30 @@
 
 
 # instance fields
-.field public b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
 .field public final c:Ljava/util/HashMap;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/HashMap<",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "LCc/h;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public final d:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
 .field public e:LJAVARuntime/GizmoObject;
 
-.field public final f:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public final g:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;Lj5/a;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;Lj5/a;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,17 +48,17 @@
 
     iput-object p2, p0, Lk5/a;->c:Ljava/util/HashMap;
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object p2, p0, Lk5/a;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p2, p0, Lk5/a;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     const/4 p2, 0x0
 
     iput-object p2, p0, Lk5/a;->e:LJAVARuntime/GizmoObject;
 
-    new-instance p2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v0, 0x3b
 
@@ -66,26 +66,26 @@
 
     const/16 v2, 0xff
 
-    invoke-direct {p2, v0, v1, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {p2, v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    iput-object p2, p0, Lk5/a;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p2, p0, Lk5/a;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance p2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v1, 0x48
 
-    invoke-direct {p2, v2, v1, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {p2, v2, v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    iput-object p2, p0, Lk5/a;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p2, p0, Lk5/a;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iput-object p1, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object p1, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public c(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LI4/b;)V
+.method public c(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LI4/b;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -98,19 +98,19 @@
         }
     .end annotation
 
-    iget-object p2, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object p2, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->renderBrushes()Z
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->renderBrushes()Z
 
     move-result p2
 
     if-eqz p2, :cond_5
 
-    iget-object p2, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object p2, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object p2, p2, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
-    sget-object v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->None:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->None:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     if-eq p2, v0, :cond_5
 
@@ -132,7 +132,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {p1, p2}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->r0(LCc/h;)Z
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->r0(LCc/h;)Z
 
     move-result v1
 
@@ -147,7 +147,7 @@
 
     sget-object p2, LJAVARuntime/GUIUtils$TouchFilter;->Down:LJAVARuntime/GUIUtils$TouchFilter;
 
-    invoke-virtual {p1, p2, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
+    invoke-virtual {p1, p2, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
 
     move-result-object p2
 
@@ -156,7 +156,7 @@
 
     sget-object v2, LJAVARuntime/GUIUtils$TouchFilter;->Pressed:LJAVARuntime/GUIUtils$TouchFilter;
 
-    invoke-virtual {p1, v2, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->w(LJAVARuntime/GUIUtils$TouchFilter;I)LCc/h;
+    invoke-virtual {p1, v2, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->w(LJAVARuntime/GUIUtils$TouchFilter;I)LCc/h;
 
     move-result-object v1
 
@@ -167,13 +167,13 @@
     :cond_2
     if-eqz p2, :cond_3
 
-    iget-object v1, p0, Lk5/a;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, Lk5/a;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p1, p2, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p1, p2, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object v1, p0, Lk5/a;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, Lk5/a;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p0, v1, p1}, Lk5/a;->h(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-virtual {p0, v1, p1}, Lk5/a;->h(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     invoke-virtual {p2}, LCc/h;->t()Z
 
@@ -207,11 +207,11 @@
 .method public d()Z
     .locals 2
 
-    iget-object v0, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->None:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->None:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     if-eq v0, v1, :cond_0
 
@@ -234,7 +234,7 @@
     return v0
 .end method
 
-.method public abstract h(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public abstract h(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,
@@ -281,11 +281,11 @@
     :cond_0
     iget-object v0, p0, Lk5/a;->e:LJAVARuntime/GizmoObject;
 
-    iget-object v1, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v1, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->c1:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->c1:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v1
 
@@ -293,15 +293,15 @@
 
     iget-object v0, p0, Lk5/a;->e:LJAVARuntime/GizmoObject;
 
-    iget-object v1, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v1, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushSize:F
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushSize:F
 
     invoke-virtual {v0, v1}, LJAVARuntime/GizmoTransform;->setScale(F)V
 
-    iget-object v0, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->e1:Lf9/a;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->e1:Lf9/a;
 
     if-eqz v0, :cond_1
 
@@ -318,11 +318,11 @@
     invoke-virtual {v1, v0}, LJAVARuntime/GizmoObject;->setTexture(LJAVARuntime/Texture;)V
 
     :cond_1
-    iget-object v0, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v0, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Add:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Add:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     const v2, 0x3f333333    # 0.7f
 
@@ -330,27 +330,27 @@
 
     if-ne v0, v1, :cond_2
 
-    iget-object v0, p0, Lk5/a;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lk5/a;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object v4, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v4, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget v4, v4, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushIntensity:F
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushIntensity:F
 
     mul-float/2addr v4, v2
 
-    invoke-direct {v1, v4, v3, v3, v3}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {v1, v4, v3, v3, v3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->T(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->T(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object v1, p0, Lk5/a;->e:LJAVARuntime/GizmoObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -359,31 +359,31 @@
     goto :goto_0
 
     :cond_2
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Remove:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Remove:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     if-ne v0, v1, :cond_3
 
-    iget-object v0, p0, Lk5/a;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lk5/a;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object v4, p0, Lk5/a;->b:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iget-object v4, p0, Lk5/a;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    iget v4, v4, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushIntensity:F
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushIntensity:F
 
     mul-float/2addr v4, v2
 
-    invoke-direct {v1, v4, v3, v3, v3}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {v1, v4, v3, v3, v3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->T(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->T(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object v1, p0, Lk5/a;->e:LJAVARuntime/GizmoObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 

@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Lwa/y$i<",
-        "Lcom/engine/Engines/Engine/Quaternion/Quaternion;",
+        "Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;",
         ">;"
     }
 .end annotation
@@ -48,14 +48,14 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {p0, p1}, Lwa/y$d;->b(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {p0, p1}, Lwa/y$d;->b(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     return-void
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -70,7 +70,7 @@
 
     const/4 v1, 0x0
 
-    invoke-virtual {p1, v0, v1, v1, v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->G0(FFFF)V
+    invoke-virtual {p1, v0, v1, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->G0(FFFF)V
 
     return-void
 .end method

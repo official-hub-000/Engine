@@ -114,7 +114,7 @@
 
     iget-object v1, p0, LQ5/c$z;->c:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -148,9 +148,9 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;-><init>()V
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -164,7 +164,7 @@
 
     iget-object v4, p0, LQ5/c$z;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -190,7 +190,7 @@
 
     move-result-object p1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->E0()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->E0()Ljava/lang/String;
 
     move-result-object v0
 
@@ -198,7 +198,7 @@
 
     const-string p1, "NEW_UI_STYILE_GRAPH"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     iget-object p1, p0, LQ5/c$z;->e:LQ5/l;
 

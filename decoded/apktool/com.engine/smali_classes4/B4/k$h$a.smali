@@ -90,9 +90,9 @@
 
     iget-object v3, p0, LB4/k$h$a;->c:LB4/k$h;
 
-    iget-object v3, v3, LB4/k$h;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v3, v3, LB4/k$h;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
 
     move-result-object v3
 
@@ -132,9 +132,9 @@
 
     iget-object v3, p0, LB4/k$h$a;->c:LB4/k$h;
 
-    iget-object v3, v3, LB4/k$h;->b:Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;
+    iget-object v3, v3, LB4/k$h;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/FileVersionData;->c()Ljava/lang/String;
 
     move-result-object v3
 

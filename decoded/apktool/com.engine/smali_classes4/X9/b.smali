@@ -48,7 +48,7 @@
     return p0
 .end method
 
-.method public static b(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public static b(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -81,13 +81,13 @@
 
     add-int/lit8 p1, p1, -0x1
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p0, p0
 
     int-to-float p1, p1
 
-    invoke-direct {v0, p0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
+    invoke-direct {v0, p0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
 
     return-object v0
 .end method
@@ -197,15 +197,15 @@
 
     int-to-float v2, v2
 
-    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result v1
 
@@ -241,9 +241,9 @@
 
     invoke-virtual {v3, v2, v1}, LEc/p;->m(FF)V
 
-    iget-object v5, v0, LX9/c;->k:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v5, v0, LX9/c;->k:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v6, v0, LX9/c;->l:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object v6, v0, LX9/c;->l:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     iget v7, v0, LX9/c;->i:I
 
@@ -255,7 +255,7 @@
 
     move-object/from16 v10, p3
 
-    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
+    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
 
     return-void
 .end method
@@ -365,15 +365,15 @@
 
     int-to-float v2, v2
 
-    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result v1
 
@@ -409,9 +409,9 @@
 
     invoke-virtual {v3, v2, v1}, LEc/p;->m(FF)V
 
-    iget-object v5, v0, LX9/c;->k:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v5, v0, LX9/c;->k:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v6, v0, LX9/c;->l:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object v6, v0, LX9/c;->l:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     iget v7, v0, LX9/c;->i:I
 
@@ -423,7 +423,7 @@
 
     move-object/from16 v10, p3
 
-    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
+    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
 
     return-void
 .end method
@@ -541,15 +541,15 @@
 
     int-to-float v2, v2
 
-    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result v1
 
@@ -583,9 +583,9 @@
 
     invoke-virtual {v3, v2, v1}, LEc/p;->m(FF)V
 
-    iget-object v5, v0, LX9/c;->k:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v5, v0, LX9/c;->k:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v6, v0, LX9/c;->l:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object v6, v0, LX9/c;->l:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     iget v7, v0, LX9/c;->i:I
 
@@ -597,7 +597,7 @@
 
     move-object/from16 v10, p3
 
-    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
+    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
 
     return-void
 .end method
@@ -715,15 +715,15 @@
 
     int-to-float v3, v3
 
-    invoke-static {v1, v3}, LX9/b;->b(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {v1, v3}, LX9/b;->b(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v3
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result v1
 
@@ -757,9 +757,9 @@
 
     invoke-virtual {v2, v3, v1}, LEc/p;->m(FF)V
 
-    iget-object v5, v0, LX9/c;->k:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v5, v0, LX9/c;->k:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v6, v0, LX9/c;->l:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object v6, v0, LX9/c;->l:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     iget v7, v0, LX9/c;->i:I
 
@@ -771,7 +771,7 @@
 
     move-object/from16 v10, p3
 
-    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
+    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
 
     return-void
 .end method
@@ -881,15 +881,15 @@
 
     int-to-float v2, v2
 
-    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result v1
 
@@ -925,9 +925,9 @@
 
     invoke-virtual {v3, v2, v1}, LEc/p;->m(FF)V
 
-    iget-object v5, v0, LX9/c;->k:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v5, v0, LX9/c;->k:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v6, v0, LX9/c;->l:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object v6, v0, LX9/c;->l:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     iget v7, v0, LX9/c;->i:I
 
@@ -939,7 +939,7 @@
 
     move-object/from16 v10, p3
 
-    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
+    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
 
     return-void
 .end method
@@ -1057,15 +1057,15 @@
 
     int-to-float v2, v2
 
-    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {v1, v2}, LX9/b;->b(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result v1
 
@@ -1099,9 +1099,9 @@
 
     invoke-virtual {v3, v2, v1}, LEc/p;->m(FF)V
 
-    iget-object v5, v0, LX9/c;->k:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v5, v0, LX9/c;->k:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v6, v0, LX9/c;->l:Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    iget-object v6, v0, LX9/c;->l:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
 
     iget v7, v0, LX9/c;->i:I
 
@@ -1113,7 +1113,7 @@
 
     move-object/from16 v10, p3
 
-    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
+    invoke-interface/range {v4 .. v14}, LV9/c;->onFaceBuilt(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;IIILJAVARuntime/Point3;IIII)V
 
     return-void
 .end method

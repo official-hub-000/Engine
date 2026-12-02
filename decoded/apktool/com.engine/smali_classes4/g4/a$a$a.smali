@@ -71,7 +71,7 @@
 
     iget-object v2, v2, Lg4/a$a;->e:LL4/a$e;
 
-    invoke-static {v3, v4, v2, v0, v1}, LL4/a;->h(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)V
+    invoke-static {v3, v4, v2, v0, v1}, LL4/a;->h(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)V
 
     return-void
 .end method

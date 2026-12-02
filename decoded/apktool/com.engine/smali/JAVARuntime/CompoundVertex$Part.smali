@@ -80,11 +80,11 @@
 
     iget-object v0, p0, LJAVARuntime/CompoundVertex$Part;->instance:LTb/b$a;
 
-    invoke-virtual {v0}, LTb/b$a;->j()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0}, LTb/b$a;->j()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object v0
 

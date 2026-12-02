@@ -4,7 +4,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/engine/Engines/Engine/Material/Material;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -34,12 +34,12 @@
     move-object v4, p4
 
     .line 1
-    invoke-direct/range {v0 .. v5}, Lmc/k;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/engine/Engines/Engine/Material/Material;Z)V
+    invoke-direct/range {v0 .. v5}, Lmc/k;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/itsmagic/engine/Engines/Engine/Material/Material;Z)V
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/engine/Engines/Engine/Material/Material;Z)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/itsmagic/engine/Engines/Engine/Material/Material;Z)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -59,7 +59,7 @@
     .end annotation
 
     .line 2
-    invoke-direct/range {p0 .. p5}, Lmc/e;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/engine/Engines/Engine/Material/Material;Z)V
+    invoke-direct/range {p0 .. p5}, Lmc/e;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;Llc/b;Lcom/itsmagic/engine/Engines/Engine/Material/Material;Z)V
 
     return-void
 .end method

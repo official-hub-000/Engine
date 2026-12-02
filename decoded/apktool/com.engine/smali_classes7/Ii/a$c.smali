@@ -21,7 +21,7 @@
 
 .field public c:I
 
-.field public d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+.field public d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
 
 # direct methods

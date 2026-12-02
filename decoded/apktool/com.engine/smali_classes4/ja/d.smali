@@ -7,7 +7,7 @@
 .method public abstract a()V
 .end method
 
-.method public abstract b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -18,13 +18,13 @@
     .end annotation
 .end method
 
-.method public abstract c()Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
+.method public abstract c()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;
 .end method
 
-.method public abstract d()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public abstract d()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 .end method
 
-.method public abstract e(Lcom/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)V
+.method public abstract e(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Enums/HorizontalConstraintTarget;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

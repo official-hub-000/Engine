@@ -30,7 +30,7 @@
 
 .field public static final i:Lnb/x;
 
-.field public static final j:Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+.field public static final j:Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
 
 # instance fields
@@ -73,11 +73,11 @@
 
     sput-object v0, Lnb/x;->i:Lnb/x;
 
-    new-instance v0, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;-><init>()V
 
-    sput-object v0, Lnb/x;->j:Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    sput-object v0, Lnb/x;->j:Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
     return-void
 .end method
@@ -798,7 +798,7 @@
     return-object p1
 .end method
 
-.method public F0(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+.method public F0(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -809,7 +809,7 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
 
     iget v0, p0, Lnb/x;->b:F
 
@@ -970,7 +970,7 @@
     return-object p1
 .end method
 
-.method public G0(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+.method public G0(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -981,7 +981,7 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
 
     iget v0, p0, Lnb/x;->b:F
 
@@ -1099,13 +1099,13 @@
         }
     .end annotation
 
-    sget-object v0, Lnb/x;->j:Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    sget-object v0, Lnb/x;->j:Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
-    invoke-virtual {v0, p2, p3, p4, p1}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->m0(FFFF)Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    invoke-virtual {v0, p2, p3, p4, p1}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->m0(FFFF)Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lnb/x;->y0(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+    invoke-virtual {p0, p1}, Lnb/x;->y0(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
 
     move-result-object p1
 
@@ -1147,11 +1147,11 @@
         }
     .end annotation
 
-    sget-object v0, Lnb/x;->j:Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    sget-object v0, Lnb/x;->j:Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->o0(Lnb/x;F)Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->o0(Lnb/x;F)Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
-    invoke-virtual {p0, v0}, Lnb/x;->y0(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+    invoke-virtual {p0, v0}, Lnb/x;->y0(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
 
     move-result-object p1
 
@@ -1195,13 +1195,13 @@
         }
     .end annotation
 
-    sget-object v0, Lnb/x;->j:Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    sget-object v0, Lnb/x;->j:Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
-    invoke-virtual {v0, p2, p3, p4, p1}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->q0(FFFF)Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    invoke-virtual {v0, p2, p3, p4, p1}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->q0(FFFF)Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lnb/x;->y0(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+    invoke-virtual {p0, p1}, Lnb/x;->y0(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
 
     move-result-object p1
 
@@ -1241,11 +1241,11 @@
         }
     .end annotation
 
-    sget-object v0, Lnb/x;->j:Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    sget-object v0, Lnb/x;->j:Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->r0(Lnb/x;F)Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->r0(Lnb/x;F)Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;
 
-    invoke-virtual {p0, v0}, Lnb/x;->y0(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+    invoke-virtual {p0, v0}, Lnb/x;->y0(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
 
     move-result-object p1
 
@@ -2440,7 +2440,7 @@
     return v0
 .end method
 
-.method public b1(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+.method public b1(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2451,7 +2451,7 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
 
     iget v0, p0, Lnb/x;->b:F
 
@@ -2775,7 +2775,7 @@
     return p1
 .end method
 
-.method public d1(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+.method public d1(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2786,7 +2786,7 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
 
     iget v0, p0, Lnb/x;->b:F
 
@@ -2907,7 +2907,7 @@
     return p1
 .end method
 
-.method public e1(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+.method public e1(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2918,7 +2918,7 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
 
     iget v0, p0, Lnb/x;->b:F
 
@@ -3323,7 +3323,7 @@
 
     :catch_0
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -3339,7 +3339,7 @@
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/GdxRuntimeException;-><init>(Ljava/lang/String;)V
 
     throw v0
 .end method
@@ -4303,7 +4303,7 @@
     return-object v0
 .end method
 
-.method public y0(Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
+.method public y0(Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;)Lnb/x;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4314,7 +4314,7 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NubsPathBezier/FromGDX/Matrix4;->b:[F
 
     iget v0, p0, Lnb/x;->b:F
 

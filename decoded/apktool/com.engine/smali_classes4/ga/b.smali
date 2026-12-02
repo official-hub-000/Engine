@@ -4,13 +4,13 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public final a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
 .field public final b:Ljava/util/ArrayDeque;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/ArrayDeque<",
-            "Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;",
+            "Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;",
             ">;"
         }
     .end annotation
@@ -18,7 +18,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -37,14 +37,14 @@
 
     iput-object v0, p0, Lga/b;->b:Ljava/util/ArrayDeque;
 
-    iput-object p1, p0, Lga/b;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iput-object p1, p0, Lga/b;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public a()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
     .locals 1
 
     iget-object v0, p0, Lga/b;->b:Ljava/util/ArrayDeque;
@@ -53,13 +53,13 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lga/b;->a:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    iget-object v0, p0, Lga/b;->a:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;->s()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;->s()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -67,7 +67,7 @@
     return-object v0
 .end method
 
-.method public b(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+.method public b(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

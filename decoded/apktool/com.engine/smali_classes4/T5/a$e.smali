@@ -57,7 +57,7 @@
 .method public run()V
     .locals 2
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->n0()V
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->n0()V
 
     iget-object v0, p0, LT5/a$e;->c:LT5/a;
 
@@ -65,7 +65,7 @@
 
     invoke-direct {v1, p0}, LT5/a$e$a;-><init>(LT5/a$e;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->S0(Ljava/lang/Runnable;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->S0(Ljava/lang/Runnable;)V
 
     return-void
 .end method

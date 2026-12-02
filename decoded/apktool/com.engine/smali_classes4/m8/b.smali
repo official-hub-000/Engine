@@ -6,7 +6,7 @@
 # static fields
 .field public static final a:Ljava/lang/String; = "@FRAME@"
 
-.field public static final b:Lcom/engine/Core/Components/ProjectController/a;
+.field public static final b:Lcom/itsmagic/engine/Core/Components/ProjectController/a;
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 .end field
@@ -16,7 +16,7 @@
     .end annotation
 .end field
 
-.field public static final d:Lcom/engine/Engines/Engine/World/a;
+.field public static final d:Lcom/itsmagic/engine/Engines/Engine/World/a;
     .annotation runtime Ljava/lang/Deprecated;
     .end annotation
 .end field
@@ -63,11 +63,11 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    new-instance v0, Lcom/engine/Core/Components/ProjectController/a;
+    new-instance v0, Lcom/itsmagic/engine/Core/Components/ProjectController/a;
 
-    invoke-direct {v0}, Lcom/engine/Core/Components/ProjectController/a;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;-><init>()V
 
-    sput-object v0, Lm8/b;->b:Lcom/engine/Core/Components/ProjectController/a;
+    sput-object v0, Lm8/b;->b:Lcom/itsmagic/engine/Core/Components/ProjectController/a;
 
     new-instance v0, Ls8/b;
 
@@ -75,11 +75,11 @@
 
     sput-object v0, Lm8/b;->c:Ls8/b;
 
-    new-instance v0, Lcom/engine/Engines/Engine/World/a;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/World/a;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/World/a;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/World/a;-><init>()V
 
-    sput-object v0, Lm8/b;->d:Lcom/engine/Engines/Engine/World/a;
+    sput-object v0, Lm8/b;->d:Lcom/itsmagic/engine/Engines/Engine/World/a;
 
     new-instance v0, Ln8/a;
 
@@ -177,7 +177,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     :goto_0
     return-void
@@ -290,9 +290,9 @@
 
     invoke-virtual {p0}, Lq8/a;->a()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->A()V
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->A()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->L()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->L()V
 
     invoke-static {}, Lb9/a;->s()V
 
@@ -314,7 +314,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     :goto_0
     return-void
@@ -331,13 +331,13 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->h()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->h()V
 
     sget-object p0, Lm8/b;->i:Lq8/a;
 
     invoke-virtual {p0}, Lq8/a;->a()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->A()V
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->A()V
 
     return-void
 .end method
@@ -378,7 +378,7 @@
 
     sget-object v3, Lm8/b;->o:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v6
 
@@ -396,7 +396,7 @@
 
     sget-object v3, Lm8/b;->o:Ljava/lang/String;
 
-    invoke-static {v2, v3}, Lcom/engine/Core/Components/ProjectController/a;->d0(Landroid/content/Context;Ljava/lang/String;)Z
+    invoke-static {v2, v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->d0(Landroid/content/Context;Ljava/lang/String;)Z
 
     move-result v3
     :try_end_0
@@ -413,7 +413,7 @@
 
     sput-boolean v4, Ls8/b;->d:Z
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v3
 
@@ -423,7 +423,7 @@
 
     if-nez v3, :cond_2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -446,7 +446,7 @@
 
     invoke-direct {v7}, Lm8/b$c;-><init>()V
 
-    invoke-static {v3, v6, v4, v7}, Lcom/engine/Engines/Engine/World/a;->G(Ljava/lang/String;Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {v3, v6, v4, v7}, Lcom/itsmagic/engine/Engines/Engine/World/a;->G(Ljava/lang/String;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
     :try_end_2
     .catch Ljava/lang/Exception; {:try_start_2 .. :try_end_2} :catch_1
     .catch Ljava/lang/OutOfMemoryError; {:try_start_2 .. :try_end_2} :catch_0
@@ -500,7 +500,7 @@
 
     invoke-direct {v7}, Lm8/b$d;-><init>()V
 
-    invoke-static {v3, v6, v4, v7}, Lcom/engine/Engines/Engine/World/a;->I(Ljava/lang/String;Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {v3, v6, v4, v7}, Lcom/itsmagic/engine/Engines/Engine/World/a;->I(Ljava/lang/String;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_2
     .catch Ljava/lang/OutOfMemoryError; {:try_start_4 .. :try_end_4} :catch_0
@@ -626,7 +626,7 @@
     :goto_5
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     :goto_6
     return-void
@@ -647,7 +647,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     :goto_0
     return-void
@@ -730,15 +730,15 @@
     :goto_0
     invoke-static {p0, p1}, Lb9/c;->c(II)V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;->staticUpdate()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;->staticUpdate()V
 
     invoke-static {}, Lz4/c;->f()V
 
     invoke-static {}, Lj4/e;->g()V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->p()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->p()V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/o;->a()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/o;->a()V
 
     invoke-static {v1}, LI6/d;->G1(LI6/g;)V
 
@@ -854,13 +854,13 @@
     invoke-static {}, Lm8/b;->q()V
 
     :cond_7
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->b0()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->b0()Z
 
     move-result p0
 
     if-eqz p0, :cond_8
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->V()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->V()V
 
     :cond_8
     invoke-static {v0}, Lvb/a;->b(Landroid/content/Context;)V
@@ -874,7 +874,7 @@
     :goto_2
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     :goto_3
     return-void
@@ -915,9 +915,9 @@
     return-void
 
     :cond_1
-    new-instance v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;
 
-    invoke-direct {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;-><init>()V
 
     new-instance v0, Lqb/a;
 
@@ -943,7 +943,7 @@
 
     invoke-static {}, LB4/k;->K()V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/AIAgent/d;->s()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/d;->s()V
 
     return-void
 .end method
@@ -1042,7 +1042,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -1110,7 +1110,7 @@
 
     invoke-direct {v7}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v8
 
@@ -1184,7 +1184,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -1239,15 +1239,15 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    iput-object v1, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->latestProject:Ljava/lang/String;
+    iput-object v1, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->latestProject:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->e()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->e()V
 
     sput-object p1, Lm8/b;->k:Lm8/e;
 
@@ -1269,11 +1269,11 @@
 .method public static q()V
     .locals 2
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/World/World;->b:Ljava/util/List;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->b:Ljava/util/List;
 
     new-instance v1, Lm8/b$b;
 

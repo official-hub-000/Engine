@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView$e;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView$e;
 
 
 # annotations
@@ -73,23 +73,23 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lt8/j;->J(Ljava/lang/String;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-static {p1}, Lt8/j;->J(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object p1
 
     if-eqz p1, :cond_1
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p2
 
     new-instance v0, LH4/c;
 
-    iget-object p1, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
 
     invoke-direct {v0, p1}, LH4/c;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p2, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     goto :goto_0
 
@@ -108,7 +108,7 @@
 
     move-result-object p1
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p2
 
@@ -116,7 +116,7 @@
 
     invoke-direct {v0, p1}, LQ5/k;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p2, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     :cond_1
     :goto_0

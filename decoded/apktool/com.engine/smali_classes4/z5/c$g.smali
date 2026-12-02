@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lz5/c;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = Lz5/c;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+.field public final synthetic a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
 .field public final synthetic b:Lz5/c;
 
 
 # direct methods
-.method public constructor <init>(Lz5/c;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public constructor <init>(Lz5/c;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Lz5/c$g;->b:Lz5/c;
 
-    iput-object p2, p0, Lz5/c$g;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    iput-object p2, p0, Lz5/c$g;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -73,9 +73,9 @@
         }
     .end annotation
 
-    iget-object p2, p0, Lz5/c$g;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    iget-object p2, p0, Lz5/c$g;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
-    iput-boolean p1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->j0:Z
+    iput-boolean p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->j0:Z
 
     return-void
 .end method

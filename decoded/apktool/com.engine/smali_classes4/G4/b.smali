@@ -1,5 +1,5 @@
 .class public LG4/b;
-.super Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 .source "SourceFile"
 
 
@@ -21,15 +21,15 @@
         }
     .end annotation
 
-    invoke-direct {p0, p1, p2, p3, p4}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;-><init>(FFFF)V
+    invoke-direct {p0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;-><init>(FFFF)V
 
-    iput p1, p0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingX:F
+    iput p1, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingX:F
 
-    iput p2, p0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingY:F
+    iput p2, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingY:F
 
-    iput p3, p0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingW:F
+    iput p3, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingW:F
 
-    iput p4, p0, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingH:F
+    iput p4, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->floatingH:F
 
     return-void
 .end method
@@ -57,15 +57,15 @@
         }
     .end annotation
 
-    invoke-super/range {p0 .. p6}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->P1(Landroid/widget/FrameLayout;Landroid/app/Activity;Landroid/content/Context;Landroid/view/LayoutInflater;LC4/a;LC4/e;)V
+    invoke-super/range {p0 .. p6}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->P1(Landroid/widget/FrameLayout;Landroid/app/Activity;Landroid/content/Context;Landroid/view/LayoutInflater;LC4/a;LC4/e;)V
 
-    invoke-interface {p6}, LC4/e;->u()Lcom/engine/Activities/Editor/Interface/Panel/Panel;
+    invoke-interface {p6}, LC4/e;->u()Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;
 
     move-result-object p1
 
     if-nez p1, :cond_0
 
-    invoke-interface {p6, p0}, LC4/e;->b(Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;)V
+    invoke-interface {p6, p0}, LC4/e;->b(Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;)V
 
     :cond_0
     return-void
@@ -106,7 +106,7 @@
 
     move-object v5, p5
 
-    invoke-super/range {v0 .. v7}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->U(Landroid/widget/FrameLayout;Landroid/app/Activity;Landroid/content/Context;Landroid/view/LayoutInflater;LC4/a;IZ)Landroid/view/View;
+    invoke-super/range {v0 .. v7}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->U(Landroid/widget/FrameLayout;Landroid/app/Activity;Landroid/content/Context;Landroid/view/LayoutInflater;LC4/a;IZ)Landroid/view/View;
 
     move-result-object p1
 

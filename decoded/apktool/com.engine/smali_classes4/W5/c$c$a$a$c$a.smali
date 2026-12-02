@@ -52,7 +52,7 @@
 
     invoke-super {p0, p1}, Lp7/c$h;->a(Lp7/c$g;)V
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
@@ -60,7 +60,7 @@
 
     invoke-direct {v0}, LH4/a;-><init>()V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     iget-object p1, p0, LW5/c$c$a$a$c$a;->a:LW5/c$c$a$a$c;
 
@@ -72,14 +72,14 @@
 
     iget-object p1, p1, LW5/c$c;->b:LW5/d;
 
-    iget-object v0, p1, LW5/d;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p1, LW5/d;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
     :try_start_0
-    iget-object p1, p1, LW5/d;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object p1, p1, LW5/d;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->y1(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->y1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

@@ -41,7 +41,7 @@
                     <TextView android:textSize="16.0sp" android:textColor="@color/theme_mid_text_color" android:id="@id/info_tab_files" android:tag="theme:projects_panel_button" android:background="@drawable/projects_panel_button_background" android:padding="8.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Arquivos" android:fontFamily="@font/base_bold" />
                 </LinearLayout>
                 <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="8.0dp" />
-                <com.engine.Activities.Editor.Utils.NoAnimationViewPager android:id="@id/info_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="8.0dp" />
+                <com.itsmagic.engine.Activities.Editor.Utils.NoAnimationViewPager android:id="@id/info_pager" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingHorizontal="8.0dp" />
             </LinearLayout>
             <LinearLayout android:gravity="right" android:layout_gravity="right" android:orientation="horizontal" android:id="@id/actions_layout" android:layout_width="match_parent" android:layout_height="40.0dp" />
         </LinearLayout>

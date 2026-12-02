@@ -7,20 +7,20 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;
 
-.field public final synthetic c:Lcom/engine/Engines/Utils/Variable;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;Lcom/engine/Engines/Utils/Variable;)V
+.method public synthetic constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lka/w;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;
+    iput-object p1, p0, Lka/w;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;
 
-    iput-object p2, p0, Lka/w;->c:Lcom/engine/Engines/Utils/Variable;
+    iput-object p2, p0, Lka/w;->c:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     return-void
 .end method
@@ -30,11 +30,11 @@
 .method public final run()V
     .locals 2
 
-    iget-object v0, p0, Lka/w;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;
+    iget-object v0, p0, Lka/w;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;
 
-    iget-object v1, p0, Lka/w;->c:Lcom/engine/Engines/Utils/Variable;
+    iget-object v1, p0, Lka/w;->c:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-static {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;->a(Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;Lcom/engine/Engines/Utils/Variable;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;->a(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle$g$d;Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     return-void
 .end method

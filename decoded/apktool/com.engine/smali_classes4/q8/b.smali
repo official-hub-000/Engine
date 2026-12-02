@@ -12,9 +12,9 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-.field public b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 .field public c:Lq8/b$a;
 
@@ -35,9 +35,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p0, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iput-object v0, p0, Lq8/b;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object v0, p0, Lq8/b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     return-void
 .end method
@@ -55,9 +55,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p0, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iput-object v0, p0, Lq8/b;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object v0, p0, Lq8/b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     return-void
 .end method

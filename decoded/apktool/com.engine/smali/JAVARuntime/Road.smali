@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,11 +30,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Road;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Road;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;)V
 
     return-void
 .end method
@@ -59,7 +59,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -74,18 +74,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iput-object p1, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;)LJAVARuntime/Road$TextureMode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;)LJAVARuntime/Road$TextureMode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -108,7 +108,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/Road$TextureMode;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;
+.method private static ENUMCONVERT(LJAVARuntime/Road$TextureMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -124,7 +124,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;
 
     move-result-object p0
 
@@ -140,9 +140,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getQuality()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getQuality()F
 
     move-result v0
 
@@ -156,9 +156,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getRoadBorder()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getRoadBorder()F
 
     move-result v0
 
@@ -172,9 +172,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getRoadBorderUV()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getRoadBorderUV()F
 
     move-result v0
 
@@ -188,9 +188,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getRoadBorderVerticalOffset()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getRoadBorderVerticalOffset()F
 
     move-result v0
 
@@ -204,9 +204,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getTerrainBorder()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getTerrainBorder()F
 
     move-result v0
 
@@ -220,13 +220,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getTextureMode()Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getTextureMode()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/Road;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;)LJAVARuntime/Road$TextureMode;
+    invoke-static {v0}, LJAVARuntime/Road;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;)LJAVARuntime/Road$TextureMode;
 
     move-result-object v0
 
@@ -240,9 +240,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getTextureWidth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getTextureWidth()F
 
     move-result v0
 
@@ -256,9 +256,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getVerticalOffset()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getVerticalOffset()F
 
     move-result v0
 
@@ -272,9 +272,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getWidth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getWidth()F
 
     move-result v0
 
@@ -286,9 +286,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->isGenerateCollision()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->isGenerateCollision()Z
 
     move-result v0
 
@@ -317,9 +317,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setGenerateCollision(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setGenerateCollision(Z)V
 
     return-void
 .end method
@@ -346,9 +346,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setQuality(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setQuality(F)V
 
     return-void
 .end method
@@ -375,9 +375,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setRoadBorder(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setRoadBorder(F)V
 
     return-void
 .end method
@@ -404,9 +404,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setRoadBorderUV(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setRoadBorderUV(F)V
 
     return-void
 .end method
@@ -433,9 +433,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setRoadBorderVerticalOffset(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setRoadBorderVerticalOffset(F)V
 
     return-void
 .end method
@@ -462,9 +462,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setTerrainBorder(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setTerrainBorder(F)V
 
     return-void
 .end method
@@ -491,13 +491,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-static {p1}, LJAVARuntime/Road;->ENUMCONVERT(LJAVARuntime/Road$TextureMode;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;
+    invoke-static {p1}, LJAVARuntime/Road;->ENUMCONVERT(LJAVARuntime/Road$TextureMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setTextureMode(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setTextureMode(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/a$q;)V
 
     return-void
 .end method
@@ -524,9 +524,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setTextureWidth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setTextureWidth(F)V
 
     return-void
 .end method
@@ -553,9 +553,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setVerticalOffset(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setVerticalOffset(F)V
 
     return-void
 .end method
@@ -582,9 +582,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+    iget-object v0, p0, LJAVARuntime/Road;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setWidth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->setWidth(F)V
 
     return-void
 .end method

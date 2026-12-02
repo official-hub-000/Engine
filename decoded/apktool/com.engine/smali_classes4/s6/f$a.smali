@@ -55,7 +55,7 @@
 
     iget-object v0, p0, Ls6/f$a;->a:Ls6/f;
 
-    invoke-static {v0}, Ls6/f;->m1(Ls6/f;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, Ls6/f;->m1(Ls6/f;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -63,11 +63,11 @@
 
     iget-object v0, p0, Ls6/f$a;->a:Ls6/f;
 
-    invoke-static {v0}, Ls6/f;->m1(Ls6/f;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, Ls6/f;->m1(Ls6/f;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->s0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->s0()V
 
     :cond_0
     iget-object v0, p0, Ls6/f$a;->a:Ls6/f;
@@ -82,11 +82,11 @@
 
     invoke-direct {v3, p0}, Ls6/f$a$a;-><init>(Ls6/f$a;)V
 
-    invoke-static {v1, p1, v2, v3}, La8/a;->t1(Lo6/a;Landroid/view/View;LL4/a$e;La8/a$f;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v1, p1, v2, v3}, La8/a;->t1(Lo6/a;Landroid/view/View;LL4/a$e;La8/a$f;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p1
 
-    invoke-static {v0, p1}, Ls6/f;->n1(Ls6/f;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, p1}, Ls6/f;->n1(Ls6/f;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

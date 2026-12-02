@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Ljava/lang/ThreadLocal<",
-        "Lcom/engine/Engines/Engine/Quaternion/Quaternion;",
+        "Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;",
         ">;"
     }
 .end annotation
@@ -33,12 +33,12 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 1
 
-    new-instance v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
     return-object v0
 .end method
@@ -46,7 +46,7 @@
 .method public bridge synthetic initialValue()Ljava/lang/Object;
     .locals 1
 
-    invoke-virtual {p0}, Ltb/g$d;->a()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {p0}, Ltb/g$d;->a()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object v0
 

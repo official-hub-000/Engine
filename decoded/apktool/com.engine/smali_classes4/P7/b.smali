@@ -15,7 +15,7 @@
 
 .field public c:LP7/a;
 
-.field public d:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public e:F
 
@@ -42,7 +42,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v1, 0x74
 
@@ -52,9 +52,9 @@
 
     const/16 v4, 0x27
 
-    invoke-direct {v0, v3, v4, v1, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
+    invoke-direct {v0, v3, v4, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
 
-    iput-object v0, p0, LP7/b;->d:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LP7/b;->d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const v0, 0x3f333333    # 0.7f
 
@@ -77,7 +77,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;Lg9/p;)LW5/a;
+.method public a(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;Lg9/p;)LW5/a;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -102,7 +102,7 @@
 
     const/4 v1, 0x1
 
-    invoke-direct {p1, v0, v1, p4}, LW5/a;-><init>(Ljava/lang/String;ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-direct {p1, v0, v1, p4}, LW5/a;-><init>(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     const p4, 0x7f05009b
 
@@ -154,10 +154,10 @@
     return-object v0
 .end method
 
-.method public d()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public d()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    iget-object v0, p0, LP7/b;->d:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, LP7/b;->d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object v0
 .end method
@@ -222,7 +222,7 @@
     return-void
 .end method
 
-.method public k(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public k(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -233,7 +233,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LP7/b;->d:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, LP7/b;->d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method

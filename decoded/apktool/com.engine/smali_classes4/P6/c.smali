@@ -8,7 +8,7 @@
 
 .field public b:J
 
-.field public c:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+.field public c:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
 
 # direct methods

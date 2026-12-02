@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
 
 .field public final synthetic b:Ly6/E;
 
 
 # direct methods
-.method public constructor <init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;)V
+.method public constructor <init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Ly6/E$l;->b:Ly6/E;
 
-    iput-object p2, p0, Ly6/E$l;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
+    iput-object p2, p0, Ly6/E$l;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -54,14 +54,14 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object v1, p0, Ly6/E$l;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
+    iget-object v1, p0, Ly6/E$l;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;->cubemapFile:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;->cubemapFile:Ljava/lang/String;
 
     const-string v2, ""
 
@@ -73,12 +73,12 @@
     move-object v1, v2
 
     :goto_0
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -91,11 +91,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, Ly6/E$l;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
+    iget-object v0, p0, Ly6/E$l;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;->D0(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;->D0(Ljava/lang/String;)V
 
     iget-object p1, p0, Ly6/E$l;->b:Ly6/E;
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LJAVARuntime/StreamPCMSoundEmitter$1;->fillAudio(Lcom/engine/Engines/Native/Base/NativeShortBuffer;IF)LOc/e$b;
+    value = LJAVARuntime/StreamPCMSoundEmitter$1;->fillAudio(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;IF)LOc/e$b;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

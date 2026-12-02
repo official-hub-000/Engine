@@ -1,5 +1,5 @@
 .class public LN5/g$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -38,7 +38,7 @@
 
     iput-object p2, p0, LN5/g$a;->b:LZ9/d;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -63,15 +63,15 @@
 
     invoke-virtual {v0}, LZ9/d;->e()V
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Curve/graphkit/MinimalRequiredException; {:try_start_0 .. :try_end_0} :catch_1
-    .catch Lcom/engine/Engines/Engine/Curve/graphkit/NoPointSelected; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/MinimalRequiredException; {:try_start_0 .. :try_end_0} :catch_1
+    .catch Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/NoPointSelected; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_0
 
     :catch_0
     iget-object v0, p0, LN5/g$a;->c:LN5/g;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 
@@ -88,7 +88,7 @@
     :catch_1
     iget-object v0, p0, LN5/g$a;->c:LN5/g;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 

@@ -4,15 +4,15 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
 .field public volatile b:F
 
 .field public final c:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-.field public final d:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final e:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 
 # direct methods
@@ -31,33 +31,33 @@
 
     iput-object v0, p0, Lk9/a;->c:Ljava/util/concurrent/atomic/AtomicBoolean;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lk9/a;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lk9/a;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lk9/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lk9/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
 
-.method public static synthetic a(Lk9/a;)Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+.method public static synthetic a(Lk9/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
     .locals 0
 
-    iget-object p0, p0, Lk9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object p0, p0, Lk9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     return-object p0
 .end method
 
-.method public static synthetic b(Lk9/a;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public static synthetic b(Lk9/a;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 0
 
-    iget-object p0, p0, Lk9/a;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p0, p0, Lk9/a;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p0
 .end method
@@ -88,7 +88,7 @@
     return v0
 .end method
 
-.method public final f(ZZLcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
+.method public final f(ZZLcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -105,19 +105,19 @@
 
     new-instance v0, Lqa/c;
 
-    iget-object v1, p0, Lk9/a;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lk9/a;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v2, p0, Lk9/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p0, Lk9/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v3, 0x0
 
-    invoke-direct {v0, v1, v2, v3}, Lqa/c;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-direct {v0, v1, v2, v3}, Lqa/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->e()Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->e()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object p3
 
-    invoke-virtual {v0, p3}, Lqa/c;->x(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+    invoke-virtual {v0, p3}, Lqa/c;->x(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;)V
 
     new-instance p3, Lqa/e;
 
@@ -183,7 +183,7 @@
     return-void
 .end method
 
-.method public g(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;ZZLcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
+.method public g(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;ZZLcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -216,17 +216,17 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lk9/a;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lk9/a;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p0, Lk9/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p0, Lk9/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p2, p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iput-object p1, p0, Lk9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iput-object p1, p0, Lk9/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {p0, p4, p5, p6}, Lk9/a;->f(ZZLcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
+    invoke-virtual {p0, p4, p5, p6}, Lk9/a;->f(ZZLcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
 
     :cond_0
     return-void

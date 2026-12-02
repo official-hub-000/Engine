@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(LH4/f;Lcom/engine/Activities/Editor/Interface/PanelsController;)Z
+.method public a(LH4/f;Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;)Z
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -65,23 +65,23 @@
 
     iget-object v0, v0, LH4/c;->a:Ljava/lang/String;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;->H0(Ljava/lang/String;)Z
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;->H0(Ljava/lang/String;)Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;
 
-    invoke-direct {v0}, Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;-><init>()V
 
     new-instance v1, LC4/b$a$a$a;
 
-    invoke-direct {v1, p0, v0, p1}, LC4/b$a$a$a;-><init>(LC4/b$a$a;Lcom/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;LH4/f;)V
+    invoke-direct {v1, p0, v0, p1}, LC4/b$a$a$a;-><init>(LC4/b$a$a;Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/ScriptingHUB;LH4/f;)V
 
     invoke-static {v1}, Ld8/c;->c0(Ljava/lang/Runnable;)V
 
-    invoke-virtual {p2, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->v(Lcom/engine/Activities/Editor/Interface/Panel/Panel;)V
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->v(Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;)V
 
     const/4 p1, 0x1
 

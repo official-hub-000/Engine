@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -18,22 +18,22 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 7
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iput-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
     .line 8
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->m(LJAVARuntime/Particle;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->m(LJAVARuntime/Particle;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -51,13 +51,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iput-object p1, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->m(LJAVARuntime/Particle;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->m(LJAVARuntime/Particle;)V
 
     return-void
 .end method
@@ -71,15 +71,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->b()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->b()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -98,9 +98,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->c()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->c()F
 
     move-result v0
 
@@ -114,15 +114,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->d()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->d()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -141,15 +141,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->e()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->e()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -168,9 +168,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->f()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->f()F
 
     move-result v0
 
@@ -184,9 +184,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->g()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->g()F
 
     move-result v0
 
@@ -217,11 +217,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->h(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->h(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -257,9 +257,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->i(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->i(F)V
 
     return-void
 .end method
@@ -288,11 +288,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->j(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->j(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 
@@ -330,11 +330,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->k(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->k(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 
@@ -370,9 +370,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->l(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->l(F)V
 
     return-void
 .end method
@@ -399,9 +399,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    iget-object v0, p0, LJAVARuntime/Particle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->n(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->n(F)V
 
     return-void
 .end method

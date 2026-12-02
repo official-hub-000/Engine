@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "LZ5/c$m0<",
-        "Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;",
+        "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;",
         ">;"
     }
 .end annotation
@@ -47,7 +47,7 @@
 
 
 # virtual methods
-.method public d(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;)V
+.method public d(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -58,15 +58,15 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iput-object p1, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->renderBackend:Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;
+    iput-object p1, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->renderBackend:Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;
 
     iget-object p1, p0, Lr4/b$b;->a:Lr4/b;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->B()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->B()V
 
     return-void
 .end method
@@ -82,9 +82,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;
 
-    invoke-virtual {p0, p1}, Lr4/b$b;->d(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;)V
+    invoke-virtual {p0, p1}, Lr4/b$b;->d(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$a;)V
 
     return-void
 .end method

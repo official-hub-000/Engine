@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIWeight;-><init>(Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIWeight;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIWeight;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
+    iput-object p1, p0, LJAVARuntime/UIWeight;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -86,9 +86,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWeight;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
+    iget-object v0, p0, LJAVARuntime/UIWeight;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;->getWeight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;->getWeight()F
 
     move-result v0
 
@@ -117,9 +117,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWeight;->instance:Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
+    iget-object v0, p0, LJAVARuntime/UIWeight;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIWeight;->setWeight(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIWeight;->setWeight(F)V
 
     return-void
 .end method

@@ -20,7 +20,7 @@
 
 .field public d:LXb/b$a;
 
-.field public e:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public f:Z
 
@@ -61,7 +61,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;LXb/b$a;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;LXb/b$a;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -96,7 +96,7 @@
     iput-object p3, p0, LXb/b;->d:LXb/b$a;
 
     .line 11
-    iput-object p4, p0, LXb/b;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p4, p0, LXb/b;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method

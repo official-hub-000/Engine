@@ -18,7 +18,7 @@
 
 .field public final c:Lnc/i;
 
-.field public d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.field public d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
 .field public e:Lnc/i;
 
@@ -166,10 +166,10 @@
     return-object v0
 .end method
 
-.method public e()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+.method public e()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
     .locals 1
 
-    iget-object v0, p0, Llc/b;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iget-object v0, p0, Llc/b;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     return-object v0
 .end method
@@ -357,7 +357,7 @@
 
     const/4 p1, 0x0
 
-    iput-object p1, p0, Llc/b;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object p1, p0, Llc/b;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     iget-object p1, p0, Llc/b;->b:Lnc/h;
 
@@ -392,11 +392,11 @@
     return p1
 
     :cond_2
-    invoke-virtual {p1}, Lnc/e;->u()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p1}, Lnc/e;->u()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object p1
 
-    iput-object p1, p0, Llc/b;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    iput-object p1, p0, Llc/b;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     const/4 p1, 0x1
 

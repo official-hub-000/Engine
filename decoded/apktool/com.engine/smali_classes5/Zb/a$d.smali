@@ -15,7 +15,7 @@
 
 
 # static fields
-.field public static a:Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
+.field public static a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
 
 .field public static final b:Lec/d;
 
@@ -54,7 +54,7 @@
 
     const/4 v0, 0x0
 
-    sput-object v0, LZb/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
+    sput-object v0, LZb/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
 
     return-void
 .end method

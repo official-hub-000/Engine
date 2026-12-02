@@ -41,7 +41,7 @@
 
     const-string p1, "GAME_STARTED"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     new-instance p1, Ls8/b$a$a;
 

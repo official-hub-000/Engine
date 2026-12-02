@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)Ljava/lang/String;
+.method public static a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)Ljava/lang/String;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -23,7 +23,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->k()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->k()I
 
     move-result v0
 
@@ -40,7 +40,7 @@
     return-object p0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
 
     move-result p0
 
@@ -75,7 +75,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
 
     move-result p0
 
@@ -85,9 +85,9 @@
 
     invoke-virtual {v0, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_COINS:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_COINS:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -100,7 +100,7 @@
     return-object p0
 .end method
 
-.method public static b(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;I)Ljava/lang/String;
+.method public static b(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;I)Ljava/lang/String;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -113,7 +113,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->k()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->k()I
 
     move-result v0
 
@@ -132,7 +132,7 @@
     return-object p0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
 
     move-result p0
 
@@ -169,7 +169,7 @@
     return-object p0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
 
     move-result p0
 
@@ -195,9 +195,9 @@
 
     invoke-virtual {p1, p0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_COINS:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_COINS:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -210,7 +210,7 @@
     return-object p0
 .end method
 
-.method public static c(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)Ljava/lang/String;
+.method public static c(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)Ljava/lang/String;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -221,7 +221,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->k()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->k()I
 
     move-result v0
 
@@ -238,7 +238,7 @@
     return-object p0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
 
     move-result p0
 
@@ -277,7 +277,7 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
 
     move-result p0
 
@@ -290,7 +290,7 @@
     return-object p0
 .end method
 
-.method public static d(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;I)Ljava/lang/String;
+.method public static d(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;I)Ljava/lang/String;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -303,7 +303,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->k()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->k()I
 
     move-result v0
 
@@ -322,7 +322,7 @@
     return-object p0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
 
     move-result p0
 
@@ -359,7 +359,7 @@
     return-object p0
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;->l()I
 
     move-result p0
 

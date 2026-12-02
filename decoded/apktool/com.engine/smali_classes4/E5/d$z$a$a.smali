@@ -71,15 +71,15 @@
 
     iget-object p1, p0, LE5/d$z$a$a;->a:LE5/d$z$a;
 
-    iget-object p1, p1, LE5/d$z$a;->c:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object p1, p1, LE5/d$z$a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLocalPosition()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getLocalPosition()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object p1
 
     const/4 p2, 0x0
 
-    invoke-virtual {p1, p2, p2}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->h(II)V
+    invoke-virtual {p1, p2, p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->h(II)V
 
     return-void
 .end method

@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lu8/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static a(Lu8/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -33,14 +33,14 @@
 
     if-eqz v0, :cond_0
 
-    invoke-static {p0}, LY4/i;->A1(Lu8/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0}, LY4/i;->A1(Lu8/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
     return-object p0
 
     :cond_0
-    invoke-static {p0}, LY4/p;->H1(Lu8/c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0}, LY4/p;->H1(Lu8/c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 

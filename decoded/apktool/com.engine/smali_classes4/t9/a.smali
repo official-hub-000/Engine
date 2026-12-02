@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public b:I
 
@@ -30,15 +30,15 @@
 
 
 # virtual methods
-.method public b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Lt9/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Lt9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,12 +49,12 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p1}, Lt9/a;->e(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+    invoke-virtual {p0, p1}, Lt9/a;->e(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
 
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;LJAVARuntime/GizmoObject;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;LJAVARuntime/GizmoObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -71,25 +71,25 @@
 
     invoke-virtual {p2, v0}, LJAVARuntime/GizmoTransform;->setScale(F)V
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     invoke-virtual {p2}, LJAVARuntime/GizmoTransform;->getRotation()LJAVARuntime/Quaternion;
 
     move-result-object p2
 
-    iget-object p2, p2, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object p2, p2, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->P0(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->P0(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     iget p2, p0, Lt9/a;->c:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->b()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->b()F
 
     move-result v0
 
@@ -99,11 +99,11 @@
 
     iget p2, p0, Lt9/a;->d:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->c()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->c()F
 
     move-result v0
 
@@ -113,11 +113,11 @@
 
     iget p2, p0, Lt9/a;->e:F
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v0
 
@@ -126,13 +126,13 @@
     if-eqz p2, :cond_1
 
     :cond_0
-    invoke-virtual {p0, p1}, Lt9/a;->e(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+    invoke-virtual {p0, p1}, Lt9/a;->e(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
 
     :cond_1
     return-void
 .end method
 
-.method public final e(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+.method public final e(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
     .locals 16
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -145,31 +145,31 @@
 
     move-object/from16 v0, p0
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->b()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->b()F
 
     move-result v1
 
     iput v1, v0, Lt9/a;->c:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->c()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->c()F
 
     move-result v1
 
     iput v1, v0, Lt9/a;->d:F
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v1
 
@@ -191,9 +191,9 @@
 
     invoke-direct {v3}, Ljava/util/LinkedList;-><init>()V
 
-    new-instance v4, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     const/4 v5, 0x0
 
@@ -218,29 +218,29 @@
 
     move-result v7
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v10
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v10
 
     mul-float/2addr v9, v10
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v10
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v10
 
     mul-float/2addr v7, v10
 
-    new-instance v10, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v10, v9, v7, v8}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v10, v9, v7, v8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     invoke-interface {v1, v10}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -266,11 +266,11 @@
 
     mul-float/2addr v7, v2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v9
 
-    invoke-virtual {v9}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->b()F
+    invoke-virtual {v9}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->b()F
 
     move-result v9
 
@@ -294,11 +294,11 @@
 
     mul-float/2addr v12, v13
 
-    invoke-virtual {v4, v9, v12, v10}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4, v9, v12, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v9
 
@@ -310,31 +310,31 @@
 
     move-result v7
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v12
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v12
 
     mul-float/2addr v10, v12
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v12
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v12
 
     mul-float/2addr v7, v12
 
-    new-instance v12, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v12, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v12, v10, v7, v8}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v12, v10, v7, v8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-virtual {v12, v4, v11}, Lcom/engine/Engines/Engine/Vector/Vector3;->H(Lcom/engine/Engines/Engine/Vector/Vector3;F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v12, v4, v11}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->H(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     invoke-interface {v1, v12}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -356,11 +356,11 @@
 
     mul-float/2addr v9, v2
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v12
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->c()F
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->c()F
 
     move-result v12
 
@@ -384,11 +384,11 @@
 
     mul-float/2addr v14, v15
 
-    invoke-virtual {v4, v13, v14, v12}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4, v13, v14, v12}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v4, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {v4, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     invoke-static {v9}, LWc/b;->d0(F)F
 
@@ -398,31 +398,31 @@
 
     move-result v9
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v13
 
-    invoke-virtual {v13}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v13}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v13
 
     mul-float/2addr v12, v13
 
-    invoke-virtual/range {p1 .. p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual/range {p1 .. p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v13
 
-    invoke-virtual {v13}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v13}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v13
 
     mul-float/2addr v9, v13
 
-    new-instance v13, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v13, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v13, v12, v9, v8}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v13, v12, v9, v8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-virtual {v13, v4, v11}, Lcom/engine/Engines/Engine/Vector/Vector3;->H(Lcom/engine/Engines/Engine/Vector/Vector3;F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v13, v4, v11}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->H(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     invoke-interface {v1, v13}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -635,17 +635,17 @@
 
     invoke-interface {v3, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vertex/Vertex;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;-><init>()V
 
-    iput-object v2, v0, Lt9/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v2, v0, Lt9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v1, v2}, LTb/i;->K(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {v1, v2}, LTb/i;->K(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
-    iget-object v1, v0, Lt9/a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, v0, Lt9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v3, v1}, LTb/i;->E(Ljava/util/List;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-static {v3, v1}, LTb/i;->E(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     return-void
 .end method

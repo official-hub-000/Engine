@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "LZ5/c$m0<",
-        "Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;",
+        "Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;",
         ">;"
     }
 .end annotation
@@ -68,16 +68,16 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
-    invoke-virtual {p0, p1}, Lf5/a$o;->e(Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)Ljava/lang/String;
+    invoke-virtual {p0, p1}, Lf5/a$o;->e(Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)Ljava/lang/String;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -90,11 +90,11 @@
 
     iget-object v0, p0, Lf5/a$o;->a:Lf5/a;
 
-    invoke-static {v0}, Lf5/a;->o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v0}, Lf5/a;->o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->v(Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->v(Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)V
 
     iget-object p1, p0, Lf5/a$o;->a:Lf5/a;
 
@@ -103,7 +103,7 @@
     return-void
 .end method
 
-.method public e(Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)Ljava/lang/String;
+.method public e(Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)Ljava/lang/String;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -158,9 +158,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
-    invoke-virtual {p0, p1}, Lf5/a$o;->d(Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)V
+    invoke-virtual {p0, p1}, Lf5/a$o;->d(Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;)V
 
     return-void
 .end method

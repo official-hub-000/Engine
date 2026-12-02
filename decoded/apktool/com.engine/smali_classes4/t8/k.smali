@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static A(Lcom/engine/Core/Components/JCompiler/CompiledDictionary;Ljava/io/File;Ljava/io/File;Ljava/io/File;I)I
+.method public static A(Lcom/itsmagic/engine/Core/Components/JCompiler/CompiledDictionary;Ljava/io/File;Ljava/io/File;Ljava/io/File;I)I
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -206,9 +206,9 @@
 
     move-result-object v4
 
-    iget-object v5, p0, Lcom/engine/Core/Components/JCompiler/CompiledDictionary;->javaScripts:Ljava/util/ArrayList;
+    iget-object v5, p0, Lcom/itsmagic/engine/Core/Components/JCompiler/CompiledDictionary;->javaScripts:Ljava/util/ArrayList;
 
-    new-instance v6, Lcom/engine/Core/Components/JCompiler/ClassDic;
+    new-instance v6, Lcom/itsmagic/engine/Core/Components/JCompiler/ClassDic;
 
     iget-object v7, v3, Lt8/t;->a:Ljava/lang/String;
 
@@ -218,7 +218,7 @@
 
     iget-object v8, v3, Lt8/t;->a:Ljava/lang/String;
 
-    invoke-direct {v6, v4, v7, v8}, Lcom/engine/Core/Components/JCompiler/ClassDic;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v6, v4, v7, v8}, Lcom/itsmagic/engine/Core/Components/JCompiler/ClassDic;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v5, v6}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
     :try_end_1
@@ -254,7 +254,7 @@
     goto/16 :goto_2
 
     :cond_1
-    invoke-static {p0, v1, p2, p3, p4}, Lt8/k;->A(Lcom/engine/Core/Components/JCompiler/CompiledDictionary;Ljava/io/File;Ljava/io/File;Ljava/io/File;I)I
+    invoke-static {p0, v1, p2, p3, p4}, Lt8/k;->A(Lcom/itsmagic/engine/Core/Components/JCompiler/CompiledDictionary;Ljava/io/File;Ljava/io/File;Ljava/io/File;I)I
 
     move-result p4
 
@@ -267,7 +267,7 @@
     return p4
 .end method
 
-.method public static B(Lcom/engine/Core/Components/JCompiler/CompiledDictionary;I)I
+.method public static B(Lcom/itsmagic/engine/Core/Components/JCompiler/CompiledDictionary;I)I
     .locals 17
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -292,7 +292,7 @@
 
     move-result-object v3
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -324,7 +324,7 @@
 
     move-result-object v5
 
-    invoke-static {v5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -397,7 +397,7 @@
 
     if-nez v11, :cond_0
 
-    invoke-static {v1, v10, v0, v2, v8}, Lt8/k;->A(Lcom/engine/Core/Components/JCompiler/CompiledDictionary;Ljava/io/File;Ljava/io/File;Ljava/io/File;I)I
+    invoke-static {v1, v10, v0, v2, v8}, Lt8/k;->A(Lcom/itsmagic/engine/Core/Components/JCompiler/CompiledDictionary;Ljava/io/File;Ljava/io/File;Ljava/io/File;I)I
 
     move-result v8
 
@@ -418,20 +418,20 @@
 
     if-ge v6, v9, :cond_7
 
-    invoke-virtual {v0, v6}, LH8/a;->d(I)Lcom/engine/Core/Components/JCompiler/Libs/JLib;
+    invoke-virtual {v0, v6}, LH8/a;->d(I)Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;
 
     move-result-object v9
 
     const/4 v10, 0x0
 
     :goto_2
-    invoke-virtual {v9}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->c()I
+    invoke-virtual {v9}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->c()I
 
     move-result v0
 
     if-ge v10, v0, :cond_6
 
-    invoke-virtual {v9, v10}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->b(I)Lcom/engine/Core/Components/JCompiler/Libs/LibClass;
+    invoke-virtual {v9, v10}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->b(I)Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;
 
     move-result-object v0
 
@@ -439,7 +439,7 @@
 
     invoke-direct {v11}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
 
     move-result-object v0
 
@@ -693,15 +693,15 @@
 
     move-result-object v0
 
-    iget-object v2, v1, Lcom/engine/Core/Components/JCompiler/CompiledDictionary;->javaScripts:Ljava/util/ArrayList;
+    iget-object v2, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/CompiledDictionary;->javaScripts:Ljava/util/ArrayList;
 
-    new-instance v7, Lcom/engine/Core/Components/JCompiler/ClassDic;
+    new-instance v7, Lcom/itsmagic/engine/Core/Components/JCompiler/ClassDic;
 
     invoke-static {v11}, Lcd/b;->u(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v8
 
-    invoke-direct {v7, v0, v8, v11}, Lcom/engine/Core/Components/JCompiler/ClassDic;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v7, v0, v8, v11}, Lcom/itsmagic/engine/Core/Components/JCompiler/ClassDic;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     invoke-virtual {v2, v7}, Ljava/util/ArrayList;->add(Ljava/lang/Object;)Z
     :try_end_0
@@ -766,7 +766,7 @@
         }
     .end annotation
 
-    const-string v0, "com/engine/"
+    const-string v0, "com/itsmagic/"
 
     invoke-static {p0, v0}, Lcd/b;->b0(Ljava/lang/String;Ljava/lang/String;)Z
 
@@ -835,7 +835,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1035,26 +1035,26 @@
 
     if-ge v0, v4, :cond_9
 
-    invoke-virtual {v2, v0}, LH8/a;->d(I)Lcom/engine/Core/Components/JCompiler/Libs/JLib;
+    invoke-virtual {v2, v0}, LH8/a;->d(I)Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;
 
     move-result-object v2
 
     move v4, v3
 
     :goto_4
-    invoke-virtual {v2}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->c()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->c()I
 
     move-result v5
 
     if-ge v4, v5, :cond_8
 
-    invoke-virtual {v2, v4}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->b(I)Lcom/engine/Core/Components/JCompiler/Libs/LibClass;
+    invoke-virtual {v2, v4}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->b(I)Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;
 
     move-result-object v5
 
     new-instance v6, Ljava/io/File;
 
-    invoke-virtual {v5}, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
 
     move-result-object v7
 
@@ -1099,7 +1099,7 @@
 
     invoke-virtual {v7, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {v5}, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
 
     move-result-object v5
 
@@ -1164,7 +1164,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1324,7 +1324,7 @@
 
     move-result p0
     :try_end_0
-    .catch Lcom/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_0 .. :try_end_0} :catch_4
+    .catch Lcom/itsmagic/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_0 .. :try_end_0} :catch_4
     .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_3
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_2
 
@@ -1336,7 +1336,7 @@
     invoke-direct {p0, p1}, LCg/a;-><init>(Ljava/lang/String;)V
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_6
-    .catch Lcom/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_1 .. :try_end_1} :catch_4
+    .catch Lcom/itsmagic/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_1 .. :try_end_1} :catch_4
     .catch Ljava/lang/Error; {:try_start_1 .. :try_end_1} :catch_3
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_2
 
@@ -1509,7 +1509,7 @@
     invoke-virtual {p0}, LCg/a;->close()V
     :try_end_9
     .catch Ljava/io/IOException; {:try_start_9 .. :try_end_9} :catch_5
-    .catch Lcom/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_9 .. :try_end_9} :catch_4
+    .catch Lcom/itsmagic/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_9 .. :try_end_9} :catch_4
     .catch Ljava/lang/Error; {:try_start_9 .. :try_end_9} :catch_3
     .catch Ljava/lang/Exception; {:try_start_9 .. :try_end_9} :catch_2
 
@@ -1556,7 +1556,7 @@
     throw p2
     :try_end_b
     .catch Ljava/io/IOException; {:try_start_b .. :try_end_b} :catch_5
-    .catch Lcom/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_b .. :try_end_b} :catch_4
+    .catch Lcom/itsmagic/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_b .. :try_end_b} :catch_4
     .catch Ljava/lang/Error; {:try_start_b .. :try_end_b} :catch_3
     .catch Ljava/lang/Exception; {:try_start_b .. :try_end_b} :catch_2
 
@@ -1590,7 +1590,7 @@
 
     invoke-static {p0}, Lt8/k;->r(Ljava/lang/String;)V
     :try_end_c
-    .catch Lcom/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_c .. :try_end_c} :catch_4
+    .catch Lcom/itsmagic/engine/Core/Components/JCompiler/TooManyErrorsException; {:try_start_c .. :try_end_c} :catch_4
     .catch Ljava/lang/Error; {:try_start_c .. :try_end_c} :catch_3
     .catch Ljava/lang/Exception; {:try_start_c .. :try_end_c} :catch_2
 
@@ -1747,7 +1747,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2037,7 +2037,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2236,19 +2236,19 @@
 
     move-result-object v0
 
-    const-class v1, Lcom/engine/Core/Components/JCompiler/ExportedJavaTXT;
+    const-class v1, Lcom/itsmagic/engine/Core/Components/JCompiler/ExportedJavaTXT;
 
     invoke-virtual {v0, p0, v1}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Core/Components/JCompiler/ExportedJavaTXT;
+    check-cast p0, Lcom/itsmagic/engine/Core/Components/JCompiler/ExportedJavaTXT;
 
     if-eqz p0, :cond_0
 
     const-string v0, "&e4@j#sseg77@#*f$#eq5!68#@asd@#%64aa!54@"
 
-    iget-object p0, p0, Lcom/engine/Core/Components/JCompiler/ExportedJavaTXT;->validateString:Ljava/lang/String;
+    iget-object p0, p0, Lcom/itsmagic/engine/Core/Components/JCompiler/ExportedJavaTXT;->validateString:Ljava/lang/String;
 
     invoke-virtual {v0, p0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -2534,7 +2534,7 @@
 
     move-result-object v16
 
-    invoke-static/range {v16 .. v16}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static/range {v16 .. v16}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -2657,11 +2657,11 @@
 
     new-instance v14, Lt8/r;
 
-    new-instance v15, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    new-instance v15, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    invoke-direct {v15, v0, v6, v13, v11}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-direct {v15, v0, v6, v13, v11}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
-    invoke-direct {v14, v15, v10, v12}, Lt8/r;-><init>(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/Class;)V
+    invoke-direct {v14, v15, v10, v12}, Lt8/r;-><init>(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/Class;)V
 
     invoke-static {v14}, Lt8/j;->n(Lt8/r;)V
     :try_end_3
@@ -2736,7 +2736,7 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -2844,24 +2844,24 @@
 
     if-ge v0, v4, :cond_3
 
-    invoke-virtual {v2, v0}, LH8/a;->d(I)Lcom/engine/Core/Components/JCompiler/Libs/JLib;
+    invoke-virtual {v2, v0}, LH8/a;->d(I)Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;
 
     move-result-object v2
 
     move v4, v3
 
     :goto_2
-    invoke-virtual {v2}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->c()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->c()I
 
     move-result v5
 
     if-ge v4, v5, :cond_2
 
-    invoke-virtual {v2, v4}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->b(I)Lcom/engine/Core/Components/JCompiler/Libs/LibClass;
+    invoke-virtual {v2, v4}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->b(I)Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;
 
     move-result-object v5
 
-    invoke-virtual {v5}, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
 
     move-result-object v6
 
@@ -2908,7 +2908,7 @@
 
     move-result-object v6
 
-    invoke-virtual {v5}, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;->b()Ljava/lang/String;
 
     move-result-object v5
 
@@ -2920,13 +2920,13 @@
 
     new-instance v8, Lt8/r;
 
-    new-instance v9, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    new-instance v9, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     const/4 v10, 0x0
 
-    invoke-direct {v9, v10, v10, v5, v7}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-direct {v9, v10, v10, v5, v7}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Z)V
 
-    invoke-direct {v8, v9, v5, v6}, Lt8/r;-><init>(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/Class;)V
+    invoke-direct {v8, v9, v5, v6}, Lt8/r;-><init>(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/Class;)V
 
     invoke-static {v8}, Lt8/j;->n(Lt8/r;)V
     :try_end_0
@@ -3233,7 +3233,7 @@
     return-void
 .end method
 
-.method public static t(Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/JCompiler/Libs/JLib;Ljava/lang/String;Ljava/io/File;Ljava/io/File;)V
+.method public static t(Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;Ljava/lang/String;Ljava/io/File;Ljava/io/File;)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3283,7 +3283,7 @@
 
     move-object v6, p4
 
-    invoke-static/range {v2 .. v7}, Lt8/k;->t(Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/JCompiler/Libs/JLib;Ljava/lang/String;Ljava/io/File;Ljava/io/File;)V
+    invoke-static/range {v2 .. v7}, Lt8/k;->t(Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;Ljava/lang/String;Ljava/io/File;Ljava/io/File;)V
 
     add-int/lit8 v0, v0, 0x1
 
@@ -3498,11 +3498,11 @@
 
     invoke-direct {p1, p0, p4}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    new-instance p0, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;
+    new-instance p0, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;
 
-    invoke-direct {p0, p3}, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, p3}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p2, p0}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->a(Lcom/engine/Core/Components/JCompiler/Libs/LibClass;)V
+    invoke-virtual {p2, p0}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->a(Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;)V
 
     invoke-virtual {p1}, Ljava/io/File;->exists()Z
 
@@ -4007,17 +4007,17 @@
 
     invoke-static {}, Lt8/k;->c()V
 
-    new-instance v14, Lcom/engine/Core/Components/JCompiler/Libs/JLib;
+    new-instance v14, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;
 
     invoke-virtual {v1}, Ljava/io/File;->getName()Ljava/lang/String;
 
     move-result-object v0
 
-    invoke-direct {v14, v0}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;-><init>(Ljava/lang/String;)V
+    invoke-direct {v14, v0}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;-><init>(Ljava/lang/String;)V
 
     sget-object v0, Lt8/j;->j:LH8/a;
 
-    invoke-virtual {v0, v14}, LH8/a;->a(Lcom/engine/Core/Components/JCompiler/Libs/JLib;)V
+    invoke-virtual {v0, v14}, LH8/a;->a(Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;)V
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -4086,7 +4086,7 @@
 
     move-object/from16 v6, v16
 
-    invoke-static/range {v1 .. v6}, Lt8/k;->t(Ljava/io/File;Ljava/io/File;Lcom/engine/Core/Components/JCompiler/Libs/JLib;Ljava/lang/String;Ljava/io/File;Ljava/io/File;)V
+    invoke-static/range {v1 .. v6}, Lt8/k;->t(Ljava/io/File;Ljava/io/File;Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;Ljava/lang/String;Ljava/io/File;Ljava/io/File;)V
 
     add-int/lit8 v5, v17, 0x1
 
@@ -4350,11 +4350,11 @@
 
     invoke-direct {v0, v7, v1}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    new-instance v1, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;
+    new-instance v1, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;
 
-    invoke-direct {v1, v12}, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v12}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v14, v1}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->a(Lcom/engine/Core/Components/JCompiler/Libs/LibClass;)V
+    invoke-virtual {v14, v1}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->a(Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;)V
 
     invoke-virtual {v0}, Ljava/io/File;->exists()Z
 
@@ -4460,11 +4460,11 @@
 
     invoke-direct {v1, v7, v0}, Ljava/io/File;-><init>(Ljava/io/File;Ljava/lang/String;)V
 
-    new-instance v0, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;
+    new-instance v0, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;
 
-    invoke-direct {v0, v12}, Lcom/engine/Core/Components/JCompiler/Libs/LibClass;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v12}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v14, v0}, Lcom/engine/Core/Components/JCompiler/Libs/JLib;->a(Lcom/engine/Core/Components/JCompiler/Libs/LibClass;)V
+    invoke-virtual {v14, v0}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;->a(Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/LibClass;)V
 
     invoke-virtual {v1}, Ljava/io/File;->exists()Z
 
@@ -4960,7 +4960,7 @@
     return-void
 .end method
 
-.method public static w(Ljava/lang/Class;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.method public static w(Ljava/lang/Class;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4990,7 +4990,7 @@
 
     if-ne v2, p0, :cond_0
 
-    iget-object p0, v1, Lt8/r;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object p0, v1, Lt8/r;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     return-object p0
 
@@ -5005,7 +5005,7 @@
     return-object p0
 .end method
 
-.method public static x(Ljava/lang/String;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.method public static x(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5039,7 +5039,7 @@
 
     if-eqz v2, :cond_0
 
-    iget-object p0, v1, Lt8/r;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object p0, v1, Lt8/r;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     return-object p0
 

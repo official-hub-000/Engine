@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/g$d;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Ln6/b;->t(Ljava/util/List;ILjava/io/File;Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/g$d;Ljava/lang/String;)V
+    value = Ln6/b;->t(Ljava/util/List;ILjava/io/File;Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;Ljava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Activities/Editor/Utils/g$d;
+.field public final synthetic a:Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;
 
 .field public final synthetic b:Ljava/util/List;
 
@@ -30,7 +30,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Activities/Editor/Utils/g$d;Ljava/util/List;ILjava/io/File;Ljava/lang/String;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;Ljava/util/List;ILjava/io/File;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -55,7 +55,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Ln6/b$b;->a:Lcom/engine/Activities/Editor/Utils/g$d;
+    iput-object p1, p0, Ln6/b$b;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;
 
     iput-object p2, p0, Ln6/b$b;->b:Ljava/util/List;
 
@@ -87,9 +87,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ln6/b$b;->a:Lcom/engine/Activities/Editor/Utils/g$d;
+    iget-object v0, p0, Ln6/b$b;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;
 
-    invoke-interface {v0, p1, p2, p3}, Lcom/engine/Activities/Editor/Utils/g$d;->a(FII)V
+    invoke-interface {v0, p1, p2, p3}, Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;->a(FII)V
 
     return-void
 .end method
@@ -105,9 +105,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ln6/b$b;->a:Lcom/engine/Activities/Editor/Utils/g$d;
+    iget-object v0, p0, Ln6/b$b;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;
 
-    invoke-interface {v0, p1}, Lcom/engine/Activities/Editor/Utils/g$d;->b(Ljava/io/File;)V
+    invoke-interface {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;->b(Ljava/io/File;)V
 
     return-void
 .end method
@@ -134,11 +134,11 @@
 
     iget-object v3, p0, Ln6/b$b;->e:Ljava/lang/String;
 
-    iget-object v4, p0, Ln6/b$b;->a:Lcom/engine/Activities/Editor/Utils/g$d;
+    iget-object v4, p0, Ln6/b$b;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;
 
     move-object v5, p1
 
-    invoke-static/range {v0 .. v5}, Ln6/b;->g(Ljava/util/List;ILjava/io/File;Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/g$d;Ljava/lang/String;)V
+    invoke-static/range {v0 .. v5}, Ln6/b;->g(Ljava/util/List;ILjava/io/File;Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -147,13 +147,13 @@
     :catch_0
     move-exception p1
 
-    iget-object v0, p0, Ln6/b$b;->a:Lcom/engine/Activities/Editor/Utils/g$d;
+    iget-object v0, p0, Ln6/b$b;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;
 
     invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-interface {v0, p1}, Lcom/engine/Activities/Editor/Utils/g$d;->onError(Ljava/lang/String;)V
+    invoke-interface {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;->onError(Ljava/lang/String;)V
 
     :goto_0
     return-void

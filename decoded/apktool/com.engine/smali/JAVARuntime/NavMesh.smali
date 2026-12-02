@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/NavMesh;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;)V
+    invoke-direct {p0, v0}, LJAVARuntime/NavMesh;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iput-object p1, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -86,9 +86,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->generateBake()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->generateBake()V
 
     return-void
 .end method
@@ -100,9 +100,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getAgentHeight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getAgentHeight()F
 
     move-result v0
 
@@ -116,9 +116,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getAgentMaxClimb()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getAgentMaxClimb()F
 
     move-result v0
 
@@ -132,9 +132,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getAgentMaxSlope()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getAgentMaxSlope()F
 
     move-result v0
 
@@ -148,9 +148,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getAgentWidth()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getAgentWidth()F
 
     move-result v0
 
@@ -164,9 +164,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getCellHeight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getCellHeight()F
 
     move-result v0
 
@@ -180,9 +180,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getCellSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getCellSize()F
 
     move-result v0
 
@@ -196,9 +196,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getDetailSampleDist()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getDetailSampleDist()F
 
     move-result v0
 
@@ -212,9 +212,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getDetailSampleMaxError()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getDetailSampleMaxError()F
 
     move-result v0
 
@@ -228,9 +228,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getEdgeMaxError()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getEdgeMaxError()F
 
     move-result v0
 
@@ -244,9 +244,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getEdgeMaxLen()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getEdgeMaxLen()F
 
     move-result v0
 
@@ -260,9 +260,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getMaxPathFails()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getMaxPathFails()I
 
     move-result v0
 
@@ -276,9 +276,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getMaxTiles()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getMaxTiles()I
 
     move-result v0
 
@@ -292,9 +292,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getRegionMergeArea()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getRegionMergeArea()F
 
     move-result v0
 
@@ -308,9 +308,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getRegionMergeSize()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getRegionMergeSize()I
 
     move-result v0
 
@@ -324,9 +324,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getRegionMinArea()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getRegionMinArea()F
 
     move-result v0
 
@@ -340,9 +340,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getRegionMinSize()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getRegionMinSize()I
 
     move-result v0
 
@@ -356,9 +356,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getTileSize()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->getTileSize()I
 
     move-result v0
 
@@ -387,9 +387,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setAgentHeight(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setAgentHeight(F)V
 
     return-void
 .end method
@@ -416,9 +416,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setAgentMaxClimb(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setAgentMaxClimb(F)V
 
     return-void
 .end method
@@ -445,9 +445,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setAgentMaxSlope(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setAgentMaxSlope(F)V
 
     return-void
 .end method
@@ -474,9 +474,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setAgentWidth(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setAgentWidth(F)V
 
     return-void
 .end method
@@ -503,9 +503,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setDetailSampleDist(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setDetailSampleDist(F)V
 
     return-void
 .end method
@@ -532,9 +532,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setDetailSampleMaxError(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setDetailSampleMaxError(F)V
 
     return-void
 .end method
@@ -561,9 +561,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setEdgeMaxError(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setEdgeMaxError(F)V
 
     return-void
 .end method
@@ -590,9 +590,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setEdgeMaxLen(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setEdgeMaxLen(F)V
 
     return-void
 .end method
@@ -619,9 +619,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setMaxPathFails(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setMaxPathFails(I)V
 
     return-void
 .end method
@@ -648,9 +648,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setMaxTiles(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setMaxTiles(I)V
 
     return-void
 .end method
@@ -677,9 +677,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setRegionMergeSize(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setRegionMergeSize(I)V
 
     return-void
 .end method
@@ -706,9 +706,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setRegionMinSize(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setRegionMinSize(I)V
 
     return-void
 .end method
@@ -735,9 +735,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
+    iget-object v0, p0, LJAVARuntime/NavMesh;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setTileSize(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/NavMesh/BakedNavMesh;->setTileSize(I)V
 
     return-void
 .end method

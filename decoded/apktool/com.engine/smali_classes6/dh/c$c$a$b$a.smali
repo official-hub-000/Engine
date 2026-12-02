@@ -75,7 +75,7 @@
 
     move-result-object v0
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v1
 
@@ -87,17 +87,17 @@
 
     iget-object v0, p0, Ldh/c$c$a$b$a;->b:Ljava/io/File;
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    invoke-static {}, Ldh/c;->a()Lcom/engine/Engines/Engine/World/b$g;
+    invoke-static {}, Ldh/c;->a()Lcom/itsmagic/engine/Engines/Engine/World/b$g;
 
     move-result-object v2
 
-    invoke-static {v0, v1, v2}, Lcom/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/b$g;)V
+    invoke-static {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/b$g;)V
 
     :cond_0
     iget-object v0, p0, Ldh/c$c$a$b$a;->c:Ldh/c$c$a$b;

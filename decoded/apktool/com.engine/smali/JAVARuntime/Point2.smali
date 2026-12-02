@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public transient vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -26,14 +26,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-void
 .end method
@@ -62,23 +62,23 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-direct {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
+    invoke-direct {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -96,10 +96,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-void
 .end method
@@ -155,25 +155,25 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 6
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->H(FF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->H(FF)V
 
     return-void
 .end method
@@ -202,19 +202,19 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
@@ -222,7 +222,7 @@
 
     int-to-float p3, p3
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Vector/Vector2;->I(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->I(FFF)V
 
     return-void
 .end method
@@ -248,25 +248,25 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->J(Lcom/engine/Engines/Engine/Vector/Vector2;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->J(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;F)V
 
     return-void
 .end method
@@ -274,26 +274,26 @@
 .method public copy()LJAVARuntime/Point2;
     .locals 2
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->K()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->K()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, v1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -319,29 +319,29 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->M(FF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->M(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p1
 
@@ -366,27 +366,27 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->N(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->N(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p1
 
@@ -410,22 +410,22 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->Q(Lcom/engine/Engines/Engine/Vector/Vector2;)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->Q(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)F
 
     move-result p1
 
@@ -450,27 +450,27 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 5
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->X(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->X(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -496,31 +496,31 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 3
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v1, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->W(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->W(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -545,15 +545,15 @@
     .line 1
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->Y(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->Y(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -576,23 +576,23 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 6
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->a0(F)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->a0(F)F
 
     move-result p1
 
@@ -620,25 +620,25 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->b0(FF)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->b0(FF)F
 
     move-result p1
 
@@ -663,23 +663,23 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->d0(Lcom/engine/Engines/Engine/Vector/Vector2;)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->d0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)F
 
     move-result p1
 
@@ -704,23 +704,23 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 6
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
-    invoke-static {v0, p1}, LMb/i;->a(Lcom/engine/Engines/Engine/Vector/Vector2;F)Z
+    invoke-static {v0, p1}, LMb/i;->a(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;F)Z
 
     move-result p1
 
@@ -748,25 +748,25 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-static {v0, p1, p2}, LMb/i;->b(Lcom/engine/Engines/Engine/Vector/Vector2;FF)Z
+    invoke-static {v0, p1, p2}, LMb/i;->b(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;FF)Z
 
     move-result p1
 
@@ -791,23 +791,23 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-static {v0, p1}, LMb/i;->c(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;)Z
+    invoke-static {v0, p1}, LMb/i;->c(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Z
 
     move-result p1
 
@@ -819,20 +819,20 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     float-to-int v0, v0
 
@@ -844,20 +844,20 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     float-to-int v0, v0
 
@@ -867,20 +867,20 @@
 .method public length()F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->n0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->n0()F
 
     move-result v0
 
@@ -908,25 +908,25 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 6
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->s0(FF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->s0(FF)V
 
     return-void
 .end method
@@ -955,19 +955,19 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
@@ -975,7 +975,7 @@
 
     int-to-float p3, p3
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Vector/Vector2;->t0(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->t0(FFF)V
 
     return-void
 .end method
@@ -1001,25 +1001,25 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->u0(Lcom/engine/Engines/Engine/Vector/Vector2;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->u0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;F)V
 
     return-void
 .end method
@@ -1045,19 +1045,19 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 5
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
@@ -1069,7 +1069,7 @@
 
     mul-float/2addr p2, v1
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->s0(FF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->s0(FF)V
 
     return-void
 .end method
@@ -1098,19 +1098,19 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 3
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
@@ -1124,7 +1124,7 @@
 
     mul-float/2addr p3, v1
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Vector/Vector2;->t0(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->t0(FFF)V
 
     return-void
 .end method
@@ -1150,9 +1150,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p2, p2
 
@@ -1162,7 +1162,7 @@
 
     mul-float/2addr p2, v1
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->u0(Lcom/engine/Engines/Engine/Vector/Vector2;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->u0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;F)V
 
     return-void
 .end method
@@ -1185,29 +1185,29 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 6
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->z0(F)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->z0(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1233,31 +1233,31 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v1, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->A0(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->A0(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1280,29 +1280,29 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->C0(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->C0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1310,26 +1310,26 @@
 .method public normalize()LJAVARuntime/Point2;
     .locals 2
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->F0()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->F0()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, v1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1337,20 +1337,20 @@
 .method public normalizeLocal()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->F0()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->F0()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-void
 .end method
@@ -1373,23 +1373,23 @@
     .end annotation
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 8
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->R0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->R0(F)V
 
     return-void
 .end method
@@ -1415,25 +1415,25 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 6
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
 
     return-void
 .end method
@@ -1456,23 +1456,23 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -1495,23 +1495,23 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -1536,22 +1536,22 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     return-void
 .end method
@@ -1576,22 +1576,22 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     return-void
 .end method
@@ -1613,22 +1613,22 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->a1(Lcom/engine/Engines/Engine/Vector/Vector2;)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->a1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)F
 
     move-result p1
 
@@ -1638,20 +1638,20 @@
 .method public sqrLength()F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->b1()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->b1()F
 
     move-result v0
 
@@ -1676,27 +1676,27 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 6
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->L0(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->L0(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1722,31 +1722,31 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v1, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->I0(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->I0(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1769,29 +1769,29 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->M0(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->M0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1814,27 +1814,27 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 6
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->v(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->v(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1860,31 +1860,31 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 4
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     int-to-float p1, p1
 
     int-to-float p2, p2
 
-    invoke-virtual {v1, p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->s(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->s(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1907,29 +1907,29 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 2
     :cond_0
     new-instance v0, LJAVARuntime/Point2;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->w(Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->w(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v0, p1}, LJAVARuntime/Point2;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-object v0
 .end method
@@ -1937,15 +1937,15 @@
 .method public toString()Ljava/lang/String;
     .locals 2
 
-    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     :cond_0
     new-instance v0, Ljava/lang/StringBuilder;
@@ -1956,9 +1956,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     float-to-int v1, v1
 
@@ -1968,9 +1968,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, LJAVARuntime/Point2;->vector2:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     float-to-int v1, v1
 

@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;)V
+.method public synthetic constructor <init>(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lmc/f;->a:Lcom/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;
+    iput-object p1, p0, Lmc/f;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;
 
     return-void
 .end method
@@ -26,9 +26,9 @@
 .method public final a()V
     .locals 1
 
-    iget-object v0, p0, Lmc/f;->a:Lcom/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;
+    iget-object v0, p0, Lmc/f;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;
 
-    invoke-static {v0}, Lcom/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;->t0(Lcom/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;->t0(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Material/CustomShaderBinder;)V
 
     return-void
 .end method

@@ -76,7 +76,7 @@
     :try_start_0
     iget-object v2, p0, Lg6/f$a$a;->b:Ljava/io/File;
 
-    invoke-static {v2}, Lcom/engine/Engines/Sound/Imported/d;->c(Ljava/io/File;)Lcom/engine/Engines/Sound/Imported/d$b;
+    invoke-static {v2}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->c(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0

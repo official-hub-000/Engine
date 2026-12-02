@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LZ5/c;->w(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)LW5/b;
+    value = LZ5/c;->w(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)LW5/b;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
 .field public final synthetic b:LZ5/c$s0;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LZ5/c$s0;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LZ5/c$w;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p1, p0, LZ5/c$w;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     iput-object p2, p0, LZ5/c$w;->b:LZ5/c$s0;
 
@@ -54,24 +54,24 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 4
 
-    iget-object v0, p0, LZ5/c$w;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LZ5/c$w;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     const-string v1, ""
 
     if-eqz v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v3, p0, LZ5/c$w;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v3, p0, LZ5/c$w;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
 
@@ -81,21 +81,21 @@
 
     move-result-object v2
 
-    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, "0"
 
-    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -108,11 +108,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LZ5/c$w;->a:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, LZ5/c$w;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     iget-object p1, p0, LZ5/c$w;->b:LZ5/c$s0;
 

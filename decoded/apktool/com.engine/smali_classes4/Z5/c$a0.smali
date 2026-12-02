@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LZ5/c;->i(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;LZ5/e;)LW5/b;
+    value = LZ5/c;->i(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;LZ5/e;)LW5/b;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

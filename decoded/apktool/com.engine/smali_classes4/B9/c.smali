@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public static H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # instance fields
@@ -46,15 +46,15 @@
 
 .field public G:Z
 
-.field public final a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-.field public final b:Lcom/engine/Engines/Engine/Material/Material;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 .field public c:Z
 
 .field public d:Z
 
-.field public e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+.field public e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
 .field public f:Z
 
@@ -64,7 +64,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
             "Ljava/lang/Integer;",
             ">;"
         }
@@ -75,7 +75,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
             "Ljava/lang/Integer;",
             ">;"
         }
@@ -86,15 +86,15 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public k:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public k:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-.field public l:Lcom/engine/Engines/Engine/Material/Material;
+.field public l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 .field public m:F
 
@@ -124,7 +124,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/Map<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;",
             "LB9/b;",
             ">;"
         }
@@ -135,15 +135,15 @@
 
 .field public final s:[F
 
-.field public final t:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final t:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final u:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.field public final u:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-.field public final v:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final v:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final w:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final w:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final x:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.field public final x:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
 .field public y:Z
 
@@ -151,7 +151,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;",
             ">;"
         }
     .end annotation
@@ -159,7 +159,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Material/Material;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -242,35 +242,35 @@
 
     iput-object v1, p0, LB9/c;->s:[F
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v1, p0, LB9/c;->t:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v1, p0, LB9/c;->t:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
-    iput-object v1, p0, LB9/c;->u:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iput-object v1, p0, LB9/c;->u:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v1, p0, LB9/c;->v:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v1, p0, LB9/c;->v:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v1, p0, LB9/c;->w:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v1, p0, LB9/c;->w:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
-    iput-object v1, p0, LB9/c;->x:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iput-object v1, p0, LB9/c;->x:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     const/4 v1, 0x0
 
@@ -312,13 +312,13 @@
 
     iput-object v1, p0, LB9/c;->E:Lzb/b;
 
-    iput-object p1, p0, LB9/c;->b:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, LB9/c;->b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iput-object p2, p0, LB9/c;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p2, p0, LB9/c;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iput-boolean p3, p0, LB9/c;->c:Z
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Material/Material;->w(Lta/d;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->w(Lta/d;)V
 
     return-void
 .end method
@@ -363,10 +363,10 @@
     return p0
 .end method
 
-.method public static synthetic d(LB9/c;LB9/b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
+.method public static synthetic d(LB9/c;LB9/b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2, p3}, LB9/c;->E(LB9/b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
+    invoke-virtual {p0, p1, p2, p3}, LB9/c;->E(LB9/b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
 
     return-void
 .end method
@@ -408,18 +408,18 @@
     return-object p0
 .end method
 
-.method public static synthetic f(LB9/c;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static synthetic f(LB9/c;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 0
 
-    iget-object p0, p0, LB9/c;->k:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LB9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object p0
 .end method
 
-.method public static synthetic g(LB9/c;Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+.method public static synthetic g(LB9/c;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
     .locals 0
 
-    invoke-virtual {p0, p1}, LB9/c;->P(Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-virtual {p0, p1}, LB9/c;->P(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
 
     move-result p0
 
@@ -442,10 +442,10 @@
     return p0
 .end method
 
-.method public static synthetic j(LB9/c;Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZLcom/engine/Engines/Engine/Vertex/Vertex;)LB9/b;
+.method public static synthetic j(LB9/c;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)LB9/b;
     .locals 0
 
-    invoke-virtual/range {p0 .. p5}, LB9/c;->F(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZLcom/engine/Engines/Engine/Vertex/Vertex;)LB9/b;
+    invoke-virtual/range {p0 .. p5}, LB9/c;->F(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)LB9/b;
 
     move-result-object p0
 
@@ -470,18 +470,18 @@
     return-object p0
 .end method
 
-.method public static synthetic m(LB9/c;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+.method public static synthetic m(LB9/c;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
     .locals 0
 
-    iget-object p0, p0, LB9/c;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object p0, p0, LB9/c;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     return-object p0
 .end method
 
-.method public static synthetic n(LB9/c;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;LB9/b;)V
+.method public static synthetic n(LB9/c;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;LB9/b;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, LB9/c;->G(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;LB9/b;)V
+    invoke-virtual {p0, p1, p2}, LB9/c;->G(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;LB9/b;)V
 
     return-void
 .end method
@@ -537,9 +537,9 @@
 .method public A()V
     .locals 7
 
-    iget-object v0, p0, LB9/c;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, LB9/c;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v0}, Ltb/g;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)LMb/f;
+    invoke-static {v0}, Ltb/g;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)LMb/f;
 
     move-result-object v0
 
@@ -580,9 +580,9 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v4
 
@@ -593,7 +593,7 @@
     :cond_0
     iget-object v5, p0, LB9/c;->h:Ljava/util/Map;
 
-    iget v6, v3, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->J:I
+    iget v6, v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->J:I
 
     invoke-static {v6}, Ljava/lang/Integer;->valueOf(I)Ljava/lang/Integer;
 
@@ -603,7 +603,7 @@
 
     iget-object v5, p0, LB9/c;->i:Ljava/util/Map;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o0()I
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->o0()I
 
     move-result v6
 
@@ -613,9 +613,9 @@
 
     invoke-interface {v5, v3, v6}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
-    iget-object v3, v3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v3, v3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v3}, Ltb/g;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)LMb/f;
+    invoke-static {v3}, Ltb/g;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)LMb/f;
 
     move-result-object v3
 
@@ -623,9 +623,9 @@
 
     move-result-object v3
 
-    new-instance v5, Lcom/engine/Engines/Engine/Native/MeshBakeNative$a;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Native/MeshBakeNative$a;
 
-    invoke-direct {v5, v4, v3}, Lcom/engine/Engines/Engine/Native/MeshBakeNative$a;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
+    invoke-direct {v5, v4, v3}, Lcom/itsmagic/engine/Engines/Engine/Native/MeshBakeNative$a;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
 
     invoke-interface {v1, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -635,16 +635,16 @@
     goto :goto_0
 
     :cond_1
-    invoke-static {v1}, Lcom/engine/Engines/Engine/Native/MeshBakeNative;->c(Ljava/util/List;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Engine/Native/MeshBakeNative;->c(Ljava/util/List;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    iput-object v0, p0, LB9/c;->k:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LB9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
 
-.method public B(Ljava/util/List;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZ)Z
+.method public B(Ljava/util/List;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZ)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -665,14 +665,14 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;",
             ">;",
-            "Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;",
+            "Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;",
             "ZZ)Z"
         }
     .end annotation
 
-    iput-object p2, p0, LB9/c;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iput-object p2, p0, LB9/c;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     iput-boolean p4, p0, LB9/c;->f:Z
 
@@ -680,9 +680,9 @@
 
     invoke-virtual {p0}, LB9/c;->t()V
 
-    iget-object p2, p0, LB9/c;->k:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p2, p0, LB9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {p0, p2}, LB9/c;->P(Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-virtual {p0, p2}, LB9/c;->P(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
 
     move-result p2
 
@@ -750,7 +750,7 @@
     return-void
 .end method
 
-.method public final E(LB9/b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
+.method public final E(LB9/b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
     .locals 11
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -769,40 +769,40 @@
 
     if-eqz p2, :cond_2
 
-    iget-object v0, p1, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, p1, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result v1
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v1
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v1
 
     if-eqz v1, :cond_2
 
-    iget-object v1, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v1, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Material/Material;->J()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->J()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
@@ -824,7 +824,7 @@
 
     iput-object v2, p1, LB9/b;->d:Lbc/c;
 
-    new-instance v2, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     new-instance v3, Lcom/google/android/filament/RenderableManager$a;
 
@@ -842,43 +842,43 @@
 
     move-result-object v4
 
-    iget-object p3, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object p3, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Material/Material;->J()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->J()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v5
 
     iget-object v6, p1, LB9/b;->d:Lbc/c;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v7
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v8
 
     sget-object v9, Lcom/google/android/filament/RenderableManager$b;->TRIANGLES:Lcom/google/android/filament/RenderableManager$b;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->t0()Lcom/google/android/filament/Box;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->t0()Lcom/google/android/filament/Box;
 
     move-result-object v10
 
     move-object v3, v2
 
-    invoke-direct/range {v3 .. v10}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
+    invoke-direct/range {v3 .. v10}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
 
-    iput-object v2, p1, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object v2, p1, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     invoke-virtual {p0, p1}, LB9/c;->n0(LB9/b;)V
 
-    iget-object p3, p1, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object p3, p1, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayers()V
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayers()V
 
     iget-object p1, p1, LB9/b;->d:Lbc/c;
 
-    invoke-virtual {p0, p2, p1}, LB9/c;->y(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
+    invoke-virtual {p0, p2, p1}, LB9/c;->y(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -898,7 +898,7 @@
     return-void
 .end method
 
-.method public final F(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZLcom/engine/Engines/Engine/Vertex/Vertex;)LB9/b;
+.method public final F(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)LB9/b;
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -917,7 +917,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0, p5}, LB9/c;->P(Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-virtual {p0, p5}, LB9/c;->P(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
 
     move-result v0
 
@@ -932,7 +932,7 @@
 
     invoke-direct {v0}, LB9/b;-><init>()V
 
-    iput-object p1, v0, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object p1, v0, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     const-string p1, "MaterialObject - create entity/renderable"
 
@@ -947,7 +947,7 @@
 
     iput-object v1, v0, LB9/b;->b:Lbc/c;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     new-instance v2, Lcom/google/android/filament/RenderableManager$a;
 
@@ -963,33 +963,33 @@
 
     move-result-object v3
 
-    iget-object p3, p0, LB9/c;->b:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object p3, p0, LB9/c;->b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Material/Material;->J()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->J()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v4
 
     iget-object v5, v0, LB9/b;->b:Lbc/c;
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v6
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v7
 
     sget-object v8, Lcom/google/android/filament/RenderableManager$b;->TRIANGLES:Lcom/google/android/filament/RenderableManager$b;
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vertex/Vertex;->t0()Lcom/google/android/filament/Box;
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->t0()Lcom/google/android/filament/Box;
 
     move-result-object v9
 
     move-object v2, v1
 
-    invoke-direct/range {v2 .. v9}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
+    invoke-direct/range {v2 .. v9}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;-><init>(Lcom/google/android/filament/RenderableManager$a;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Lbc/c;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/RenderableManager$b;Lcom/google/android/filament/Box;)V
 
-    iput-object v1, v0, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object v1, v0, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_1
 
@@ -1006,7 +1006,7 @@
 
     iget-object p3, v0, LB9/b;->b:Lbc/c;
 
-    invoke-virtual {p0, p2, p3}, LB9/c;->y(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
+    invoke-virtual {p0, p2, p3}, LB9/c;->y(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
@@ -1026,7 +1026,7 @@
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p0, v0, p2, p4}, LB9/c;->E(LB9/b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
+    invoke-virtual {p0, v0, p2, p4}, LB9/c;->E(LB9/b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
 
     :cond_1
     return-object v0
@@ -1046,7 +1046,7 @@
     throw p2
 .end method
 
-.method public final G(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;LB9/b;)V
+.method public final G(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;LB9/b;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1077,7 +1077,7 @@
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
 
     goto :goto_0
 
@@ -1092,7 +1092,7 @@
 
     if-eqz v1, :cond_2
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 
@@ -1114,15 +1114,15 @@
     move-result-object p1
 
     :try_start_1
-    iget-object v0, p2, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, p2, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     const/4 v1, 0x0
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
 
-    iput-object v1, p2, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object v1, p2, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     goto :goto_3
 
@@ -1133,13 +1133,13 @@
 
     :cond_3
     :goto_3
-    iget-object v0, p2, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, p2, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v0, :cond_4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->destroyImmediate()V
 
-    iput-object v1, p2, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iput-object v1, p2, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
     :try_end_1
     .catchall {:try_start_1 .. :try_end_1} :catchall_1
 
@@ -1174,7 +1174,7 @@
     return-void
 
     :cond_0
-    invoke-static {p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->z(Lbc/c;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->z(Lbc/c;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object v0
 
@@ -1183,12 +1183,12 @@
     return-void
 
     :cond_1
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
 
     return-void
 .end method
 
-.method public I(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
+.method public I(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1199,7 +1199,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LB9/c;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iput-object p1, p0, LB9/c;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     iget-boolean p1, p0, LB9/c;->y:Z
 
@@ -1273,14 +1273,14 @@
 
     if-eqz p1, :cond_2
 
-    iget-object v0, p1, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v0, p1, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, LB9/c;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iget-object v0, p0, LB9/c;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     if-nez v0, :cond_1
 
@@ -1310,70 +1310,70 @@
     goto/16 :goto_0
 
     :cond_0
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result v0
 
     if-nez v0, :cond_2
 
     :cond_1
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    sput-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sput-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     :cond_2
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result v0
 
     if-nez v0, :cond_3
 
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->A1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->A1()Z
 
     move-result v0
 
     if-nez v0, :cond_3
 
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->apply()V
 
     :cond_3
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_7
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result v0
 
     if-eqz v0, :cond_7
 
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v0
 
     if-eqz v0, :cond_7
 
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v0
 
@@ -1382,17 +1382,17 @@
     goto :goto_0
 
     :cond_4
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const/4 v2, 0x1
 
     if-nez v0, :cond_5
 
-    new-instance v0, Lcom/engine/Engines/Engine/Material/Material;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Material/Material;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;-><init>()V
 
-    iput-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     new-instance v3, Ljava/lang/StringBuilder;
 
@@ -1412,77 +1412,77 @@
 
     move-result-object v3
 
-    iput-object v3, v0, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iput-object v3, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Material/Material;->e:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->e:Z
 
     const-string v3, "Lit/PBR"
 
-    invoke-virtual {v0, v3}, Lcom/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
+    invoke-virtual {v0, v3}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const-string v3, "blendingMode"
 
     const-string v4, "MASKED"
 
-    invoke-virtual {v0, v3, v4}, Lcom/engine/Engines/Engine/Material/Material;->setString(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-virtual {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->setString(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const-string v3, "doubleSided"
 
-    invoke-virtual {v0, v3, v2}, Lcom/engine/Engines/Engine/Material/Material;->setBoolean(Ljava/lang/String;Z)V
+    invoke-virtual {v0, v3, v2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->setBoolean(Ljava/lang/String;Z)V
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const-string v3, "roughnessFallback"
 
     const/high16 v4, 0x3f800000    # 1.0f
 
-    invoke-virtual {v0, v3, v4}, Lcom/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
+    invoke-virtual {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const-string v3, "metallicFallback"
 
     const/4 v4, 0x0
 
-    invoke-virtual {v0, v3, v4}, Lcom/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
+    invoke-virtual {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const-string v3, "windeffect"
 
     iget v4, p0, LB9/c;->m:F
 
-    invoke-virtual {v0, v3, v4}, Lcom/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
+    invoke-virtual {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-static {v0}, Lta/g;->d(Lcom/engine/Engines/Engine/Material/Material;)Lcom/engine/Engines/Engine/Material/Material;
+    invoke-static {v0}, Lta/g;->d(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     :cond_5
     invoke-virtual {p0}, LB9/c;->v()V
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->J()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->J()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     if-nez v0, :cond_6
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->y()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->y()V
 
     :cond_6
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->J()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->J()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -1495,18 +1495,18 @@
     return v1
 .end method
 
-.method public L()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public L()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, LB9/c;->k:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LB9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
 
-.method public M()Lcom/engine/Engines/Engine/Material/Material;
+.method public M()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 1
 
-    iget-object v0, p0, LB9/c;->b:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-object v0
 .end method
@@ -1517,7 +1517,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
             ">;"
         }
     .end annotation
@@ -1557,7 +1557,7 @@
     throw v1
 .end method
 
-.method public final P(Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+.method public final P(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1570,19 +1570,19 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object p1
 
@@ -1602,9 +1602,9 @@
 .method public Q()Z
     .locals 1
 
-    iget-object v0, p0, LB9/c;->k:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LB9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {p0, v0}, LB9/c;->P(Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-virtual {p0, v0}, LB9/c;->P(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
 
     move-result v0
 
@@ -1683,9 +1683,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, LB9/c;->b:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v1, p0, LB9/c;->b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->d:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -1780,7 +1780,7 @@
     return-void
 .end method
 
-.method public U(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZ)V
+.method public U(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZ)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1797,7 +1797,7 @@
         }
     .end annotation
 
-    iput-object p2, p0, LB9/c;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iput-object p2, p0, LB9/c;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     iput-boolean p4, p0, LB9/c;->f:Z
 
@@ -1810,7 +1810,7 @@
     return-void
 .end method
 
-.method public V(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)Z
+.method public V(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1855,7 +1855,7 @@
     return p1
 .end method
 
-.method public W(Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZ)V
+.method public W(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZ)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1872,7 +1872,7 @@
         }
     .end annotation
 
-    iput-object p2, p0, LB9/c;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iput-object p2, p0, LB9/c;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     iget-object p2, p0, LB9/c;->q:Ljava/util/Map;
 
@@ -1896,7 +1896,7 @@
     return-void
 .end method
 
-.method public X(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
+.method public X(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1909,17 +1909,17 @@
 
     invoke-virtual {p0}, LB9/c;->D()V
 
-    iput-object p1, p0, LB9/c;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iput-object p1, p0, LB9/c;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     invoke-virtual {p0}, LB9/c;->e0()V
 
     invoke-virtual {p0}, LB9/c;->t()V
 
-    iget-object p1, p0, LB9/c;->b:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object p1, p0, LB9/c;->b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     iget-object v0, p0, LB9/c;->g:Lta/d;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Material/Material;->e0(Lta/d;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->e0(Lta/d;)V
 
     return-void
 .end method
@@ -2010,7 +2010,7 @@
     throw v1
 .end method
 
-.method public b0(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
+.method public b0(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2021,7 +2021,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LB9/c;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    iput-object p1, p0, LB9/c;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     iget-boolean v0, p0, LB9/c;->y:Z
 
@@ -2052,14 +2052,14 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {p0, p1, v2}, LB9/c;->y(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
+    invoke-virtual {p0, p1, v2}, LB9/c;->y(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
 
     :cond_0
     iget-object v1, v1, LB9/b;->d:Lbc/c;
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {p0, p1, v1}, LB9/c;->y(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
+    invoke-virtual {p0, p1, v1}, LB9/c;->y(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
 
     :cond_1
     add-int/lit8 v0, v0, 0x1
@@ -2244,18 +2244,18 @@
 
     check-cast v1, LB9/b;
 
-    iget-object v2, v1, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v2, v1, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->showAllLayers()V
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->showAllLayers()V
 
     :cond_0
-    iget-object v1, v1, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v1, v1, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayers()V
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayers()V
 
     :cond_1
     add-int/lit8 v0, v0, 0x1
@@ -2288,11 +2288,11 @@
 
     check-cast v1, LB9/b;
 
-    iget-object v2, v1, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v2, v1, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->showAllLayersButNoApply()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->showAllLayersButNoApply()Z
 
     move-result v2
 
@@ -2303,11 +2303,11 @@
     invoke-static {v2}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
     :cond_0
-    iget-object v2, v1, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v2, v1, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
 
     move-result v2
 
@@ -2419,7 +2419,7 @@
     return-void
 .end method
 
-.method public l0(FZZZFLcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;LGb/p;FFFF)V
+.method public l0(FZZZFLcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;LGb/p;FFFF)V
     .locals 18
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2485,7 +2485,7 @@
 
     move-result v13
 
-    invoke-virtual/range {p6 .. p6}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraPosition()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual/range {p6 .. p6}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderCameraPosition()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v14
 
@@ -2517,7 +2517,7 @@
     if-eqz v0, :cond_1
 
     :try_start_0
-    iget-object v1, v0, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v1, v0, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     if-nez v1, :cond_2
 
@@ -2527,39 +2527,39 @@
     goto/16 :goto_7
 
     :cond_2
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
 
     move-result v1
 
-    iget-object v2, v0, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v2, v0, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->u()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->u()F
 
     move-result v2
 
-    iget-object v3, v0, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v3, v0, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
 
     move-result v3
 
-    invoke-virtual {v14, v1, v2, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->p2(FFF)F
+    invoke-virtual {v14, v1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->p2(FFF)F
 
     move-result v1
 
-    iget-object v2, v0, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v2, v0, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
 
     move-result v2
 
-    iget-object v3, v0, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v3, v0, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
 
     move-result v3
 
-    invoke-virtual {v14, v2, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->t2(FF)F
+    invoke-virtual {v14, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->t2(FF)F
 
     move-result v2
 
@@ -2614,11 +2614,11 @@
 
     if-eqz v4, :cond_6
 
-    iget-object v4, v0, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v4, v0, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v4, :cond_6
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
 
     move-result v4
 
@@ -2626,11 +2626,11 @@
 
     if-eqz v15, :cond_6
 
-    iget-object v4, v8, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v4, v8, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz v4, :cond_6
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Material/Material;->J()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->J()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v4
 
@@ -2658,21 +2658,21 @@
 
     if-eqz v5, :cond_8
 
-    iget-object v4, v0, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v4, v0, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v4, :cond_7
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
 
     move-result v4
 
     if-nez v4, :cond_7
 
-    iget-object v4, v8, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v4, v8, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz v4, :cond_7
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Material/Material;->J()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->J()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v4
 
@@ -2691,19 +2691,19 @@
 
     if-eqz v4, :cond_b
 
-    iget-object v2, v0, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v2, v0, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v2, :cond_9
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
 
     move-result v2
 
     if-nez v2, :cond_9
 
-    iget-object v2, v0, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v2, v0, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
 
     move-result v2
 
@@ -2735,11 +2735,11 @@
     move v7, v11
 
     :try_start_1
-    invoke-virtual/range {v1 .. v7}, LB9/c;->o0(LB9/b;Lcom/engine/Engines/Engine/Vector/Vector3;FFFF)V
+    invoke-virtual/range {v1 .. v7}, LB9/c;->o0(LB9/b;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFF)V
 
-    iget-object v1, v0, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v1, v0, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->showAllLayersButNoApply()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->showAllLayersButNoApply()Z
 
     move-result v1
 
@@ -2759,9 +2759,9 @@
     :cond_a
     move/from16 v17, v7
 
-    iget-object v1, v0, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v1, v0, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
 
     move-result v1
 
@@ -2776,19 +2776,19 @@
     :cond_b
     move/from16 v17, v7
 
-    iget-object v3, v0, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v3, v0, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v3, :cond_c
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
 
     move-result v3
 
     if-nez v3, :cond_c
 
-    iget-object v3, v0, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v3, v0, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
 
     move-result v3
 
@@ -2799,11 +2799,11 @@
     invoke-static {v3}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
     :cond_c
-    iget-object v3, v0, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v3, v0, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v3, :cond_f
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
 
     move-result v3
 
@@ -2817,9 +2817,9 @@
 
     if-nez v2, :cond_d
 
-    iget-object v1, v0, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v1, v0, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
 
     move-result v1
 
@@ -2834,9 +2834,9 @@
     :cond_d
     if-eqz v1, :cond_e
 
-    iget-object v1, v0, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v1, v0, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->showAllLayersButNoApply()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->showAllLayersButNoApply()Z
 
     move-result v1
 
@@ -2849,9 +2849,9 @@
     goto :goto_7
 
     :cond_e
-    iget-object v1, v0, LB9/b;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v1, v0, LB9/b;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->hideFromAllLayersButNoApply()Z
 
     move-result v1
 
@@ -2924,7 +2924,7 @@
     if-eqz v1, :cond_2
 
     :try_start_0
-    iget-object v2, v1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v2, v1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     if-nez v2, :cond_1
 
@@ -2989,9 +2989,9 @@
         }
     .end annotation
 
-    iget-object v0, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v0, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->getScale()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->getScale()F
 
     move-result v0
 
@@ -3001,49 +3001,49 @@
 
     move-result v0
 
-    iget-object v1, p0, LB9/c;->v:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, LB9/c;->v:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v2, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v2, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
 
     move-result v2
 
-    iget-object v3, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v3, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->u()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->u()F
 
     move-result v3
 
-    iget-object v4, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v4, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
 
     move-result v4
 
-    invoke-virtual {v1, v2, v3, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v1, p0, LB9/c;->w:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, LB9/c;->w:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v2, 0x3f800000    # 1.0f
 
-    invoke-virtual {v1, v0, v0, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, v0, v0, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v0, p0, LB9/c;->x:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v0, p0, LB9/c;->x:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1, v1, v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
+    invoke-virtual {v0, v1, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
 
     iget-object v0, p0, LB9/c;->r:LMb/f;
 
-    iget-object v1, p0, LB9/c;->v:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, LB9/c;->v:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v2, p0, LB9/c;->x:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v2, p0, LB9/c;->x:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    iget-object v3, p0, LB9/c;->w:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, p0, LB9/c;->w:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v1, v2, v3}, LMb/f;->j1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, v1, v2, v3}, LMb/f;->j1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     iget-object v0, p0, LB9/c;->r:LMb/f;
 
@@ -3072,7 +3072,7 @@
     return-void
 .end method
 
-.method public final o0(LB9/b;Lcom/engine/Engines/Engine/Vector/Vector3;FFFF)V
+.method public final o0(LB9/b;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFF)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3093,25 +3093,25 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    iget-object v1, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v1, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
 
     move-result v1
 
     sub-float/2addr v0, v1
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p2
 
-    iget-object v1, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v1, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
 
     move-result v1
 
@@ -3152,15 +3152,15 @@
 
     add-float/2addr p2, v0
 
-    iget-object v0, p0, LB9/c;->x:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v0, p0, LB9/c;->x:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, v1, p2, v1}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
+    invoke-virtual {v0, v1, p2, v1}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
 
-    iget-object p2, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object p2, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->getScale()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->getScale()F
 
     move-result p2
 
@@ -3188,43 +3188,43 @@
 
     mul-float/2addr p5, p2
 
-    iget-object p2, p0, LB9/c;->v:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p0, LB9/c;->v:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p6, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object p6, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {p6}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
+    invoke-virtual {p6}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->t()F
 
     move-result p6
 
-    iget-object v0, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v0, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->u()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->u()F
 
     move-result v0
 
     add-float/2addr v0, p5
 
-    iget-object p5, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object p5, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->v()F
 
     move-result p5
 
-    invoke-virtual {p2, p6, v0, p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, p6, v0, p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p0, LB9/c;->w:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p0, LB9/c;->w:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p2, p3, p4, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, p3, p4, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object p2, p0, LB9/c;->r:LMb/f;
 
-    iget-object p3, p0, LB9/c;->v:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, LB9/c;->v:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p4, p0, LB9/c;->x:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object p4, p0, LB9/c;->x:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    iget-object p5, p0, LB9/c;->w:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p5, p0, LB9/c;->w:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p2, p3, p4, p5}, LMb/f;->j1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p2, p3, p4, p5}, LMb/f;->j1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     iget-object p2, p0, LB9/c;->r:LMb/f;
 
@@ -3254,31 +3254,31 @@
         }
     .end annotation
 
-    iget-object v0, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v0, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    iget-object v1, p0, LB9/c;->t:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, LB9/c;->t:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->x(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->x(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v0, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v0, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    iget-object v1, p0, LB9/c;->u:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v1, p0, LB9/c;->u:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->z(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->z(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     iget-object v0, p0, LB9/c;->r:LMb/f;
 
-    iget-object v1, p0, LB9/c;->t:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, LB9/c;->t:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v2, p0, LB9/c;->u:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v2, p0, LB9/c;->u:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    iget-object v3, p1, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v3, p1, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->getScale()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;->getScale()F
 
     move-result v3
 
-    invoke-virtual {v0, v1, v2, v3}, LMb/f;->i1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;F)V
+    invoke-virtual {v0, v1, v2, v3}, LMb/f;->i1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;F)V
 
     iget-object v0, p0, LB9/c;->r:LMb/f;
 
@@ -3326,7 +3326,7 @@
     return-void
 .end method
 
-.method public u(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
+.method public u(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3339,7 +3339,7 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
@@ -3355,7 +3355,7 @@
 .method public final v()V
     .locals 3
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-nez v0, :cond_0
 
@@ -3366,7 +3366,7 @@
 
     iget v2, p0, LB9/c;->m:F
 
-    invoke-virtual {v0, v1, v2}, Lcom/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
+    invoke-virtual {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->setFloat(Ljava/lang/String;F)V
 
     return-void
 .end method
@@ -3406,18 +3406,18 @@
 
     if-eqz v2, :cond_3
 
-    iget-object v3, v2, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v3, v2, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     if-nez v3, :cond_1
 
     goto :goto_1
 
     :cond_1
-    iget-object v2, v2, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v2, v2, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isDestroyied()Z
 
     move-result v2
 
@@ -3441,37 +3441,37 @@
 .method public final x()Z
     .locals 1
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->J()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->J()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->D1()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->D1()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->m1()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    sget-object v0, LB9/c;->H:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    sget-object v0, LB9/c;->H:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->u0()Lbc/d;
 
     move-result-object v0
 
@@ -3488,7 +3488,7 @@
     return v0
 .end method
 
-.method public final y(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
+.method public final y(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lbc/c;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3508,7 +3508,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->z(Lbc/c;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-static {p2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->z(Lbc/c;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object v0
 
@@ -3519,10 +3519,10 @@
     :cond_1
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->F(Lbc/c;)V
 
     :cond_2
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;->w(Lbc/c;)V
 
     :cond_3
     :goto_0
@@ -3575,11 +3575,11 @@
     :cond_2
     iput-object p1, p0, LB9/c;->n:LGb/p;
 
-    iget-object v0, p0, LB9/c;->l:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, LB9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const-string v1, "albedo"
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Engine/Material/Material;->m0(Ljava/lang/String;LGb/p;)V
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->m0(Ljava/lang/String;LGb/p;)V
 
     :cond_3
     :goto_0

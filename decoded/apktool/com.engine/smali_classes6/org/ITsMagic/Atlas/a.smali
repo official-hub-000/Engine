@@ -37,7 +37,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;"
         }
     .end annotation
@@ -49,11 +49,11 @@
 
 .field public final d:[F
 
-.field public final e:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final f:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final g:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public h:Lorg/ITsMagic/Atlas/a$d;
 
@@ -84,7 +84,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;",
             "LLb/d;",
             ")V"
@@ -95,19 +95,19 @@
 
     new-instance v0, Lqa/c;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v3, 0x0
 
     const/high16 v4, 0x3f800000    # 1.0f
 
-    invoke-direct {v2, v3, v3, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v3, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v0, v1, v2, v4}, Lqa/c;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-direct {v0, v1, v2, v4}, Lqa/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
     iput-object v0, p0, Lorg/ITsMagic/Atlas/a;->c:Lqa/c;
 
@@ -117,23 +117,23 @@
 
     iput-object v0, p0, Lorg/ITsMagic/Atlas/a;->d:[F
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     sget-object v0, Lorg/ITsMagic/Atlas/a$d;->NONE:Lorg/ITsMagic/Atlas/a$d;
 
@@ -486,13 +486,13 @@
 
     move-result v16
 
-    new-instance v12, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v12, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v12}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v12}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    new-instance v11, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v11, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v11}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v11}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     move/from16 v10, p4
 
@@ -1453,7 +1453,7 @@
 
     move-object/from16 v12, v35
 
-    invoke-virtual {v12, v1, v6, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v12, v1, v6, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     mul-float v1, v55, v0
 
@@ -1487,9 +1487,9 @@
 
     move-object/from16 v7, v34
 
-    invoke-virtual {v7, v1, v6, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v7, v1, v6, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v0
 
@@ -1497,21 +1497,21 @@
 
     if-gtz v0, :cond_10
 
-    invoke-virtual {v7, v10, v9, v5}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v7, v10, v9, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     goto :goto_b
 
     :cond_10
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_b
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eqz v38, :cond_11
 
-    iget-object v6, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v6, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-object/from16 v0, p0
 
@@ -1577,7 +1577,7 @@
 
     move/from16 v12, v66
 
-    invoke-virtual/range {v0 .. v12}, Lorg/ITsMagic/Atlas/a;->g(IIIILcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFF)V
+    invoke-virtual/range {v0 .. v12}, Lorg/ITsMagic/Atlas/a;->g(IIIILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFF)V
 
     goto :goto_c
 
@@ -1633,7 +1633,7 @@
 
     aput v52, v5, v6
 
-    iget-object v4, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v4, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-object/from16 v0, p0
 
@@ -1643,7 +1643,7 @@
 
     move-object/from16 v3, v30
 
-    invoke-virtual/range {v0 .. v5}, Lorg/ITsMagic/Atlas/a;->e(Ljava/util/List;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;[F)V
+    invoke-virtual/range {v0 .. v5}, Lorg/ITsMagic/Atlas/a;->e(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;[F)V
 
     move-object/from16 v7, p1
 
@@ -2373,7 +2373,7 @@
     return v0
 .end method
 
-.method public abstract d(Ljava/lang/Object;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;[F)V
+.method public abstract d(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;[F)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,
@@ -2394,15 +2394,15 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(TT;",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             "[F)V"
         }
     .end annotation
 .end method
 
-.method public final e(Ljava/util/List;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;[F)V
+.method public final e(Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;[F)V
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2426,9 +2426,9 @@
             "(",
             "Ljava/util/List<",
             "TT;>;",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             "[F)V"
         }
     .end annotation
@@ -2463,7 +2463,7 @@
 
     move-object v7, p5
 
-    invoke-virtual/range {v2 .. v7}, Lorg/ITsMagic/Atlas/a;->d(Ljava/lang/Object;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;[F)V
+    invoke-virtual/range {v2 .. v7}, Lorg/ITsMagic/Atlas/a;->d(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;[F)V
 
     :cond_1
     add-int/lit8 v0, v0, 0x1
@@ -2474,7 +2474,7 @@
     return-void
 .end method
 
-.method public f(Lcom/engine/Engines/Engine/Color/ColorINT;F[F)V
+.method public f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F[F)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2504,7 +2504,7 @@
 
     aget v1, p3, v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v2
 
@@ -2518,7 +2518,7 @@
 
     aget v1, p3, v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v2
 
@@ -2532,7 +2532,7 @@
 
     aget v1, p3, v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result p1
 
@@ -2547,7 +2547,7 @@
     return-void
 .end method
 
-.method public final g(IIIILcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFF)V
+.method public final g(IIIILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFF)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2698,13 +2698,13 @@
     return-void
 
     :cond_3
-    invoke-virtual {p5, p7, p8, p9}, Lcom/engine/Engines/Engine/Vector/Vector3;->w0(FFF)F
+    invoke-virtual {p5, p7, p8, p9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->w0(FFF)F
 
     move-result p3
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
@@ -2712,7 +2712,7 @@
 
     sub-float/2addr p7, v1
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
@@ -2720,7 +2720,7 @@
 
     sub-float/2addr p8, v1
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -2728,11 +2728,11 @@
 
     sub-float/2addr p9, v1
 
-    invoke-virtual {v0, p7, p8, p9}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p7, p8, p9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result p3
 
@@ -2742,40 +2742,40 @@
 
     if-gtz p3, :cond_4
 
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p4, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p4, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p0, p5, p3, p4}, Lorg/ITsMagic/Atlas/a;->j(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p0, p5, p3, p4}, Lorg/ITsMagic/Atlas/a;->j(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_0
 
     :cond_4
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p8
 
-    iget-object p9, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p9, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p9}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p9
 
     mul-float/2addr p8, p9
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p9
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
@@ -2783,25 +2783,25 @@
 
     sub-float/2addr p8, p9
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p9
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
     mul-float/2addr p9, v0
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    iget-object v1, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
@@ -2809,25 +2809,25 @@
 
     sub-float/2addr p9, v0
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    iget-object v1, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
     mul-float/2addr v0, v1
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    iget-object v2, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v2
 
@@ -2835,11 +2835,11 @@
 
     sub-float/2addr v0, v1
 
-    invoke-virtual {p3, p8, p9, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3, p8, p9, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3, p10, p11, p12}, Lcom/engine/Engines/Engine/Vector/Vector3;->w0(FFF)F
+    invoke-virtual {p3, p10, p11, p12}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->w0(FFF)F
 
     move-result p3
 
@@ -2847,16 +2847,16 @@
 
     if-gez p3, :cond_5
 
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 p4, -0x40800000    # -1.0f
 
-    invoke-virtual {p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->x1(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->x1(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :cond_5
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result p3
 
@@ -2864,18 +2864,18 @@
 
     if-gtz p3, :cond_6
 
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p4, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p4, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p0, p5, p3, p4}, Lorg/ITsMagic/Atlas/a;->j(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p0, p5, p3, p4}, Lorg/ITsMagic/Atlas/a;->j(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_0
 
     :cond_6
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_0
     iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->b:LLb/d;
@@ -2945,17 +2945,17 @@
 
     mul-float/2addr p1, p8
 
-    iget-object p2, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p2
 
     mul-float/2addr p2, p3
 
-    iget-object p4, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p4, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p4
 
@@ -2963,7 +2963,7 @@
 
     add-float/2addr p2, p4
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p4
 
@@ -2971,17 +2971,17 @@
 
     add-float/2addr p2, p4
 
-    iget-object p4, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p4, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p4
 
     mul-float/2addr p4, p3
 
-    iget-object p8, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p8, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p8}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p8
 
@@ -2989,7 +2989,7 @@
 
     add-float/2addr p4, p8
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p8
 
@@ -2997,17 +2997,17 @@
 
     add-float/2addr p4, p8
 
-    iget-object p8, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p8, p0, Lorg/ITsMagic/Atlas/a;->f:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p8}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p8
 
     mul-float/2addr p8, p3
 
-    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, Lorg/ITsMagic/Atlas/a;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p3
 
@@ -3015,7 +3015,7 @@
 
     add-float/2addr p8, p3
 
-    invoke-virtual {p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p3
 
@@ -3023,9 +3023,9 @@
 
     add-float/2addr p8, p3
 
-    invoke-virtual {p6, p2, p4, p8}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p6, p2, p4, p8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p6}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result p1
 
@@ -3033,12 +3033,12 @@
 
     if-gtz p1, :cond_8
 
-    invoke-virtual {p6, p5}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p6, p5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     goto :goto_1
 
     :cond_8
-    invoke-virtual {p6}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_1
     return-void
@@ -3148,13 +3148,13 @@
 
     move-result v17
 
-    new-instance v12, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v12, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v12}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v12}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    new-instance v11, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v11, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v11}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v11}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     const/4 v9, 0x0
 
@@ -4107,7 +4107,7 @@
 
     move-object/from16 v12, v36
 
-    invoke-virtual {v12, v3, v4, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v12, v3, v4, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     mul-float v3, v55, v0
 
@@ -4141,9 +4141,9 @@
 
     move-object/from16 v7, v35
 
-    invoke-virtual {v7, v3, v4, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v7, v3, v4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v0
 
@@ -4151,21 +4151,21 @@
 
     if-gtz v0, :cond_10
 
-    invoke-virtual {v7, v10, v9, v5}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v7, v10, v9, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     goto :goto_a
 
     :cond_10
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_a
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eqz v15, :cond_11
 
-    iget-object v4, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v4, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-object/from16 v0, p0
 
@@ -4241,7 +4241,7 @@
 
     move/from16 v12, v69
 
-    invoke-virtual/range {v0 .. v12}, Lorg/ITsMagic/Atlas/a;->g(IIIILcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFF)V
+    invoke-virtual/range {v0 .. v12}, Lorg/ITsMagic/Atlas/a;->g(IIIILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFF)V
 
     :goto_b
     move-object/from16 v0, v28
@@ -4302,91 +4302,91 @@
 
     iput v2, v0, Lorg/ITsMagic/Atlas/d$a;->l:I
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->j:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->j:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v2, v1, v14}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v2, v1, v14}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->k:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->k:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v2, v1, v15}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v2, v1, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {v21 .. v21}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
-
-    move-result v3
-
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {v21 .. v21}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {v21 .. v21}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {v21 .. v21}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
-
-    move-result v3
-
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {v25 .. v25}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {v21 .. v21}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {v25 .. v25}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
-
-    move-result v3
-
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {v25 .. v25}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {v21 .. v21}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object v3, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
-
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {v25 .. v25}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v3
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object v3, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
-
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {v25 .. v25}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v3
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->i:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object v3, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/engine/Engines/Engine/Vector/Vector3;
-
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {v25 .. v25}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    iget-object v3, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
+
+    move-result v3
+
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    iget-object v3, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
+
+    move-result v3
+
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/d$a;->i:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    iget-object v3, v13, Lorg/ITsMagic/Atlas/a;->e:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
+
+    move-result v3
+
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
     :goto_d
     add-int/lit8 v2, v14, 0x1
@@ -4565,7 +4565,7 @@
     return-object v0
 .end method
 
-.method public final j(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public final j(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -4580,7 +4580,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
@@ -4598,17 +4598,17 @@
 
     if-gez v0, :cond_0
 
-    invoke-virtual {p2, v2, v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, v2, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p2, v1, v2, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, v1, v2, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_0
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->a0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->a0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v0
 
@@ -4618,18 +4618,18 @@
 
     if-gtz v0, :cond_1
 
-    invoke-virtual {p2, v2, v2, v1}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, v2, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->a0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->a0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :cond_1
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3, p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->a0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->a0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
@@ -5761,7 +5761,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;"
         }
     .end annotation
@@ -5771,7 +5771,7 @@
     return-object v0
 .end method
 
-.method public y(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;F)Z
+.method public y(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5796,7 +5796,7 @@
 
     if-lez v1, :cond_5
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v1
 
@@ -5841,21 +5841,21 @@
     :cond_2
     iget-object v1, p0, Lorg/ITsMagic/Atlas/a;->c:Lqa/c;
 
-    invoke-virtual {v1}, Lqa/c;->u()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1}, Lqa/c;->u()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v1
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1, p2, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->H(Lcom/engine/Engines/Engine/Vector/Vector3;F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, p2, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->H(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object p1, p0, Lorg/ITsMagic/Atlas/a;->c:Lqa/c;
 
-    invoke-virtual {p1}, Lqa/c;->s()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lqa/c;->s()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1, p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object p1, p0, Lorg/ITsMagic/Atlas/a;->c:Lqa/c;
 
@@ -5880,17 +5880,17 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Engines/Engine/Vertex/BVHMesh;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;
 
     if-eqz p2, :cond_4
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->M()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->M()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object p3
 
     if-eqz p3, :cond_4
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->H()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->H()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object p3
 
@@ -5903,7 +5903,7 @@
 
     sget-object p4, LJAVARuntime/Vertex$RayMode;->ClosestPoint:LJAVARuntime/Vertex$RayMode;
 
-    invoke-virtual {p2, p3, p4, v2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->i0(Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
+    invoke-virtual {p2, p3, p4, v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->i0(Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
 
     move-result-object p2
 

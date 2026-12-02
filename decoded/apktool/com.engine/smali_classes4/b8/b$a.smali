@@ -79,7 +79,7 @@
 
     sget-object v3, LL4/a$e;->Below:LL4/a$e;
 
-    invoke-static {v0, v1, v2, p1, v3}, Lu6/a;->m1(Ljava/lang/String;JLandroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, v1, v2, p1, v3}, Lu6/a;->m1(Ljava/lang/String;JLandroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/p$f$k;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$k;
 
 
 # annotations
@@ -83,7 +83,7 @@
 .method public b()V
     .locals 1
 
-    invoke-static {}, Lp6/a;->m1()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, Lp6/a;->m1()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     iget-object v0, p0, Lm7/b$c;->a:Ll7/b;
 
@@ -142,7 +142,7 @@
 
     invoke-direct {p1, p0}, Lm7/b$c$a;-><init>(Lm7/b$c;)V
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/p$f;->c(Lcom/engine/Activities/Editor/Utils/p$f$j;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$f;->c(Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$j;)V
 
     goto :goto_0
 
@@ -165,7 +165,7 @@
 
     invoke-direct {p2, p0}, Lm7/b$c$b;-><init>(Lm7/b$c;)V
 
-    invoke-static {p1, p2}, Lcom/engine/Activities/Editor/Utils/p$f;->d(Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/p$f$j;)V
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$f;->d(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$j;)V
 
     :goto_0
     return-void

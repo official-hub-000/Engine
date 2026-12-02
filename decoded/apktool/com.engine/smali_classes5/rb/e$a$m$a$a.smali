@@ -109,7 +109,7 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     iget-object p1, p0, Lrb/e$a$m$a$a;->b:Lrb/e$a$m$a;
 
@@ -119,11 +119,11 @@
 
     iget-object v0, v0, Lrb/e$a$m;->b:Lrb/e$a;
 
-    iget-object v0, v0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget-object v1, p0, Lrb/e$a$m$a$a;->a:Lorg/ITsMagic/Atlas/BakeOptions;
 
-    invoke-direct {p2, v0, v1}, Lorg/ITsMagic/Atlas/g;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lorg/ITsMagic/Atlas/BakeOptions;)V
+    invoke-direct {p2, v0, v1}, Lorg/ITsMagic/Atlas/g;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lorg/ITsMagic/Atlas/BakeOptions;)V
 
     iput-object p2, p1, Lrb/e$a$m$a;->a:Lorg/ITsMagic/Atlas/g;
 
@@ -135,7 +135,7 @@
 
     iget-object p2, p2, Lrb/e$a$m$a;->a:Lorg/ITsMagic/Atlas/g;
 
-    invoke-static {p1, p2}, LV4/c;->u1(Landroid/content/Context;Lorg/ITsMagic/Atlas/g;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1, p2}, LV4/c;->u1(Landroid/content/Context;Lorg/ITsMagic/Atlas/g;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method
@@ -201,7 +201,7 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     return-void
 .end method

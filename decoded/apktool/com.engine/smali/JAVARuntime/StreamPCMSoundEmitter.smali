@@ -125,7 +125,7 @@
 
     .line 7
     :cond_0
-    sget-object v0, LJAVARuntime/StreamPCMSoundEmitter$2;->$SwitchMap$com$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
+    sget-object v0, LJAVARuntime/StreamPCMSoundEmitter$2;->$SwitchMap$com$itsmagic$engine$Engines$Sound$Adapters$StreamPCMSoundEmitter$State:[I
 
     invoke-virtual {p0}, Ljava/lang/Enum;->ordinal()I
 
@@ -248,7 +248,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->Y()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->Y()F
 
     move-result v0
 
@@ -264,7 +264,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->getLeftVolume()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->getLeftVolume()F
 
     move-result v0
 
@@ -280,7 +280,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->getPitch()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->getPitch()F
 
     move-result v0
 
@@ -296,7 +296,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->getRightVolume()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->getRightVolume()F
 
     move-result v0
 
@@ -312,7 +312,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->getSampleRate()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->getSampleRate()I
 
     move-result v0
 
@@ -328,7 +328,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->getSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->getSpeed()F
 
     move-result v0
 
@@ -342,7 +342,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->e0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->e0()F
 
     move-result v0
 
@@ -358,7 +358,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->getVolume()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->getVolume()F
 
     move-result v0
 
@@ -374,7 +374,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->isLoop()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->isLoop()Z
 
     move-result v0
 
@@ -390,7 +390,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->isPaused()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->isPaused()Z
 
     move-result v0
 
@@ -406,7 +406,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->isPlaying()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->isPlaying()Z
 
     move-result v0
 
@@ -422,7 +422,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->isStopped()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->isStopped()Z
 
     move-result v0
 
@@ -436,7 +436,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->pause()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->pause()V
 
     return-void
 .end method
@@ -448,7 +448,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->play()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->play()V
 
     return-void
 .end method
@@ -529,7 +529,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->setLeftVolume(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->setLeftVolume(F)V
 
     return-void
 .end method
@@ -558,7 +558,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->setLoop(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->setLoop(Z)V
 
     return-void
 .end method
@@ -587,7 +587,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->setPitch(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->setPitch(F)V
 
     return-void
 .end method
@@ -616,7 +616,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->setRightVolume(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->setRightVolume(F)V
 
     return-void
 .end method
@@ -645,7 +645,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->setSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->setSpeed(F)V
 
     return-void
 .end method
@@ -674,7 +674,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->setVolume(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->setVolume(F)V
 
     return-void
 .end method
@@ -705,7 +705,7 @@
     .line 2
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->o0(FF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->o0(FF)V
 
     return-void
 .end method
@@ -739,7 +739,7 @@
     .line 4
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->p0(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->p0(FFF)V
 
     return-void
 .end method
@@ -751,7 +751,7 @@
 
     iget-object v0, p0, LJAVARuntime/StreamPCMSoundEmitter;->instance:LOc/e;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->stop()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->stop()V
 
     return-void
 .end method

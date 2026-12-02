@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public abstract a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -26,7 +26,7 @@
     .end annotation
 .end method
 
-.method public abstract b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -37,7 +37,7 @@
     .end annotation
 .end method
 
-.method public abstract c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public abstract c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -48,7 +48,7 @@
     .end annotation
 .end method
 
-.method public abstract d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+.method public abstract d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

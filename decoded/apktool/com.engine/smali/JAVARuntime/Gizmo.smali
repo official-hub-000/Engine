@@ -17,7 +17,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -70,11 +70,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -117,11 +117,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 7
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -167,11 +167,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 31
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -182,11 +182,11 @@
     invoke-virtual {v0, p1}, LJAVARuntime/GizmoTransform;->setScale(F)V
 
     .line 34
-    invoke-static {}, Lcom/engine/Engines/Engine/Color/ColorINT;->u0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->u0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p0
 
@@ -225,11 +225,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 13
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -272,11 +272,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 18
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -325,11 +325,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 24
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -445,11 +445,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -497,11 +497,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 8
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -552,11 +552,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -602,11 +602,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 8
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -655,11 +655,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 14
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -705,11 +705,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -752,11 +752,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 7
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -802,11 +802,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 13
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SPHERE_LOWPOLY:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -850,11 +850,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CUBE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x1
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -896,11 +896,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x1
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -949,11 +949,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 14
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x1
 
-    invoke-static {v0, v1}, Lec/c;->h(Lcom/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1}, Lec/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Z)LJAVARuntime/GizmoObject;
 
     move-result-object v0
 
@@ -1008,13 +1008,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 21
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x1
 
     sget-object v2, LJAVARuntime/GizmoElement$RenderMode;->Triangles:LJAVARuntime/GizmoElement$RenderMode;
 
-    invoke-static {v0, v1, v2, p4}, Lec/c;->j(Lcom/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1, v2, p4}, Lec/c;->j(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p4
 
@@ -1066,13 +1066,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 8
-    sget-object v0, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->SQUARE90:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     const/4 v1, 0x1
 
     sget-object v2, LJAVARuntime/GizmoElement$RenderMode;->Triangles:LJAVARuntime/GizmoElement$RenderMode;
 
-    invoke-static {v0, v1, v2, p3}, Lec/c;->j(Lcom/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
+    invoke-static {v0, v1, v2, p3}, Lec/c;->j(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;ZLJAVARuntime/GizmoElement$RenderMode;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p3
 
@@ -1141,11 +1141,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, Lec/c;->e(Lcom/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0}, Lec/c;->e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
@@ -1185,11 +1185,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 6
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, Lec/c;->e(Lcom/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0}, Lec/c;->e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
@@ -1232,11 +1232,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 11
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, Lec/c;->e(Lcom/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0}, Lec/c;->e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
@@ -1282,11 +1282,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 21
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, Lec/c;->e(Lcom/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0}, Lec/c;->e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
@@ -1338,11 +1338,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 27
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, Lec/c;->e(Lcom/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0}, Lec/c;->e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
@@ -1391,11 +1391,11 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 16
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, Lec/c;->e(Lcom/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0}, Lec/c;->e(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Z)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
@@ -1442,13 +1442,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
     sget-object v1, LJAVARuntime/GizmoElement$RenderMode;->WireFrame:LJAVARuntime/GizmoElement$RenderMode;
 
-    invoke-static {p0, v0, v1}, Lec/c;->f(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0, v1}, Lec/c;->f(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
@@ -1501,13 +1501,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 8
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
     sget-object v1, LJAVARuntime/GizmoElement$RenderMode;->WireFrame:LJAVARuntime/GizmoElement$RenderMode;
 
-    invoke-static {p0, v0, v1}, Lec/c;->f(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0, v1}, Lec/c;->f(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 
@@ -1566,13 +1566,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 15
-    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     const/4 v0, 0x0
 
     sget-object v1, LJAVARuntime/GizmoElement$RenderMode;->WireFrame:LJAVARuntime/GizmoElement$RenderMode;
 
-    invoke-static {p0, v0, v1}, Lec/c;->f(Lcom/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
+    invoke-static {p0, v0, v1}, Lec/c;->f(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;ZLJAVARuntime/GizmoElement$RenderMode;)LJAVARuntime/GizmoObject;
 
     move-result-object p0
 

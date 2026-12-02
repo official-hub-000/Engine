@@ -10,7 +10,7 @@
 .method public abstract b()V
 .end method
 
-.method public abstract c()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+.method public abstract c()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 .end method
 
 .method public abstract close()V

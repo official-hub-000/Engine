@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+.field public s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
 
 # direct methods
@@ -27,7 +27,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+.method public constructor <init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,7 +48,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+.method public constructor <init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -92,7 +92,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -113,7 +113,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -136,7 +136,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+.method public constructor <init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -166,7 +166,7 @@
 .method public D()J
     .locals 2
 
-    iget-object v0, p0, LGb/r;->s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    iget-object v0, p0, LGb/r;->s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     if-nez v0, :cond_1
 
@@ -188,7 +188,7 @@
     return-wide v0
 
     :cond_1
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->L()J
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->L()J
 
     move-result-wide v0
 
@@ -216,15 +216,15 @@
     return-object v0
 .end method
 
-.method public P0()Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+.method public P0()Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
     .locals 1
 
-    iget-object v0, p0, LGb/r;->s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    iget-object v0, p0, LGb/r;->s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     return-object v0
 .end method
 
-.method public Q0(Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;)V
+.method public Q0(Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -235,7 +235,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LGb/r;->s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    iput-object p1, p0, LGb/r;->s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     invoke-virtual {p0}, LGb/p;->d0()V
 
@@ -245,11 +245,11 @@
 .method public W()Z
     .locals 1
 
-    iget-object v0, p0, LGb/r;->s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    iget-object v0, p0, LGb/r;->s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->V()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->V()Z
 
     move-result v0
 
@@ -291,11 +291,11 @@
 .method public getHeight()I
     .locals 1
 
-    iget-object v0, p0, LGb/r;->s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    iget-object v0, p0, LGb/r;->s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->getHeight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->getHeight()I
 
     move-result v0
 
@@ -323,11 +323,11 @@
 .method public getWidth()I
     .locals 1
 
-    iget-object v0, p0, LGb/r;->s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    iget-object v0, p0, LGb/r;->s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->getWidth()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->getWidth()I
 
     move-result v0
 
@@ -352,7 +352,7 @@
     return v0
 .end method
 
-.method public t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+.method public t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -365,19 +365,19 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/r;->s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    iget-object v0, p0, LGb/r;->s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->V()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->V()Z
 
     move-result v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LGb/r;->s:Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
+    iget-object v0, p0, LGb/r;->s:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->C(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/NativeTextureRGB8;->C(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
 
     goto :goto_0
 
@@ -388,7 +388,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0, p1, p2}, LGb/p;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v0, p1, p2}, LGb/p;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
 
     :cond_1
     :goto_0

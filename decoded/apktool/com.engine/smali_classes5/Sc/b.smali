@@ -8,7 +8,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ThreadLocal<",
-            "Lcom/engine/Engines/Engine/Vector/Vector2;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;",
             ">;"
         }
     .end annotation
@@ -87,7 +87,7 @@
 
     move-result-object v9
 
-    check-cast v9, Lcom/engine/Engines/Engine/Vector/Vector2;
+    check-cast v9, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     const/4 v10, 0x0
 
@@ -107,13 +107,13 @@
 
     if-gtz v14, :cond_0
 
-    invoke-virtual {v9, v10, v10}, Lcom/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
+    invoke-virtual {v9, v10, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
 
     move/from16 v14, p4
 
-    invoke-virtual {v9, v14}, Lcom/engine/Engines/Engine/Vector/Vector2;->R0(F)V
+    invoke-virtual {v9, v14}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->R0(F)V
 
-    invoke-virtual {v9, v13}, Lcom/engine/Engines/Engine/Vector/Vector2;->v0(F)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v9, v13}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->v0(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     invoke-static {v11}, LWc/b;->e0(F)F
 
@@ -123,17 +123,17 @@
 
     move-result v4
 
-    invoke-virtual {v9, v15, v4}, Lcom/engine/Engines/Engine/Vector/Vector2;->w0(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v9, v15, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->w0(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v9, v0, v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->A(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v9, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->A(FF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v4, v9, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v4, v9, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     invoke-static {v2, v4}, LSc/b;->d(ZF)F
 
     move-result v4
 
-    iget v15, v9, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v15, v9, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     invoke-static {v2, v15}, LSc/b;->d(ZF)F
 

@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/World/b$g;
+.implements Lcom/itsmagic/engine/Engines/Engine/World/b$g;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LE6/a$g;->e(Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;)V
+    value = LE6/a$g;->e(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -56,7 +56,7 @@
     return-void
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -69,7 +69,7 @@
 
     sget-object v0, Lm8/b;->h:Lr8/f;
 
-    invoke-virtual {v0, p1}, Lr8/f;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lr8/f;->h(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

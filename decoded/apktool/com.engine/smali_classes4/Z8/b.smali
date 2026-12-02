@@ -20,7 +20,7 @@
 .method public final a(LQ1/k;)V
     .locals 0
 
-    invoke-static {p1}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController$e;->a(LQ1/k;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController$e;->a(LQ1/k;)V
 
     return-void
 .end method

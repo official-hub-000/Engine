@@ -22,7 +22,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Material/Material;Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

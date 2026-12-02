@@ -22,7 +22,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -33,11 +33,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/AnimationTrigger;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;)V
+    invoke-direct {p0, v0}, LJAVARuntime/AnimationTrigger;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;)V
 
     return-void
 .end method
@@ -62,7 +62,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -77,18 +77,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iput-object p1, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;)LJAVARuntime/AnimationTrigger$AnimSpeedFrom;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;)LJAVARuntime/AnimationTrigger$AnimSpeedFrom;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -111,7 +111,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;)LJAVARuntime/AnimationTrigger$ConditionType;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;)LJAVARuntime/AnimationTrigger$ConditionType;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -134,7 +134,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;)LJAVARuntime/AnimationTrigger$TriggerType;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;)LJAVARuntime/AnimationTrigger$TriggerType;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -157,7 +157,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/AnimationTrigger$AnimSpeedFrom;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;
+.method private static ENUMCONVERT(LJAVARuntime/AnimationTrigger$AnimSpeedFrom;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -173,14 +173,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/AnimationTrigger$ConditionType;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;
+.method private static ENUMCONVERT(LJAVARuntime/AnimationTrigger$ConditionType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -196,14 +196,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/AnimationTrigger$TriggerType;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;
+.method private static ENUMCONVERT(LJAVARuntime/AnimationTrigger$TriggerType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -219,47 +219,47 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic access$000(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;)LJAVARuntime/AnimationTrigger$TriggerType;
+.method public static synthetic access$000(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;)LJAVARuntime/AnimationTrigger$TriggerType;
     .locals 0
 
-    invoke-static {p0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;)LJAVARuntime/AnimationTrigger$TriggerType;
+    invoke-static {p0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;)LJAVARuntime/AnimationTrigger$TriggerType;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic access$100(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;)LJAVARuntime/AnimationTrigger$ConditionType;
+.method public static synthetic access$100(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;)LJAVARuntime/AnimationTrigger$ConditionType;
     .locals 0
 
-    invoke-static {p0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;)LJAVARuntime/AnimationTrigger$ConditionType;
+    invoke-static {p0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;)LJAVARuntime/AnimationTrigger$ConditionType;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic access$200(LJAVARuntime/AnimationTrigger$TriggerType;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;
+.method public static synthetic access$200(LJAVARuntime/AnimationTrigger$TriggerType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;
     .locals 0
 
-    invoke-static {p0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(LJAVARuntime/AnimationTrigger$TriggerType;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;
+    invoke-static {p0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(LJAVARuntime/AnimationTrigger$TriggerType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$o;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static synthetic access$300(LJAVARuntime/AnimationTrigger$ConditionType;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;
+.method public static synthetic access$300(LJAVARuntime/AnimationTrigger$ConditionType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;
     .locals 0
 
-    invoke-static {p0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(LJAVARuntime/AnimationTrigger$ConditionType;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;
+    invoke-static {p0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(LJAVARuntime/AnimationTrigger$ConditionType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$n;
 
     move-result-object p0
 
@@ -289,11 +289,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    iget-object p1, p1, LJAVARuntime/AnimationTrigger$Condition;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
+    iget-object p1, p1, LJAVARuntime/AnimationTrigger$Condition;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->addEnterCondition(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->addEnterCondition(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;)V
 
     return-void
 
@@ -328,11 +328,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    iget-object p1, p1, LJAVARuntime/AnimationTrigger$Condition;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
+    iget-object p1, p1, LJAVARuntime/AnimationTrigger$Condition;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->addExitCondition(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->addExitCondition(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;)V
 
     return-void
 
@@ -365,15 +365,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->enterConditionAt(I)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->enterConditionAt(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;->Q()LJAVARuntime/AnimationTrigger$Condition;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;->Q()LJAVARuntime/AnimationTrigger$Condition;
 
     move-result-object p1
 
@@ -390,9 +390,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->enterConditionCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->enterConditionCount()I
 
     move-result v0
 
@@ -418,15 +418,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->exitConditionAt(I)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->exitConditionAt(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;->Q()LJAVARuntime/AnimationTrigger$Condition;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;->Q()LJAVARuntime/AnimationTrigger$Condition;
 
     move-result-object p1
 
@@ -443,9 +443,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->exitConditionCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->exitConditionCount()I
 
     move-result v0
 
@@ -459,9 +459,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getAnimName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getAnimName()Ljava/lang/String;
 
     move-result-object v0
 
@@ -475,9 +475,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getAnimSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getAnimSpeed()F
 
     move-result v0
 
@@ -491,13 +491,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getAnimSpeedFrom()Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getAnimSpeedFrom()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;)LJAVARuntime/AnimationTrigger$AnimSpeedFrom;
+    invoke-static {v0}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;)LJAVARuntime/AnimationTrigger$AnimSpeedFrom;
 
     move-result-object v0
 
@@ -511,9 +511,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getOnActiveEventName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getOnActiveEventName()Ljava/lang/String;
 
     move-result-object v0
 
@@ -527,9 +527,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getTransitionDelay()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->getTransitionDelay()F
 
     move-result v0
 
@@ -543,9 +543,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->isLoopOnce()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->isLoopOnce()Z
 
     move-result v0
 
@@ -559,9 +559,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->isRunning()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->isRunning()Z
 
     move-result v0
 
@@ -589,11 +589,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    iget-object p1, p1, LJAVARuntime/AnimationTrigger$Condition;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
+    iget-object p1, p1, LJAVARuntime/AnimationTrigger$Condition;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->removeEnterCondition(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->removeEnterCondition(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;)V
 
     return-void
 
@@ -628,11 +628,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    iget-object p1, p1, LJAVARuntime/AnimationTrigger$Condition;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
+    iget-object p1, p1, LJAVARuntime/AnimationTrigger$Condition;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->removeExitCondition(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->removeExitCondition(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/Condition;)V
 
     return-void
 
@@ -676,9 +676,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setAnimName(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setAnimName(Ljava/lang/String;)V
 
     return-void
 
@@ -714,9 +714,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setAnimSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setAnimSpeed(F)V
 
     return-void
 .end method
@@ -743,13 +743,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-static {p1}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(LJAVARuntime/AnimationTrigger$AnimSpeedFrom;)Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;
+    invoke-static {p1}, LJAVARuntime/AnimationTrigger;->ENUMCONVERT(LJAVARuntime/AnimationTrigger$AnimSpeedFrom;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setAnimSpeedFrom(Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setAnimSpeedFrom(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger$m;)V
 
     return-void
 .end method
@@ -776,9 +776,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setLoopOnce(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setLoopOnce(Z)V
 
     return-void
 .end method
@@ -813,9 +813,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setOnActiveEventName(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setOnActiveEventName(Ljava/lang/String;)V
 
     return-void
 
@@ -851,9 +851,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
+    iget-object v0, p0, LJAVARuntime/AnimationTrigger;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setTransitionDelay(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/Trigger/AnimationTrigger;->setTransitionDelay(F)V
 
     return-void
 .end method

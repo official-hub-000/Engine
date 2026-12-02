@@ -62,11 +62,11 @@
 .method public static d()V
     .locals 1
 
-    new-instance v0, Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;-><init>()V
 
-    sput-object v0, LZb/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
+    sput-object v0, LZb/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
 
     invoke-static {}, LJb/b;->q()V
 
@@ -77,7 +77,7 @@
     return-void
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/World/World;)V
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/World/World;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -88,7 +88,7 @@
         }
     .end annotation
 
-    const-class p0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;
+    const-class p0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Manager/RenderEffectArea;
 
     invoke-static {p0}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -148,7 +148,7 @@
     return-void
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/World/World;)V
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/World/World;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -159,11 +159,11 @@
         }
     .end annotation
 
-    sget-boolean v0, Lcom/engine/Activities/Editor/Utils/D;->Z:Z
+    sget-boolean v0, Lcom/itsmagic/engine/Activities/Editor/Utils/D;->Z:Z
 
     if-nez v0, :cond_0
 
-    invoke-static {p0}, Lqc/a;->c(Lcom/engine/Engines/Engine/World/World;)V
+    invoke-static {p0}, Lqc/a;->c(Lcom/itsmagic/engine/Engines/Engine/World/World;)V
 
     :cond_0
     return-void

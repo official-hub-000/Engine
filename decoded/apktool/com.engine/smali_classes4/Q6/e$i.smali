@@ -1,5 +1,5 @@
 .class public LQ6/e$i;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -15,13 +15,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.field public final synthetic b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
 .field public final synthetic c:LQ6/e;
 
 
 # direct methods
-.method public constructor <init>(LQ6/e;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+.method public constructor <init>(LQ6/e;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,9 +36,9 @@
 
     iput-object p1, p0, LQ6/e$i;->c:LQ6/e;
 
-    iput-object p2, p0, LQ6/e$i;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object p2, p0, LQ6/e$i;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -56,23 +56,23 @@
         }
     .end annotation
 
-    iget-object p1, p0, LQ6/e$i;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object p1, p0, LQ6/e$i;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     if-eqz p1, :cond_0
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
     new-instance v0, LH4/c;
 
-    iget-object v1, p0, LQ6/e$i;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v1, p0, LQ6/e$i;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v1, v1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
 
     invoke-direct {v0, v1}, LH4/c;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     :cond_0
     return-void

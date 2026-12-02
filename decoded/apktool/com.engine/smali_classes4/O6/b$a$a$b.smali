@@ -65,7 +65,7 @@
 
     iget-object p1, p1, LP6/c;->a:Ljava/lang/String;
 
-    invoke-static {p1}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -91,9 +91,9 @@
 
     move-result-object v1
 
-    iget-object v1, v1, LP6/c;->c:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v1, v1, LP6/c;->c:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    invoke-static {p1, v0, v1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/t;->g(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;)V
+    invoke-static {p1, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/t;->g(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;)V
 
     return-void
 .end method

@@ -44,7 +44,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    const-string v1, "com.engine."
+    const-string v1, "com.itsmagic."
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -379,7 +379,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -704,9 +704,9 @@
 
     if-ge v1, v2, :cond_1
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_APP_ID_TWO_SEGMENTS:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_APP_ID_TWO_SEGMENTS:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -734,9 +734,9 @@
 
     if-eqz v4, :cond_2
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_APP_ID_EMPTY_SEGMENTS:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_APP_ID_EMPTY_SEGMENTS:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -759,9 +759,9 @@
 
     if-nez v4, :cond_3
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_APP_ID_SEGMENT_START:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_APP_ID_SEGMENT_START:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -797,9 +797,9 @@
 
     if-eq v5, v6, :cond_4
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_APP_ID_ALLOWED_CHARS:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_APP_ID_ALLOWED_CHARS:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -828,9 +828,9 @@
 
     :cond_7
     :goto_2
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -866,9 +866,9 @@
 
     if-nez p0, :cond_0
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -887,9 +887,9 @@
 
     if-eqz v1, :cond_1
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -910,9 +910,9 @@
 
     if-le v1, v2, :cond_2
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_MAX_CHARACTERS:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_MAX_CHARACTERS:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -935,9 +935,9 @@
 
     if-nez v1, :cond_3
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_FIRST_LETTER:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_FIRST_LETTER:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -975,9 +975,9 @@
 
     if-nez v3, :cond_4
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_ONLY_NUMBERS_LETTERS_AND_SPACES:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_ONLY_NUMBERS_LETTERS_AND_SPACES:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1019,9 +1019,9 @@
 
     if-nez p0, :cond_0
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1040,9 +1040,9 @@
 
     if-eqz v1, :cond_1
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_INVALID_FIELD:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1065,9 +1065,9 @@
 
     if-nez v1, :cond_2
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_FIRST_LETTER:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_FIRST_LETTER:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1099,9 +1099,9 @@
 
     if-nez v3, :cond_3
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_ONLY_NUMBERS_AND_LETTERS:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ASSISTANCE_EXPORT_VALIDATION_ONLY_NUMBERS_AND_LETTERS:LKc/b;
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 

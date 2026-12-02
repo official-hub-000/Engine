@@ -71,7 +71,7 @@
 
     const-string p1, "EDITOR_TOP_BAR_SAVE_PROJECT"
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     sget-object p1, Lm8/b;->h:Lr8/f;
 

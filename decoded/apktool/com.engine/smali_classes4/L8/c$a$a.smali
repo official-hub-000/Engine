@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LL8/c$a;->a(Lp7/g;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    value = LL8/c$a;->a(Lp7/g;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -79,23 +79,23 @@
 
     iget-object v1, v0, LL8/c$a;->c:LL8/c;
 
-    iget-object v1, v1, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v1, v1, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     const/4 v2, 0x1
 
-    iput v2, v1, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
+    iput v2, v1, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
 
-    iput-object p1, v1, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->apkToken:Ljava/lang/String;
+    iput-object p1, v1, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->apkToken:Ljava/lang/String;
 
-    iget-object p1, v0, LL8/c$a;->b:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, v0, LL8/c$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget v0, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
+    iget v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
 
     const/4 v1, 0x2
 
     if-ne v0, v1, :cond_1
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keyStorePath:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keyStorePath:Ljava/lang/String;
 
     if-eqz p1, :cond_1
 
@@ -109,7 +109,7 @@
 
     iget-object v1, v1, LL8/c$a;->a:Landroid/app/Activity;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -121,9 +121,9 @@
 
     iget-object v1, p0, LL8/c$a$a;->b:LL8/c$a;
 
-    iget-object v1, v1, LL8/c$a;->b:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, v1, LL8/c$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keyStorePath:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->keyStorePath:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -173,9 +173,9 @@
 
     iget-object v4, v4, LL8/c$a;->c:LL8/c;
 
-    iget-object v4, v4, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v4, v4, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
-    iget-object v4, v4, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->apkToken:Ljava/lang/String;
+    iget-object v4, v4, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->apkToken:Ljava/lang/String;
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -202,15 +202,15 @@
     :cond_0
     iget-object p1, p0, LL8/c$a$a;->a:Lp7/g;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     iget-object p1, p0, LL8/c$a$a;->b:LL8/c$a;
 
     iget-object v0, p1, LL8/c$a;->c:LL8/c;
 
-    iget-object p1, p1, LL8/c$a;->b:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p1, LL8/c$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     invoke-virtual {v0, p1}, LL8/c;->a(Ljava/lang/String;)V
 
@@ -219,15 +219,15 @@
     :cond_1
     iget-object p1, p0, LL8/c$a$a;->a:Lp7/g;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     iget-object p1, p0, LL8/c$a$a;->b:LL8/c$a;
 
     iget-object v0, p1, LL8/c$a;->c:LL8/c;
 
-    iget-object p1, p1, LL8/c$a;->b:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p1, p1, LL8/c$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     invoke-virtual {v0, p1}, LL8/c;->a(Ljava/lang/String;)V
 

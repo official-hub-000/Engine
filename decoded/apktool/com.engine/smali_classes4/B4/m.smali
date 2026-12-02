@@ -28,7 +28,7 @@
     .end annotation
 .end method
 
-.method public abstract c(Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
+.method public abstract c(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

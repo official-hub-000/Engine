@@ -8,15 +8,15 @@
 
 .field public b:Ldh/a;
 
-.field public c:Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
+.field public c:Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;
 
-.field public d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public e:LRc/s;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LRc/s<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             ">;"
         }
     .end annotation
@@ -26,7 +26,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LRc/s<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;"
         }
     .end annotation
@@ -36,7 +36,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LRc/s<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             ">;"
         }
     .end annotation
@@ -46,7 +46,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/HashMap<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             "Ljava/lang/String;",
             ">;"
         }
@@ -58,7 +58,7 @@
         value = {
             "Ljava/util/HashMap<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             ">;"
         }
     .end annotation
@@ -80,7 +80,7 @@
         value = {
             "Ljava/util/HashMap<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             ">;"
         }
     .end annotation
@@ -90,7 +90,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             ">;"
         }
     .end annotation
@@ -101,7 +101,7 @@
         value = {
             "Ljava/util/HashMap<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             ">;"
         }
     .end annotation
@@ -111,7 +111,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/HashMap<",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             "Ljava/lang/String;",
             ">;"
         }
@@ -123,7 +123,7 @@
         value = {
             "Ljava/util/HashMap<",
             "Ljava/lang/String;",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             ">;"
         }
     .end annotation
@@ -133,7 +133,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LRc/s<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;",
             ">;"
         }
     .end annotation
@@ -143,7 +143,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LRc/s<",
-            "Lcom/engine/Engines/Engine/Animation/d;",
+            "Lcom/itsmagic/engine/Engines/Engine/Animation/d;",
             ">;"
         }
     .end annotation
@@ -170,11 +170,11 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;-><init>()V
 
-    iput-object v0, p0, Ldh/b;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p0, Ldh/b;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     new-instance v0, LRc/s;
 
@@ -308,7 +308,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -372,7 +372,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -408,7 +408,7 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Ldh/b;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p0, Ldh/b;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget-object v0, p0, Ldh/b;->e:LRc/s;
 

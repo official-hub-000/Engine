@@ -177,7 +177,7 @@
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
 
     iget-object p1, p0, Ldh/c$a$a$a$b;->c:LRc/N;
 

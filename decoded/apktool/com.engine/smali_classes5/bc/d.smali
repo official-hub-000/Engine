@@ -1,5 +1,5 @@
 .class public Lbc/d;
-.super Lcom/engine/Engines/Engine/GC/SGCListenerObject;
+.super Lcom/itsmagic/engine/Engines/Engine/GC/SGCListenerObject;
 .source "SourceFile"
 
 # interfaces
@@ -42,7 +42,7 @@
         }
     .end annotation
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/GC/SGCListenerObject;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/GC/SGCListenerObject;-><init>()V
 
     const/4 v0, 0x0
 
@@ -70,7 +70,7 @@
 
     const/4 v2, 0x0
 
-    invoke-static {p0, v0, v1, p1, v2}, Lcom/engine/Engines/Engine/GC/SGC;->put(Ljava/lang/Object;JLca/b;Z)V
+    invoke-static {p0, v0, v1, p1, v2}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->put(Ljava/lang/Object;JLca/b;Z)V
 
     return-void
 .end method
@@ -88,7 +88,7 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {p0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isUsed(Lbc/d;)Z
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;->isUsed(Lbc/d;)Z
 
     move-result v0
 
@@ -98,16 +98,16 @@
 
     iput-boolean v0, p0, Lbc/d;->c:Z
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/GC/SGC;->destroyImmediate(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->destroyImmediate(Ljava/lang/Object;)V
 
     return-void
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Graphics/Filament/Exceptions/FilamentContractViolationError;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FilamentContractViolationError;
 
     const-string v1, "Stills in use"
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Graphics/Filament/Exceptions/FilamentContractViolationError;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/FilamentContractViolationError;-><init>(Ljava/lang/String;)V
 
     throw v0
 

@@ -80,7 +80,7 @@
     return-void
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;FZ)Lqa/a;
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;FZ)Lqa/a;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -152,7 +152,7 @@
 
     :cond_2
     :goto_1
-    invoke-static {v2, p0, p1, v0, v1}, LVa/a;->g(LVa/a$b;Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;FJ)V
+    invoke-static {v2, p0, p1, v0, v1}, LVa/a;->g(LVa/a$b;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;FJ)V
 
     :cond_3
     iget-object p0, v2, LVa/a$b;->c:Lqa/a;
@@ -208,7 +208,7 @@
     return p0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/NoCode/NoCodeData;F)Z
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;F)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -223,14 +223,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, LVa/a;->e(Lcom/engine/Engines/Engine/NoCode/NoCodeData;FZ)Z
+    invoke-static {p0, p1, v0}, LVa/a;->e(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;FZ)Z
 
     move-result p0
 
     return p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/NoCode/NoCodeData;FZ)Z
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;FZ)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -252,11 +252,11 @@
     return v0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
-    invoke-static {p0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -265,17 +265,17 @@
     return v0
 
     :cond_1
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->mainCameraAllowEditor()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     move-result-object v1
 
     if-eqz v1, :cond_3
 
-    iget-object v2, v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v2, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v2, :cond_3
 
-    iget-object v2, v2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-nez v2, :cond_2
 
@@ -288,13 +288,13 @@
 
     move-result p1
 
-    invoke-static {v1, p1, p2}, LVa/a;->b(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;FZ)Lqa/a;
+    invoke-static {v1, p1, p2}, LVa/a;->b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;FZ)Lqa/a;
 
     move-result-object p1
 
     if-eqz p1, :cond_3
 
-    invoke-virtual {p1}, Lqa/a;->getGameObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1}, Lqa/a;->getGameObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 
@@ -307,7 +307,7 @@
     return v0
 .end method
 
-.method public static f(Lcom/engine/Engines/Engine/NoCode/NoCodeData;F)Z
+.method public static f(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;F)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -322,14 +322,14 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, p1, v0}, LVa/a;->e(Lcom/engine/Engines/Engine/NoCode/NoCodeData;FZ)Z
+    invoke-static {p0, p1, v0}, LVa/a;->e(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;FZ)Z
 
     move-result p0
 
     return p0
 .end method
 
-.method public static g(LVa/a$b;Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;FJ)V
+.method public static g(LVa/a$b;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;FJ)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -356,40 +356,40 @@
 
     iput-wide p3, p0, LVa/a$b;->e:J
 
-    iget-object p3, p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p3, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     const/4 p4, 0x1
 
     if-eqz p3, :cond_1
 
-    iget-object p3, p3, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p3, p3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-nez p3, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, LVa/a$b;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, LVa/a$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p3, v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->I0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p3, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->I0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    iget-object p3, p0, LVa/a$b;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p3, p0, LVa/a$b;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1, p3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->o0(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, p3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->o0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     sget-object p1, LVa/a;->a:Lqa/e;
 
     new-instance p3, Lqa/c;
 
-    iget-object v0, p0, LVa/a$b;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, LVa/a$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v1, p0, LVa/a$b;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, LVa/a$b;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p3, v0, v1, p2}, Lqa/c;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-direct {p3, v0, v1, p2}, Lqa/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
     invoke-virtual {p1, p3}, Lqa/e;->K(Lqa/c;)Lqa/a;
 

@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public c(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LI4/b;)V
+.method public c(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LI4/b;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

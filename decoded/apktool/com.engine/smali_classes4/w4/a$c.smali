@@ -55,11 +55,11 @@
 
     iget-object v0, p0, Lw4/a$c;->a:Lw4/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->w()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->w()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iput-object p1, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->shortcut_focusCamera:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->shortcut_focusCamera:Ljava/lang/String;
 
     return-void
 .end method
@@ -69,11 +69,11 @@
 
     iget-object v0, p0, Lw4/a$c;->a:Lw4/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->w()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->w()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->shortcut_focusCamera:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->shortcut_focusCamera:Ljava/lang/String;
 
     return-object v0
 .end method

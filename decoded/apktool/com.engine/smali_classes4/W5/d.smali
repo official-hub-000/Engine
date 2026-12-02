@@ -12,9 +12,9 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-.field public b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
 .field public c:LW5/d$a;
 
@@ -93,7 +93,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LW5/d$a;LW5/a;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LW5/d$a;LW5/a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -117,7 +117,7 @@
     iput-boolean v0, p0, LW5/d;->g:Z
 
     .line 3
-    iput-object p1, p0, LW5/d;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, p0, LW5/d;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     .line 4
     iput-object p2, p0, LW5/d;->c:LW5/d$a;
@@ -128,7 +128,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LW5/d$a;LW5/a;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LW5/d$a;LW5/a;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -154,7 +154,7 @@
     iput-boolean v0, p0, LW5/d;->g:Z
 
     .line 8
-    iput-object p1, p0, LW5/d;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, p0, LW5/d;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     .line 9
     iput-object p2, p0, LW5/d;->c:LW5/d$a;
@@ -163,7 +163,7 @@
     iput-object p3, p0, LW5/d;->d:LW5/a;
 
     .line 11
-    iput-object p4, p0, LW5/d;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object p4, p0, LW5/d;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     return-void
 .end method
@@ -175,9 +175,9 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, LW5/d;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p0, LW5/d;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iput-object v0, p0, LW5/d;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iput-object v0, p0, LW5/d;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     iput-object v0, p0, LW5/d;->c:LW5/d$a;
 

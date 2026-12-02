@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+.method public abstract a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

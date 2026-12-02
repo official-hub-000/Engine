@@ -15,9 +15,9 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+.field public final a:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-.field public final b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+.field public final b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
 .field public final c:Ljava/lang/String;
 
@@ -34,7 +34,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Sound/Imported/f$a;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -56,21 +56,21 @@
     iput-object v0, p0, LQc/c$e;->d:LVc/m;
 
     .line 4
-    iget-object v0, p1, Lcom/engine/Engines/Sound/Imported/f$a;->b:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iput-object v0, p0, LQc/c$e;->a:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iput-object v0, p0, LQc/c$e;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     .line 5
-    iget-object p1, p1, Lcom/engine/Engines/Sound/Imported/f$a;->a:Lcom/engine/Engines/Sound/Imported/d$b;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;->a:Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
-    iget-object v0, p1, Lcom/engine/Engines/Sound/Imported/d$b;->b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
-    iput-object v0, p0, LQc/c$e;->b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iput-object v0, p0, LQc/c$e;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
     .line 6
-    iget-object p1, p1, Lcom/engine/Engines/Sound/Imported/d$b;->a:Lcom/engine/Engines/Sound/Imported/b;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->a:Lcom/itsmagic/engine/Engines/Sound/Imported/b;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
 
     move-result-object p1
 
@@ -79,11 +79,11 @@
     return-void
 .end method
 
-.method public synthetic constructor <init>(Lcom/engine/Engines/Sound/Imported/f$a;LQc/c$a;)V
+.method public synthetic constructor <init>(Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;LQc/c$a;)V
     .locals 0
 
     .line 1
-    invoke-direct {p0, p1}, LQc/c$e;-><init>(Lcom/engine/Engines/Sound/Imported/f$a;)V
+    invoke-direct {p0, p1}, LQc/c$e;-><init>(Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;)V
 
     return-void
 .end method
@@ -96,10 +96,10 @@
     return-object p0
 .end method
 
-.method public static synthetic b(LQc/c$e;)Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+.method public static synthetic b(LQc/c$e;)Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
     .locals 0
 
-    iget-object p0, p0, LQc/c$e;->a:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p0, p0, LQc/c$e;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     return-object p0
 .end method
@@ -144,10 +144,10 @@
     throw p1
 .end method
 
-.method public d()Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+.method public d()Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
     .locals 1
 
-    iget-object v0, p0, LQc/c$e;->a:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LQc/c$e;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     return-object v0
 .end method
@@ -160,10 +160,10 @@
     return-object v0
 .end method
 
-.method public f()Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+.method public f()Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
     .locals 1
 
-    iget-object v0, p0, LQc/c$e;->b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iget-object v0, p0, LQc/c$e;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
     return-object v0
 .end method
@@ -171,11 +171,11 @@
 .method public g()I
     .locals 1
 
-    iget-object v0, p0, LQc/c$e;->b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iget-object v0, p0, LQc/c$e;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
     if-eqz v0, :cond_0
 
-    iget v0, v0, Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;->pcmFrames:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;->pcmFrames:I
 
     goto :goto_0
 

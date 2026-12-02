@@ -1,5 +1,5 @@
 .class public LQ5/c$G;
-.super Lcom/engine/Activities/Editor/Utils/x$k;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/x$k;
 .source "SourceFile"
 
 
@@ -80,7 +80,7 @@
 
     iput-object p9, p0, LQ5/c$G;->i:LQ5/c$u0;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/x$k;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/x$k;-><init>()V
 
     return-void
 .end method
@@ -176,7 +176,7 @@
 
     iget-object v7, v1, LQ5/c$G;->d:Landroid/content/Context;
 
-    invoke-static {v7}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -198,7 +198,7 @@
 
     iget-object v7, v1, LQ5/c$G;->d:Landroid/content/Context;
 
-    invoke-static {v7}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -240,19 +240,19 @@
 
     sget-object v7, Lm8/b;->f:LT8/a;
 
-    iget-object v8, v7, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object v8, v7, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
     if-eqz v8, :cond_2
 
-    invoke-virtual {v8}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
 
     move-result v8
 
     if-eqz v8, :cond_2
 
-    iget-object v5, v7, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object v5, v7, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
-    invoke-virtual {v5}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
 
     move-result-object v5
 
@@ -896,7 +896,7 @@
 
     invoke-direct {v0, v3}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0}, Lt8/j;->j(Ljava/io/File;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-static {v0}, Lt8/j;->j(Ljava/io/File;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     new-instance v0, Ljava/lang/StringBuilder;
 
@@ -904,7 +904,7 @@
 
     iget-object v2, v1, LQ5/c$G;->d:Landroid/content/Context;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -930,7 +930,7 @@
 
     const-string v0, "NEW_JAVA_SCRIPT"
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     iget-object v0, v1, LQ5/c$G;->i:LQ5/c$u0;
 

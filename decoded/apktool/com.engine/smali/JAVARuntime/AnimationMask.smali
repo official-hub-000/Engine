@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -26,14 +26,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 8
-    new-instance v0, Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iput-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     return-void
 .end method
@@ -59,12 +59,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Animation/AnimationMask;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -82,10 +82,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iput-object p1, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     return-void
 .end method
@@ -109,11 +109,11 @@
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, LJAVARuntime/AnimationMaskFile;->cache:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, LJAVARuntime/AnimationMaskFile;->cache:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->n()LJAVARuntime/AnimationMask;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->n()LJAVARuntime/AnimationMask;
 
     move-result-object p0
 
@@ -128,15 +128,15 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->d(Ljava/lang/String;)Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->d(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    iput-object v0, p0, LJAVARuntime/AnimationMaskFile;->cache:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iput-object v0, p0, LJAVARuntime/AnimationMaskFile;->cache:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->n()LJAVARuntime/AnimationMask;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->n()LJAVARuntime/AnimationMask;
 
     move-result-object p0
 
@@ -162,9 +162,9 @@
 .method public clear()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->a()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->a()V
 
     return-void
 .end method
@@ -188,9 +188,9 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->contains(Ljava/lang/String;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->contains(Ljava/lang/String;)Z
 
     move-result p1
 
@@ -223,11 +223,11 @@
         }
     .end annotation
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->d(Ljava/lang/String;)Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->d(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->n()LJAVARuntime/AnimationMask;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->n()LJAVARuntime/AnimationMask;
 
     move-result-object p1
 
@@ -253,9 +253,9 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->g(Ljava/lang/String;)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->g(Ljava/lang/String;)F
 
     move-result p1
 
@@ -293,9 +293,9 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->l(Ljava/lang/String;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->l(Ljava/lang/String;F)V
 
     return-void
 
@@ -328,9 +328,9 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->j(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->j(Ljava/lang/String;)V
 
     return-void
 
@@ -347,9 +347,9 @@
 .method public size()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->m()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->m()I
 
     move-result v0
 
@@ -359,9 +359,9 @@
 .method public toJson()Ljava/lang/String;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, LJAVARuntime/AnimationMask;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->o()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->o()Ljava/lang/String;
 
     move-result-object v0
 

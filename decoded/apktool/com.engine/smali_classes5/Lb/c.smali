@@ -1,5 +1,5 @@
 .class public LLb/c;
-.super Lcom/engine/Engines/Engine/Texture/Data/a;
+.super Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 .source "SourceFile"
 
 
@@ -19,7 +19,7 @@
         }
     .end annotation
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Texture/Data/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;-><init>()V
 
     iput-object p1, p0, LLb/c;->m:Ldc/a;
 
@@ -44,7 +44,7 @@
     return p1
 .end method
 
-.method public G()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+.method public G()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
     .locals 2
 
     iget-object v0, p0, LLb/c;->m:Ldc/a;
@@ -56,7 +56,7 @@
     return-object v1
 
     :cond_0
-    invoke-virtual {v0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
@@ -67,11 +67,11 @@
     :cond_1
     iget-object v0, p0, LLb/c;->m:Ldc/a;
 
-    invoke-virtual {v0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/ColorTexture;->x()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;->x()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
 
     move-result-object v0
 
@@ -83,11 +83,11 @@
 
     iget-object v0, p0, LLb/c;->m:Ldc/a;
 
-    invoke-virtual {v0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/ColorTexture;->D()J
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;->D()J
 
     move-result-wide v0
 

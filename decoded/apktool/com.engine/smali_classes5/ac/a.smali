@@ -8,9 +8,9 @@
 
 .field public static b:Lcom/google/android/filament/Renderer;
 
-.field public static c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+.field public static c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-.field public static d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+.field public static d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
 .field public static final e:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -160,9 +160,9 @@
     return-void
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Graphics/Filament/Exceptions/NoPermitedInBeginFrameException;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/NoPermitedInBeginFrameException;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Graphics/Filament/Exceptions/NoPermitedInBeginFrameException;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/NoPermitedInBeginFrameException;-><init>()V
 
     throw v0
 .end method
@@ -179,9 +179,9 @@
     return-void
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Graphics/Filament/Exceptions/BeginFrameIsRequiredException;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/BeginFrameIsRequiredException;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Graphics/Filament/Exceptions/BeginFrameIsRequiredException;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/Exceptions/BeginFrameIsRequiredException;-><init>()V
 
     throw v0
 .end method
@@ -202,10 +202,10 @@
     return-object v0
 .end method
 
-.method public static h()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+.method public static h()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
     .locals 1
 
-    sget-object v0, Lac/a;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    sget-object v0, Lac/a;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     return-object v0
 .end method
@@ -224,10 +224,10 @@
     return-object v0
 .end method
 
-.method public static j()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+.method public static j()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
     .locals 1
 
-    sget-object v0, Lac/a;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    sget-object v0, Lac/a;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
     return-object v0
 .end method
@@ -271,7 +271,7 @@
     throw v0
 .end method
 
-.method public static m(Lcom/engine/Engines/Engine/Renders/OGLSurfaceView;Lcom/google/android/filament/Engine;Lcom/google/android/filament/Renderer;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
+.method public static m(Lcom/itsmagic/engine/Engines/Engine/Renders/OGLSurfaceView;Lcom/google/android/filament/Engine;Lcom/google/android/filament/Renderer;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -294,9 +294,9 @@
 
     sput-object p2, Lac/a;->b:Lcom/google/android/filament/Renderer;
 
-    sput-object p3, Lac/a;->c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    sput-object p3, Lac/a;->c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
-    sput-object p4, Lac/a;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    sput-object p4, Lac/a;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
     invoke-static {}, Lcom/google/android/filament/filamat/MaterialBuilder;->n()V
 
@@ -310,11 +310,11 @@
 
     if-eqz v0, :cond_0
 
-    sget-object v1, Lac/a;->d:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
+    sget-object v1, Lac/a;->d:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->C()Lcom/google/android/filament/View;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->C()Lcom/google/android/filament/View;
 
     move-result-object v1
 
@@ -332,7 +332,7 @@
     throw v0
 .end method
 
-.method public static o(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
+.method public static o(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -349,7 +349,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->C()Lcom/google/android/filament/View;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentView;->C()Lcom/google/android/filament/View;
 
     move-result-object p0
 

@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->values()[Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->values()[Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, LGb/g$d;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->R8:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->R8:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, LGb/g$d;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->RGBA8:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->RGBA8:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, LGb/g$d;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->RGB8:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->RGB8:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

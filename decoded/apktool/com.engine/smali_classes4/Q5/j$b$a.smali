@@ -109,7 +109,7 @@
 
     iget-object v7, v7, LQ5/j$b;->b:Landroid/content/Context;
 
-    invoke-static {v7}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -155,7 +155,7 @@
     return-void
 .end method
 
-.method public b(Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
+.method public b(Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -168,13 +168,13 @@
 
     const/4 v0, 0x0
 
-    iput-boolean v0, p1, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->allowTextureFiles:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->allowTextureFiles:Z
 
-    iput-boolean v0, p1, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->allowVertexFiles:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->allowVertexFiles:Z
 
-    iput-boolean v0, p1, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->allowMaterialFiles:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->allowMaterialFiles:Z
 
-    iput-boolean v0, p1, Lcom/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->allowObjectFiles:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/Utils/ImportFilePopup$ImportOptions;->allowObjectFiles:Z
 
     return-void
 .end method

@@ -1,5 +1,5 @@
 .class public LQ5/c$d;
-.super Lcom/engine/Activities/Editor/Utils/x$k;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/x$k;
 .source "SourceFile"
 
 
@@ -50,7 +50,7 @@
 
     iput-object p4, p0, LQ5/c$d;->d:LQ5/l;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/x$k;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/x$k;-><init>()V
 
     return-void
 .end method

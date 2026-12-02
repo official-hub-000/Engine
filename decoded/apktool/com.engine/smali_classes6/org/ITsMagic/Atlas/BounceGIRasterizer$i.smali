@@ -19,15 +19,15 @@
 
 .field public final b:[J
 
-.field public final c:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+.field public final c:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-.field public final d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+.field public final d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-.field public final e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+.field public final e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
 
 # direct methods
-.method public constructor <init>(F[JLcom/engine/Engines/Native/Base/NativeIntBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+.method public constructor <init>(F[JLcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -52,11 +52,11 @@
 
     iput-object p2, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->b:[J
 
-    iput-object p3, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->c:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object p3, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    iput-object p4, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object p4, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    iput-object p5, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object p5, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     return-void
 .end method
@@ -129,7 +129,7 @@
     :cond_1
     new-array v7, v1, [J
 
-    new-instance v8, Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    new-instance v8, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     const/4 v3, 0x1
 
@@ -137,23 +137,23 @@
 
     move-result v5
 
-    invoke-direct {v8, v5}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
+    invoke-direct {v8, v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
 
-    new-instance v9, Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    new-instance v9, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     invoke-static {v3, v1}, Ljava/lang/Math;->max(II)I
 
     move-result v5
 
-    invoke-direct {v9, v5}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
+    invoke-direct {v9, v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
 
-    new-instance v10, Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     invoke-static {v3, v4}, Ljava/lang/Math;->max(II)I
 
     move-result v3
 
-    invoke-direct {v10, v3}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
+    invoke-direct {v10, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
 
     move v3, v2
 
@@ -196,9 +196,9 @@
     move v6, v2
 
     :goto_2
-    invoke-virtual {v8, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v8, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    invoke-virtual {v9, v3, v6}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v9, v3, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
     if-eqz v5, :cond_3
 
@@ -219,7 +219,7 @@
 
     move-result v13
 
-    invoke-virtual {v10, v4, v13}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v10, v4, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
     add-int/lit8 v11, v11, 0x1
 
@@ -241,7 +241,7 @@
 
     move-object v5, v0
 
-    invoke-direct/range {v5 .. v10}, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;-><init>(F[JLcom/engine/Engines/Native/Base/NativeIntBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+    invoke-direct/range {v5 .. v10}, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;-><init>(F[JLcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
 
     return-object v0
 .end method
@@ -251,17 +251,17 @@
 .method public a()V
     .locals 1
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->c:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
 
     return-void
 .end method

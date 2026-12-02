@@ -43,7 +43,7 @@
     .end annotation
 .end method
 
-.method public abstract c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public abstract c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

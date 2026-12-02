@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/JavaPool/JP$a;
+.implements Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP$a;
 
 
 # direct methods

@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+.method public abstract a()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 .end method
 
 .method public abstract b()V

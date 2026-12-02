@@ -114,7 +114,7 @@
 
     iget-object v1, p0, LQ5/c$b0;->c:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -142,7 +142,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->a()Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->a()Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v0
 
@@ -158,7 +158,7 @@
 
     iget-object v4, p0, LQ5/c$b0;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -192,7 +192,7 @@
 
     iget-object v4, p0, LQ5/c$b0;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -212,7 +212,7 @@
 
     invoke-direct {v2, p1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v2, v0}, LHb/e;->l(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;)V
+    invoke-static {v2, v0}, LHb/e;->l(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;)V
 
     iget-object p1, p0, LQ5/c$b0;->e:LQ5/l;
 

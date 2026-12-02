@@ -347,11 +347,11 @@
 
     sget-object v3, Lm8/b;->g:LL8/c;
 
-    iget-object v3, v3, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v3, v3, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     const/4 v4, 0x3
 
-    iput v4, v3, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
+    iput v4, v3, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
 
     iget-object v3, v1, LL8/b$j;->b:LL8/b;
 

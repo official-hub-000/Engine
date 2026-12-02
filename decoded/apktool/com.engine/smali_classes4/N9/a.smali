@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract calculateRoadPointPosition()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public abstract calculateRoadPointPosition()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 .end method
 
 .method public e(LN9/a;LN9/a;)V
@@ -51,7 +51,7 @@
     .end annotation
 .end method
 
-.method public abstract setRoad(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;)V
+.method public abstract setRoad(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

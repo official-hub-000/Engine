@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Ly6/l;->P1(Landroid/view/View;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+    value = Ly6/l;->P1(Landroid/view/View;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
 .field public final synthetic b:Ly6/l;
 
 
 # direct methods
-.method public constructor <init>(Ly6/l;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+.method public constructor <init>(Ly6/l;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Ly6/l$c;->b:Ly6/l;
 
-    iput-object p2, p0, Ly6/l$c;->a:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+    iput-object p2, p0, Ly6/l$c;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -65,7 +65,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/l$c;->a:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+    iget-object v0, p0, Ly6/l$c;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
     if-eqz v0, :cond_1
 
@@ -91,7 +91,7 @@
     const-string p1, "Attribute"
 
     :goto_0
-    iput-object p1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
 
     iget-object p1, p0, Ly6/l$c;->b:Ly6/l;
 

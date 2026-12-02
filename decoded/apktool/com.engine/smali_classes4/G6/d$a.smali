@@ -1,5 +1,5 @@
 .class public LG6/d$a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel$j;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel$j;
 .source "SourceFile"
 
 
@@ -18,7 +18,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel$j;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel$j;-><init>()V
 
     return-void
 .end method

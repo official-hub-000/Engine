@@ -16,11 +16,11 @@
     .locals 1
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchSwirlFragments;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchSwirlFragments;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchSwirlFragments;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchSwirlFragments;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/DigitalGlitchSwirlFragments;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchSwirlFragments;)V
+    invoke-direct {p0, v0}, LJAVARuntime/DigitalGlitchSwirlFragments;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchSwirlFragments;)V
 
     return-void
 .end method
@@ -45,7 +45,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchSwirlFragments;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchSwirlFragments;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,7 +57,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/BaseDigitalGlitchEffect;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/AbstractDigitalGlitchEffect;)V
+    invoke-direct {p0, p1}, LJAVARuntime/BaseDigitalGlitchEffect;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/AbstractDigitalGlitchEffect;)V
 
     return-void
 .end method

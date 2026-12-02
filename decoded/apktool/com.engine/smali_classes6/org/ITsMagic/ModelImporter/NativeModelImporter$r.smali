@@ -21,7 +21,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/function/Consumer<",
         "LRc/s$a<",
-        "Lcom/engine/Engines/Engine/Animation/d;",
+        "Lcom/itsmagic/engine/Engines/Engine/Animation/d;",
         ">;>;"
     }
 .end annotation
@@ -53,7 +53,7 @@
         value = {
             "(",
             "LRc/s$a<",
-            "Lcom/engine/Engines/Engine/Animation/d;",
+            "Lcom/itsmagic/engine/Engines/Engine/Animation/d;",
             ">;)V"
         }
     .end annotation
@@ -62,19 +62,19 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/Animation/d;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/d;->u()Lcom/engine/Engines/Engine/Animation/AnimationData;
-
-    move-result-object v0
-
-    invoke-static {v0}, Lorg/ITsMagic/ModelImporter/NativeModelImporter;->access$300(Lcom/engine/Engines/Engine/Animation/AnimationData;)V
-
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/d;->u()Lcom/engine/Engines/Engine/Animation/AnimationData;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->u()Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/AnimationData;->y()Ljava/util/List;
+    invoke-static {v0}, Lorg/ITsMagic/ModelImporter/NativeModelImporter;->access$300(Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;)V
+
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->u()Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;->y()Ljava/util/List;
 
     move-result-object v0
 
@@ -87,11 +87,11 @@
     return-void
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/d;->u()Lcom/engine/Engines/Engine/Animation/AnimationData;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->u()Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Animation/AnimationData;->A()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;->A()Ljava/lang/String;
 
     move-result-object v0
 
@@ -103,7 +103,7 @@
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -113,7 +113,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/Animation/d;->b:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->b:Ljava/lang/String;
 
     invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

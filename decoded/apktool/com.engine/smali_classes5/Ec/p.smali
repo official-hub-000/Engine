@@ -6,7 +6,7 @@
 # instance fields
 .field public a:LEc/k;
 
-.field public b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
 .field public c:LJAVARuntime/Vector2Buffer;
 
@@ -36,11 +36,11 @@
     iput-object v0, p0, LEc/p;->a:LEc/k;
 
     .line 3
-    invoke-virtual {v0}, LEc/k;->g()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LEc/k;->g()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object p1
 
-    iput-object p1, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p1, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     return-void
 .end method
@@ -65,7 +65,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -80,12 +80,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    iput-object p1, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p1, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     .line 8
     new-instance v0, LEc/k;
 
-    invoke-direct {v0, p1}, LEc/k;-><init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-direct {v0, p1}, LEc/k;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     iput-object v0, p0, LEc/p;->a:LEc/k;
 
@@ -94,14 +94,14 @@
 
 
 # virtual methods
-.method public a()[Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public a()[Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 3
 
     invoke-virtual {p0}, LEc/p;->b()I
 
     move-result v0
 
-    new-array v0, v0, [Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-array v0, v0, [Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     const/4 v1, 0x0
 
@@ -112,7 +112,7 @@
 
     if-ge v1, v2, :cond_0
 
-    invoke-virtual {p0, v1}, LEc/p;->f(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p0, v1}, LEc/p;->f(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v2
 
@@ -129,9 +129,9 @@
 .method public b()I
     .locals 1
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v0
 
@@ -155,26 +155,26 @@
 
     new-instance p1, LEc/p;
 
-    invoke-virtual {p0}, LEc/p;->h()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p0}, LEc/p;->h()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->Q()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->Q()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-direct {p1, v0}, LEc/p;-><init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-direct {p1, v0}, LEc/p;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     return-object p1
 
     :cond_0
     new-instance p1, LEc/p;
 
-    invoke-virtual {p0}, LEc/p;->h()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p0}, LEc/p;->h()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 
-    invoke-direct {p1, v0}, LEc/p;-><init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-direct {p1, v0}, LEc/p;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     return-object p1
 .end method
@@ -194,14 +194,14 @@
 .method public e()V
     .locals 1
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->destroy()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->destroy()V
 
     return-void
 .end method
 
-.method public f(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public f(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -212,18 +212,18 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    invoke-virtual {p0, p1, v0}, LEc/p;->g(ILcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p0, p1, v0}, LEc/p;->g(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
     return-object p1
 .end method
 
-.method public g(ILcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public g(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -236,33 +236,33 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     mul-int/lit8 p1, p1, 0x2
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v0
 
-    invoke-virtual {p2, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->X0(F)V
+    invoke-virtual {p2, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->X0(F)V
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     add-int/lit8 p1, p1, 0x1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result p1
 
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->Y0(F)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->Y0(F)V
 
     return-object p2
 .end method
 
-.method public h()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.method public h()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
     .locals 1
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     return-object v0
 .end method
@@ -278,11 +278,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     mul-int/lit8 p1, p1, 0x2
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result p1
 
@@ -300,13 +300,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     mul-int/lit8 p1, p1, 0x2
 
     add-int/lit8 p1, p1, 0x1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result p1
 
@@ -346,11 +346,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     mul-int/lit8 p1, p1, 0x2
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->j0(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->j0(I)V
 
     return-void
 .end method
@@ -368,18 +368,18 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
 
-    iget-object p1, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
 
     return-void
 .end method
 
-.method public n(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+.method public n(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -390,21 +390,21 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l0()F
 
     move-result p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->k0(F)V
 
     return-void
 .end method
@@ -476,11 +476,11 @@
 
     iget-object p1, p0, LEc/p;->a:LEc/k;
 
-    invoke-virtual {p1}, LEc/k;->g()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p1}, LEc/k;->g()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object p1
 
-    iput-object p1, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p1, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     return-void
 .end method
@@ -518,22 +518,22 @@
         }
     .end annotation
 
-    iget-object v0, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     mul-int/lit8 p1, p1, 0x2
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object p2, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p2, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     add-int/lit8 p1, p1, 0x1
 
-    invoke-virtual {p2, p1, p3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {p2, p1, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
     return-void
 .end method
 
-.method public s(ILcom/engine/Engines/Engine/Vector/Vector2;)V
+.method public s(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -546,16 +546,16 @@
         }
     .end annotation
 
-    iget v0, p2, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v0, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
-    iget p2, p2, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     invoke-virtual {p0, p1, v0, p2}, LEc/p;->r(IFF)V
 
     return-void
 .end method
 
-.method public t(ILcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public t(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -568,11 +568,11 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p2
 
@@ -581,7 +581,7 @@
     return-void
 .end method
 
-.method public u(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+.method public u(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -592,11 +592,11 @@
         }
     .end annotation
 
-    iput-object p1, p0, LEc/p;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p1, p0, LEc/p;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     new-instance v0, LEc/k;
 
-    invoke-direct {v0, p1}, LEc/k;-><init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-direct {v0, p1}, LEc/k;-><init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     iput-object v0, p0, LEc/p;->a:LEc/k;
 

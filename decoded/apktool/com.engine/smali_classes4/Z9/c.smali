@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;Lcom/engine/Engines/Engine/Curve/Curve;Landroid/content/Context;)LW5/b;
+.method public static a(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;Landroid/content/Context;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -40,7 +40,7 @@
     return-object p2
 .end method
 
-.method public static b(Ljava/lang/String;Lcom/engine/Engines/Engine/Curve/Curve;Landroid/content/Context;)LW5/b;
+.method public static b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;Landroid/content/Context;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

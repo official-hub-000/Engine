@@ -44,7 +44,7 @@
     return-void
 .end method
 
-.method public static a(LH4/f;Lcom/engine/Activities/Editor/Interface/PanelsController;)Z
+.method public static a(LH4/f;Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;)Z
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -76,7 +76,7 @@
 
     check-cast v2, LC4/b$b;
 
-    invoke-interface {v2, p0, p1}, LC4/b$b;->a(LH4/f;Lcom/engine/Activities/Editor/Interface/PanelsController;)Z
+    invoke-interface {v2, p0, p1}, LC4/b$b;->a(LH4/f;Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;)Z
 
     move-result v2
 

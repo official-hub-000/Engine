@@ -1340,7 +1340,7 @@
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;
 
     const/16 v5, 0xda
 
@@ -1364,7 +1364,7 @@
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Actions/Component/PickComponentNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Actions/Component/PickComponentNode;
 
     const/16 v5, 0xde
 
@@ -1916,7 +1916,7 @@
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Events/OnObjectsDistanceNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Events/OnObjectsDistanceNode;
 
     const/16 v5, 0x13a
 
@@ -2174,109 +2174,109 @@
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Attributes/AttributeAccessNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Attributes/AttributeAccessNode;
 
     const/16 v5, 0x165
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
 
     const/16 v5, 0x166
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawCubemapNode;
 
     const/16 v5, 0x167
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat2Node;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat2Node;
 
     const/16 v5, 0x168
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat3Node;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat3Node;
 
     const/16 v5, 0x169
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat4Node;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawFloat4Node;
 
     const/16 v5, 0x16a
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawGradientNode;
 
     const/16 v5, 0x16b
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat3Node;
 
     const/16 v5, 0x16c
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawMat4Node;
 
     const/16 v5, 0x16d
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawNumberNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawNumberNode;
 
     const/16 v5, 0x16e
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
 
     const/16 v5, 0x16f
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectFileNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectFileNode;
 
     const/16 v5, 0x170
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/Material/RawBooleanNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/Material/RawBooleanNode;
 
     const/16 v5, 0x171
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/Material/RawBlendingModeNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/Material/RawBlendingModeNode;
 
     const/16 v5, 0x172
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/Material/RawUvSourceNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/Material/RawUvSourceNode;
 
     const/16 v5, 0x173
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawSliderNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawSliderNode;
 
     const/16 v5, 0x174
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextNode;
 
     const/16 v5, 0x175
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextureNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawTextureNode;
 
     const/16 v5, 0x176
 
@@ -2360,7 +2360,7 @@
 
     aput-object v4, v3, v5
 
-    const-class v4, Lcom/engine/Engines/Engine/NoCode/Nodes/Attributes/SetAttributeNode;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Attributes/SetAttributeNode;
 
     const/16 v5, 0x184
 

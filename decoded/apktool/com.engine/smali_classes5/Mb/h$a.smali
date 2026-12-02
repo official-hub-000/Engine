@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LMb/h;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    value = LMb/h;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

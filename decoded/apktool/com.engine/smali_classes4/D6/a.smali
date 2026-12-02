@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract a()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public abstract a()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .end method
 
 .method public abstract b()I

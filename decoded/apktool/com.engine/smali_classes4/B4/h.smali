@@ -22,7 +22,7 @@
 
 
 # virtual methods
-.method public a(Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
+.method public a(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,7 +35,7 @@
         }
     .end annotation
 
-    iget-wide v0, p2, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->fileSizeBytes:J
+    iget-wide v0, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->fileSizeBytes:J
 
     invoke-virtual {p1}, Ljava/io/File;->length()J
 
@@ -49,7 +49,7 @@
 
     move-result-wide v0
 
-    iput-wide v0, p2, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->fileSizeBytes:J
+    iput-wide v0, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->fileSizeBytes:J
 
     sget-object p1, LB4/a;->SAVE_NOTIFY:LB4/a;
 

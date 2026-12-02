@@ -6,13 +6,13 @@
 # instance fields
 .field public a:[F
 
-.field public b:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-.field public c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # direct methods
-.method public constructor <init>([FLcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public constructor <init>([FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -31,9 +31,9 @@
 
     iput-object p1, p0, Lta/l;->a:[F
 
-    iput-object p2, p0, Lta/l;->b:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iput-object p2, p0, Lta/l;->b:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    iput-object p3, p0, Lta/l;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p3, p0, Lta/l;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method

@@ -57,19 +57,19 @@
 
     iget-object p1, p1, Lq8/a;->a:Lq8/b;
 
-    iget-object v0, p1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
-    iget-object p1, p1, Lq8/b;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object p1, p1, Lq8/b;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->clone()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->clone()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     goto :goto_0
 

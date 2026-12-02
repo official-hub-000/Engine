@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.field public a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,7 +35,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object p1, p0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     return-void
 .end method
@@ -45,9 +45,9 @@
 .method public a()I
     .locals 5
 
-    iget-object v0, p0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-boolean v0, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
 
     if-eqz v0, :cond_0
 
@@ -70,7 +70,7 @@
 
     sget-object v0, Lt8/j;->s:Ljava/util/List;
 
-    iget-object v4, p0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v4, p0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     invoke-interface {v0, v4}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
@@ -78,9 +78,9 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-boolean v0, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->h:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->h:Z
 
     if-eqz v0, :cond_1
 
@@ -92,9 +92,9 @@
     return v3
 
     :cond_2
-    iget-object v0, p0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->j()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->j()Z
 
     move-result v0
 
@@ -103,9 +103,9 @@
     return v2
 
     :cond_3
-    iget-object v0, p0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-boolean v0, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
 
     if-eqz v0, :cond_4
 
@@ -117,9 +117,9 @@
     return v0
 
     :cond_5
-    iget-object v0, p0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->j()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->j()Z
 
     move-result v0
 
@@ -128,9 +128,9 @@
     return v2
 
     :cond_6
-    iget-object v0, p0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-boolean v0, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
 
     if-eqz v0, :cond_7
 

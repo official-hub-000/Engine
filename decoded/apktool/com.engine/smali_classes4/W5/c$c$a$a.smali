@@ -68,7 +68,7 @@
 
     move-result-object v0
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
     invoke-virtual {v0, v3}, Lc8/c;->b0(LKc/b;)Lc8/c;
 

@@ -68,7 +68,7 @@
 
     iget-object v3, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v3
 
@@ -94,19 +94,19 @@
 
     iget-object v6, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v6}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v6}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v6
 
-    iput v4, v6, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
+    iput v4, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
 
     iget-object v6, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v6}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v6}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v6
 
-    iput v5, v6, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
+    iput v5, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
 
     if-lt v4, v5, :cond_0
 
@@ -116,41 +116,41 @@
 
     div-float/2addr v6, v7
 
-    sget-object v7, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     iget-object v8, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v8}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v8}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v8
 
-    iget v8, v8, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v8, v8, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v7, v7, v8
 
     if-le v4, v7, :cond_1
 
-    sget-object v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     iget-object v5, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v5
 
-    iget v5, v5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v5, v5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v4, v4, v5
 
-    sget-object v5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     iget-object v7, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v7
 
-    iget v7, v7, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v7, v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v5, v5, v7
 
@@ -187,41 +187,41 @@
 
     div-float/2addr v6, v7
 
-    sget-object v7, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     iget-object v8, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v8}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v8}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v8
 
-    iget v8, v8, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v8, v8, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v7, v7, v8
 
     if-le v5, v7, :cond_1
 
-    sget-object v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     iget-object v5, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v5
 
-    iget v5, v5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v5, v5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v5, v4, v5
 
-    sget-object v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     iget-object v7, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v7
 
-    iget v7, v7, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v7, v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v4, v4, v7
 
@@ -243,11 +243,11 @@
     :goto_0
     iget-object v7, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v7
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
 
     move-result v7
 
@@ -255,11 +255,11 @@
 
     iget-object v7, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v7
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
 
     move-result v7
 
@@ -267,11 +267,11 @@
 
     iget-object v7, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v7
 
-    iget-boolean v7, v7, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->blackIsAlpha:Z
+    iget-boolean v7, v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->blackIsAlpha:Z
 
     if-eqz v7, :cond_2
 
@@ -286,56 +286,56 @@
     :cond_2
     iget-object v7, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v7}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v7
 
-    iput v4, v7, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iput v4, v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iput v5, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
+    iput v5, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->flipX:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->flipX:Z
 
     if-nez v4, :cond_3
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->flipY:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->flipY:Z
 
     if-eqz v4, :cond_4
 
     :cond_3
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->flipX:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->flipX:Z
 
     iget-object v5, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v5
 
-    iget-boolean v5, v5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->flipY:Z
+    iget-boolean v5, v5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->flipY:Z
 
     invoke-static {v6, v4, v5}, LKb/a;->h(Landroid/graphics/Bitmap;ZZ)Landroid/graphics/Bitmap;
 
@@ -350,11 +350,11 @@
 
     iget-object v5, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v5
 
-    iget-object v5, v5, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->rotate:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$c;
+    iget-object v5, v5, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->rotate:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$c;
 
     invoke-virtual {v5}, Ljava/lang/Enum;->ordinal()I
 
@@ -415,11 +415,11 @@
     :goto_2
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->invertColors:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->invertColors:Z
 
     if-eqz v4, :cond_8
 
@@ -430,11 +430,11 @@
     :cond_8
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->grayscale:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->grayscale:Z
 
     if-eqz v4, :cond_9
 
@@ -445,21 +445,21 @@
     :cond_9
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowHUE:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowHUE:Z
 
     if-eqz v4, :cond_a
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->hue:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->hue:I
 
     int-to-float v4, v4
 
@@ -470,11 +470,11 @@
     :cond_a
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->noise:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->noise:Z
 
     if-eqz v4, :cond_b
 
@@ -485,21 +485,21 @@
     :cond_b
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowSaturation:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowSaturation:Z
 
     if-eqz v4, :cond_c
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->saturation:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->saturation:I
 
     invoke-static {v6, v4}, LKb/a;->q(Landroid/graphics/Bitmap;I)Landroid/graphics/Bitmap;
 
@@ -508,11 +508,11 @@
     :cond_c
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->sepia:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->sepia:Z
 
     if-eqz v4, :cond_d
 
@@ -523,11 +523,11 @@
     :cond_d
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->sharpen:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->sharpen:Z
 
     if-eqz v4, :cond_e
 
@@ -538,11 +538,11 @@
     :cond_e
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->sketch:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->sketch:Z
 
     if-eqz v4, :cond_f
 
@@ -553,11 +553,11 @@
     :cond_f
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->vignette:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->vignette:Z
 
     if-eqz v4, :cond_10
 
@@ -568,11 +568,11 @@
     :cond_10
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->gaussian:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->gaussian:Z
 
     if-eqz v4, :cond_11
 
@@ -583,21 +583,21 @@
     :cond_11
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowContrast:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowContrast:Z
 
     if-eqz v4, :cond_12
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->contrast:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->contrast:I
 
     int-to-double v9, v4
 
@@ -608,21 +608,21 @@
     :cond_12
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowBrightness:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowBrightness:Z
 
     if-eqz v4, :cond_13
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->brightness:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->brightness:I
 
     invoke-static {v6, v4}, LKb/a;->b(Landroid/graphics/Bitmap;I)Landroid/graphics/Bitmap;
 
@@ -631,31 +631,31 @@
     :cond_13
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowBoost:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowBoost:Z
 
     if-eqz v4, :cond_16
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostRed:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostRed:I
 
     if-lez v4, :cond_14
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostRed:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostRed:I
 
     int-to-float v4, v4
 
@@ -666,21 +666,21 @@
     :cond_14
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostGreen:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostGreen:I
 
     if-lez v4, :cond_15
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostGreen:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostGreen:I
 
     int-to-float v4, v4
 
@@ -693,21 +693,21 @@
     :cond_15
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostBlue:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostBlue:I
 
     if-lez v4, :cond_16
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostBlue:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->boostBlue:I
 
     int-to-float v4, v4
 
@@ -718,21 +718,21 @@
     :cond_16
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowColorDepth:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowColorDepth:Z
 
     if-eqz v4, :cond_1b
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->colordepth:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->colordepth:I
 
     if-eqz v4, :cond_1a
 
@@ -782,41 +782,41 @@
     :goto_3
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget-boolean v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowOpacity:Z
+    iget-boolean v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowOpacity:Z
 
     const/high16 v5, 0x3f800000    # 1.0f
 
     if-eqz v4, :cond_1d
 
-    new-instance v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
-    iput-boolean v8, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean v8, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
     new-instance v9, LGb/g;
 
     iget-object v10, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v10}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v10}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v10
 
-    iget-object v10, v10, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->opacityTextureFile:Ljava/lang/String;
+    iget-object v10, v10, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->opacityTextureFile:Ljava/lang/String;
 
-    invoke-direct {v9, v10, v4}, LGb/g;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {v9, v10, v4}, LGb/g;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
-    new-instance v4, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    new-instance v10, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v10}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v10}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     invoke-virtual {v6}, Landroid/graphics/Bitmap;->getWidth()I
 
@@ -852,7 +852,7 @@
 
     move-result v7
 
-    invoke-virtual {v4, v7}, Lcom/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v4, v7}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     invoke-virtual {v9}, LGb/g;->getWidth()I
 
@@ -874,9 +874,9 @@
 
     float-to-int v2, v11
 
-    invoke-virtual {v9, v7, v2, v10}, LGb/g;->w(IILcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v9, v7, v2, v10}, LGb/g;->w(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/Color/ColorINT;->O()I
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->O()I
 
     move-result v2
 
@@ -910,9 +910,9 @@
 
     move/from16 v15, v18
 
-    invoke-virtual/range {v11 .. v16}, Lcom/engine/Engines/Engine/Color/ColorINT;->u(FFFFF)V
+    invoke-virtual/range {v11 .. v16}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->u(FFFFF)V
 
-    iget v11, v4, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v11, v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-virtual {v6, v2, v5, v11}, Landroid/graphics/Bitmap;->setPixel(III)V
 
@@ -954,11 +954,11 @@
 
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->k()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->k()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object v4
 
@@ -988,9 +988,9 @@
     :goto_6
     if-eqz v6, :cond_23
 
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     const/4 v4, 0x0
 
@@ -1016,9 +1016,9 @@
 
     move-result v9
 
-    invoke-virtual {v2, v9}, Lcom/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v2, v9}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v9
 
@@ -1078,11 +1078,11 @@
 
     iget-object v8, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-virtual {v8}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v8
 
-    invoke-static {v8}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v8}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v8
 
@@ -1115,11 +1115,11 @@
     :try_start_2
     iget-object v4, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
 
     move-result v4
 
@@ -1131,11 +1131,11 @@
 
     iget-object v5, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v5
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result v5
 
@@ -1155,11 +1155,11 @@
 
     iget-object v5, v1, Lf7/c$l;->c:Lf7/c;
 
-    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v5}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v5
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result v5
 

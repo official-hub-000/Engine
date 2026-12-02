@@ -4,11 +4,11 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final b:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final c:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public d:I
 
@@ -23,25 +23,25 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lud/a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lud/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lud/a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lud/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lud/a;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lud/a;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
@@ -61,25 +61,25 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lud/a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lud/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 7
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lud/a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lud/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 8
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lud/a;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lud/a;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 9
     iput p1, p0, Lud/a;->d:I
@@ -97,26 +97,26 @@
     return v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
 
-    iget-object v0, p0, Lud/a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lud/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object v0
 .end method
 
-.method public c()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public c()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
 
-    iget-object v0, p0, Lud/a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lud/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object v0
 .end method
 
-.method public d()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public d()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
 
-    iget-object v0, p0, Lud/a;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lud/a;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object v0
 .end method
@@ -137,7 +137,7 @@
     return-object p0
 .end method
 
-.method public f(Lcom/engine/Engines/Engine/Vector/Vector3;)Lud/a;
+.method public f(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lud/a;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -148,14 +148,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lud/a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lud/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p0
 .end method
 
-.method public g(Lcom/engine/Engines/Engine/Vector/Vector3;)Lud/a;
+.method public g(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lud/a;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -166,14 +166,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lud/a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lud/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p0
 .end method
 
-.method public h(Lcom/engine/Engines/Engine/Vector/Vector3;)Lud/a;
+.method public h(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lud/a;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -184,9 +184,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lud/a;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lud/a;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p0
 .end method
@@ -202,9 +202,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lud/a;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lud/a;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
     return-object p0
 .end method
@@ -222,11 +222,11 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lud/a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lud/a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v2, 0x2
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->O2(I)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->O2(I)Ljava/lang/String;
 
     move-result-object v1
 
@@ -236,9 +236,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lud/a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lud/a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->O2(I)Ljava/lang/String;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->O2(I)Ljava/lang/String;
 
     move-result-object v1
 

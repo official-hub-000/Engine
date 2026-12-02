@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/Comparator<",
-        "Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;",
+        "Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;",
         ">;"
     }
 .end annotation
@@ -37,7 +37,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;)I
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;)I
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -50,11 +50,11 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->getLayoutLayer()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->getLayoutLayer()I
 
     move-result p1
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->getLayoutLayer()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;->getLayoutLayer()I
 
     move-result p2
 
@@ -78,11 +78,11 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
-    check-cast p2, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;
 
-    invoke-virtual {p0, p1, p2}, Lfa/a$a;->a(Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;)I
+    invoke-virtual {p0, p1, p2}, Lfa/a$a;->a(Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiLayoutComponent;)I
 
     move-result p1
 

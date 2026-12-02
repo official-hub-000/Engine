@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;
 
 
 # annotations

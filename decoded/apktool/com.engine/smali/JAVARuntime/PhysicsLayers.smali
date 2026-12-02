@@ -9,7 +9,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -45,15 +45,15 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
 
     move-result v0
 
@@ -65,17 +65,17 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object v0
 
-    iget-object p0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->a(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->a(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;)V
 
     return-void
 
@@ -142,11 +142,11 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object v0
 
@@ -154,13 +154,13 @@
 
     invoke-direct {v1, p0}, LKc/b;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->c(LKc/b;)Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->c(LKc/b;)Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
 
     move-result-object p0
 
@@ -201,28 +201,28 @@
 
     move-result-object v1
 
-    invoke-static {v1}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {v1}, Lb9/a;->l(Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object v1
 
     const/4 v2, 0x0
 
     :goto_0
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
 
     move-result v3
 
     if-ge v2, v3, :cond_0
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->i(I)Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->i(I)Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v3
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
 
     move-result-object v3
 
@@ -267,21 +267,21 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->i(I)Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->i(I)Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object p0
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
 
     move-result-object p0
 
@@ -309,15 +309,15 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->j()I
 
     move-result v0
 
@@ -355,17 +355,17 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object v0
 
-    iget-object p0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->l(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->l(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;)V
 
     return-void
 

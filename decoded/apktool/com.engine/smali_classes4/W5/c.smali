@@ -48,11 +48,11 @@
 .method static constructor <clinit>()V
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
     sput-object v0, LW5/c;->e:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
 
     sput-object v0, LW5/c;->f:LKc/b;
 
@@ -743,7 +743,7 @@
 
     iget-object p2, p0, LW5/c;->b:Landroid/content/Context;
 
-    invoke-static {p1, p2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
 
     :cond_2
     invoke-virtual {v2}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
@@ -859,9 +859,9 @@
     goto :goto_0
 
     :cond_1
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
@@ -901,11 +901,11 @@
 
     iget-object v6, v5, LW5/d;->d:LW5/a;
 
-    invoke-virtual {v6}, LW5/a;->b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v6}, LW5/a;->b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v6
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
 
     move-result v6
 
@@ -913,11 +913,11 @@
 
     iget-object v0, v5, LW5/d;->d:LW5/a;
 
-    invoke-virtual {v0}, LW5/a;->b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v0}, LW5/a;->b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
 
     move-result v0
 
@@ -931,11 +931,11 @@
 
     iget-object v7, v5, LW5/d;->d:LW5/a;
 
-    invoke-virtual {v7}, LW5/a;->b()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {v7}, LW5/a;->b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object v7
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->e()Z
 
     move-result v7
 
@@ -1000,7 +1000,7 @@
     invoke-virtual {v6, v7}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     :cond_6
-    iget-object v6, v5, LW5/d;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v6, v5, LW5/d;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eqz v6, :cond_7
 
@@ -1029,11 +1029,11 @@
     move v0, v3
 
     :goto_4
-    iget-object v6, p1, LW5/c$i;->e:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object v6, p1, LW5/c$i;->e:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     if-eqz v6, :cond_a
 
-    invoke-virtual {v6, v4}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
+    invoke-virtual {v6, v4}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
 
     iget-object v6, v5, LW5/d;->d:LW5/a;
 
@@ -1045,21 +1045,21 @@
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v1, p1, LW5/c$i;->e:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object v1, p1, LW5/c$i;->e:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     iget-object v6, v5, LW5/d;->d:LW5/a;
 
     iget-boolean v6, v6, LW5/a;->c:Z
 
-    invoke-virtual {v1, v6}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
+    invoke-virtual {v1, v6}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
 
-    iget-object v1, p1, LW5/c$i;->e:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object v1, p1, LW5/c$i;->e:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     new-instance v6, LW5/c$e;
 
     invoke-direct {v6, p0, v5}, LW5/c$e;-><init>(LW5/c;LW5/d;)V
 
-    invoke-virtual {v1, v6}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
+    invoke-virtual {v1, v6}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
 
     goto :goto_5
 
@@ -1068,9 +1068,9 @@
 
     invoke-virtual {v6, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v1, p1, LW5/c$i;->e:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object v1, p1, LW5/c$i;->e:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
-    invoke-virtual {v1, v4}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
+    invoke-virtual {v1, v4}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
 
     :cond_a
     :goto_5
@@ -1092,9 +1092,9 @@
 
     iget-object v1, p1, LW5/c$i;->b:Landroid/widget/ImageView;
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
-    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v4}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v4
 

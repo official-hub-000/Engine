@@ -25,7 +25,7 @@
     .end annotation
 .end field
 
-.field public b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public c:LKc/b;
 
@@ -133,15 +133,15 @@
     return-object p0
 .end method
 
-.method public static synthetic j(LR4/a$e;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public static synthetic j(LR4/a$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 0
 
-    iget-object p0, p0, LR4/a$e;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p0, p0, LR4/a$e;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     return-object p0
 .end method
 
-.method public static k(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/Animation/AnimationMask;Z)LR4/a$e;
+.method public static k(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;Z)LR4/a$e;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -160,17 +160,17 @@
 
     invoke-direct {v0}, LR4/a$e;-><init>()V
 
-    iput-object p0, v0, LR4/a$e;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p0, v0, LR4/a$e;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz p0, :cond_0
 
     new-instance v1, LKc/b;
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object v2
 
@@ -186,7 +186,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object p0
 
@@ -208,7 +208,7 @@
 
     if-eqz p0, :cond_2
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->f(LKc/b;)F
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->f(LKc/b;)F
 
     move-result p0
 
@@ -218,7 +218,7 @@
     return-object v0
 .end method
 
-.method public static l(LKc/b;Lcom/engine/Engines/Engine/Animation/AnimationMask;)LR4/a$e;
+.method public static l(LKc/b;Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;)LR4/a$e;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -249,7 +249,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->f(LKc/b;)F
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->f(LKc/b;)F
 
     move-result p0
 

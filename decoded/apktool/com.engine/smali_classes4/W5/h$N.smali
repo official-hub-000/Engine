@@ -24,11 +24,11 @@
 
 .field public final synthetic d:Landroid/widget/ImageView;
 
-.field public final synthetic e:Lcom/engine/Engines/Utils/Variable;
+.field public final synthetic e:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
 
 # direct methods
-.method public constructor <init>(LW5/b;Landroid/content/Context;Landroid/widget/ImageView;Lcom/engine/Engines/Utils/Variable;)V
+.method public constructor <init>(LW5/b;Landroid/content/Context;Landroid/widget/ImageView;Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,7 +57,7 @@
 
     iput-object p3, p0, LW5/h$N;->d:Landroid/widget/ImageView;
 
-    iput-object p4, p0, LW5/h$N;->e:Lcom/engine/Engines/Utils/Variable;
+    iput-object p4, p0, LW5/h$N;->e:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

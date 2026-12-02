@@ -68,7 +68,7 @@
 
     const/4 v3, 0x0
 
-    invoke-static {v0, v1, v2, p1, v3}, Lcom/engine/Engines/Engine/GC/SGC;->put(Ljava/lang/Object;JLca/b;Z)V
+    invoke-static {v0, v1, v2, p1, v3}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->put(Ljava/lang/Object;JLca/b;Z)V
 
     return-void
 .end method
@@ -86,7 +86,7 @@
 
     invoke-virtual {p1}, Ljava/lang/Object;->getClass()Ljava/lang/Class;
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/GC/SGC;->destroyImmediate(Ljava/lang/Object;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->destroyImmediate(Ljava/lang/Object;)V
 
     return-void
 .end method

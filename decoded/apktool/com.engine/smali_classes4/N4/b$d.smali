@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LN4/b;->I0(Lcom/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    value = LN4/b;->I0(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
 .field public final synthetic c:LN4/b;
 
 
 # direct methods
-.method public constructor <init>(LN4/b;Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;)V
+.method public constructor <init>(LN4/b;Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LN4/b$d;->c:LN4/b;
 
-    iput-object p2, p0, LN4/b$d;->b:Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    iput-object p2, p0, LN4/b$d;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -59,13 +59,13 @@
 
     iget-object v0, p0, LN4/b$d;->c:LN4/b;
 
-    iget-object v1, p0, LN4/b$d;->b:Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    iget-object v1, p0, LN4/b$d;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/Areas/HUBPanel;->g(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/HUBPanel;->g(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Z
 
-    iget-object v0, p0, LN4/b$d;->b:Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    iget-object v0, p0, LN4/b$d;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;->U1()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;->U1()V
 
     return-void
 .end method

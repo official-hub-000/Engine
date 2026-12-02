@@ -139,13 +139,13 @@
 
     iget-object v8, p0, LB9/c$b;->a:LB9/c;
 
-    invoke-static {v8}, LB9/c;->m(LB9/c;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-static {v8}, LB9/c;->m(LB9/c;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object v9
 
-    invoke-static {v8, v9, v7}, LB9/c;->n(LB9/c;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;LB9/b;)V
+    invoke-static {v8, v9, v7}, LB9/c;->n(LB9/c;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;LB9/b;)V
 
-    iget-object v8, v7, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v8, v7, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     if-eqz v8, :cond_2
 
@@ -155,7 +155,7 @@
 
     move-result-object v8
 
-    iget-object v9, v7, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v9, v7, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     invoke-interface {v8, v9}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -169,7 +169,7 @@
 
     move-result-object v8
 
-    iget-object v9, v7, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v9, v7, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     invoke-interface {v8, v9}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -308,7 +308,7 @@
     :try_start_7
     iget-object v8, p0, LB9/c$b;->a:LB9/c;
 
-    invoke-static {v8}, LB9/c;->m(LB9/c;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-static {v8}, LB9/c;->m(LB9/c;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object v8
 
@@ -383,11 +383,11 @@
     goto :goto_7
 
     :cond_8
-    iget-object v9, v7, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v9, v7, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     if-eqz v9, :cond_7
 
-    iget-object v9, v7, LB9/b;->e:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+    iget-object v9, v7, LB9/b;->e:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
     if-nez v9, :cond_7
 
@@ -397,7 +397,7 @@
 
     move-result-object v9
 
-    iget-object v10, v7, LB9/b;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iget-object v10, v7, LB9/b;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     invoke-interface {v9, v10}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -414,7 +414,7 @@
 
     move-result v10
 
-    invoke-static {v9, v7, v8, v10}, LB9/c;->d(LB9/c;LB9/b;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
+    invoke-static {v9, v7, v8, v10}, LB9/c;->d(LB9/c;LB9/b;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;Z)V
     :try_end_a
     .catch Ljava/lang/Exception; {:try_start_a .. :try_end_a} :catch_4
     .catchall {:try_start_a .. :try_end_a} :catchall_4
@@ -498,13 +498,13 @@
 
     iget-object v5, p0, LB9/c$b;->a:LB9/c;
 
-    invoke-static {v5}, LB9/c;->f(LB9/c;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v5}, LB9/c;->f(LB9/c;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v5
 
     iget-object v8, p0, LB9/c$b;->a:LB9/c;
 
-    invoke-static {v8, v5}, LB9/c;->g(LB9/c;Lcom/engine/Engines/Engine/Vertex/Vertex;)Z
+    invoke-static {v8, v5}, LB9/c;->g(LB9/c;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Z
 
     move-result v7
     :try_end_d
@@ -549,11 +549,11 @@
 
     move-result-object v7
 
-    check-cast v7, Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    check-cast v7, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     iget-object v8, p0, LB9/c$b;->a:LB9/c;
 
-    invoke-static {v8}, LB9/c;->m(LB9/c;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
+    invoke-static {v8}, LB9/c;->m(LB9/c;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;
 
     move-result-object v10
 
@@ -573,7 +573,7 @@
 
     move-object v13, v5
 
-    invoke-static/range {v8 .. v13}, LB9/c;->j(LB9/c;Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZLcom/engine/Engines/Engine/Vertex/Vertex;)LB9/b;
+    invoke-static/range {v8 .. v13}, LB9/c;->j(LB9/c;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentScene;ZZLcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)LB9/b;
 
     move-result-object v8
 

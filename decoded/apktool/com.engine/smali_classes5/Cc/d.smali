@@ -8,7 +8,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ref/WeakReference<",
-            "Lcom/engine/Engines/Input/Key;",
+            "Lcom/itsmagic/engine/Engines/Input/Key;",
             ">;"
         }
     .end annotation
@@ -18,7 +18,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Input/Key;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Input/Key;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -41,7 +41,7 @@
 
     iput-object v0, p0, LCc/d;->a:Ljava/lang/ref/WeakReference;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Input/Key;->getName()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Input/Key;->getName()Ljava/lang/String;
 
     move-result-object p1
 
@@ -52,7 +52,7 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Input/Key;
+.method public a()Lcom/itsmagic/engine/Engines/Input/Key;
     .locals 1
 
     iget-object v0, p0, LCc/d;->a:Ljava/lang/ref/WeakReference;
@@ -61,7 +61,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Input/Key;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Input/Key;
 
     return-object v0
 .end method

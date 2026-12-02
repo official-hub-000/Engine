@@ -186,7 +186,7 @@
 
     if-nez v0, :cond_1
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->o()Ljava/lang/String;
 
     move-result-object v0
 

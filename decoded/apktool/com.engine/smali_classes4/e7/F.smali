@@ -34,9 +34,9 @@
 
     iget v1, p0, Le7/F;->c:I
 
-    check-cast p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;
 
-    invoke-static {v0, v1, p1}, Le7/H;->h(Ljava/lang/String;ILcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;)Z
+    invoke-static {v0, v1, p1}, Le7/H;->h(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNodeConnection;)Z
 
     move-result p1
 

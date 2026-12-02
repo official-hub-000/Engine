@@ -15,17 +15,17 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public final b:[F
 
 .field public final c:LKc/b;
 
-.field public d:Lcom/engine/Engines/Engine/Material/Material;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;[F)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;[F)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -60,7 +60,7 @@
     iput-object v0, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->c:LKc/b;
 
     .line 4
-    iput-object p1, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 5
     invoke-virtual {p0, p2}, Lorg/ITsMagic/Atlas/XAtlas$b;->f([F)V
@@ -68,7 +68,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;[FLcom/engine/Engines/Engine/Material/Material;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;[FLcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -105,21 +105,21 @@
     iput-object v0, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->c:LKc/b;
 
     .line 9
-    iput-object p1, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 10
     invoke-virtual {p0, p2}, Lorg/ITsMagic/Atlas/XAtlas$b;->f([F)V
 
     .line 11
-    iput-object p3, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->d:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p3, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->d:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-void
 .end method
 
-.method public static synthetic a(Lorg/ITsMagic/Atlas/XAtlas$b;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static synthetic a(Lorg/ITsMagic/Atlas/XAtlas$b;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 0
 
-    iget-object p0, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object p0
 .end method
@@ -134,23 +134,23 @@
 
 
 # virtual methods
-.method public c()Lcom/engine/Engines/Engine/Material/Material;
+.method public c()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 1
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->d:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->d:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-object v0
 .end method
 
-.method public d()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public d()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
 
-.method public e(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public e(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -161,7 +161,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->d:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->d:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-void
 .end method
@@ -184,7 +184,7 @@
     return-void
 .end method
 
-.method public g(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public g(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -195,7 +195,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lorg/ITsMagic/Atlas/XAtlas$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method

@@ -59,7 +59,7 @@
 
     iget-object v0, p0, Ln6/b$e;->b:Ljava/io/File;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/PackageManager/r;->h(Ljava/io/File;)Ljava/util/List;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/r;->h(Ljava/io/File;)Ljava/util/List;
 
     move-result-object v0
 

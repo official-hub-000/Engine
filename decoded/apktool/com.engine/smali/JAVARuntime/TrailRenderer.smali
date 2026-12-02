@@ -25,7 +25,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -36,11 +36,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/TrailRenderer;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;)V
+    invoke-direct {p0, v0}, LJAVARuntime/TrailRenderer;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;)V
 
     return-void
 .end method
@@ -65,7 +65,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -80,18 +80,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iput-object p1, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;)LJAVARuntime/TrailRenderer$Alignment;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;)LJAVARuntime/TrailRenderer$Alignment;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -114,7 +114,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;)LJAVARuntime/TrailRenderer$AlphaBased;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;)LJAVARuntime/TrailRenderer$AlphaBased;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -137,7 +137,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;)LJAVARuntime/TrailRenderer$ColorBased;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;)LJAVARuntime/TrailRenderer$ColorBased;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -160,7 +160,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;)LJAVARuntime/TrailRenderer$ColorMode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;)LJAVARuntime/TrailRenderer$ColorMode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -183,7 +183,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;)LJAVARuntime/TrailRenderer$SizeBased;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;)LJAVARuntime/TrailRenderer$SizeBased;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -206,7 +206,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;)LJAVARuntime/TrailRenderer$TransparencyBased;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;)LJAVARuntime/TrailRenderer$TransparencyBased;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -229,7 +229,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;)LJAVARuntime/TrailRenderer$UVMode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;)LJAVARuntime/TrailRenderer$UVMode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -252,7 +252,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;)LJAVARuntime/TrailRenderer$WorldSpace;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;)LJAVARuntime/TrailRenderer$WorldSpace;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -275,7 +275,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$Alignment;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;
+.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$Alignment;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -291,14 +291,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$AlphaBased;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;
+.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$AlphaBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -314,14 +314,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$ColorBased;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;
+.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$ColorBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -337,14 +337,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$ColorMode;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;
+.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$ColorMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -360,14 +360,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$SizeBased;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;
+.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$SizeBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -383,14 +383,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$TransparencyBased;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;
+.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$TransparencyBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -406,14 +406,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$UVMode;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;
+.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$UVMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -429,14 +429,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$WorldSpace;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;
+.method private static ENUMCONVERT(LJAVARuntime/TrailRenderer$WorldSpace;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -452,7 +452,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;
 
     move-result-object p0
 
@@ -468,13 +468,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getAlignment()Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getAlignment()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;)LJAVARuntime/TrailRenderer$Alignment;
+    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;)LJAVARuntime/TrailRenderer$Alignment;
 
     move-result-object v0
 
@@ -488,13 +488,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getAlphaBased()Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getAlphaBased()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;)LJAVARuntime/TrailRenderer$AlphaBased;
+    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;)LJAVARuntime/TrailRenderer$AlphaBased;
 
     move-result-object v0
 
@@ -508,15 +508,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getAlphaOverLifeTimeCurve()Lcom/engine/Engines/Engine/Curve/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getAlphaOverLifeTimeCurve()Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
 
     move-result-object v0
 
@@ -535,15 +535,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -562,13 +562,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getColorBased()Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getColorBased()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;)LJAVARuntime/TrailRenderer$ColorBased;
+    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;)LJAVARuntime/TrailRenderer$ColorBased;
 
     move-result-object v0
 
@@ -582,15 +582,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getColorGradient()Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getColorGradient()Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
 
     move-result-object v0
 
@@ -609,13 +609,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getColorMode()Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getColorMode()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;)LJAVARuntime/TrailRenderer$ColorMode;
+    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;)LJAVARuntime/TrailRenderer$ColorMode;
 
     move-result-object v0
 
@@ -629,9 +629,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getMaxLength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getMaxLength()F
 
     move-result v0
 
@@ -645,9 +645,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getMaxLifeSeconds()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getMaxLifeSeconds()F
 
     move-result v0
 
@@ -661,9 +661,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getMaxSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getMaxSpeed()F
 
     move-result v0
 
@@ -677,9 +677,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getMinPointDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getMinPointDistance()F
 
     move-result v0
 
@@ -693,9 +693,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getPointsPerSecond()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getPointsPerSecond()F
 
     move-result v0
 
@@ -709,13 +709,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getSizeBased()Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getSizeBased()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;)LJAVARuntime/TrailRenderer$SizeBased;
+    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;)LJAVARuntime/TrailRenderer$SizeBased;
 
     move-result-object v0
 
@@ -729,15 +729,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getSizeOverLifeTimeCurve()Lcom/engine/Engines/Engine/Curve/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getSizeOverLifeTimeCurve()Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
 
     move-result-object v0
 
@@ -756,9 +756,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getStartSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getStartSize()F
 
     move-result v0
 
@@ -772,9 +772,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getTextureFile()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getTextureFile()Ljava/lang/String;
 
     move-result-object v0
 
@@ -788,9 +788,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getTextureInstance()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getTextureInstance()LGb/p;
 
     move-result-object v0
 
@@ -815,13 +815,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getTransparencyBased()Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getTransparencyBased()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;)LJAVARuntime/TrailRenderer$TransparencyBased;
+    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;)LJAVARuntime/TrailRenderer$TransparencyBased;
 
     move-result-object v0
 
@@ -835,13 +835,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getUvMode()Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getUvMode()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;)LJAVARuntime/TrailRenderer$UVMode;
+    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;)LJAVARuntime/TrailRenderer$UVMode;
 
     move-result-object v0
 
@@ -855,13 +855,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getWorldSpace()Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->getWorldSpace()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;)LJAVARuntime/TrailRenderer$WorldSpace;
+    invoke-static {v0}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;)LJAVARuntime/TrailRenderer$WorldSpace;
 
     move-result-object v0
 
@@ -875,9 +875,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isCastShadows()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isCastShadows()Z
 
     move-result v0
 
@@ -891,9 +891,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isEnableEmission()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isEnableEmission()Z
 
     move-result v0
 
@@ -907,9 +907,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isFullWhite()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isFullWhite()Z
 
     move-result v0
 
@@ -923,9 +923,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isReceiveLight()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isReceiveLight()Z
 
     move-result v0
 
@@ -939,9 +939,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isReceiveShadows()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isReceiveShadows()Z
 
     move-result v0
 
@@ -955,9 +955,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isRotateUV90()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->isRotateUV90()Z
 
     move-result v0
 
@@ -986,13 +986,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$Alignment;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;
+    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$Alignment;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setAlignment(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setAlignment(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$l;)V
 
     return-void
 .end method
@@ -1019,13 +1019,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$AlphaBased;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;
+    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$AlphaBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setAlphaBased(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setAlphaBased(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$m;)V
 
     return-void
 .end method
@@ -1054,11 +1054,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setAlphaOverLifeTimeCurve(Lcom/engine/Engines/Engine/Curve/Curve;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setAlphaOverLifeTimeCurve(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;)V
 
     return-void
 
@@ -1094,9 +1094,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setCastShadows(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setCastShadows(Z)V
 
     return-void
 .end method
@@ -1125,11 +1125,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1165,13 +1165,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$ColorBased;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;
+    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$ColorBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setColorBased(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setColorBased(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$n;)V
 
     return-void
 .end method
@@ -1200,11 +1200,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    iget-object p1, p1, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object p1, p1, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setColorGradient(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setColorGradient(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)V
 
     return-void
 
@@ -1240,13 +1240,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$ColorMode;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;
+    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$ColorMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setColorMode(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setColorMode(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$o;)V
 
     return-void
 .end method
@@ -1273,9 +1273,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setEnableEmission(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setEnableEmission(Z)V
 
     return-void
 .end method
@@ -1302,9 +1302,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setFullWhite(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setFullWhite(Z)V
 
     return-void
 .end method
@@ -1331,9 +1331,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setMaxLength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setMaxLength(F)V
 
     return-void
 .end method
@@ -1360,9 +1360,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setMaxLifeSeconds(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setMaxLifeSeconds(F)V
 
     return-void
 .end method
@@ -1389,9 +1389,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setMaxSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setMaxSpeed(F)V
 
     return-void
 .end method
@@ -1418,9 +1418,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setMinPointDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setMinPointDistance(F)V
 
     return-void
 .end method
@@ -1447,9 +1447,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setPointsPerSecond(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setPointsPerSecond(F)V
 
     return-void
 .end method
@@ -1476,9 +1476,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setReceiveLight(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setReceiveLight(Z)V
 
     return-void
 .end method
@@ -1505,9 +1505,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setReceiveShadows(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setReceiveShadows(Z)V
 
     return-void
 .end method
@@ -1534,9 +1534,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setRotateUV90(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setRotateUV90(Z)V
 
     return-void
 .end method
@@ -1563,13 +1563,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$SizeBased;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;
+    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$SizeBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setSizeBased(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setSizeBased(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$p;)V
 
     return-void
 .end method
@@ -1598,11 +1598,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setSizeOverLifeTimeCurve(Lcom/engine/Engines/Engine/Curve/Curve;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setSizeOverLifeTimeCurve(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;)V
 
     return-void
 
@@ -1638,9 +1638,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setStartSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setStartSize(F)V
 
     return-void
 .end method
@@ -1667,9 +1667,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setTextureFile(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setTextureFile(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1698,20 +1698,20 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setTextureInstance(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setTextureInstance(LGb/p;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object p1, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setTextureInstance(LGb/p;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setTextureInstance(LGb/p;)V
 
     :goto_0
     return-void
@@ -1739,13 +1739,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$TransparencyBased;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;
+    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$TransparencyBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setTransparencyBased(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setTransparencyBased(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$r;)V
 
     return-void
 .end method
@@ -1772,13 +1772,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$UVMode;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;
+    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$UVMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setUvMode(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setUvMode(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$s;)V
 
     return-void
 .end method
@@ -1805,13 +1805,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
+    iget-object v0, p0, LJAVARuntime/TrailRenderer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;
 
-    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$WorldSpace;)Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;
+    invoke-static {p1}, LJAVARuntime/TrailRenderer;->ENUMCONVERT(LJAVARuntime/TrailRenderer$WorldSpace;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setWorldSpace(Lcom/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer;->setWorldSpace(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/TrailSystem/TrailRenderer$t;)V
 
     return-void
 .end method

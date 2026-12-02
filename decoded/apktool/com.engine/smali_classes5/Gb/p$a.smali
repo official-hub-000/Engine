@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LGb/p;->K(Lcom/engine/Engines/Engine/Texture/Data/a;)LGb/p$d;
+    value = LGb/p;->K(Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;)LGb/p$d;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Texture/Data/a;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Texture/Data/a;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iput-object p1, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -63,9 +63,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->f0(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->f0(IIF)V
 
     return-void
 .end method
@@ -85,9 +85,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->k0(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->k0(IIF)V
 
     return-void
 .end method
@@ -107,9 +107,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->d0(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->d0(IIF)V
 
     return-void
 .end method
@@ -135,7 +135,7 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
     move v1, p1
 
@@ -149,7 +149,7 @@
 
     move v6, p6
 
-    invoke-virtual/range {v0 .. v6}, Lcom/engine/Engines/Engine/Texture/Data/a;->Z(IIFFFF)V
+    invoke-virtual/range {v0 .. v6}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->Z(IIFFFF)V
 
     return-void
 .end method
@@ -167,9 +167,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->H(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->H(II)F
 
     move-result p1
 
@@ -189,9 +189,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->K(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->K(II)F
 
     move-result p1
 
@@ -201,9 +201,9 @@
 .method public getHeight()I
     .locals 1
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->getHeight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->getHeight()I
 
     move-result v0
 
@@ -213,9 +213,9 @@
 .method public getWidth()I
     .locals 1
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Data/a;->getWidth()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->getWidth()I
 
     move-result v0
 
@@ -235,9 +235,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->I(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->I(II)F
 
     move-result p1
 
@@ -257,9 +257,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Texture/Data/a;->J(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->J(II)F
 
     move-result p1
 
@@ -281,14 +281,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->h0(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->h0(IIF)V
 
     return-void
 .end method
 
-.method public k(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public k(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -303,14 +303,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->F(IILcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->F(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
 
-.method public l(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public l(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -325,9 +325,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LGb/p$a;->a:Lcom/engine/Engines/Engine/Texture/Data/a;
+    iget-object v0, p0, LGb/p$a;->a:Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Texture/Data/a;->c0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;->c0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method

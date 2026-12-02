@@ -42,29 +42,29 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     iget-object v1, p0, Lf5/a$f;->a:Lf5/a;
 
-    invoke-static {v1}, Lf5/a;->o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v1}, Lf5/a;->o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->i()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->i()Ljava/lang/String;
 
     move-result-object v1
 
     const-string v2, "temp"
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -77,13 +77,13 @@
 
     iget-object v0, p0, Lf5/a$f;->a:Lf5/a;
 
-    invoke-static {v0}, Lf5/a;->o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v0}, Lf5/a;->o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v0
 
     if-eqz p1, :cond_0
 
-    iget-object v1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {v1}, Ljava/lang/String;->isEmpty()Z
 
@@ -91,7 +91,7 @@
 
     if-nez v1, :cond_0
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     goto :goto_0
 
@@ -99,7 +99,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->z(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->z(Ljava/lang/String;)V
 
     return-void
 .end method

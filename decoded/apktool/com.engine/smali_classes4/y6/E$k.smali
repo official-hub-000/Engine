@@ -66,10 +66,10 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 4
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -93,12 +93,12 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -116,19 +116,19 @@
     :cond_0
     iget-object v0, p0, Ly6/E$k;->d:Ly6/E;
 
-    invoke-static {v0}, Ly6/E;->r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {v0}, Ly6/E;->r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object v0
 
     iget v1, p0, Ly6/E$k;->a:I
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->float_value:F
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->float_value:F
 
-    invoke-static {v1, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->o(IF)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->o(IF)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
     iget-object p1, p0, Ly6/E$k;->d:Ly6/E;
 

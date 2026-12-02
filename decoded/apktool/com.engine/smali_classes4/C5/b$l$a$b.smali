@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LC5/b$l$a;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+    value = LC5/b$l$a;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public final synthetic c:LC5/b$l$a;
 
 
 # direct methods
-.method public constructor <init>(LC5/b$l$a;Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public constructor <init>(LC5/b$l$a;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LC5/b$l$a$b;->c:LC5/b$l$a;
 
-    iput-object p2, p0, LC5/b$l$a$b;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p2, p0, LC5/b$l$a$b;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -63,13 +63,13 @@
 
     iget-object v0, v0, LC5/b$l;->d:LC5/b;
 
-    invoke-static {v0}, LC5/b;->Q(LC5/b;)Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    invoke-static {v0}, LC5/b;->Q(LC5/b;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     move-result-object v0
 
-    iget-object v1, p0, LC5/b$l$a$b;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, LC5/b$l$a$b;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setModel(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->setModel(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
     iget-object v0, p0, LC5/b$l$a$b;->c:LC5/b$l$a;
 
@@ -81,11 +81,11 @@
 
     iget-object v0, v0, LC5/b$l;->d:LC5/b;
 
-    invoke-static {v0}, LC5/b;->Q(LC5/b;)Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    invoke-static {v0}, LC5/b;->Q(LC5/b;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     iget-object v1, p0, LC5/b$l$a$b;->c:LC5/b$l$a;
 
@@ -99,7 +99,7 @@
 
     const-string v2, "albedo"
 
-    invoke-virtual {v0, v2, v1}, Lcom/engine/Engines/Engine/Material/Material;->m0(Ljava/lang/String;LGb/p;)V
+    invoke-virtual {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->m0(Ljava/lang/String;LGb/p;)V
 
     iget-object v0, p0, LC5/b$l$a$b;->c:LC5/b$l$a;
 
@@ -107,19 +107,19 @@
 
     iget-object v0, v0, LC5/b$l;->d:LC5/b;
 
-    invoke-static {v0}, LC5/b;->Q(LC5/b;)Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    invoke-static {v0}, LC5/b;->Q(LC5/b;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     move-result-object v0
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const-string v1, "diffuse"
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Color/ColorINT;->u0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->u0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v2
 
-    invoke-virtual {v0, v1, v2}, Lcom/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :cond_0
     iget-object v0, p0, LC5/b$l$a$b;->c:LC5/b$l$a;
@@ -128,9 +128,9 @@
 
     iget-object v0, v0, LC5/b$l;->d:LC5/b;
 
-    iget-object v1, p0, LC5/b$l$a$b;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, LC5/b$l$a$b;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-static {v0, v1}, LC5/b;->S(LC5/b;Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0, v1}, LC5/b;->S(LC5/b;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v0, p0, LC5/b$l$a$b;->c:LC5/b$l$a;
 
@@ -138,13 +138,13 @@
 
     iget-object v0, v0, LC5/b$l;->d:LC5/b;
 
-    invoke-static {v0}, LC5/b;->R(LC5/b;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0}, LC5/b;->R(LC5/b;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Vertex/Vertex;->t:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->t:Z
 
     iget-object v0, p0, LC5/b$l$a$b;->c:LC5/b$l$a;
 

@@ -20,7 +20,7 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
 .field public final b:Lorg/ITsMagic/Atlas/BakeOptions;
 
@@ -28,7 +28,7 @@
 
 .field public final d:[F
 
-.field public e:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public e:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public f:Ljava/util/List;
     .annotation system Ldalvik/annotation/Signature;
@@ -44,7 +44,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;[FLorg/ITsMagic/Atlas/BakeOptions;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;[FLorg/ITsMagic/Atlas/BakeOptions;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -61,7 +61,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lorg/ITsMagic/Atlas/e;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iput-object p1, p0, Lorg/ITsMagic/Atlas/e;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     iput-object p3, p0, Lorg/ITsMagic/Atlas/e;->b:Lorg/ITsMagic/Atlas/BakeOptions;
 
@@ -70,10 +70,10 @@
     return-void
 .end method
 
-.method public static synthetic a(Lorg/ITsMagic/Atlas/e;)Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.method public static synthetic a(Lorg/ITsMagic/Atlas/e;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
     .locals 0
 
-    iget-object p0, p0, Lorg/ITsMagic/Atlas/e;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iget-object p0, p0, Lorg/ITsMagic/Atlas/e;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     return-object p0
 .end method
@@ -94,18 +94,18 @@
     return-object p0
 .end method
 
-.method public static synthetic d(Lorg/ITsMagic/Atlas/e;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static synthetic d(Lorg/ITsMagic/Atlas/e;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 0
 
-    iget-object p0, p0, Lorg/ITsMagic/Atlas/e;->e:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, Lorg/ITsMagic/Atlas/e;->e:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object p0
 .end method
 
-.method public static synthetic e(Lorg/ITsMagic/Atlas/e;Lcom/engine/Engines/Engine/Vertex/Vertex;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static synthetic e(Lorg/ITsMagic/Atlas/e;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 0
 
-    iput-object p1, p0, Lorg/ITsMagic/Atlas/e;->e:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lorg/ITsMagic/Atlas/e;->e:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object p1
 .end method
@@ -171,11 +171,11 @@
 
     iget-object v0, p0, Lorg/ITsMagic/Atlas/e;->g:Lorg/ITsMagic/Atlas/e$c;
 
-    iget-object v1, p0, Lorg/ITsMagic/Atlas/e;->e:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, p0, Lorg/ITsMagic/Atlas/e;->e:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v2, p0, Lorg/ITsMagic/Atlas/e;->c:LGb/n;
 
-    invoke-interface {v0, v1, v2}, Lorg/ITsMagic/Atlas/e$c;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+    invoke-interface {v0, v1, v2}, Lorg/ITsMagic/Atlas/e$c;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
 
     return-void
 .end method
@@ -216,10 +216,10 @@
     return-object v0
 .end method
 
-.method public n()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public n()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/e;->e:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/e;->e:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method

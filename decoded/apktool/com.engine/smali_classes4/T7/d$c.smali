@@ -15,11 +15,11 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public b:Ljava/lang/String;
 
-.field public c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public d:Z
 
@@ -39,7 +39,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/lang/String;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -60,7 +60,7 @@
 
     iput v0, p0, LT7/d$c;->f:I
 
-    iput-object p1, p0, LT7/d$c;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, LT7/d$c;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iput-object p2, p0, LT7/d$c;->b:Ljava/lang/String;
 
@@ -72,13 +72,13 @@
 .method public a()V
     .locals 1
 
-    iget-object v0, p0, LT7/d$c;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, LT7/d$c;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->destroy()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->destroy()V
 
-    iget-object v0, p0, LT7/d$c;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, LT7/d$c;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v0}, Lb9/a;->C(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {v0}, Lb9/a;->C(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method
@@ -120,7 +120,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v1
 

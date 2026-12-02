@@ -73,7 +73,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {p1}, Lf7/c;->Y1(Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1}, Lf7/c;->Y1(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     goto :goto_0
 

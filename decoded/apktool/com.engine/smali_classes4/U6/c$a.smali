@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LU6/c;->q()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    value = LU6/c;->q()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

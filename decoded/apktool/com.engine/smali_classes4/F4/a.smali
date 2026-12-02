@@ -200,21 +200,21 @@
 
     iget-object v1, p0, LF4/a;->u:LCc/h;
 
-    invoke-virtual {v1}, LCc/h;->g()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, LCc/h;->g()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     float-to-int v1, v1
 
     iget-object v2, p0, LF4/a;->u:LCc/h;
 
-    invoke-virtual {v2}, LCc/h;->g()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v2}, LCc/h;->g()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v2
 
-    iget v2, v2, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     float-to-int v2, v2
 
@@ -345,19 +345,19 @@
 
     if-nez v2, :cond_4
 
-    invoke-virtual {v1}, LCc/h;->g()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, LCc/h;->g()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v2
 
-    iget v2, v2, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     float-to-int v2, v2
 
-    invoke-virtual {v1}, LCc/h;->g()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, LCc/h;->g()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v3
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     float-to-int v3, v3
 

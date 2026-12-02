@@ -322,7 +322,7 @@
 
     int-to-float v4, v4
 
-    invoke-static {v3, v4, v1}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->a(Ljava/lang/String;FZ)J
+    invoke-static {v3, v4, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/ImGui;->a(Ljava/lang/String;FZ)J
 
     move-result-wide v3
 

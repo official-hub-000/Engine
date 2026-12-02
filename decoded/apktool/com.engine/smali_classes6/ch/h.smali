@@ -8,13 +8,13 @@
 
 .field public b:Lch/g;
 
-.field public c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-.field public d:Lcom/engine/Engines/Engine/Material/Material;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;[F)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;[F)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,7 +35,7 @@
 
     iput-object v0, p0, Lch/h;->a:[F
 
-    iput-object p1, p0, Lch/h;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lch/h;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     invoke-virtual {p0, p2}, Lch/h;->g([F)V
 
@@ -52,10 +52,10 @@
     return-object v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Material/Material;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 1
 
-    iget-object v0, p0, Lch/h;->d:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, p0, Lch/h;->d:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-object v0
 .end method
@@ -68,10 +68,10 @@
     return-object v0
 .end method
 
-.method public d()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public d()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, Lch/h;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, Lch/h;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method
@@ -92,7 +92,7 @@
     return-void
 .end method
 
-.method public f(Lcom/engine/Engines/Engine/Material/Material;)V
+.method public f(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -103,7 +103,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lch/h;->d:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, Lch/h;->d:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-void
 .end method
@@ -126,7 +126,7 @@
     return-void
 .end method
 
-.method public h(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public h(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -137,7 +137,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lch/h;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lch/h;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method

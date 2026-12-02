@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/p$i$H;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/p$i$H;
 
 
 # annotations
@@ -73,7 +73,7 @@
 .method public b()V
     .locals 2
 
-    invoke-static {}, Lp6/a;->m1()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, Lp6/a;->m1()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     iget-object v0, p0, Lk6/b$c;->a:Lk6/b;
 

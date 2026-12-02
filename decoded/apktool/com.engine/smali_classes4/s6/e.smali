@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
+.method public abstract a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

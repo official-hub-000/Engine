@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/CavityRidgeValley;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;)V
+    invoke-direct {p0, v0}, LJAVARuntime/CavityRidgeValley;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iput-object p1, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getIntensity()F
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getRadius()F
 
     move-result v0
 
@@ -119,13 +119,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getRidgeColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getRidgeColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getRidgeStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getRidgeStrength()F
 
     move-result v0
 
@@ -155,13 +155,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getValleyColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getValleyColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -175,9 +175,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getValleyStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->getValleyStrength()F
 
     move-result v0
 
@@ -206,9 +206,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setIntensity(F)V
 
     return-void
 .end method
@@ -235,9 +235,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setRadius(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setRadius(F)V
 
     return-void
 .end method
@@ -264,11 +264,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setRidgeColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setRidgeColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -295,9 +295,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setRidgeStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setRidgeStrength(F)V
 
     return-void
 .end method
@@ -324,11 +324,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setValleyColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setValleyColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -355,9 +355,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
+    iget-object v0, p0, LJAVARuntime/CavityRidgeValley;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setValleyStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CavityRidgeValley;->setValleyStrength(F)V
 
     return-void
 .end method

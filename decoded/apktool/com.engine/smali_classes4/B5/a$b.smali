@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->values()[Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->values()[Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, LB5/a$b;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->None:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->None:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, LB5/a$b;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Add:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Add:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, LB5/a$b;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Remove:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Remove:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

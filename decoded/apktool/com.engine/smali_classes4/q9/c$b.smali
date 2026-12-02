@@ -415,7 +415,7 @@
 
     invoke-direct {v0, p0}, Lq9/c$b$a;-><init>(Lq9/c$b;)V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     return-void
 .end method

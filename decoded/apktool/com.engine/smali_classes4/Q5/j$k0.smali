@@ -93,7 +93,7 @@
 
     iget-object v3, p0, LQ5/j$k0;->b:Landroid/content/Context;
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -154,7 +154,7 @@
 
     if-eqz v7, :cond_0
 
-    invoke-static {v6}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v6}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -162,7 +162,7 @@
 
     invoke-direct {v7, p0}, LQ5/j$k0$a;-><init>(LQ5/j$k0;)V
 
-    invoke-static {v6, v2, v7}, Lcom/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/b$g;)V
+    invoke-static {v6, v2, v7}, Lcom/itsmagic/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/b$g;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -189,7 +189,7 @@
 
     iget-object v4, p0, LQ5/j$k0;->b:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 

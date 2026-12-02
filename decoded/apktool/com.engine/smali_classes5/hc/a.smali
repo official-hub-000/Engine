@@ -17,13 +17,13 @@
 
     new-instance v0, Llc/d;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Matcap/MatcapLitBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Matcap/MatcapLitBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Matcap/MatcapLitBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Matcap/MatcapLitBinder;-><init>()V
 
     const-string v2, "Lit/Matcap"
 
-    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
+    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
 
     const/4 v1, 0x1
 
@@ -129,13 +129,13 @@
 
     new-instance v0, Llc/d;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Matcap/MatcapUnlitBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Matcap/MatcapUnlitBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Matcap/MatcapUnlitBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Matcap/MatcapUnlitBinder;-><init>()V
 
     const-string v2, "Unlit/Matcap"
 
-    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
+    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
 
     const/4 v1, 0x0
 

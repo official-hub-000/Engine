@@ -19,12 +19,12 @@
     invoke-direct {p0}, LJAVARuntime/EditorPanel;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/ViewPanel/JavaViewPanel;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/ViewPanel/JavaViewPanel;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -42,10 +42,10 @@
     invoke-direct {p0}, LJAVARuntime/EditorPanel;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    invoke-virtual {p0, p1}, LJAVARuntime/EditorPanel;->setPanel(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-virtual {p0, p1}, LJAVARuntime/EditorPanel;->setPanel(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
     return-void
 .end method

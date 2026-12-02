@@ -59,7 +59,7 @@
 
     iget-object p1, p0, LN5/f$h;->a:LN5/f;
 
-    invoke-static {p1}, LN5/f;->s1(LN5/f;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p1}, LN5/f;->s1(LN5/f;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
@@ -81,15 +81,15 @@
 
     move-result p2
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->Y(I)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->Y(I)V
 
     iget-object p1, p0, LN5/f$h;->a:LN5/f;
 
-    invoke-static {p1}, LN5/f;->s1(LN5/f;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p1}, LN5/f;->s1(LN5/f;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p2
 
-    iget p2, p2, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     const/4 v0, 0x1
 

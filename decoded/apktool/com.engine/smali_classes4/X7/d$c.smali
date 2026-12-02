@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;Landroid/view/View;)V
+.method public abstract a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;Landroid/view/View;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

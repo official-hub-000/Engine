@@ -4,32 +4,32 @@
 
 
 # instance fields
-.field public b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
 .field public final c:Ljava/util/HashMap;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/HashMap<",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "LCc/h;",
             ">;"
         }
     .end annotation
 .end field
 
-.field public final d:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
 .field public final e:Lqa/e;
 
 .field public final f:Lqa/c;
 
-.field public final g:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public final h:Lqa/d;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;Lj5/a;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;Lj5/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -50,11 +50,11 @@
 
     iput-object p2, p0, Lj5/c;->c:Ljava/util/HashMap;
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    iput-object p2, p0, Lj5/c;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p2, p0, Lj5/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     new-instance p2, Lqa/e;
 
@@ -68,11 +68,11 @@
 
     iput-object p2, p0, Lj5/c;->f:Lqa/c;
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object p2, p0, Lj5/c;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p2, p0, Lj5/c;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     new-instance p2, Lqa/d;
 
@@ -80,14 +80,14 @@
 
     iput-object p2, p0, Lj5/c;->h:Lqa/d;
 
-    iput-object p1, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iput-object p1, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public c(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LI4/b;)V
+.method public c(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;LI4/b;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -100,17 +100,17 @@
         }
     .end annotation
 
-    iget-object p2, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p2, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->renderBrushes()Z
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->renderBrushes()Z
 
     move-result p2
 
     if-eqz p2, :cond_5
 
-    iget-object p2, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p2, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-boolean p2, p2, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->I:Z
+    iget-boolean p2, p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->I:Z
 
     if-eqz p2, :cond_5
 
@@ -132,7 +132,7 @@
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {p1, p2}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->r0(LCc/h;)Z
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->r0(LCc/h;)Z
 
     move-result v1
 
@@ -147,7 +147,7 @@
 
     sget-object p2, LJAVARuntime/GUIUtils$TouchFilter;->Down:LJAVARuntime/GUIUtils$TouchFilter;
 
-    invoke-virtual {p1, p2, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
+    invoke-virtual {p1, p2, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
 
     move-result-object p2
 
@@ -156,7 +156,7 @@
 
     sget-object v2, LJAVARuntime/GUIUtils$TouchFilter;->Pressed:LJAVARuntime/GUIUtils$TouchFilter;
 
-    invoke-virtual {p1, v2, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->w(LJAVARuntime/GUIUtils$TouchFilter;I)LCc/h;
+    invoke-virtual {p1, v2, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->w(LJAVARuntime/GUIUtils$TouchFilter;I)LCc/h;
 
     move-result-object v1
 
@@ -167,13 +167,13 @@
     :cond_2
     if-eqz p2, :cond_3
 
-    iget-object v1, p0, Lj5/c;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, Lj5/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p1, p2, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p1, p2, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object v1, p0, Lj5/c;->d:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v1, p0, Lj5/c;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p0, v1, p1}, Lj5/c;->h(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-virtual {p0, v1, p1}, Lj5/c;->h(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     invoke-virtual {p2}, LCc/h;->t()Z
 
@@ -205,9 +205,9 @@
 .method public d()Z
     .locals 1
 
-    iget-object v0, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->I:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->I:Z
 
     return v0
 .end method
@@ -220,7 +220,7 @@
     return v0
 .end method
 
-.method public final h(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public final h(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -233,67 +233,67 @@
         }
     .end annotation
 
-    iget-object p2, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
+    iget-object p2, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
 
-    iget-object p2, p2, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object p2, p2, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
     iget-object v0, p0, Lj5/c;->h:Lqa/d;
 
-    invoke-virtual {p2, p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/engine/Engines/Engine/Vector/Vector2;Lqa/d;)Lqa/d;
+    invoke-virtual {p2, p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lqa/d;)Lqa/d;
 
     iget-object p1, p0, Lj5/c;->h:Lqa/d;
 
-    iget-object p2, p1, Lqa/d;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p1, Lqa/d;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p1, p1, Lqa/d;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, Lqa/d;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v0, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object v1, p0, Lj5/c;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lj5/c;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {p2, p1, v0, v1}, LO9/m;->d(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-static {p2, p1, v0, v1}, LO9/m;->d(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p2, p0, Lj5/c;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p0, Lj5/c;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
-
-    move-result p2
-
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->X0(F)V
-
-    iget-object p1, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
-
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
-
-    iget-object p2, p0, Lj5/c;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
-
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p2
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->Y0(F)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->X0(F)V
 
-    iget-object p1, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object p2, p0, Lj5/c;->g:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    iget-object p2, p0, Lj5/c;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p2
 
-    iput p2, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->G:F
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->Y0(F)V
 
-    iget-object p1, p0, Lj5/c;->b:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->applyBrushPress()V
+    iget-object p2, p0, Lj5/c;->g:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
+
+    move-result p2
+
+    iput p2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->G:F
+
+    iget-object p1, p0, Lj5/c;->b:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->applyBrushPress()V
 
     :cond_0
     return-void

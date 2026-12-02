@@ -98,12 +98,12 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;
     .locals 5
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;-><init>()V
 
     iget-object v1, p0, LCa/b$c;->d:Lwa/H;
 
@@ -113,7 +113,7 @@
 
     iget-object v4, p0, LCa/b$c;->g:Ljava/util/ArrayList;
 
-    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;->C0(Lwa/H;Ljava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;)V
+    invoke-virtual {v0, v1, v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;->C0(Lwa/H;Ljava/lang/String;Ljava/lang/String;Ljava/util/ArrayList;)V
 
     return-object v0
 .end method

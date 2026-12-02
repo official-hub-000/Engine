@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/DayNightCycle;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;)V
+    invoke-direct {p0, v0}, LJAVARuntime/DayNightCycle;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+    iput-object p1, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->getCurrentTimeOfDay()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->getCurrentTimeOfDay()F
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->getLongitude()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->getLongitude()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->getSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->getSpeed()F
 
     move-result v0
 
@@ -150,9 +150,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->setCurrentTimeOfDay(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->setCurrentTimeOfDay(F)V
 
     return-void
 .end method
@@ -179,9 +179,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->setLongitude(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->setLongitude(F)V
 
     return-void
 .end method
@@ -208,9 +208,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
+    iget-object v0, p0, LJAVARuntime/DayNightCycle;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->setSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/DayNightCycle;->setSpeed(F)V
 
     return-void
 .end method

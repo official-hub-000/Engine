@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,16 +30,16 @@
     .locals 1
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Terrain;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Terrain;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -54,13 +54,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iput-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -78,11 +78,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object p1, p1, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iget-object p1, p1, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->addLayer(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->addLayer(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)V
 
     return-void
 .end method
@@ -121,7 +121,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     const/4 p4, 0x0
 
@@ -131,7 +131,7 @@
 
     move-result v1
 
-    iget-object v3, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v3, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     new-instance v4, Lf9/c;
 
@@ -141,7 +141,7 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->applyPaint(FFLcom/engine/Engines/Engine/Vector/Vector2;Lf9/a;I)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->applyPaint(FFLcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lf9/a;I)V
 
     return-void
 
@@ -183,9 +183,9 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object v3, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v3, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     new-instance v4, Lf9/c;
 
@@ -197,7 +197,7 @@
 
     move v2, p3
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->applyRaiseLower(FFLcom/engine/Engines/Engine/Vector/Vector2;Lf9/a;Z)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->applyRaiseLower(FFLcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lf9/a;Z)V
 
     return-void
 
@@ -236,12 +236,12 @@
     return p1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     return-object v0
 .end method
@@ -267,9 +267,9 @@
     .end annotation
 
     .line 10
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget v1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     const-string v2, ")"
 
@@ -292,7 +292,7 @@
     if-ltz p2, :cond_0
 
     .line 13
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getHeight(II)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getHeight(II)F
 
     move-result p1
 
@@ -356,9 +356,9 @@
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -386,9 +386,9 @@
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -425,9 +425,9 @@
 
     move-result v0
 
-    iget-object v1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     const-string v2, ")"
 
@@ -442,9 +442,9 @@
 
     move-result v0
 
-    iget-object v1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     const-string v5, "y ("
 
@@ -467,7 +467,7 @@
     if-ltz v0, :cond_0
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     invoke-virtual {p1}, LJAVARuntime/Point2;->getX()I
 
@@ -477,7 +477,7 @@
 
     move-result p1
 
-    invoke-virtual {v0, v1, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getHeight(II)F
+    invoke-virtual {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getHeight(II)F
 
     move-result p1
 
@@ -553,9 +553,9 @@
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -587,9 +587,9 @@
 
     invoke-virtual {v1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -621,13 +621,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layerAt(I)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layerAt(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->E()LJAVARuntime/Terrain$Layer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->E()LJAVARuntime/Terrain$Layer;
 
     move-result-object p1
 
@@ -657,9 +657,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayerIntensity(III)F
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayerIntensity(III)F
 
     move-result p1
 
@@ -669,9 +669,9 @@
 .method public getLayersCount()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layersCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->layersCount()I
 
     move-result v0
 
@@ -683,9 +683,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodLevels()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodLevels()I
 
     move-result v0
 
@@ -697,9 +697,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodMaxDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLodMaxDistance()F
 
     move-result v0
 
@@ -711,9 +711,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     return v0
 .end method
@@ -723,9 +723,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     return v0
 .end method
@@ -735,9 +735,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->width:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->width:F
 
     return v0
 .end method
@@ -763,9 +763,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getWorldY(FF)F
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getWorldY(FF)F
 
     move-result p1
 
@@ -790,11 +790,11 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getWorldY(Lcom/engine/Engines/Engine/Vector/Vector3;)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getWorldY(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
 
     move-result p1
 
@@ -822,9 +822,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->isInsideTerrain(FF)Z
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->isInsideTerrain(FF)Z
 
     move-result p1
 
@@ -843,11 +843,11 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->isInsideTerrain(Lcom/engine/Engines/Engine/Vector/Vector3;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->isInsideTerrain(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Z
 
     move-result p1
 
@@ -871,11 +871,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->nearestLayerVerticeAt(Lcom/engine/Engines/Engine/Vector/Vector3;)LJAVARuntime/Point2;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->nearestLayerVerticeAt(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LJAVARuntime/Point2;
 
     move-result-object p1
 
@@ -899,11 +899,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->nearestVerticeAt(Lcom/engine/Engines/Engine/Vector/Vector3;)LJAVARuntime/Point2;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->nearestVerticeAt(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)LJAVARuntime/Point2;
 
     move-result-object p1
 
@@ -934,9 +934,9 @@
     .end annotation
 
     .line 10
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget v1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     const-string v2, ")"
 
@@ -959,7 +959,7 @@
     if-ltz p2, :cond_0
 
     .line 13
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setHeight(IIF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setHeight(IIF)V
 
     return-void
 
@@ -1021,9 +1021,9 @@
 
     invoke-virtual {p3, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1051,9 +1051,9 @@
 
     invoke-virtual {p3, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     invoke-virtual {p3, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1093,9 +1093,9 @@
 
     move-result v0
 
-    iget-object v1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     const-string v2, ")"
 
@@ -1110,9 +1110,9 @@
 
     move-result v0
 
-    iget-object v1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     const-string v5, "y ("
 
@@ -1135,7 +1135,7 @@
     if-ltz v0, :cond_0
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     invoke-virtual {p1}, LJAVARuntime/Point2;->getX()I
 
@@ -1145,7 +1145,7 @@
 
     move-result p1
 
-    invoke-virtual {v0, v1, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setHeight(IIF)V
+    invoke-virtual {v0, v1, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setHeight(IIF)V
 
     return-void
 
@@ -1219,9 +1219,9 @@
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1253,9 +1253,9 @@
 
     invoke-virtual {v0, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1296,9 +1296,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayersResolution()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayersResolution()I
 
     move-result v0
 
@@ -1310,9 +1310,9 @@
 
     if-ge p1, v0, :cond_3
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayersResolution()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayersResolution()I
 
     move-result v0
 
@@ -1326,9 +1326,9 @@
 
     if-ltz p2, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setLayerIntensity(IIIF)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setLayerIntensity(IIIF)V
 
     return-void
 
@@ -1387,9 +1387,9 @@
 
     invoke-virtual {p3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayersResolution()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayersResolution()I
 
     move-result p1
 
@@ -1418,9 +1418,9 @@
 
     invoke-virtual {p3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object p1, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayersResolution()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getLayersResolution()I
 
     move-result p1
 
@@ -1459,9 +1459,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setLodLevels(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setLodLevels(I)V
 
     return-void
 .end method
@@ -1488,9 +1488,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setLodMaxDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->setLodMaxDistance(F)V
 
     return-void
 .end method
@@ -1515,9 +1515,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     return-void
 .end method
@@ -1544,7 +1544,7 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     const/high16 v1, 0x40800000    # 4.0f
 
@@ -1556,7 +1556,7 @@
 
     float-to-int p1, p1
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->resolution:I
 
     return-void
 .end method
@@ -1581,9 +1581,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->width:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->width:F
 
     return-void
 .end method
@@ -1642,15 +1642,15 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    iget-object v0, p0, LJAVARuntime/Terrain;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v1, 0x0
 
-    invoke-virtual {v0, p1, p2, p3, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->traceRay(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FZ)Lqa/a;
+    invoke-virtual {v0, p1, p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->traceRay(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FZ)Lqa/a;
 
     move-result-object p1
 

@@ -66,7 +66,7 @@
 
     iget-object p2, p2, LW5/b;->b:LX5/h;
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v1, "temp"
 
@@ -84,9 +84,9 @@
 
     move-result-object p1
 
-    invoke-direct {v0, v1, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
+    invoke-direct {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/Boolean;)V
 
-    invoke-interface {p2, v0}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p2, v0}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

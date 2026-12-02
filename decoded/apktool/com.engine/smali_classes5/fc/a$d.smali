@@ -15,9 +15,9 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+.field public final a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
-.field public final b:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+.field public final b:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
 .field public final c:Lxc/b;
 
@@ -51,7 +51,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Lxc/b;Ljava/util/Map;Ljava/util/Map;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -79,8 +79,8 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
             "Lxc/b;",
             "Ljava/util/Map<",
             "Ljava/lang/String;",
@@ -99,9 +99,9 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lfc/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
+    iput-object p1, p0, Lfc/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialShader;
 
-    iput-object p2, p0, Lfc/a$d;->b:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iput-object p2, p0, Lfc/a$d;->b:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
     iput-object p3, p0, Lfc/a$d;->c:Lxc/b;
 

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIRect;-><init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIRect;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iput-object p1, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRMarginBottom()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRMarginBottom()I
 
     move-result v0
 
@@ -104,9 +104,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRMarginLeft()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRMarginLeft()I
 
     move-result v0
 
@@ -120,9 +120,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRMarginRight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRMarginRight()I
 
     move-result v0
 
@@ -136,9 +136,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRMarginTop()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRMarginTop()I
 
     move-result v0
 
@@ -152,9 +152,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPaddingBottom()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPaddingBottom()I
 
     move-result v0
 
@@ -168,9 +168,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPaddingLeft()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPaddingLeft()I
 
     move-result v0
 
@@ -184,9 +184,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPaddingRight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPaddingRight()I
 
     move-result v0
 
@@ -200,9 +200,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPaddingTop()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPaddingTop()I
 
     move-result v0
 
@@ -216,9 +216,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPosition()LJAVARuntime/Point2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPosition()LJAVARuntime/Point2;
 
     move-result-object v0
 
@@ -239,9 +239,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPositionX()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPositionX()I
 
     move-result v0
 
@@ -255,9 +255,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPositionY()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRPositionY()I
 
     move-result v0
 
@@ -271,9 +271,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v0
 
@@ -291,9 +291,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v0
 
@@ -311,9 +311,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v0
 
@@ -331,9 +331,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v0
 
@@ -351,9 +351,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRSize()LJAVARuntime/Point2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRSize()LJAVARuntime/Point2;
 
     move-result-object v0
 
@@ -374,9 +374,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRSizeX()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRSizeX()I
 
     move-result v0
 
@@ -390,9 +390,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRSizeY()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getJRSizeY()I
 
     move-result v0
 
@@ -404,9 +404,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->isAutoSH()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->isAutoSH()Z
 
     move-result v0
 
@@ -418,9 +418,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->isAutoSW()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->isAutoSW()Z
 
     move-result v0
 
@@ -449,9 +449,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setAutoSH(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setAutoSH(Z)V
 
     return-void
 .end method
@@ -478,9 +478,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setAutoSW(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setAutoSW(Z)V
 
     return-void
 .end method
@@ -507,9 +507,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRMarginBottom(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRMarginBottom(I)V
 
     return-void
 .end method
@@ -536,9 +536,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRMarginLeft(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRMarginLeft(I)V
 
     return-void
 .end method
@@ -565,9 +565,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRMarginRight(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRMarginRight(I)V
 
     return-void
 .end method
@@ -594,9 +594,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRMarginTop(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRMarginTop(I)V
 
     return-void
 .end method
@@ -623,9 +623,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPaddingBottom(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPaddingBottom(I)V
 
     return-void
 .end method
@@ -652,9 +652,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPaddingLeft(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPaddingLeft(I)V
 
     return-void
 .end method
@@ -681,9 +681,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPaddingRight(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPaddingRight(I)V
 
     return-void
 .end method
@@ -710,9 +710,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPaddingTop(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPaddingTop(I)V
 
     return-void
 .end method
@@ -739,9 +739,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPosition(II)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPosition(II)V
 
     return-void
 .end method
@@ -768,9 +768,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPositionX(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPositionX(I)V
 
     return-void
 .end method
@@ -797,9 +797,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPositionY(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRPositionY(I)V
 
     return-void
 .end method
@@ -826,9 +826,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRSize(II)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRSize(II)V
 
     return-void
 .end method
@@ -855,9 +855,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRSizeX(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRSizeX(I)V
 
     return-void
 .end method
@@ -884,9 +884,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LJAVARuntime/UIRect;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRSizeY(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->setJRSizeY(I)V
 
     return-void
 .end method

@@ -17,13 +17,13 @@
 
     new-instance v0, Llc/d;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitLightMapBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitLightMapBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitLightMapBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitLightMapBinder;-><init>()V
 
     const-string v2, "Lit/LightMap"
 
-    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
+    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
 
     const/4 v1, 0x1
 
@@ -175,13 +175,13 @@
 
     new-instance v0, Llc/d;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder;-><init>()V
 
     const-string v2, "Lit/PBR"
 
-    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
+    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
 
     const/4 v1, 0x1
 
@@ -373,13 +373,13 @@
 
     new-instance v0, Llc/d;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRRefractiveBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRRefractiveBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRRefractiveBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRRefractiveBinder;-><init>()V
 
     const-string v2, "Lit/Refractive"
 
-    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
+    invoke-direct {v0, v2, v1}, Llc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
 
     const/4 v1, 0x1
 

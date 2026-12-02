@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 1
 
     const/4 v0, 0x0
@@ -62,7 +62,7 @@
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -75,7 +75,7 @@
 
     if-eqz p1, :cond_0
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     if-ltz p1, :cond_0
 
@@ -93,9 +93,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->D(Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->D(Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;)V
 
     :cond_0
     return-void

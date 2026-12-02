@@ -17,9 +17,9 @@
 # instance fields
 .field public final a:LTb/g$a;
 
-.field public final b:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-.field public final c:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public d:I
 
@@ -31,7 +31,7 @@
 
 
 # direct methods
-.method public constructor <init>(LTb/g$a;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public constructor <init>(LTb/g$a;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -66,15 +66,15 @@
     iput-object v0, p0, LTb/g$e;->a:LTb/g$a;
 
     .line 4
-    iput-object p2, p0, LTb/g$e;->b:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p2, p0, LTb/g$e;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 5
-    iput-object p3, p0, LTb/g$e;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p3, p0, LTb/g$e;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -104,31 +104,31 @@
     .line 8
     new-instance v0, LTb/g$a;
 
-    invoke-direct {v0, p1}, LTb/g$a;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v0, p1}, LTb/g$a;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     iput-object v0, p0, LTb/g$e;->a:LTb/g$a;
 
     .line 9
-    iput-object p2, p0, LTb/g$e;->b:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p2, p0, LTb/g$e;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     .line 10
-    iput-object p3, p0, LTb/g$e;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p3, p0, LTb/g$e;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
 
-.method public static synthetic a(LTb/g$e;)Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public static synthetic a(LTb/g$e;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 0
 
-    iget-object p0, p0, LTb/g$e;->b:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p0, p0, LTb/g$e;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-object p0
 .end method
 
-.method public static synthetic b(LTb/g$e;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public static synthetic b(LTb/g$e;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 0
 
-    iget-object p0, p0, LTb/g$e;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p0, p0, LTb/g$e;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p0
 .end method

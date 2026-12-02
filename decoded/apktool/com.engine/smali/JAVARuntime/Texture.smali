@@ -44,7 +44,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 8
     new-instance v0, LGb/n;
@@ -75,38 +75,38 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 16
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 17
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     const/4 v1, 0x1
 
     .line 18
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
     const/4 v1, 0x0
 
     .line 19
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     .line 20
     invoke-virtual {p3}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p3
 
-    invoke-static {p3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-static {p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object p3
 
-    invoke-virtual {v0, p3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v0, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     .line 21
     new-instance p3, LGb/n;
 
-    invoke-direct {p3, p1, p2, v0}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {p3, p1, p2, v0}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     iput-object p3, p0, LJAVARuntime/Texture;->instance:LGb/p;
 
@@ -132,7 +132,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 10
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 11
     new-instance v0, LGb/n;
@@ -165,36 +165,36 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 23
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 24
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     .line 25
-    iput-boolean p3, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean p3, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
     const/4 p3, 0x0
 
     .line 26
-    iput-boolean p3, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean p3, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     .line 27
     invoke-virtual {p4}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p3
 
-    invoke-static {p3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-static {p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object p3
 
-    invoke-virtual {v0, p3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v0, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     .line 28
     new-instance p3, LGb/n;
 
-    invoke-direct {p3, p1, p2, v0}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {p3, p1, p2, v0}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     iput-object p3, p0, LJAVARuntime/Texture;->instance:LGb/p;
 
@@ -222,7 +222,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 13
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 14
     new-instance v0, LGb/n;
@@ -257,34 +257,34 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 30
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 31
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     .line 32
-    iput-boolean p3, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean p3, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
     .line 33
-    iput-boolean p4, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean p4, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     .line 34
     invoke-virtual {p5}, Ljava/lang/Object;->toString()Ljava/lang/String;
 
     move-result-object p3
 
-    invoke-static {p3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
+    invoke-static {p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;
 
     move-result-object p3
 
-    invoke-virtual {v0, p3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v0, p3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$b;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     .line 35
     new-instance p3, LGb/n;
 
-    invoke-direct {p3, p1, p2, v0}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {p3, p1, p2, v0}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     iput-object p3, p0, LJAVARuntime/Texture;->instance:LGb/p;
 
@@ -309,7 +309,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/Texture;->instance:LGb/p;
@@ -335,12 +335,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/Texture/Data/a$a;)LJAVARuntime/Texture$ExportFormat;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;)LJAVARuntime/Texture$ExportFormat;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -363,7 +363,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/Texture$ExportFormat;)Lcom/engine/Engines/Engine/Texture/Data/a$a;
+.method private static ENUMCONVERT(LJAVARuntime/Texture$ExportFormat;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -379,7 +379,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Texture/Data/a$a;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/Texture/Data/a$a;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;
 
     move-result-object p0
 
@@ -685,9 +685,9 @@
 
     invoke-direct {v9, p0, v8}, LGb/n;-><init>(II)V
 
-    new-instance v10, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v10, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v10}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v10}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     mul-int v1, p0, v8
 
@@ -727,9 +727,9 @@
 
     aget v3, v11, v3
 
-    invoke-virtual {v10, v3}, Lcom/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v10, v3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v9, v1, v2, v10}, LGb/p;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v9, v1, v2, v10}, LGb/p;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v2, v2, 0x1
 
@@ -825,11 +825,11 @@
 
     new-instance v0, LJAVARuntime/Texture;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     sget-object v2, Lcom/google/android/filament/TextureSampler$g;->CLAMP_TO_EDGE:Lcom/google/android/filament/TextureSampler$g;
 
-    invoke-direct {v1, p0, p1, v2}, Lcom/engine/Engines/Engine/Texture/DepthTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
+    invoke-direct {v1, p0, p1, v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;-><init>(IILcom/google/android/filament/TextureSampler$g;)V
 
     invoke-direct {v0, v1}, LJAVARuntime/Texture;-><init>(LGb/p;)V
 
@@ -965,11 +965,11 @@
 
     invoke-direct {v1, p1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p3}, LJAVARuntime/Texture;->ENUMCONVERT(LJAVARuntime/Texture$ExportFormat;)Lcom/engine/Engines/Engine/Texture/Data/a$a;
+    invoke-static {p3}, LJAVARuntime/Texture;->ENUMCONVERT(LJAVARuntime/Texture$ExportFormat;)Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;
 
     move-result-object p1
 
-    invoke-virtual {v0, v1, p2, p1}, LGb/p;->u(Ljava/io/File;ILcom/engine/Engines/Engine/Texture/Data/a$a;)V
+    invoke-virtual {v0, v1, p2, p1}, LGb/p;->u(Ljava/io/File;ILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$a;)V
 
     return-void
 .end method
@@ -1013,7 +1013,7 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual/range {v0 .. v5}, LGb/p;->L(IIIILcom/engine/Engines/Engine/Texture/Data/a$b;)V
+    invoke-virtual/range {v0 .. v5}, LGb/p;->L(IIIILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;)V
 
     return-void
 
@@ -1087,13 +1087,13 @@
     .line 2
     iget-object v0, p0, LJAVARuntime/Texture;->instance:LGb/p;
 
-    iget-object p3, p3, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p3, p3, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2, p3}, LGb/p;->w(IILcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1, p2, p3}, LGb/p;->w(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -1379,11 +1379,11 @@
     .line 1
     iget-object v0, p0, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1, p2}, LGb/p;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1, p2}, LGb/p;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -1422,11 +1422,11 @@
 
     float-to-int p1, p1
 
-    invoke-virtual {v0, v1, p1}, LGb/p;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, v1, p1}, LGb/p;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -1824,9 +1824,9 @@
     .line 1
     iget-object v0, p0, LJAVARuntime/Texture;->instance:LGb/p;
 
-    iget-object p3, p3, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p3, p3, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2, p3}, LGb/p;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1, p2, p3}, LGb/p;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -2082,9 +2082,9 @@
     .line 1
     iget-object v0, p0, LJAVARuntime/Texture;->instance:LGb/p;
 
-    iget-object p3, p3, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p3, p3, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2, p3}, LGb/p;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1, p2, p3}, LGb/p;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -2124,9 +2124,9 @@
 
     float-to-int p1, p1
 
-    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, v1, p1, p2}, LGb/p;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v1, p1, p2}, LGb/p;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method

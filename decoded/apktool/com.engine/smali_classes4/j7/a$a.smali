@@ -1,5 +1,5 @@
 .class public Lj7/a$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -62,11 +62,11 @@
 
     iget-object p1, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {p1}, Lj7/a;->o1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {p1}, Lj7/a;->o1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
 
     move-result-object p1
 
@@ -84,11 +84,11 @@
 
     iget-object p1, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {p1}, Lj7/a;->o1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {p1}, Lj7/a;->o1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object p1
 
-    invoke-virtual {p1, v2}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
 
     move p1, v0
 
@@ -100,11 +100,11 @@
     :goto_0
     iget-object v4, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {v4}, Lj7/a;->p1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {v4}, Lj7/a;->p1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
 
     move-result-object v4
 
@@ -116,22 +116,22 @@
 
     iget-object p1, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {p1}, Lj7/a;->p1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {p1}, Lj7/a;->p1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object p1
 
-    invoke-virtual {p1, v2}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
 
     move p1, v0
 
     :cond_1
     iget-object v4, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {v4}, Lj7/a;->q1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {v4}, Lj7/a;->q1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
 
     move-result-object v4
 
@@ -143,32 +143,32 @@
 
     iget-object p1, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {p1}, Lj7/a;->q1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {p1}, Lj7/a;->q1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object p1
 
-    invoke-virtual {p1, v2}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
 
     move p1, v0
 
     :cond_2
     iget-object v1, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {v1}, Lj7/a;->q1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {v1}, Lj7/a;->q1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
 
     move-result-object v1
 
     iget-object v2, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {v2}, Lj7/a;->p1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {v2}, Lj7/a;->p1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->getText()Ljava/lang/String;
 
     move-result-object v2
 
@@ -180,13 +180,13 @@
 
     iget-object p1, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-static {p1}, Lj7/a;->q1(Lj7/a;)Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
+    invoke-static {p1}, Lj7/a;->q1(Lj7/a;)Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;
 
     move-result-object p1
 
     const-string v1, "confirm password is incorrect"
 
-    invoke-virtual {p1, v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/PasswordEditText/PasswordEditText;->setError(Ljava/lang/CharSequence;)V
 
     move p1, v0
 
@@ -228,7 +228,7 @@
 
     iget-object p1, p0, Lj7/a$a;->b:Lj7/a;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :cond_5
     :goto_1

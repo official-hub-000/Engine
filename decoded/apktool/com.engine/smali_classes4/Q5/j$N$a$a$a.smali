@@ -45,7 +45,7 @@
 .method public run()V
     .locals 5
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/x;->c()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->c()V
 
     iget-object v0, p0, LQ5/j$N$a$a$a;->b:LQ5/j$N$a$a;
 
@@ -94,7 +94,7 @@
 
     iget-object v3, v3, LQ5/j$N;->a:Landroid/content/Context;
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 

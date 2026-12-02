@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Material/Material;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 .field public final b:Lmc/e;
 
@@ -23,7 +23,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Material/Material;Lmc/e;J)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Lmc/e;J)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -40,7 +40,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Le7/v$f;->a:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p1, p0, Le7/v$f;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     iput-object p2, p0, Le7/v$f;->b:Lmc/e;
 

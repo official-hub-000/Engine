@@ -189,13 +189,13 @@
 
     invoke-static {v0, v3}, Lcd/b;->T(Ljava/lang/String;[Lcd/c;)Ljava/lang/String;
 
-    new-instance v0, Lcom/engine/Core/Components/JCompiler/ExportedJavaTXT;
+    new-instance v0, Lcom/itsmagic/engine/Core/Components/JCompiler/ExportedJavaTXT;
 
     invoke-virtual {v2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-direct {v0, v2}, Lcom/engine/Core/Components/JCompiler/ExportedJavaTXT;-><init>(Ljava/lang/String;)V
+    invoke-direct {v0, v2}, Lcom/itsmagic/engine/Core/Components/JCompiler/ExportedJavaTXT;-><init>(Ljava/lang/String;)V
 
     invoke-virtual {p1}, Ljava/io/File;->getAbsolutePath()Ljava/lang/String;
 

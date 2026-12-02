@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/World/a$k;
+.implements Lcom/itsmagic/engine/Engines/Engine/World/a$k;
 
 
 # annotations
@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public onFailed()Lcom/engine/Engines/Engine/World/World;
+.method public onFailed()Lcom/itsmagic/engine/Engines/Engine/World/World;
     .locals 3
 
     const-string v0, "Failed to load apk first world."
@@ -73,7 +73,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v2, v1}, Lcom/engine/Engines/Engine/World/a;->H(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/World/a;->H(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
 
     const/4 v0, 0x0
 

@@ -34,9 +34,9 @@
 
     iget v1, p0, Ly6/N;->c:I
 
-    check-cast p1, Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;
 
-    invoke-static {v0, v1, p1}, Ly6/T;->k(Ljava/lang/String;ILcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;)Z
+    invoke-static {v0, v1, p1}, Ly6/T;->k(Ljava/lang/String;ILcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;)Z
 
     move-result p1
 

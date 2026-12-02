@@ -161,14 +161,14 @@
     return-void
 .end method
 
-.method public c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.method public c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
     .locals 1
 
     iget-object v0, p0, LM9/a;->b:LO9/f;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, LO9/f;->c()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {v0}, LO9/f;->c()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object v0
 

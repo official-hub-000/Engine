@@ -165,9 +165,9 @@
 
     check-cast v2, Landroid/widget/TextView;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CODE:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CODE:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -183,9 +183,9 @@
 
     iput-object v2, p0, Lm7/a;->f:Landroid/widget/EditText;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CONFIRM_CODE_WARNING:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CONFIRM_CODE_WARNING:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -235,7 +235,7 @@
 
     invoke-direct {v1, p0}, Lm7/a$b;-><init>(Lm7/a;)V
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Utils/p$f;->a(Lcom/engine/Activities/Editor/Utils/p$f$k;)V
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$f;->a(Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$k;)V
 
     return-object v0
 .end method
@@ -291,7 +291,7 @@
 
     invoke-direct {v1, p0, p1}, Lm7/a$d;-><init>(Lm7/a;Ll7/b;)V
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Utils/p$f;->b(Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/p$f$j;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$f;->b(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$j;)V
 
     goto :goto_0
 
@@ -333,9 +333,9 @@
 
     iget-object v1, p0, Lm7/a;->b:Landroid/widget/TextView;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EMAIL_RESEND_CODE_AFTER:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EMAIL_RESEND_CODE_AFTER:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -363,9 +363,9 @@
     :cond_0
     new-instance v1, Landroid/text/SpannableString;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EMAIL_RESEND_CODE:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->EMAIL_RESEND_CODE:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -475,7 +475,7 @@
 
     invoke-direct {v0, p0}, Lm7/a$c;-><init>(Lm7/a;)V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/p$f;->c(Lcom/engine/Activities/Editor/Utils/p$f$j;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$f;->c(Lcom/itsmagic/engine/Activities/Editor/Utils/p$f$j;)V
 
     return-void
 .end method

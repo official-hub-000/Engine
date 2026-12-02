@@ -1,5 +1,5 @@
 .class public Lx4/b;
-.super Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 .source "SourceFile"
 
 
@@ -14,7 +14,7 @@
 
     const-string v0, "CloudSync"
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -47,13 +47,13 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->A()Lcom/engine/Activities/Editor/Extensions/CloudSync/a;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->A()Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;
 
     move-result-object v1
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/CloudSync/a;->y()Lcom/engine/Activities/Editor/Extensions/CloudSync/Settings;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;->y()Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/Settings;
 
     move-result-object v2
 
@@ -61,7 +61,7 @@
 
     invoke-direct {v3, p0}, Lx4/b$a;-><init>(Lx4/b;)V
 
-    invoke-virtual {v2, v1, p1, v3}, Lcom/engine/Activities/Editor/Extensions/CloudSync/Settings;->a(Lcom/engine/Activities/Editor/Extensions/CloudSync/a;Landroid/content/Context;LCb/a;)Ljava/util/List;
+    invoke-virtual {v2, v1, p1, v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/Settings;->a(Lcom/itsmagic/engine/Activities/Editor/Extensions/CloudSync/a;Landroid/content/Context;LCb/a;)Ljava/util/List;
 
     move-result-object p1
 

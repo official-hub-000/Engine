@@ -45,7 +45,7 @@
 
     invoke-direct {v0}, Lz4/c$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     return-void
 .end method
@@ -237,7 +237,7 @@
     :goto_3
     if-eqz v3, :cond_7
 
-    invoke-virtual {p0}, Lz4/b;->c()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {p0}, Lz4/b;->c()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v0
 
@@ -251,11 +251,11 @@
 
     if-eqz v0, :cond_5
 
-    invoke-virtual {p0}, Lz4/b;->c()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {p0}, Lz4/b;->c()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->o0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->o0()Z
 
     move-result v0
 
@@ -280,7 +280,7 @@
 
     if-eqz v0, :cond_7
 
-    invoke-virtual {p0}, Lz4/b;->c()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {p0}, Lz4/b;->c()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v0
 
@@ -288,7 +288,7 @@
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->r0(LCc/h;)Z
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->r0(LCc/h;)Z
 
     move-result v0
 
@@ -326,11 +326,11 @@
 
     new-instance v1, Lz4/b;
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v2
 
-    iget-object v2, v2, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->shortcut_saveProject:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->shortcut_saveProject:Ljava/lang/String;
 
     invoke-static {v2}, Lz4/b;->a(Ljava/lang/String;)[Ljava/lang/String;
 
@@ -350,11 +350,11 @@
 
     new-instance v1, Lz4/b;
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v2
 
-    iget-object v2, v2, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->shortcut_focusCamera:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->shortcut_focusCamera:Ljava/lang/String;
 
     invoke-static {v2}, Lz4/b;->a(Ljava/lang/String;)[Ljava/lang/String;
 

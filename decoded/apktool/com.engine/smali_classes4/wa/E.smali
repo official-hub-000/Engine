@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Z
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -28,7 +28,7 @@
     return p0
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/NoCode/NoCodeData;Ljava/lang/String;Ljava/lang/String;)Z
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;Ljava/lang/String;Ljava/lang/String;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,14 +48,14 @@
     return p0
 .end method
 
-.method public static c()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+.method public static c()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
     .locals 6
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;-><init>()V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->I()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->I()V
 
     new-instance v1, LUa/a;
 
@@ -65,9 +65,9 @@
 
     const/high16 v3, 0x43340000    # 180.0f
 
-    invoke-virtual {v1, v2, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->q0(FF)V
+    invoke-virtual {v1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->q0(FF)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->g(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->g(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;)V
 
     new-instance v2, LNa/x;
 
@@ -75,7 +75,7 @@
 
     const/high16 v4, 0x43be0000    # 380.0f
 
-    invoke-virtual {v2, v4, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->q0(FF)V
+    invoke-virtual {v2, v4, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->q0(FF)V
 
     const/4 v3, 0x0
 
@@ -83,29 +83,29 @@
 
     const/4 v5, 0x0
 
-    invoke-static {v5, v3, v4, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;->k(IFFF)Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;
+    invoke-static {v5, v3, v4, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;->k(IFFF)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;
 
     move-result-object v3
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->s0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeInputDefault;)V
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->g(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;)V
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->g(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;)V
 
-    iget-object v3, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->branchConnections:Ljava/util/List;
+    iget-object v3, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->branchConnections:Ljava/util/List;
 
-    new-instance v4, Lcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
 
     move-result-object v1
 
     const/4 v5, -0x1
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
 
     move-result-object v2
 
-    invoke-direct {v4, v1, v5, v2, v5}, Lcom/engine/Engines/Engine/NoCode/NoCodeBranchConnection;-><init>(Ljava/lang/String;ILjava/lang/String;I)V
+    invoke-direct {v4, v1, v5, v2, v5}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeBranchConnection;-><init>(Ljava/lang/String;ILjava/lang/String;I)V
 
     invoke-interface {v3, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -148,7 +148,7 @@
     return-object p0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

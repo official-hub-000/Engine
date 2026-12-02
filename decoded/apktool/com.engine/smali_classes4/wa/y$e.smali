@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Lwa/y$i<",
-        "Lcom/engine/Engines/Engine/Color/ColorINT;",
+        "Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;",
         ">;"
     }
 .end annotation
@@ -48,14 +48,14 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p0, p1}, Lwa/y$e;->b(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p0, p1}, Lwa/y$e;->b(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -66,7 +66,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->i0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->i0()V
 
     return-void
 .end method

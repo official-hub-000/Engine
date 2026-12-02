@@ -55,13 +55,13 @@
 
     iget-object v0, p0, LRc/l$a$a$a;->a:LRc/l$a$a;
 
-    iget-object v0, v0, LRc/l$a$a;->d:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, v0, LRc/l$a$a;->d:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     move-result-object v0
 
-    sget-object v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     if-eq v0, v1, :cond_0
 

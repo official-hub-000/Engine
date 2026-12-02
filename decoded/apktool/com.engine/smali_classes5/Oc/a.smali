@@ -1,5 +1,5 @@
 .class public abstract LOc/a;
-.super Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;
+.super Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;
 .source "SourceFile"
 
 
@@ -8,11 +8,11 @@
 
 .field public final D:Ljava/lang/String;
 
-.field public final E:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+.field public final E:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -27,23 +27,23 @@
         }
     .end annotation
 
-    invoke-direct {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;-><init>()V
 
     iput-object p1, p0, LOc/a;->C:Ljava/lang/String;
 
     iput-object p2, p0, LOc/a;->D:Ljava/lang/String;
 
-    iput-object p3, p0, LOc/a;->E:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iput-object p3, p0, LOc/a;->E:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final A0()Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+.method public final A0()Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
     .locals 1
 
-    iget-object v0, p0, LOc/a;->E:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iget-object v0, p0, LOc/a;->E:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
     return-object v0
 .end method
@@ -56,7 +56,7 @@
 
     invoke-static {p0}, LQc/c;->v(LOc/a;)V
 
-    invoke-super {p0}, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->destroy()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->destroy()V
 
     return-void
 .end method

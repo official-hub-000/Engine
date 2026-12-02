@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lg9/f;->A(Ljava/lang/Class;Ljava/lang/Object;Landroid/content/Context;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZLg9/p;)Ljava/util/List;
+    value = Lg9/f;->A(Ljava/lang/Class;Ljava/lang/Object;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZLg9/p;)Ljava/util/List;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -30,11 +30,11 @@
 
 .field public final synthetic f:Ljava/lang/Class;
 
-.field public final synthetic g:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 
 # direct methods
-.method public constructor <init>(Ljava/lang/Class;Ljava/util/List;Lg9/p;Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Class;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public constructor <init>(Ljava/lang/Class;Ljava/util/List;Lg9/p;Ljava/lang/reflect/Field;Ljava/lang/Object;Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -75,7 +75,7 @@
 
     iput-object p6, p0, Lg9/f$D;->f:Ljava/lang/Class;
 
-    iput-object p7, p0, Lg9/f$D;->g:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p7, p0, Lg9/f$D;->g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -181,9 +181,9 @@
     :try_start_0
     new-instance p2, Lg9/q;
 
-    iget-object v3, p0, Lg9/f$D;->g:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v3, p0, Lg9/f$D;->g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {p2, v3}, Lg9/q;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {p2, v3}, Lg9/q;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-static {}, Lg9/g;->a()[Lg9/h;
 

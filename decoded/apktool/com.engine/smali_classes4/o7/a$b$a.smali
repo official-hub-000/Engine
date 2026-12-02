@@ -1,11 +1,11 @@
 .class public Lo7/a$b$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lo7/a$b;->a(Lcom/engine/Activities/Editor/Utils/D;)V
+    value = Lo7/a$b;->a(Lcom/itsmagic/engine/Activities/Editor/Utils/D;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -17,13 +17,13 @@
 # instance fields
 .field public final synthetic b:Lo7/a;
 
-.field public final synthetic c:Lcom/engine/Activities/Editor/Utils/D;
+.field public final synthetic c:Lcom/itsmagic/engine/Activities/Editor/Utils/D;
 
 .field public final synthetic d:Lo7/a$b;
 
 
 # direct methods
-.method public constructor <init>(Lo7/a$b;Lo7/a;Lcom/engine/Activities/Editor/Utils/D;)V
+.method public constructor <init>(Lo7/a$b;Lo7/a;Lcom/itsmagic/engine/Activities/Editor/Utils/D;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -42,9 +42,9 @@
 
     iput-object p2, p0, Lo7/a$b$a;->b:Lo7/a;
 
-    iput-object p3, p0, Lo7/a$b$a;->c:Lcom/engine/Activities/Editor/Utils/D;
+    iput-object p3, p0, Lo7/a$b$a;->c:Lcom/itsmagic/engine/Activities/Editor/Utils/D;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -65,11 +65,11 @@
     :try_start_0
     iget-object p1, p0, Lo7/a$b$a;->b:Lo7/a;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
-    iget-object p1, p0, Lo7/a$b$a;->c:Lcom/engine/Activities/Editor/Utils/D;
+    iget-object p1, p0, Lo7/a$b$a;->c:Lcom/itsmagic/engine/Activities/Editor/Utils/D;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

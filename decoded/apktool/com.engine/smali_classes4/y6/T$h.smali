@@ -69,11 +69,11 @@
 
     iget-object v0, p0, Ly6/T$h;->a:LCa/b$c;
 
-    invoke-virtual {v0}, LCa/b$c;->a()Lcom/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;
+    invoke-virtual {v0}, LCa/b$c;->a()Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Actions/Component/Reflection/ComponentMethodNode;
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Ly6/T;->q(Ly6/T;Lcom/engine/Engines/Engine/NoCode/NoCodeNode;)V
+    invoke-static {p1, v0}, Ly6/T;->q(Ly6/T;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;)V
 
     return-void
 .end method

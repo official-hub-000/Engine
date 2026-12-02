@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIAlignment;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIAlignment;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iput-object p1, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isBottomCenterEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isBottomCenterEnabled()Z
 
     move-result v0
 
@@ -104,9 +104,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isBottomLeftEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isBottomLeftEnabled()Z
 
     move-result v0
 
@@ -120,9 +120,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isBottomRightEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isBottomRightEnabled()Z
 
     move-result v0
 
@@ -136,9 +136,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isCenterEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isCenterEnabled()Z
 
     move-result v0
 
@@ -152,9 +152,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isCenterLeftEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isCenterLeftEnabled()Z
 
     move-result v0
 
@@ -168,9 +168,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isCenterRightEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isCenterRightEnabled()Z
 
     move-result v0
 
@@ -184,9 +184,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isTopCenterEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isTopCenterEnabled()Z
 
     move-result v0
 
@@ -200,9 +200,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isTopLeftEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isTopLeftEnabled()Z
 
     move-result v0
 
@@ -216,9 +216,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isTopRightEnabled()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->isTopRightEnabled()Z
 
     move-result v0
 
@@ -247,9 +247,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomCenterEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomCenterEnabled(Z)V
 
     return-void
 .end method
@@ -276,9 +276,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomLeftEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomLeftEnabled(Z)V
 
     return-void
 .end method
@@ -305,9 +305,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomRightEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setBottomRightEnabled(Z)V
 
     return-void
 .end method
@@ -334,9 +334,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterEnabled(Z)V
 
     return-void
 .end method
@@ -363,9 +363,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterLeftEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterLeftEnabled(Z)V
 
     return-void
 .end method
@@ -392,9 +392,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterRightEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setCenterRightEnabled(Z)V
 
     return-void
 .end method
@@ -421,9 +421,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopCenterEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopCenterEnabled(Z)V
 
     return-void
 .end method
@@ -450,9 +450,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopLeftEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopLeftEnabled(Z)V
 
     return-void
 .end method
@@ -479,9 +479,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
+    iget-object v0, p0, LJAVARuntime/UIAlignment;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopRightEnabled(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAlignment;->setTopRightEnabled(Z)V
 
     return-void
 .end method

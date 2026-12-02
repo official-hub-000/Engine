@@ -1,5 +1,5 @@
 .class public Le4/a$b$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -38,7 +38,7 @@
 
     iput-object p2, p0, Le4/a$b$a;->b:Le4/b;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -74,9 +74,9 @@
 
     iget-object v1, p0, Le4/a$b$a;->b:Le4/b;
 
-    iget-object v1, v1, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v1, v1, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-boolean v1, v1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
+    iget-boolean v1, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
 
     if-eqz v1, :cond_0
 

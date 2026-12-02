@@ -34,9 +34,9 @@
 
     iget-object v1, p0, Lt6/h;->c:Ljava/lang/String;
 
-    check-cast p1, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    invoke-static {v0, v1, p1}, Lt6/f$p;->m(Lt6/f$p;Ljava/lang/String;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
+    invoke-static {v0, v1, p1}, Lt6/f$p;->m(Lt6/f$p;Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
 
     move-result p1
 

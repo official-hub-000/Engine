@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract fillAudio(Lcom/engine/Engines/Native/Base/NativeShortBuffer;IF)LOc/e$b;
+.method public abstract fillAudio(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;IF)LOc/e$b;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

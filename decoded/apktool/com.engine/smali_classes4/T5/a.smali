@@ -1,5 +1,5 @@
 .class public LT5/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -36,11 +36,11 @@
 
 .field public f0:LI4/f;
 
-.field public final g0:Lcom/engine/Engines/Engine/ObjectOriented/Components/a$h;
+.field public final g0:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/a$h;
 
-.field public final h0:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;
+.field public final h0:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;
 
-.field public final i0:Lcom/engine/Engines/Engine/World/World$d;
+.field public final i0:Lcom/itsmagic/engine/Engines/Engine/World/World$d;
 
 
 # direct methods
@@ -55,7 +55,7 @@
 
     invoke-direct {v0}, LT5/a$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel$k;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->a(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel$k;)V
 
     new-instance v0, LI4/f;
 
@@ -76,9 +76,9 @@
     .locals 3
 
     .line 8
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GAME:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->GAME:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -86,7 +86,7 @@
 
     const/4 v2, 0x0
 
-    invoke-direct {p0, v2, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
 
     .line 9
     new-instance v0, LT5/a$c;
@@ -112,26 +112,26 @@
 
     invoke-direct {v0, p0}, LT5/a$g;-><init>(LT5/a;)V
 
-    iput-object v0, p0, LT5/a;->g0:Lcom/engine/Engines/Engine/ObjectOriented/Components/a$h;
+    iput-object v0, p0, LT5/a;->g0:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/a$h;
 
     .line 13
     new-instance v0, LT5/a$h;
 
     invoke-direct {v0, p0}, LT5/a$h;-><init>(LT5/a;)V
 
-    iput-object v0, p0, LT5/a;->h0:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;
+    iput-object v0, p0, LT5/a;->h0:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;
 
     .line 14
     new-instance v0, LT5/a$i;
 
     invoke-direct {v0, p0}, LT5/a$i;-><init>(LT5/a;)V
 
-    iput-object v0, p0, LT5/a;->i0:Lcom/engine/Engines/Engine/World/World$d;
+    iput-object v0, p0, LT5/a;->i0:Lcom/itsmagic/engine/Engines/Engine/World/World$d;
 
     const/4 v0, 0x0
 
     .line 15
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Y0(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->Y0(Z)V
 
     .line 16
     new-instance v0, LT5/a$d;
@@ -155,7 +155,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Lb9/a;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Lb9/a;)V
 
     .line 2
     new-instance p1, LT5/a$c;
@@ -181,21 +181,21 @@
 
     invoke-direct {p1, p0}, LT5/a$g;-><init>(LT5/a;)V
 
-    iput-object p1, p0, LT5/a;->g0:Lcom/engine/Engines/Engine/ObjectOriented/Components/a$h;
+    iput-object p1, p0, LT5/a;->g0:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/a$h;
 
     .line 6
     new-instance p1, LT5/a$h;
 
     invoke-direct {p1, p0}, LT5/a$h;-><init>(LT5/a;)V
 
-    iput-object p1, p0, LT5/a;->h0:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;
+    iput-object p1, p0, LT5/a;->h0:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;
 
     .line 7
     new-instance p1, LT5/a$i;
 
     invoke-direct {p1, p0}, LT5/a$i;-><init>(LT5/a;)V
 
-    iput-object p1, p0, LT5/a;->i0:Lcom/engine/Engines/Engine/World/World$d;
+    iput-object p1, p0, LT5/a;->i0:Lcom/itsmagic/engine/Engines/Engine/World/World$d;
 
     return-void
 .end method
@@ -240,10 +240,10 @@
     return p0
 .end method
 
-.method public static synthetic r1(LT5/a;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public static synthetic r1(LT5/a;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, LT5/a;->t1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p0, p1}, LT5/a;->t1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method
@@ -253,7 +253,7 @@
 .method public A0()Landroid/view/View;
     .locals 3
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c00c2
 
@@ -320,7 +320,7 @@
 .method public J0()V
     .locals 1
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->J0()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->J0()V
 
     iget-object v0, p0, LT5/a;->d0:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -353,7 +353,7 @@
 .method public j1()V
     .locals 2
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j1()V
 
     sget-object v0, Ls8/b;->j:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -397,7 +397,7 @@
     return-void
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 1
 
     new-instance v0, LT5/a;
@@ -427,7 +427,7 @@
     return-void
 .end method
 
-.method public final t1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public final t1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -438,19 +438,19 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->l:Lrb/g;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->l:Lrb/g;
 
     iget-object v1, p0, LT5/a;->f0:LI4/f;
 
     invoke-virtual {v0, v1}, Lrb/g;->v(LI4/f;)V
 
-    iget-object v0, p0, LT5/a;->g0:Lcom/engine/Engines/Engine/ObjectOriented/Components/a$h;
+    iget-object v0, p0, LT5/a;->g0:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/a$h;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->F0(Lcom/engine/Engines/Engine/ObjectOriented/Components/a$h;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->F0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/a$h;)V
 
-    iget-object v0, p0, LT5/a;->h0:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;
+    iget-object v0, p0, LT5/a;->h0:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->E0(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->E0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$d;)V
 
     return-void
 .end method
@@ -468,13 +468,13 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->c(Landroid/content/Context;)Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->c(Landroid/content/Context;)Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object v2, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object v2, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     if-eqz v2, :cond_0
 
@@ -488,7 +488,7 @@
 
     if-nez v2, :cond_0
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
     new-instance v1, LT5/a$f;
 
@@ -496,7 +496,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v2, v1}, Lcom/engine/Engines/Engine/World/a;->H(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/World/a;->H(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
 
     goto :goto_0
 
@@ -534,11 +534,11 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-eqz v0, :cond_0
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->O()LI4/f;
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->O()LI4/f;
 
     move-result-object v0
 
@@ -546,11 +546,11 @@
 
     iput-boolean p1, p0, LT5/a;->e0:Z
 
-    sget-object p1, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    iget-object v0, p0, LT5/a;->i0:Lcom/engine/Engines/Engine/World/World$d;
+    iget-object v0, p0, LT5/a;->i0:Lcom/itsmagic/engine/Engines/Engine/World/World$d;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/World/World;->l(Lcom/engine/Engines/Engine/World/World$d;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/World/World;->l(Lcom/itsmagic/engine/Engines/Engine/World/World$d;)V
 
     :cond_0
     return-void
@@ -571,7 +571,7 @@
 
     invoke-virtual {p0, p1}, LT5/a;->v1(Z)V
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->f1(Z)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->f1(Z)V
 
     return-void
 .end method
@@ -587,13 +587,13 @@
         }
     .end annotation
 
-    iget-object p1, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->x:LC4/e;
+    iget-object p1, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->x:LC4/e;
 
     invoke-interface {p1}, LC4/e;->g()Z
 
     move-result p1
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
 
     move-result v0
 
@@ -631,20 +631,20 @@
 
     invoke-static {p0}, Ld8/c;->a(Ljava/lang/Object;)V
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
-    invoke-virtual {p1, p0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->d0(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->d0(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
     :cond_1
     const-string p1, "android_back"
 
-    invoke-static {p1}, LAc/a;->i(Ljava/lang/String;)Lcom/engine/Engines/Input/Key;
+    invoke-static {p1}, LAc/a;->i(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Input/Key;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Input/Key;->f()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Input/Key;->f()Z
 
     move-result p1
 
@@ -692,7 +692,7 @@
 
     if-gtz p1, :cond_2
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object p1
 
@@ -700,11 +700,11 @@
 
     invoke-static {p0}, Ld8/c;->e0(Ljava/lang/Object;)V
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->G0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->G0()V
 
     iput-boolean v2, p0, LT5/a;->Y:Z
 
@@ -749,11 +749,11 @@
 
     invoke-static {p0}, Ld8/c;->e0(Ljava/lang/Object;)V
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->G0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->G0()V
 
     :cond_6
     :goto_2

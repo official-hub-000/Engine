@@ -42,18 +42,18 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     iget-object v1, p0, Ly6/E$d;->a:Ly6/E;
 
-    invoke-static {v1}, Ly6/E;->r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {v1}, Ly6/E;->r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object v1
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->inspectorAttributeName:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->inspectorAttributeName:Ljava/lang/String;
 
     const-string v2, ""
 
@@ -61,11 +61,11 @@
 
     iget-object v1, p0, Ly6/E$d;->a:Ly6/E;
 
-    invoke-static {v1}, Ly6/E;->r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {v1}, Ly6/E;->r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object v1
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->inspectorAttributeName:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->inspectorAttributeName:Ljava/lang/String;
 
     goto :goto_0
 
@@ -73,12 +73,12 @@
     move-object v1, v2
 
     :goto_0
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -91,7 +91,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Utils/Variable;->d()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;->d()Ljava/lang/String;
 
     move-result-object p1
 
@@ -103,11 +103,11 @@
     :goto_0
     iget-object v0, p0, Ly6/E$d;->a:Ly6/E;
 
-    invoke-static {v0}, Ly6/E;->r(Ly6/E;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {v0}, Ly6/E;->r(Ly6/E;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->t0(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->t0(Ljava/lang/String;)V
 
     return-void
 .end method

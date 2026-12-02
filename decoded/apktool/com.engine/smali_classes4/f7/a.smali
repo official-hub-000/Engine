@@ -1,14 +1,14 @@
 .class public Lf7/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
 # instance fields
 .field public final W:Ljava/lang/String;
 
-.field public X:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+.field public X:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-.field public Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.field public Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
 .field public Z:Landroid/view/View;
 
@@ -49,7 +49,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {p0, v1, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     iput-object v1, p0, Lf7/a;->c0:Ljava/util/List;
 
@@ -67,7 +67,7 @@
 
     const/4 v0, 0x0
 
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     iput-object p1, p0, Lf7/a;->W:Ljava/lang/String;
 
@@ -86,7 +86,7 @@
     return-void
 .end method
 
-.method public static D1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static D1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -129,7 +129,7 @@
 
     invoke-direct {v2, p2}, Lf7/a;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v2, p1, v0, v1}, LL4/a;->g(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, v2, p1, v0, v1}, LL4/a;->g(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
@@ -167,13 +167,13 @@
 
     iput-object v0, p0, Lf7/a;->c0:Ljava/util/List;
 
-    iget-object v1, p0, Lf7/a;->X:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v1, p0, Lf7/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     new-instance v2, Lf7/a$f;
 
     invoke-direct {v2, p0}, Lf7/a$f;-><init>(Lf7/a;)V
 
-    invoke-static {v1, v2}, Lf7/b;->f(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    invoke-static {v1, v2}, Lf7/b;->f(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 
     move-result-object v1
 
@@ -198,13 +198,13 @@
 .method private G1()V
     .locals 4
 
-    iget-object v0, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iget v1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
     if-eqz v1, :cond_0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
 
     if-nez v0, :cond_1
 
@@ -234,9 +234,9 @@
 
     :cond_1
     :goto_1
-    iget-object v0, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v0, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
     if-eqz v0, :cond_2
 
@@ -244,9 +244,9 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v1, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v1, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -254,9 +254,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v2, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v2, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -268,17 +268,17 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v3, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v3, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v1, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
 
     invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -342,11 +342,11 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -378,7 +378,7 @@
 
     move-result-object v2
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v3
 
@@ -401,10 +401,10 @@
     return-void
 .end method
 
-.method public static synthetic n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.method public static synthetic n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
     .locals 0
 
-    iget-object p0, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object p0, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     return-object p0
 .end method
@@ -666,11 +666,11 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -702,7 +702,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
@@ -722,7 +722,7 @@
 .method public A0()Landroid/view/View;
     .locals 4
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c014e
 
@@ -744,30 +744,30 @@
 
     move-result-object v2
 
-    const-class v3, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     invoke-virtual {v1, v2, v3}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iput-object v1, p0, Lf7/a;->X:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iput-object v1, p0, Lf7/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     if-nez v1, :cond_0
 
-    new-instance v1, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;-><init>()V
 
-    iput-object v1, p0, Lf7/a;->X:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iput-object v1, p0, Lf7/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     :cond_0
-    iget-object v1, p0, Lf7/a;->X:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v1, p0, Lf7/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->textureConfig:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    iput-object v1, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v1, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     invoke-direct {p0}, Lf7/a;->y1()V
 
@@ -779,9 +779,9 @@
 
     new-instance v0, LGb/j;
 
-    iget-object v1, p0, Lf7/a;->X:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v1, p0, Lf7/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    invoke-direct {v0, v1}, LGb/j;-><init>(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;)V
+    invoke-direct {v0, v1}, LGb/j;-><init>(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;)V
 
     invoke-virtual {v0}, LGb/j;->d1()V
 
@@ -819,11 +819,11 @@
     :goto_1
     if-ge v6, v3, :cond_0
 
-    invoke-virtual {v0, v5, v6}, LGb/n;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, v5, v6}, LGb/n;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v7
 
-    iget v7, v7, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v7, v7, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-virtual {v1, v5, v6, v7}, Landroid/graphics/Bitmap;->setPixel(III)V
 
@@ -863,11 +863,11 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -893,9 +893,9 @@
     .catch Ljava/io/IOException; {:try_start_0 .. :try_end_0} :catch_0
 
     :try_start_1
-    iget-object v2, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v2, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->v()Z
 
     move-result v2
 
@@ -903,9 +903,9 @@
 
     sget-object v2, Landroid/graphics/Bitmap$CompressFormat;->PNG:Landroid/graphics/Bitmap$CompressFormat;
 
-    iget-object v3, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v3, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result v3
 
@@ -921,9 +921,9 @@
     :cond_2
     sget-object v2, Landroid/graphics/Bitmap$CompressFormat;->JPEG:Landroid/graphics/Bitmap$CompressFormat;
 
-    iget-object v3, p0, Lf7/a;->Y:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iget-object v3, p0, Lf7/a;->Y:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->r()I
 
     move-result v3
 
@@ -979,13 +979,13 @@
 
     move-result-object v1
 
-    iget-object v2, p0, Lf7/a;->X:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v2, p0, Lf7/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     invoke-virtual {v1, v2}, Lcom/google/gson/Gson;->toJson(Ljava/lang/Object;)Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -1054,11 +1054,11 @@
 
     if-ne v0, v1, :cond_1
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const/4 v1, 0x0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -1071,9 +1071,9 @@
 
     if-ne v0, v1, :cond_2
 
-    iget-object v2, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v2, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v5
 
@@ -1090,11 +1090,11 @@
     goto :goto_0
 
     :cond_2
-    iget-object v2, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v2, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const/4 v5, 0x1
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v6
 
@@ -1113,7 +1113,7 @@
 .method public j1()V
     .locals 3
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j1()V
 
     iget-object v0, p0, Lf7/a;->d0:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -1175,7 +1175,7 @@
     throw v1
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 2
 
     new-instance v0, Lf7/a;

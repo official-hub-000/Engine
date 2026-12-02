@@ -15,7 +15,7 @@
     return-void
 .end method
 
-.method public static a(Lw9/a;I)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+.method public static a(Lw9/a;I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
     .locals 8
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -28,11 +28,11 @@
         }
     .end annotation
 
-    instance-of v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    instance-of v0, p0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     if-eqz v0, :cond_0
 
-    check-cast p0, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    check-cast p0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     return-object p0
 
@@ -76,7 +76,7 @@
 
     move-result p1
 
-    invoke-interface {p0, p1}, Lw9/a;->findColliderFromHash(I)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    invoke-interface {p0, p1}, Lw9/a;->findColliderFromHash(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     move-result-object p0
 
@@ -147,7 +147,7 @@
 
     move-result p1
 
-    invoke-interface {p0, p1}, Lw9/a;->findColliderFromHash(I)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    invoke-interface {p0, p1}, Lw9/a;->findColliderFromHash(I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     move-result-object v2
     :try_end_0
@@ -190,11 +190,11 @@
     return-object p0
 
     :cond_0
-    invoke-interface {p1}, Lw9/a;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {p1}, Lw9/a;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p2
 
-    invoke-interface {p0, p2}, Lw9/a;->findCollision(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ly9/a;
+    invoke-interface {p0, p2}, Lw9/a;->findCollision(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ly9/a;
 
     move-result-object p2
 
@@ -204,11 +204,11 @@
 
     invoke-direct {p2}, Ly9/a;-><init>()V
 
-    invoke-interface {p1}, Lw9/a;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {p1}, Lw9/a;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p3
 
-    iput-object p3, p2, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p3, p2, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-interface {p0, p2}, Lw9/a;->addCollision(Ly9/a;)V
 
@@ -254,7 +254,7 @@
 
     check-cast v8, Lw9/a;
 
-    invoke-interface {v0}, Lw9/a;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {v0}, Lw9/a;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
@@ -294,7 +294,7 @@
     goto/16 :goto_2
 
     :cond_0
-    invoke-interface {v8}, Lw9/a;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {v8}, Lw9/a;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
@@ -370,7 +370,7 @@
 
     move-result v1
 
-    invoke-static {v0, v1}, LMc/b;->a(Lw9/a;I)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    invoke-static {v0, v1}, LMc/b;->a(Lw9/a;I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     move-result-object v1
 
@@ -378,25 +378,25 @@
 
     move-result v2
 
-    invoke-static {v8, v2}, LMc/b;->a(Lw9/a;I)Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    invoke-static {v8, v2}, LMc/b;->a(Lw9/a;I)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     move-result-object v2
 
     if-eqz v1, :cond_3
 
-    iget-object v3, v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v3, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v3}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v3}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v3
 
     if-eqz v3, :cond_3
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getAttachedPhysicsObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getAttachedPhysicsObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
-    invoke-interface {v8}, Lw9/a;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {v8}, Lw9/a;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
@@ -420,19 +420,19 @@
 
     if-eqz v1, :cond_4
 
-    iget-object v3, v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v3, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v3}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v3}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v3
 
     if-eqz v3, :cond_4
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getAttachedPhysicsObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getAttachedPhysicsObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
-    invoke-interface {v0}, Lw9/a;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {v0}, Lw9/a;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
@@ -468,19 +468,19 @@
 
     if-eqz v1, :cond_5
 
-    iput-object v12, v1, Ly9/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v12, v1, Ly9/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     invoke-virtual {v1}, Ly9/a;->s()Ly9/a$a;
 
     move-result-object v2
 
-    iget-object v3, v2, Ly9/a$a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v3, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
-    iget-object v3, v2, Ly9/a$a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v10}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v3, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
     iput v11, v2, Ly9/a$a;->c:F
 
@@ -494,52 +494,52 @@
 
     iput v3, v2, Ly9/a$a;->d:F
 
-    iput-object v12, v2, Ly9/a$a;->e:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v12, v2, Ly9/a$a;->e:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     iget-object v3, v1, Ly9/a;->d:Ljava/util/List;
 
     invoke-interface {v3, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    instance-of v3, v8, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
+    instance-of v3, v8, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
 
     if-eqz v3, :cond_5
 
     move-object v3, v8
 
-    check-cast v3, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
-
-    move-result-object v4
-
-    iput-object v4, v1, Ly9/a;->j:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
-
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v4
 
-    iput-object v4, v1, Ly9/a;->k:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v4, v1, Ly9/a;->j:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+
+    move-result-object v4
+
+    iput-object v4, v1, Ly9/a;->k:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v1
 
-    iput-object v1, v2, Ly9/a$a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object v1, v2, Ly9/a$a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object v1
 
-    iput-object v1, v2, Ly9/a$a;->h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v1, v2, Ly9/a$a;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     :cond_5
     if-eqz v13, :cond_6
 
-    invoke-virtual {v13}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v13}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-interface {v0}, Lw9/a;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {v0}, Lw9/a;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
@@ -563,19 +563,19 @@
 
     if-eqz v1, :cond_6
 
-    iput-object v12, v1, Ly9/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v12, v1, Ly9/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     invoke-virtual {v1}, Ly9/a;->s()Ly9/a$a;
 
     move-result-object v2
 
-    iget-object v3, v2, Ly9/a$a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v3, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
-    iget-object v3, v2, Ly9/a$a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v10}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v3, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
     iput v11, v2, Ly9/a$a;->c:F
 
@@ -589,43 +589,43 @@
 
     iput v3, v2, Ly9/a$a;->d:F
 
-    iput-object v12, v2, Ly9/a$a;->e:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v12, v2, Ly9/a$a;->e:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     iget-object v3, v1, Ly9/a;->d:Ljava/util/List;
 
     invoke-interface {v3, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    instance-of v3, v8, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
+    instance-of v3, v8, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
 
     if-eqz v3, :cond_6
 
     move-object v3, v8
 
-    check-cast v3, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
-
-    move-result-object v4
-
-    iput-object v4, v1, Ly9/a;->j:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
-
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v4
 
-    iput-object v4, v1, Ly9/a;->k:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v4, v1, Ly9/a;->j:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+
+    move-result-object v4
+
+    iput-object v4, v1, Ly9/a;->k:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v1
 
-    iput-object v1, v2, Ly9/a$a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object v1, v2, Ly9/a$a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object v1
 
-    iput-object v1, v2, Ly9/a$a;->h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v1, v2, Ly9/a$a;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     :cond_6
     const/high16 v4, -0x40800000    # -1.0f
@@ -648,23 +648,23 @@
 
     if-eqz v1, :cond_7
 
-    iput-object v13, v1, Ly9/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v13, v1, Ly9/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     invoke-virtual {v1}, Ly9/a;->s()Ly9/a$a;
 
     move-result-object v2
 
-    iget-object v3, v2, Ly9/a$a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v3, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
-    iget-object v3, v2, Ly9/a$a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->x1(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v3, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->x1(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v3, v2, Ly9/a$a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v10}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v3, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
     iput v11, v2, Ly9/a$a;->c:F
 
@@ -678,52 +678,52 @@
 
     iput v3, v2, Ly9/a$a;->d:F
 
-    iput-object v13, v2, Ly9/a$a;->e:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v13, v2, Ly9/a$a;->e:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     iget-object v3, v1, Ly9/a;->d:Ljava/util/List;
 
     invoke-interface {v3, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    instance-of v3, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
+    instance-of v3, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
 
     if-eqz v3, :cond_7
 
     move-object v3, v0
 
-    check-cast v3, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
-
-    move-result-object v4
-
-    iput-object v4, v1, Ly9/a;->j:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
-
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v4
 
-    iput-object v4, v1, Ly9/a;->k:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v4, v1, Ly9/a;->j:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+
+    move-result-object v4
+
+    iput-object v4, v1, Ly9/a;->k:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v1
 
-    iput-object v1, v2, Ly9/a$a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object v1, v2, Ly9/a$a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object v1
 
-    iput-object v1, v2, Ly9/a$a;->h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v1, v2, Ly9/a$a;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     :cond_7
     if-eqz v12, :cond_8
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-interface {v8}, Lw9/a;->getGameObjectForPhysics()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-interface {v8}, Lw9/a;->getGameObjectForPhysics()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v2
 
@@ -747,23 +747,23 @@
 
     if-eqz v1, :cond_8
 
-    iput-object v13, v1, Ly9/a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v13, v1, Ly9/a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     invoke-virtual {v1}, Ly9/a;->s()Ly9/a$a;
 
     move-result-object v2
 
-    iget-object v3, v2, Ly9/a$a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v3, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
-    iget-object v3, v2, Ly9/a$a;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->x1(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v3, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->x1(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v3, v2, Ly9/a$a;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v2, Ly9/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3, v10}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
+    invoke-virtual {v3, v10}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y1(Lcom/jme3/math/Vector3f;)V
 
     iput v11, v2, Ly9/a$a;->c:F
 
@@ -777,41 +777,41 @@
 
     iput v3, v2, Ly9/a$a;->d:F
 
-    iput-object v13, v2, Ly9/a$a;->e:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+    iput-object v13, v2, Ly9/a$a;->e:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
     iget-object v3, v1, Ly9/a;->d:Ljava/util/List;
 
     invoke-interface {v3, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    instance-of v3, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
+    instance-of v3, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
 
     if-eqz v3, :cond_8
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
-
-    move-result-object v3
-
-    iput-object v3, v1, Ly9/a;->j:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
-
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v3
 
-    iput-object v3, v1, Ly9/a;->k:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v3, v1, Ly9/a;->j:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+
+    move-result-object v3
+
+    iput-object v3, v1, Ly9/a;->k:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->b()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object v1
 
-    iput-object v1, v2, Ly9/a$a;->g:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    iput-object v1, v2, Ly9/a$a;->g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$D;->c()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
     move-result-object v0
 
-    iput-object v0, v2, Ly9/a$a;->h:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+    iput-object v0, v2, Ly9/a$a;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

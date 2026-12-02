@@ -19,7 +19,7 @@
 
 .field public b:Lbc/c;
 
-.field public c:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentRenderable;
 
 
 # direct methods

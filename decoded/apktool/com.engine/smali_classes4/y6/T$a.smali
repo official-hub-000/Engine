@@ -47,7 +47,7 @@
 
     iget-object v0, p0, Ly6/T$a;->b:Ly6/T;
 
-    invoke-static {v0}, Ly6/T;->l(Ly6/T;)Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-static {v0}, Ly6/T;->l(Ly6/T;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
@@ -55,13 +55,13 @@
 
     iget-object v0, p0, Ly6/T$a;->b:Ly6/T;
 
-    invoke-static {v0}, Ly6/T;->l(Ly6/T;)Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-static {v0}, Ly6/T;->l(Ly6/T;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->b:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->b:Z
 
     :cond_0
     iget-object v0, p0, Ly6/T$a;->b:Ly6/T;

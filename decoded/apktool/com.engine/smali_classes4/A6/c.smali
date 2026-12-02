@@ -15,26 +15,26 @@
     return-void
 .end method
 
-.method public static synthetic b(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)I
+.method public static synthetic b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)I
     .locals 0
 
-    invoke-static {p0, p1}, LA6/c;->c(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)I
+    invoke-static {p0, p1}, LA6/c;->c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)I
 
     move-result p0
 
     return p0
 .end method
 
-.method public static synthetic c(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)I
+.method public static synthetic c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)I
     .locals 0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->iconPriority()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->iconPriority()I
 
     move-result p0
 
     int-to-float p0, p0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->iconPriority()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->iconPriority()I
 
     move-result p1
 
@@ -47,7 +47,7 @@
     return p0
 .end method
 
-.method public static d(Landroid/widget/ImageView;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/content/Context;)V
+.method public static d(Landroid/widget/ImageView;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/content/Context;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -66,7 +66,7 @@
 
     if-eqz p0, :cond_5
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->i1()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->i1()Z
 
     move-result v0
 
@@ -81,7 +81,7 @@
     :cond_0
     new-instance v0, Ljava/util/ArrayList;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v2
 
@@ -92,25 +92,25 @@
     move v3, v2
 
     :goto_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
 
     move-result v4
 
     if-ge v3, v4, :cond_2
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v4
 
     if-eqz v4, :cond_1
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
 
     move-result v5
 
     if-eqz v5, :cond_1
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getIconResource()I
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getIconResource()I
 
     move-result v5
 
@@ -148,11 +148,11 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     invoke-virtual {p0, v2}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getIconResource()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getIconResource()I
 
     move-result p1
 
@@ -163,7 +163,7 @@
     return-void
 
     :cond_3
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->H0()Ljava/util/List;
 
     move-result-object p1
 
@@ -223,13 +223,13 @@
 
     check-cast p4, LA6/a;
 
-    invoke-virtual {p4}, LA6/a;->v()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p4}, LA6/a;->v()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p3
 
     if-eqz p3, :cond_0
 
-    invoke-static {p2, p3, p1}, LA6/c;->d(Landroid/widget/ImageView;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/content/Context;)V
+    invoke-static {p2, p3, p1}, LA6/c;->d(Landroid/widget/ImageView;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Landroid/content/Context;)V
 
     :cond_0
     return-void

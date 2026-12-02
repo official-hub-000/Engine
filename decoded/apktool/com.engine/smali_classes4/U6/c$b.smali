@@ -24,13 +24,13 @@
 
 .field public final synthetic d:Landroid/content/Context;
 
-.field public final synthetic e:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.field public final synthetic e:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
 .field public final synthetic f:LU6/c;
 
 
 # direct methods
-.method public constructor <init>(LU6/c;Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+.method public constructor <init>(LU6/c;Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,7 +63,7 @@
 
     iput-object p4, p0, LU6/c$b;->d:Landroid/content/Context;
 
-    iput-object p5, p0, LU6/c$b;->e:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object p5, p0, LU6/c$b;->e:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -83,11 +83,11 @@
 
     invoke-static {v0, v1, v2}, Ln8/a;->b(Ljava/lang/String;Ljava/lang/String;Landroid/content/Context;)Z
 
-    iget-object v0, p0, LU6/c$b;->e:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, LU6/c$b;->e:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     if-eqz v0, :cond_0
 
-    invoke-static {v0}, Lt8/j;->r0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+    invoke-static {v0}, Lt8/j;->r0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
 
     :cond_0
     invoke-static {}, LWb/k;->v()V

@@ -65,7 +65,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->n0()V
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->n0()V
 
     invoke-static {}, Lfc/a;->G()V
 

@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
 
 .field public final synthetic b:Ly6/E;
 
 
 # direct methods
-.method public constructor <init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;)V
+.method public constructor <init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Ly6/E$g;->b:Ly6/E;
 
-    iput-object p2, p0, Ly6/E$g;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
+    iput-object p2, p0, Ly6/E$g;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -62,12 +62,12 @@
     return v0
 .end method
 
-.method public get()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 1
 
-    iget-object v0, p0, Ly6/E$g;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
+    iget-object v0, p0, Ly6/E$g;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;->D0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;->D0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -82,7 +82,7 @@
     return-object v0
 .end method
 
-.method public getParent()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public getParent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 1
 
     iget-object v0, p0, Ly6/E$g;->b:Ly6/E;
@@ -91,13 +91,13 @@
 
     move-result-object v0
 
-    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-virtual {v0}, Ly6/T;->getGraphData()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -110,7 +110,7 @@
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public set(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -121,9 +121,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, Ly6/E$g;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
+    iget-object v0, p0, Ly6/E$g;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;->G0(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawObjectNode;->G0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     iget-object p1, p0, Ly6/E$g;->b:Ly6/E;
 

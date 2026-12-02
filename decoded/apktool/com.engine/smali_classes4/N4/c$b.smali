@@ -79,17 +79,17 @@
     return-void
 .end method
 
-.method public static synthetic a(LN4/c$b;Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
+.method public static synthetic a(LN4/c$b;Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, LN4/c$b;->b(Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
+    invoke-virtual {p0, p1}, LN4/c$b;->b(Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
 
     return-void
 .end method
 
 
 # virtual methods
-.method public final b(Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
+.method public final b(Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -102,13 +102,13 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->e()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->e()Ljava/lang/String;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->e()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->e()Ljava/lang/String;
 
     move-result-object v0
 
@@ -120,7 +120,7 @@
     :goto_0
     if-eqz p1, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->f()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->f()I
 
     move-result p1
 

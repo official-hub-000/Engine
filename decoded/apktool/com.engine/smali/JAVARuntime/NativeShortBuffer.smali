@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+.field public transient buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -40,14 +40,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;-><init>(I)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;-><init>(I)V
 
-    iput-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iput-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     return-void
 .end method
@@ -70,12 +70,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Native/Base/NativeShortBuffer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -93,13 +93,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iput-object p1, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->O0(LJAVARuntime/NativeShortBuffer;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->O0(LJAVARuntime/NativeShortBuffer;)V
 
     return-void
 .end method
@@ -125,14 +125,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 12
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;-><init>([S)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;-><init>([S)V
 
-    iput-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iput-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     return-void
 .end method
@@ -142,9 +142,9 @@
 .method public capacity()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->i()I
 
     move-result v0
 
@@ -155,13 +155,13 @@
     .locals 1
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->Q()Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->Q()Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
 
     move-result-object v0
 
@@ -201,15 +201,15 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->R(Lcom/engine/Engines/Native/Base/NativeShortBuffer;)Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->R(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;)Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
 
     move-result-object p1
 
@@ -233,15 +233,15 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->S(Lcom/engine/Engines/Native/Base/NativeShortBuffer;)Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->S(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;)Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->R0()LJAVARuntime/NativeShortBuffer;
 
     move-result-object p1
 
@@ -251,9 +251,9 @@
 .method public destroy()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->destroy()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->destroy()V
 
     return-void
 .end method
@@ -261,9 +261,9 @@
 .method public destroyImmediate()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->destroyImmediate()V
 
     return-void
 .end method
@@ -285,11 +285,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     goto :goto_0
 
@@ -297,7 +297,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->T(Lcom/engine/Engines/Native/Base/NativeShortBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->T(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;)Z
 
     move-result p1
 
@@ -328,9 +328,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->U(ISI)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->U(ISI)V
 
     return-void
 .end method
@@ -353,9 +353,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->V(S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->V(S)V
 
     return-void
 .end method
@@ -377,9 +377,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->W([S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->W([S)V
 
     return-void
 .end method
@@ -402,9 +402,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->X(I)S
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->X(I)S
 
     move-result p1
 
@@ -432,11 +432,11 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->Y(ILcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->Y(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -462,9 +462,9 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->Z(I[S)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->Z(I[S)V
 
     return-void
 .end method
@@ -496,9 +496,9 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->a0(I[SII)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->a0(I[SII)V
 
     return-void
 .end method
@@ -521,9 +521,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->b0([S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->b0([S)V
 
     return-void
 .end method
@@ -531,9 +531,9 @@
 .method public getCapacity()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->c0()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->c0()I
 
     move-result v0
 
@@ -543,9 +543,9 @@
 .method public getPosition()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->f0()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->f0()I
 
     move-result v0
 
@@ -555,9 +555,9 @@
 .method public hasNext()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->g0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->g0()Z
 
     move-result v0
 
@@ -581,11 +581,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     mul-int/lit8 v1, p1, 0x3
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->h0(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->h0(I)V
 
     return p1
 .end method
@@ -608,9 +608,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->i0([S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->i0([S)V
 
     return-void
 .end method
@@ -636,9 +636,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->j0([SI)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->j0([SI)V
 
     return-void
 .end method
@@ -667,9 +667,9 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->k0([SII)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->k0([SII)V
 
     return-void
 .end method
@@ -692,9 +692,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->l0([S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->l0([S)V
 
     return-void
 .end method
@@ -720,9 +720,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->m0([SI)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->m0([SI)V
 
     return-void
 .end method
@@ -751,9 +751,9 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->n0([SII)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->n0([SII)V
 
     return-void
 .end method
@@ -776,11 +776,11 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->q0(Lcom/engine/Engines/Native/Base/NativeShortBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->q0(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;)V
 
     return-void
 .end method
@@ -806,11 +806,11 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->r0(Lcom/engine/Engines/Native/Base/NativeShortBuffer;I)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->r0(Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;I)V
 
     return-void
 .end method
@@ -833,11 +833,11 @@
     .end annotation
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->o0(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->o0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -860,11 +860,11 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->p0(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->p0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -887,9 +887,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->t0(S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->t0(S)V
 
     return-void
 .end method
@@ -915,9 +915,9 @@
     .end annotation
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->u0(SS)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->u0(SS)V
 
     return-void
 .end method
@@ -946,9 +946,9 @@
     .end annotation
 
     .line 8
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->v0(SSS)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->v0(SSS)V
 
     return-void
 .end method
@@ -971,9 +971,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->w0([S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->w0([S)V
 
     return-void
 .end method
@@ -1002,9 +1002,9 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->x0([SII)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->x0([SII)V
 
     return-void
 .end method
@@ -1029,9 +1029,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->y0(SI)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->y0(SI)V
 
     return-void
 .end method
@@ -1057,11 +1057,11 @@
     .end annotation
 
     .line 11
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p2, p2, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p2, p2, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->B0(ILcom/engine/Engines/Native/Base/NativeShortBuffer;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->B0(ILcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;)V
 
     return-void
 .end method
@@ -1093,11 +1093,11 @@
     .end annotation
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p2, p2, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object p2, p2, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->C0(ILcom/engine/Engines/Native/Base/NativeShortBuffer;II)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->C0(ILcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;II)V
 
     return-void
 .end method
@@ -1123,11 +1123,11 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->z0(ILcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->z0(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
@@ -1153,11 +1153,11 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    iget-object p2, p2, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object p2, p2, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->A0(ILcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->A0(ILcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     return-void
 .end method
@@ -1183,9 +1183,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->E0(IS)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->E0(IS)V
 
     return-void
 .end method
@@ -1214,9 +1214,9 @@
     .end annotation
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->F0(ISS)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->F0(ISS)V
 
     return-void
 .end method
@@ -1248,9 +1248,9 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->G0(ISSS)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->G0(ISSS)V
 
     return-void
 .end method
@@ -1285,7 +1285,7 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     move v1, p1
 
@@ -1297,7 +1297,7 @@
 
     move v5, p5
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->H0(ISSSS)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->H0(ISSSS)V
 
     return-void
 .end method
@@ -1323,9 +1323,9 @@
     .end annotation
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->I0(I[S)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->I0(I[S)V
 
     return-void
 .end method
@@ -1357,9 +1357,9 @@
     .end annotation
 
     .line 10
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->J0(I[SII)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->J0(I[SII)V
 
     return-void
 .end method
@@ -1382,9 +1382,9 @@
     .end annotation
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->K0([S)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->K0([S)V
 
     return-void
 .end method
@@ -1410,9 +1410,9 @@
     .end annotation
 
     .line 8
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->L0([SI)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->L0([SI)V
 
     return-void
 .end method
@@ -1440,9 +1440,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->M0(III)Z
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->M0(III)Z
 
     move-result p1
 
@@ -1466,11 +1466,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     mul-int/lit8 p1, p1, 0x3
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->h0(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->h0(I)V
 
     return-void
 .end method
@@ -1478,9 +1478,9 @@
 .method public toArray()[S
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->Q0()[S
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->Q0()[S
 
     move-result-object v0
 
@@ -1490,9 +1490,9 @@
 .method public validate()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeShortBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->S0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->S0()Z
 
     move-result v0
 

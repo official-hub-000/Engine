@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Core/Components/ProjectController/a$e;
+.implements Lcom/itsmagic/engine/Core/Components/ProjectController/a$e;
 
 
 # annotations

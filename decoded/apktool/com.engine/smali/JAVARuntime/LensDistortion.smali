@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/LensDistortion;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;)V
+    invoke-direct {p0, v0}, LJAVARuntime/LensDistortion;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,18 +73,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iput-object p1, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;)LJAVARuntime/LensDistortion$Mode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;)LJAVARuntime/LensDistortion$Mode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -107,7 +107,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/LensDistortion$Mode;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;
+.method private static ENUMCONVERT(LJAVARuntime/LensDistortion$Mode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -123,7 +123,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;
 
     move-result-object p0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->getBorder()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->getBorder()F
 
     move-result v0
 
@@ -155,15 +155,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->getCenter()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->getCenter()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -182,9 +182,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->getIntensity()F
 
     move-result v0
 
@@ -198,13 +198,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->getMode()Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->getMode()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/LensDistortion;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;)LJAVARuntime/LensDistortion$Mode;
+    invoke-static {v0}, LJAVARuntime/LensDistortion;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;)LJAVARuntime/LensDistortion$Mode;
 
     move-result-object v0
 
@@ -233,9 +233,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setBorder(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setBorder(F)V
 
     return-void
 .end method
@@ -262,11 +262,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setCenter(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setCenter(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 .end method
@@ -293,9 +293,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setIntensity(F)V
 
     return-void
 .end method
@@ -322,13 +322,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
+    iget-object v0, p0, LJAVARuntime/LensDistortion;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;
 
-    invoke-static {p1}, LJAVARuntime/LensDistortion;->ENUMCONVERT(LJAVARuntime/LensDistortion$Mode;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;
+    invoke-static {p1}, LJAVARuntime/LensDistortion;->ENUMCONVERT(LJAVARuntime/LensDistortion$Mode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setMode(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion;->setMode(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/LensDistortion$e;)V
 
     return-void
 .end method

@@ -175,7 +175,7 @@
 
     sput-boolean v1, Lt8/j;->B:Z
 
-    invoke-static {}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
 
     move-result v1
 
@@ -187,7 +187,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -224,7 +224,7 @@
 
     if-nez v1, :cond_6
 
-    invoke-static {}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
 
     move-result v1
 
@@ -246,9 +246,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    check-cast v1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v2, v1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
+    iget-object v2, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
 
     const-string v3, "_PROJECT"
 
@@ -258,7 +258,7 @@
 
     if-nez v2, :cond_1
 
-    iget-object v2, v1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object v2, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     if-eqz v2, :cond_2
 
@@ -267,7 +267,7 @@
     :cond_2
     const/4 v2, 0x0
 
-    iput-boolean v2, v1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
+    iput-boolean v2, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
 
     goto :goto_0
 

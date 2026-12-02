@@ -141,13 +141,13 @@
         }
     .end annotation
 
-    invoke-virtual {p2}, Lt6/c;->a()Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    invoke-virtual {p2}, Lt6/c;->a()Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     move-result-object p2
 
     iget-object v0, p1, Lt6/d;->d:Landroid/widget/TextView;
 
-    invoke-static {p2}, Ln6/b;->P(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Ljava/lang/String;
+    invoke-static {p2}, Ln6/b;->P(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -163,7 +163,7 @@
 
     invoke-virtual {v0, v1}, Landroid/view/View;->setVisibility(I)V
 
-    iget-object v0, p2, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->thumbnail:Ljava/lang/String;
+    iget-object v0, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->thumbnail:Ljava/lang/String;
 
     if-eqz v0, :cond_0
 
@@ -173,9 +173,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p2, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->thumbnail:Ljava/lang/String;
+    iget-object v0, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->thumbnail:Ljava/lang/String;
 
-    invoke-static {p2, v0}, Ln6/b;->I(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0}, Ln6/b;->I(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -194,7 +194,7 @@
     if-eqz v1, :cond_2
 
     :cond_1
-    iget-object v1, p2, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->images:Ljava/util/List;
+    iget-object v1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->images:Ljava/util/List;
 
     if-eqz v1, :cond_2
 
@@ -204,7 +204,7 @@
 
     if-nez v1, :cond_2
 
-    iget-object v0, p2, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->images:Ljava/util/List;
+    iget-object v0, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->images:Ljava/util/List;
 
     const/4 v1, 0x0
 
@@ -214,7 +214,7 @@
 
     check-cast v0, Ljava/lang/String;
 
-    invoke-static {p2, v0}, Ln6/b;->I(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p2, v0}, Ln6/b;->I(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -241,7 +241,7 @@
 
     new-instance v0, Lt6/a$a$a;
 
-    invoke-direct {v0, p0, p2}, Lt6/a$a$a;-><init>(Lt6/a$a;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    invoke-direct {v0, p0, p2}, Lt6/a$a$a;-><init>(Lt6/a$a;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 
     invoke-virtual {p1, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 

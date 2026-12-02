@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/CustomSkybox;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;)V
+    invoke-direct {p0, v0}, LJAVARuntime/CustomSkybox;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iput-object p1, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->getAmbientLightResolutionID()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->getAmbientLightResolutionID()I
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->getLux()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->getLux()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->getMaxResolutionID()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->getMaxResolutionID()I
 
     move-result v0
 
@@ -135,9 +135,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->isAmbientLight()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->isAmbientLight()Z
 
     move-result v0
 
@@ -166,9 +166,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setAmbientLight(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setAmbientLight(Z)V
 
     return-void
 .end method
@@ -195,9 +195,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setAmbientLightResolutionID(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setAmbientLightResolutionID(I)V
 
     return-void
 .end method
@@ -224,9 +224,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setLux(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setLux(F)V
 
     return-void
 .end method
@@ -253,9 +253,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
+    iget-object v0, p0, LJAVARuntime/CustomSkybox;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setMaxResolutionID(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomSkybox;->setMaxResolutionID(I)V
 
     return-void
 .end method

@@ -41,7 +41,7 @@
     throw v0
 .end method
 
-.method public C()Lcom/engine/Activities/Editor/EditorActivity$p;
+.method public C()Lcom/itsmagic/engine/Activities/Editor/EditorActivity$p;
     .locals 2
 
     new-instance v0, Ljava/lang/RuntimeException;
@@ -212,7 +212,7 @@
     return-object v0
 .end method
 
-.method public h()Lcom/engine/Engines/Engine/Renders/OGLSurfaceView;
+.method public h()Lcom/itsmagic/engine/Engines/Engine/Renders/OGLSurfaceView;
     .locals 2
 
     new-instance v0, Ljava/lang/RuntimeException;
@@ -310,7 +310,7 @@
     throw v0
 .end method
 
-.method public q()Lcom/engine/Activities/Editor/Interface/PanelsController;
+.method public q()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
     .locals 1
 
     const/4 v0, 0x0
@@ -410,7 +410,7 @@
     return-void
 .end method
 
-.method public x(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
+.method public x(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

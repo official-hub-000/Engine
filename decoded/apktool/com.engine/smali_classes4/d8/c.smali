@@ -65,12 +65,12 @@
     return-object v0
 .end method
 
-.method public static D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+.method public static D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
     .locals 1
 
     sget-object v0, Ld8/c;->b:Ld8/d;
 
-    invoke-interface {v0}, Ld8/d;->q()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-interface {v0}, Ld8/d;->q()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
@@ -89,12 +89,12 @@
     return-object v0
 .end method
 
-.method public static F()Lcom/engine/Engines/Engine/Renders/OGLSurfaceView;
+.method public static F()Lcom/itsmagic/engine/Engines/Engine/Renders/OGLSurfaceView;
     .locals 1
 
     sget-object v0, Ld8/c;->b:Ld8/d;
 
-    invoke-interface {v0}, Ld8/d;->h()Lcom/engine/Engines/Engine/Renders/OGLSurfaceView;
+    invoke-interface {v0}, Ld8/d;->h()Lcom/itsmagic/engine/Engines/Engine/Renders/OGLSurfaceView;
 
     move-result-object v0
 
@@ -149,12 +149,12 @@
     return-object v0
 .end method
 
-.method public static K()Lcom/engine/Activities/Editor/EditorActivity$p;
+.method public static K()Lcom/itsmagic/engine/Activities/Editor/EditorActivity$p;
     .locals 1
 
     sget-object v0, Ld8/c;->b:Ld8/d;
 
-    invoke-interface {v0}, Ld8/d;->C()Lcom/engine/Activities/Editor/EditorActivity$p;
+    invoke-interface {v0}, Ld8/d;->C()Lcom/itsmagic/engine/Activities/Editor/EditorActivity$p;
 
     move-result-object v0
 
@@ -352,11 +352,11 @@
 .method public static Y()V
     .locals 1
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->z()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->z()V
 
     return-void
 .end method
@@ -382,11 +382,11 @@
         }
     .end annotation
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->u(Ljava/lang/Object;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->u(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -429,7 +429,7 @@
     return-void
 .end method
 
-.method public static c(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
+.method public static c(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -442,7 +442,7 @@
 
     sget-object v0, Ld8/c;->b:Ld8/d;
 
-    invoke-interface {v0, p0}, Ld8/d;->x(Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
+    invoke-interface {v0, p0}, Ld8/d;->x(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings$a;)V
 
     return-void
 .end method
@@ -574,11 +574,11 @@
         }
     .end annotation
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->r0(Ljava/lang/Object;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->r0(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -723,11 +723,11 @@
         }
     .end annotation
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->A0(LH4/f;)Z
 
     return-void
 .end method
@@ -1265,11 +1265,11 @@
         }
     .end annotation
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->E0(Ljava/lang/Object;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->E0(Ljava/lang/Object;)V
 
     return-void
 .end method

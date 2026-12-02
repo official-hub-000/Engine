@@ -1,5 +1,5 @@
 .class public Lo4/d;
-.super Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 .source "SourceFile"
 
 
@@ -9,7 +9,7 @@
 
     const-string v0, "Theme"
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -42,7 +42,7 @@
 
     invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->q()Ljava/util/List;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->q()Ljava/util/List;
 
     move-result-object v0
 
@@ -65,9 +65,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;
+    check-cast v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;->a()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;->a()Ljava/lang/String;
 
     move-result-object v2
 
@@ -82,11 +82,11 @@
 
     invoke-direct {v2, p0, v0}, Lo4/d$a;-><init>(Lo4/d;Ljava/util/List;)V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->m()Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->m()Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;->a()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$e;->a()Ljava/lang/String;
 
     move-result-object v3
 

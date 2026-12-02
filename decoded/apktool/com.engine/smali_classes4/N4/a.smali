@@ -23,15 +23,15 @@
     return-void
 .end method
 
-.method public static synthetic a(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+.method public static synthetic a(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
     .locals 0
 
-    invoke-static {p0}, LN4/a;->e(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-static {p0}, LN4/a;->e(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
     return-void
 .end method
 
-.method public static b(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;Ljava/lang/String;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+.method public static b(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -62,33 +62,33 @@
     const/4 v1, 0x0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->z1()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->z1()I
 
     move-result v2
 
     if-ge v1, v2, :cond_2
 
-    invoke-virtual {p0, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->y1(I)Lcom/engine/Activities/Editor/Interface/Panel/Panel;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->y1(I)Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;
 
     move-result-object v2
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v3
 
-    instance-of v3, v3, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    instance-of v3, v3, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    check-cast v2, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;->P1()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;->P1()Ljava/lang/String;
 
     move-result-object v3
 
@@ -110,31 +110,31 @@
     return-object v0
 .end method
 
-.method public static c()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static c()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 3
 
     const/4 v0, 0x0
 
     :goto_0
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->M()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->M()I
 
     move-result v1
 
     if-ge v0, v1, :cond_1
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v1
 
-    invoke-virtual {v1, v0}, Lcom/engine/Activities/Editor/Interface/PanelsController;->O(I)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->O(I)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
-    invoke-static {v1}, LN4/a;->g(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Z
+    invoke-static {v1}, LN4/a;->g(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Z
 
     move-result v2
 
@@ -153,7 +153,7 @@
     return-object v0
 .end method
 
-.method public static d(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
+.method public static d(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -174,33 +174,33 @@
     const/4 v1, 0x0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->z1()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->z1()I
 
     move-result v2
 
     if-ge v1, v2, :cond_2
 
-    invoke-virtual {p0, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->y1(I)Lcom/engine/Activities/Editor/Interface/Panel/Panel;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->y1(I)Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;
 
     move-result-object v2
 
     if-eqz v2, :cond_1
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v3
 
-    instance-of v3, v3, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
+    instance-of v3, v3, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
+    check-cast v2, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;->p1()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;->p1()Z
 
     move-result v3
 
@@ -217,7 +217,7 @@
     return-object v0
 .end method
 
-.method public static e(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+.method public static e(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -233,36 +233,36 @@
     return-void
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->L()Landroid/view/View;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->L()Landroid/view/View;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->L()Landroid/view/View;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->L()Landroid/view/View;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->w(Landroid/view/View;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->w(Landroid/view/View;)V
 
     :cond_1
-    invoke-static {p0}, LN4/a;->d(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
+    invoke-static {p0}, LN4/a;->d(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->B0(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->B0(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
     :cond_2
     return-void
 .end method
 
-.method public static f(Ljava/lang/String;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+.method public static f(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -286,61 +286,61 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, LN4/a;->c()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, LN4/a;->c()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
     if-nez v1, :cond_1
 
-    invoke-static {}, LN4/a;->j()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, LN4/a;->j()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v1
 
     :cond_1
-    invoke-static {v1, p0}, LN4/a;->b(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;Ljava/lang/String;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    invoke-static {v1, p0}, LN4/a;->b(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
     move-result-object v2
 
     if-eqz v2, :cond_2
 
-    invoke-virtual {v1, v2}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->B0(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->B0(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
-    invoke-static {v1}, LN4/a;->e(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-static {v1}, LN4/a;->e(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
     return-object v2
 
     :cond_2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/d;->j(Ljava/lang/String;)Lcom/engine/Activities/Editor/Extensions/AIAgent/d$b;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/d;->j(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/d$b;
 
     move-result-object v2
 
     if-eqz v2, :cond_3
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/d$b;->d()Lcom/engine/Activities/Editor/Extensions/AIAgent/r;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/d$b;->d()Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/r;
 
     move-result-object v3
 
     if-eqz v3, :cond_3
 
-    new-instance v0, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/d$b;->j()Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/d$b;->j()Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
     move-result-object v3
 
-    invoke-direct {v0, v3, p0}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;-><init>(Lcom/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)V
+    invoke-direct {v0, v3, p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;-><init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)V
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/d$b;->d()Lcom/engine/Activities/Editor/Extensions/AIAgent/r;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/d$b;->d()Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/r;
 
     move-result-object p0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;->M1(Lcom/engine/Activities/Editor/Extensions/AIAgent/r;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;->M1(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/r;)V
 
-    invoke-virtual {v1, v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->g(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->g(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     new-instance p0, LN4/a$c;
 
-    invoke-direct {p0, v1, v0}, LN4/a$c;-><init>(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;)V
+    invoke-direct {p0, v1, v0}, LN4/a$c;-><init>(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;)V
 
     invoke-static {p0}, Ld8/c;->c0(Ljava/lang/Runnable;)V
 
@@ -349,7 +349,7 @@
     return-object v0
 .end method
 
-.method public static g(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Z
+.method public static g(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -370,13 +370,13 @@
     move v1, v0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->z1()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->z1()I
 
     move-result v2
 
     if-ge v1, v2, :cond_4
 
-    invoke-virtual {p0, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->y1(I)Lcom/engine/Activities/Editor/Interface/Panel/Panel;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->y1(I)Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;
 
     move-result-object v2
 
@@ -385,11 +385,11 @@
     goto :goto_1
 
     :cond_1
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v2
 
-    instance-of v3, v2, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
+    instance-of v3, v2, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
 
     const/4 v4, 0x1
 
@@ -397,9 +397,9 @@
 
     move-object v3, v2
 
-    check-cast v3, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
+    check-cast v3, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;->p1()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;->p1()Z
 
     move-result v3
 
@@ -408,7 +408,7 @@
     return v4
 
     :cond_2
-    instance-of v2, v2, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    instance-of v2, v2, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
     if-eqz v2, :cond_3
 
@@ -424,7 +424,7 @@
     return v0
 .end method
 
-.method public static h(Lcom/engine/Activities/Editor/Extensions/AIAgent/g;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+.method public static h(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -437,14 +437,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LN4/a;->i(Lcom/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    invoke-static {p0, v0}, LN4/a;->i(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static i(Lcom/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+.method public static i(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -457,7 +457,7 @@
         }
     .end annotation
 
-    invoke-static {}, LN4/a;->j()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, LN4/a;->j()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -470,52 +470,52 @@
     :cond_0
     if-nez p1, :cond_1
 
-    new-instance p1, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    new-instance p1, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
-    invoke-direct {p1, p0}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;-><init>(Lcom/engine/Activities/Editor/Extensions/AIAgent/g;)V
+    invoke-direct {p1, p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;-><init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;)V
 
     goto :goto_0
 
     :cond_1
-    new-instance v1, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
+    new-instance v1, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;
 
-    invoke-direct {v1, p0, p1}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;-><init>(Lcom/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)V
+    invoke-direct {v1, p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;-><init>(Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;Ljava/lang/String;)V
 
     move-object p1, v1
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->g(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->g(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     new-instance p0, LN4/a$b;
 
-    invoke-direct {p0, v0, p1}, LN4/a$b;-><init>(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;)V
+    invoke-direct {p0, v0, p1}, LN4/a$b;-><init>(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatPanel;)V
 
     invoke-static {p0}, Ld8/c;->c0(Ljava/lang/Runnable;)V
 
     return-object p1
 .end method
 
-.method public static j()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static j()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 5
 
     invoke-static {}, Ld8/c;->f0()V
 
-    invoke-static {}, LN4/a;->c()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, LN4/a;->c()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {v0}, LN4/a;->e(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-static {v0}, LN4/a;->e(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
     return-object v0
 
     :cond_0
-    new-instance v0, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;
 
     const/4 v1, 0x1
 
-    invoke-direct {v0, v1}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;-><init>(Z)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentWelcomePanel;-><init>(Z)V
 
     const/16 v1, 0x12c
 
@@ -533,13 +533,13 @@
 
     const/4 v4, 0x0
 
-    invoke-static {v0, v3, v4, v1, v2}, LL4/a;->n(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FFFF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, v3, v4, v1, v2}, LL4/a;->n(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;FFFF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
     new-instance v1, LN4/a$a;
 
-    invoke-direct {v1, v0}, LN4/a$a;-><init>(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-direct {v1, v0}, LN4/a$a;-><init>(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
     invoke-static {v1}, Ld8/c;->c0(Ljava/lang/Runnable;)V
 

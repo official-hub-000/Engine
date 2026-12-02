@@ -111,7 +111,7 @@
 
     invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     const/4 v0, 0x0
 

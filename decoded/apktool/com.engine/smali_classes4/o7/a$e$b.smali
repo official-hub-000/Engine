@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+.method public a(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,17 +57,17 @@
 
     iget-object v0, v0, Lo7/a$e;->c:Lo7/a;
 
-    invoke-static {v0, p1}, Lo7/a;->q1(Lo7/a;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, p1}, Lo7/a;->q1(Lo7/a;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     iget-object p1, p0, Lo7/a$e$b;->a:Lo7/a$e;
 
     iget-object p1, p1, Lo7/a$e;->c:Lo7/a;
 
-    invoke-static {p1}, Lo7/a;->p1(Lo7/a;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1}, Lo7/a;->p1(Lo7/a;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p1
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->w:Ljava/util/List;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->w:Ljava/util/List;
 
     const/4 v0, 0x0
 
@@ -75,9 +75,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Activities/Editor/Interface/Panel/Panel;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->M()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object p1
 

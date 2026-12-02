@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,19 +29,19 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iput-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
     .line 6
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->B(LJAVARuntime/Terrain$Layer;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->B(LJAVARuntime/Terrain$Layer;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -59,10 +59,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iput-object p1, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->B(LJAVARuntime/Terrain$Layer;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->B(LJAVARuntime/Terrain$Layer;)V
 
     return-void
 .end method
@@ -74,9 +74,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->c()LGb/g;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->c()LGb/g;
 
     move-result-object v0
 
@@ -92,9 +92,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->o()LGb/g;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->o()LGb/g;
 
     move-result-object v0
 
@@ -110,9 +110,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->q()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->q()F
 
     move-result v0
 
@@ -124,9 +124,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->r()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->r()F
 
     move-result v0
 
@@ -147,9 +147,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->A(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->A(F)V
 
     return-void
 .end method
@@ -168,9 +168,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
+    iget-object v0, p0, LJAVARuntime/Terrain$Layer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->C(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Layer/TerrainLayer;->C(F)V
 
     return-void
 .end method

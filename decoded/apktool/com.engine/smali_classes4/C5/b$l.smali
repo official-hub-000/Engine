@@ -71,7 +71,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v2, v0, v1}, LC5/a;->t1(ZLorg/ITsMagic/Atlas/e;Lorg/ITsMagic/Atlas/e$c;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v2, v0, v1}, LC5/a;->t1(ZLorg/ITsMagic/Atlas/e;Lorg/ITsMagic/Atlas/e$c;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

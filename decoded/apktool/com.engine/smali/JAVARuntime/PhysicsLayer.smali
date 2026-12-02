@@ -4,14 +4,14 @@
 
 
 # instance fields
-.field public transient layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+.field public transient layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -29,10 +29,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     return-void
 .end method
@@ -58,10 +58,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     new-instance v1, LKc/b;
 
@@ -69,9 +69,9 @@
 
     const/4 p1, 0x0
 
-    invoke-direct {v0, v1, p1}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;-><init>(LKc/b;Z)V
+    invoke-direct {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;-><init>(LKc/b;Z)V
 
-    iput-object v0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object v0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     return-void
 .end method
@@ -103,11 +103,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object v0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iget-object p1, p1, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p1, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->t(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->t(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;)V
 
     return-void
 .end method
@@ -143,25 +143,25 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {v0}, Lb9/a;->l(Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
 
     move-result-object v0
 
-    iget-object v1, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object v1, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->v(I)LKc/b;
-
-    move-result-object p1
-
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->b(LKc/b;)Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->v(I)LKc/b;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->b(LKc/b;)Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->G()LJAVARuntime/PhysicsLayer;
 
     move-result-object p1
 
@@ -180,9 +180,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object v0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->y()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->y()I
 
     move-result v0
 
@@ -214,11 +214,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object v0, p0, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    iget-object p1, p1, LJAVARuntime/PhysicsLayer;->layer:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object p1, p1, LJAVARuntime/PhysicsLayer;->layer:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->E(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->E(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;)V
 
     return-void
 .end method

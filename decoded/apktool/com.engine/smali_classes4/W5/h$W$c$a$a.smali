@@ -79,7 +79,7 @@
 
     iget-object p2, p0, LW5/h$W$c$a$a;->a:Landroid/app/Activity;
 
-    const-string p3, "com.engine"
+    const-string p3, "com.itsmagic.engine"
 
     const/4 p4, 0x1
 
@@ -269,11 +269,11 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v3, Lm8/b;->b:Lcom/engine/Core/Components/ProjectController/a;
+    sget-object v3, Lm8/b;->b:Lcom/itsmagic/engine/Core/Components/ProjectController/a;
 
     iget-object v3, p0, LW5/h$W$c$a$a;->a:Landroid/app/Activity;
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -313,13 +313,13 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, ""
 
-    invoke-direct {v1, v2, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v1, v2, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {p1, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p1, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     iget-object p1, p0, LW5/h$W$c$a$a;->a:Landroid/app/Activity;
 

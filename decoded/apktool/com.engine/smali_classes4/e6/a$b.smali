@@ -45,9 +45,9 @@
 .method public run()V
     .locals 5
 
-    sget-object v0, LZb/a$d;->a:Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
+    sget-object v0, LZb/a$d;->a:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;->g()Lea/a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates;->g()Lea/a;
 
     move-result-object v0
 
@@ -106,11 +106,11 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates$a;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates$a;
 
-    iget-object v3, v2, Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates$a;->c:Lnc/h;
+    iget-object v3, v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates$a;->c:Lnc/h;
 
-    iget-object v2, v2, Lcom/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates$a;->d:Lnc/i;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Dictionary/ShaderTemplates$a;->d:Lnc/i;
 
     invoke-virtual {v3, v2}, Lnc/h;->C(Lnc/i;)Z
 

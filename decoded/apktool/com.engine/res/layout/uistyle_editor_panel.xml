@@ -4,8 +4,8 @@
     <ScrollView android:background="@color/theme_semi_card" android:layout_width="120.0dp" android:layout_height="match_parent">
         <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
             <FrameLayout android:orientation="vertical" android:padding="0.0dp" android:layout_width="match_parent" android:layout_height="120.0dp">
-                <com.engine.Activities.Editor.Utils.ExceptionSafeImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/alpha_gradient" android:scaleType="centerCrop" />
-                <com.engine.Activities.Editor.Utils.ExceptionSafeImageView android:id="@id/img" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/sui_button_v3" android:scaleType="fitCenter" />
+                <com.itsmagic.engine.Activities.Editor.Utils.ExceptionSafeImageView android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/alpha_gradient" android:scaleType="centerCrop" />
+                <com.itsmagic.engine.Activities.Editor.Utils.ExceptionSafeImageView android:id="@id/img" android:padding="8.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@drawable/sui_button_v3" android:scaleType="fitCenter" />
             </FrameLayout>
         </LinearLayout>
     </ScrollView>

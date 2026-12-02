@@ -4,11 +4,11 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
 
-.field public b:Lcom/engine/Engines/Engine/Material/Material;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-.field public c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public final d:[F
 
@@ -18,11 +18,11 @@
 
 .field public g:Z
 
-.field public h:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.field public h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;Lcom/engine/Engines/Engine/Material/Material;Lcom/engine/Engines/Engine/Vertex/Vertex;[FFZI)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;Lcom/itsmagic/engine/Engines/Engine/Material/Material;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;[FFZI)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -56,10 +56,10 @@
     iput-object v0, p0, Lvc/j;->d:[F
 
     .line 3
-    iput-object p2, p0, Lvc/j;->b:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p2, p0, Lvc/j;->b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     .line 4
-    iput-object p3, p0, Lvc/j;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p3, p0, Lvc/j;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 5
     array-length p2, p4
@@ -75,7 +75,7 @@
     iput-boolean p6, p0, Lvc/j;->g:Z
 
     .line 8
-    iput-object p1, p0, Lvc/j;->h:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iput-object p1, p0, Lvc/j;->h:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     .line 9
     iput p7, p0, Lvc/j;->f:I
@@ -83,7 +83,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;Lcom/engine/Engines/Engine/Material/Material;Lcom/engine/Engines/Engine/Vertex/Vertex;[FFZI)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;Lcom/itsmagic/engine/Engines/Engine/Material/Material;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;[FFZI)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -117,13 +117,13 @@
     iput-object v0, p0, Lvc/j;->d:[F
 
     .line 12
-    iput-object p1, p0, Lvc/j;->a:Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
+    iput-object p1, p0, Lvc/j;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
 
     .line 13
-    iput-object p2, p0, Lvc/j;->b:Lcom/engine/Engines/Engine/Material/Material;
+    iput-object p2, p0, Lvc/j;->b:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     .line 14
-    iput-object p3, p0, Lvc/j;->c:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p3, p0, Lvc/j;->c:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 15
     array-length p1, p4

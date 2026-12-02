@@ -115,9 +115,9 @@
 
     invoke-virtual {p2, p1, p1}, Lc8/p;->z(IZ)V
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PLEASE_WAIT_SCRIPTS_COMPILER_FINISH:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PLEASE_WAIT_SCRIPTS_COMPILER_FINISH:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 
@@ -163,9 +163,9 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Activities/Editor/EditorActivity;
+    check-cast p2, Lcom/itsmagic/engine/Activities/Editor/EditorActivity;
 
-    invoke-virtual {p2}, Lcom/engine/Activities/Editor/EditorActivity;->d0()V
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Activities/Editor/EditorActivity;->d0()V
 
     sget-boolean p2, Ls8/b;->b:Z
 
@@ -199,9 +199,9 @@
 
     if-eqz p2, :cond_8
 
-    sget-object p2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PLEASE_WAIT_SCRIPTS_COMPILER_FINISH:LKc/b;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PLEASE_WAIT_SCRIPTS_COMPILER_FINISH:LKc/b;
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p2
 

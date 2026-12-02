@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;Lcom/engine/Core/Components/GIAP/b$b;Lcom/engine/Core/Components/GIAP/b;Lcom/engine/Core/Components/GIAP/b$a;)V
+.method public a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/GIAP/b$b;Lcom/itsmagic/engine/Core/Components/GIAP/b;Lcom/itsmagic/engine/Core/Components/GIAP/b$a;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -71,9 +71,9 @@
 
     invoke-direct {v0}, Lc5/a;-><init>()V
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUB_YEAR:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUB_YEAR:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -81,9 +81,9 @@
 
     move-result-object v0
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUB_YEAR_INFO_TEXT_CS:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SUB_YEAR_INFO_TEXT_CS:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -91,7 +91,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p2}, Lcom/engine/Core/Components/GIAP/b$b;->k()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Core/Components/GIAP/b$b;->k()F
 
     move-result v1
 
@@ -105,7 +105,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p2}, Lcom/engine/Core/Components/GIAP/b$b;->j()Ljava/lang/String;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Core/Components/GIAP/b$b;->j()Ljava/lang/String;
 
     move-result-object p2
 
@@ -115,7 +115,7 @@
 
     new-instance v0, Lc5/c$d$b$a;
 
-    invoke-direct {v0, p0, p3, p4}, Lc5/c$d$b$a;-><init>(Lc5/c$d$b;Lcom/engine/Core/Components/GIAP/b;Lcom/engine/Core/Components/GIAP/b$a;)V
+    invoke-direct {v0, p0, p3, p4}, Lc5/c$d$b$a;-><init>(Lc5/c$d$b;Lcom/itsmagic/engine/Core/Components/GIAP/b;Lcom/itsmagic/engine/Core/Components/GIAP/b$a;)V
 
     invoke-virtual {p2, v0}, Lc5/a;->i(Landroid/view/View$OnClickListener;)Lc5/a;
 

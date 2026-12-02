@@ -47,9 +47,9 @@
 
 .field public e:LA7/b;
 
-.field public f:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public g:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public h:Landroid/widget/LinearLayout;
 
@@ -59,7 +59,7 @@
 
 .field public k:I
 
-.field public l:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public l:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public m:Z
 
@@ -110,10 +110,10 @@
     const/4 v0, 0x0
 
     .line 2
-    iput-object v0, p0, Lx7/e;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lx7/e;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 3
-    iput-object v0, p0, Lx7/e;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lx7/e;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/4 v0, 0x0
 
@@ -196,10 +196,10 @@
     const/4 v0, 0x0
 
     .line 16
-    iput-object v0, p0, Lx7/e;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lx7/e;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 17
-    iput-object v0, p0, Lx7/e;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lx7/e;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/4 v0, 0x0
 
@@ -293,10 +293,10 @@
     const/4 v0, 0x0
 
     .line 32
-    iput-object v0, p0, Lx7/e;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lx7/e;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 33
-    iput-object v0, p0, Lx7/e;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lx7/e;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/4 v0, 0x0
 
@@ -395,10 +395,10 @@
     const/4 v0, 0x0
 
     .line 49
-    iput-object v0, p0, Lx7/e;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lx7/e;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 50
-    iput-object v0, p0, Lx7/e;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lx7/e;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/4 v0, 0x0
 
@@ -733,7 +733,7 @@
     return-void
 .end method
 
-.method public I(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public I(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -744,7 +744,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lx7/e;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, Lx7/e;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz p1, :cond_0
 
@@ -754,7 +754,7 @@
 
     iget-object v1, p0, Lx7/e;->b:Landroid/app/Activity;
 
-    invoke-static {v0, v1, p1}, Led/e;->q(Landroid/view/View;Landroid/content/Context;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-static {v0, v1, p1}, Led/e;->q(Landroid/view/View;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :cond_0
     return-void
@@ -776,7 +776,7 @@
     return-void
 .end method
 
-.method public K(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public K(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -787,7 +787,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lx7/e;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, Lx7/e;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz p1, :cond_0
 
@@ -797,13 +797,13 @@
 
     iget-object v1, p0, Lx7/e;->b:Landroid/app/Activity;
 
-    invoke-static {v0, v1, p1}, Led/e;->q(Landroid/view/View;Landroid/content/Context;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-static {v0, v1, p1}, Led/e;->q(Landroid/view/View;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :cond_0
     return-void
 .end method
 
-.method public L(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public L(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -814,13 +814,13 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lx7/e;->l:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, Lx7/e;->l:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     iget-object v0, p0, Lx7/e;->A:Ly7/a;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p1}, Ly7/a;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Ly7/a;->x(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :cond_0
     return-void
@@ -1525,7 +1525,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v1
 
@@ -1700,10 +1700,10 @@
     return-object v0
 .end method
 
-.method public k()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public k()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    iget-object v0, p0, Lx7/e;->l:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lx7/e;->l:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object v0
 .end method
@@ -2112,13 +2112,13 @@
 
     iput-object v0, p0, Lx7/e;->j:Landroid/widget/LinearLayout;
 
-    iget-object v0, p0, Lx7/e;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lx7/e;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p0, v0}, Lx7/e;->I(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p0, v0}, Lx7/e;->I(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    iget-object v0, p0, Lx7/e;->g:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lx7/e;->g:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p0, v0}, Lx7/e;->K(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p0, v0}, Lx7/e;->K(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object v0, p0, Lx7/e;->G:Landroid/view/View;
 
@@ -2301,7 +2301,7 @@
 
     invoke-direct {v4}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v5
 
@@ -2499,13 +2499,13 @@
 
     iget-object v0, p0, Lx7/e;->z:Landroidx/recyclerview/widget/RecyclerView;
 
-    new-instance v1, Lcom/engine/Activities/Editor/Utils/FileExplorer/Utils/GridAutofitLayoutManager;
+    new-instance v1, Lcom/itsmagic/engine/Activities/Editor/Utils/FileExplorer/Utils/GridAutofitLayoutManager;
 
     iget-object v2, p0, Lx7/e;->b:Landroid/app/Activity;
 
     iget v3, p0, Lx7/e;->k:I
 
-    invoke-direct {v1, v2, v3}, Lcom/engine/Activities/Editor/Utils/FileExplorer/Utils/GridAutofitLayoutManager;-><init>(Landroid/content/Context;I)V
+    invoke-direct {v1, v2, v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/FileExplorer/Utils/GridAutofitLayoutManager;-><init>(Landroid/content/Context;I)V
 
     invoke-virtual {v0, v1}, Landroidx/recyclerview/widget/RecyclerView;->setLayoutManager(Landroidx/recyclerview/widget/RecyclerView$LayoutManager;)V
 
@@ -2523,9 +2523,9 @@
 
     iput-object v0, p0, Lx7/e;->A:Ly7/a;
 
-    iget-object v1, p0, Lx7/e;->l:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v1, p0, Lx7/e;->l:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, v1}, Ly7/a;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v1}, Ly7/a;->x(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object v0, p0, Lx7/e;->z:Landroidx/recyclerview/widget/RecyclerView;
 

@@ -17,7 +17,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
 .method public static getAudioSampleRate()I
     .locals 1
 
-    sget v0, Lcom/engine/Engines/Sound/Native/NativeSoundEmitter;->B:I
+    sget v0, Lcom/itsmagic/engine/Engines/Sound/Native/NativeSoundEmitter;->B:I
 
     return v0
 .end method

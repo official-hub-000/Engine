@@ -17,13 +17,13 @@
 # instance fields
 .field public final synthetic a:Ljava/util/List;
 
-.field public final synthetic b:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
 .field public final synthetic c:Ly6/l;
 
 
 # direct methods
-.method public constructor <init>(Ly6/l;Ljava/util/List;Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
+.method public constructor <init>(Ly6/l;Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -42,7 +42,7 @@
 
     iput-object p2, p0, Ly6/l$b;->a:Ljava/util/List;
 
-    iput-object p3, p0, Ly6/l$b;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+    iput-object p3, p0, Ly6/l$b;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
     invoke-direct {p0}, Lp7/c$h;-><init>()V
 
@@ -66,7 +66,7 @@
 
     iget-object p1, p0, Ly6/l$b;->a:Ljava/util/List;
 
-    iget-object v0, p0, Ly6/l$b;->b:Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+    iget-object v0, p0, Ly6/l$b;->b:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
     invoke-interface {p1, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 

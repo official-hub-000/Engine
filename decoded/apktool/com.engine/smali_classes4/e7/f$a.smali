@@ -15,13 +15,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;
 
 .field public final synthetic b:Le7/f;
 
 
 # direct methods
-.method public constructor <init>(Le7/f;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
+.method public constructor <init>(Le7/f;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,7 +36,7 @@
 
     iput-object p1, p0, Le7/f$a;->b:Le7/f;
 
-    iput-object p2, p0, Le7/f$a;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;
+    iput-object p2, p0, Le7/f$a;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;
 
     invoke-direct {p0}, Lp7/c$h;-><init>()V
 
@@ -60,37 +60,37 @@
 
     iget-object p1, p0, Le7/f$a;->b:Le7/f;
 
-    invoke-static {p1}, Le7/f;->s1(Le7/f;)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    invoke-static {p1}, Le7/f;->s1(Le7/f;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     move-result-object p1
 
-    iget-object p1, p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
     if-eqz p1, :cond_0
 
     iget-object p1, p0, Le7/f$a;->b:Le7/f;
 
-    invoke-static {p1}, Le7/f;->s1(Le7/f;)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    invoke-static {p1}, Le7/f;->s1(Le7/f;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     move-result-object p1
 
-    iget-object p1, p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
-    iget-object p1, p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
 
     if-eqz p1, :cond_0
 
     iget-object p1, p0, Le7/f$a;->b:Le7/f;
 
-    invoke-static {p1}, Le7/f;->s1(Le7/f;)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    invoke-static {p1}, Le7/f;->s1(Le7/f;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     move-result-object p1
 
-    iget-object p1, p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->settings:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;
 
-    iget-object p1, p1, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSettings;->attributes:Ljava/util/List;
 
-    iget-object v0, p0, Le7/f$a;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;
+    iget-object v0, p0, Le7/f$a;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphAttribute;
 
     invoke-interface {p1, v0}, Ljava/util/List;->remove(Ljava/lang/Object;)Z
 

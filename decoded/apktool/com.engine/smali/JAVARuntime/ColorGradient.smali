@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -32,22 +32,22 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/Gradient/Gradient;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iput-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     .line 7
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->A()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->A()V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -65,10 +65,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iput-object p1, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     return-void
 .end method
@@ -133,15 +133,15 @@
 
     if-eqz p2, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/Gradient/Gradient;->r(FLcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Gradient/Entry;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->r(FLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Gradient/Entry;->g()LJAVARuntime/ColorGradient$Point;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->g()LJAVARuntime/ColorGradient$Point;
 
     move-result-object p1
 
@@ -160,9 +160,9 @@
 .method public clear()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->clear()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->clear()V
 
     return-void
 .end method
@@ -188,15 +188,15 @@
 
     move-result p1
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->x(F)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->x(F)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object p1
 
@@ -223,11 +223,11 @@
 
     move-result-object v0
 
-    invoke-static {p1, v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->z(Ljava/lang/String;Landroid/content/Context;)Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-static {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->z(Ljava/lang/String;Landroid/content/Context;)Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
 
     move-result-object p1
 
@@ -251,13 +251,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->v(I)Lcom/engine/Engines/Engine/Gradient/Entry;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->v(I)Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Gradient/Entry;->g()LJAVARuntime/ColorGradient$Point;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->g()LJAVARuntime/ColorGradient$Point;
 
     move-result-object p1
 
@@ -267,9 +267,9 @@
 .method public pointsCount()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->w()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->w()I
 
     move-result v0
 
@@ -293,13 +293,13 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->v(I)Lcom/engine/Engines/Engine/Gradient/Entry;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->v(I)Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->D(Lcom/engine/Engines/Engine/Gradient/Entry;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->D(Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
 
     return-void
 .end method
@@ -307,13 +307,13 @@
 .method public toJson()Ljava/lang/String;
     .locals 2
 
-    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v0, p0, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->G(Landroid/content/Context;)Ljava/lang/String;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->G(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 

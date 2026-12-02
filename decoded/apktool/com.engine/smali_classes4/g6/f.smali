@@ -119,7 +119,7 @@
 
     check-cast v5, Ljava/io/File;
 
-    invoke-static {v5}, Lcom/engine/Engines/Sound/Imported/d;->i(Ljava/io/File;)Z
+    invoke-static {v5}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->i(Ljava/io/File;)Z
 
     move-result v6
 

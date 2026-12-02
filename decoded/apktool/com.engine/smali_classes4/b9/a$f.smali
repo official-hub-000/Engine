@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Lea/a$b<",
-        "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+        "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
         ">;"
     }
 .end annotation
@@ -48,14 +48,14 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-virtual {p0, p1}, Lb9/a$f;->b(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {p0, p1}, Lb9/a$f;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     return-void
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -66,7 +66,7 @@
         }
     .end annotation
 
-    invoke-static {p1}, Lb9/a;->a(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-static {p1}, Lb9/a;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     return-void
 .end method

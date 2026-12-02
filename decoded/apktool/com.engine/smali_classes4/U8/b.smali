@@ -17,11 +17,11 @@
 
 .field public d:Ljava/lang/String;
 
-.field public e:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.field public e:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-.field public f:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 
 # direct methods
@@ -52,17 +52,17 @@
     const/4 v0, 0x0
 
     .line 6
-    iput-object v0, p0, LU8/b;->e:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LU8/b;->e:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     .line 7
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v2, p0, LU8/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v2, p0, LU8/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 8
-    iput-object v0, p0, LU8/b;->g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LU8/b;->g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 9
     iput-object v1, p0, LU8/b;->c:Ljava/lang/String;
@@ -70,7 +70,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ZLjava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public constructor <init>(Ljava/lang/String;ZLjava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -111,15 +111,15 @@
     const/4 v0, 0x0
 
     .line 40
-    iput-object v0, p0, LU8/b;->e:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LU8/b;->e:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     .line 41
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     .line 42
-    iput-object v0, p0, LU8/b;->g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LU8/b;->g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 43
     iput-object p1, p0, LU8/b;->a:Ljava/lang/String;
@@ -134,7 +134,7 @@
     iput-object v0, p0, LU8/b;->d:Ljava/lang/String;
 
     .line 47
-    iput-object p4, p0, LU8/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p4, p0, LU8/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -180,17 +180,17 @@
     const/4 v0, 0x0
 
     .line 15
-    iput-object v0, p0, LU8/b;->e:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LU8/b;->e:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     .line 16
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v1, p0, LU8/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v1, p0, LU8/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 17
-    iput-object v0, p0, LU8/b;->g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LU8/b;->g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 18
     iput-object p1, p0, LU8/b;->a:Ljava/lang/String;
@@ -207,7 +207,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public constructor <init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -250,15 +250,15 @@
     const/4 v0, 0x0
 
     .line 53
-    iput-object v0, p0, LU8/b;->e:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LU8/b;->e:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     .line 54
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     .line 55
-    iput-object v0, p0, LU8/b;->g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LU8/b;->g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 56
     iput-object p1, p0, LU8/b;->a:Ljava/lang/String;
@@ -273,12 +273,12 @@
     iput-object p4, p0, LU8/b;->d:Ljava/lang/String;
 
     .line 60
-    iput-object p5, p0, LU8/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p5, p0, LU8/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+.method public constructor <init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -321,17 +321,17 @@
     const/4 v0, 0x0
 
     .line 27
-    iput-object v0, p0, LU8/b;->e:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object v0, p0, LU8/b;->e:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     .line 28
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v1, p0, LU8/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v1, p0, LU8/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     .line 29
-    iput-object v0, p0, LU8/b;->g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LU8/b;->g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     .line 30
     iput-object p1, p0, LU8/b;->a:Ljava/lang/String;
@@ -346,7 +346,7 @@
     iput-object p4, p0, LU8/b;->d:Ljava/lang/String;
 
     .line 34
-    iput-object p5, p0, LU8/b;->e:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p5, p0, LU8/b;->e:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     return-void
 .end method
@@ -366,11 +366,11 @@
 
     iget-object v4, p0, LU8/b;->d:Ljava/lang/String;
 
-    iget-object v5, p0, LU8/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v5, p0, LU8/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-object v0, v6
 
-    invoke-direct/range {v0 .. v5}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct/range {v0 .. v5}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-object v6
 .end method
@@ -383,10 +383,10 @@
     return-object v0
 .end method
 
-.method public c()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public c()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 2
 
-    iget-object v0, p0, LU8/b;->g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LU8/b;->g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     if-nez v0, :cond_0
 
@@ -394,14 +394,14 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->H1(Ljava/lang/String;LQb/a;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->H1(Ljava/lang/String;LQb/a;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    iput-object v0, p0, LU8/b;->g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, LU8/b;->g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     :cond_0
-    iget-object v0, p0, LU8/b;->g:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LU8/b;->g:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method

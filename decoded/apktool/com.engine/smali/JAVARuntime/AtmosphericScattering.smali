@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/AtmosphericScattering;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;)V
+    invoke-direct {p0, v0}, LJAVARuntime/AtmosphericScattering;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,18 +73,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iput-object p1, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)LJAVARuntime/AtmosphericScattering$CloudType;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)LJAVARuntime/AtmosphericScattering$CloudType;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -107,7 +107,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/AtmosphericScattering$CloudType;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
+.method private static ENUMCONVERT(LJAVARuntime/AtmosphericScattering$CloudType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -123,7 +123,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
 
     move-result-object p0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getAmbientLightResolutionID()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getAmbientLightResolutionID()I
 
     move-result v0
 
@@ -155,9 +155,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getAtmosphereDensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getAtmosphereDensity()F
 
     move-result v0
 
@@ -171,9 +171,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getAtmosphereDensityFalloff()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getAtmosphereDensityFalloff()F
 
     move-result v0
 
@@ -187,9 +187,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getAtmosphereExtent()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getAtmosphereExtent()F
 
     move-result v0
 
@@ -203,13 +203,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getCirrusClouds()Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getCirrusClouds()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/AtmosphericScattering;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)LJAVARuntime/AtmosphericScattering$CloudType;
+    invoke-static {v0}, LJAVARuntime/AtmosphericScattering;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)LJAVARuntime/AtmosphericScattering$CloudType;
 
     move-result-object v0
 
@@ -223,13 +223,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getCumulusClouds()Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getCumulusClouds()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/AtmosphericScattering;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)LJAVARuntime/AtmosphericScattering$CloudType;
+    invoke-static {v0}, LJAVARuntime/AtmosphericScattering;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)LJAVARuntime/AtmosphericScattering$CloudType;
 
     move-result-object v0
 
@@ -243,15 +243,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getGroundColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getGroundColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -270,9 +270,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getLux()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getLux()F
 
     move-result v0
 
@@ -286,9 +286,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getMaxResolutionID()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getMaxResolutionID()I
 
     move-result v0
 
@@ -302,15 +302,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getRayLeigh()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getRayLeigh()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -329,9 +329,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getSkyboxSimulationSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getSkyboxSimulationSpeed()F
 
     move-result v0
 
@@ -345,9 +345,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getWetness()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->getWetness()F
 
     move-result v0
 
@@ -359,9 +359,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->isAmbientLight()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->isAmbientLight()Z
 
     move-result v0
 
@@ -373,9 +373,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->isEnableMoonball()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->isEnableMoonball()Z
 
     move-result v0
 
@@ -387,9 +387,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->isEnableSunball()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->isEnableSunball()Z
 
     move-result v0
 
@@ -418,9 +418,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAmbientLight(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAmbientLight(Z)V
 
     return-void
 .end method
@@ -447,9 +447,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAmbientLightResolutionID(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAmbientLightResolutionID(I)V
 
     return-void
 .end method
@@ -476,9 +476,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAtmosphereDensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAtmosphereDensity(F)V
 
     return-void
 .end method
@@ -505,9 +505,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAtmosphereDensityFalloff(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAtmosphereDensityFalloff(F)V
 
     return-void
 .end method
@@ -534,9 +534,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAtmosphereExtent(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setAtmosphereExtent(F)V
 
     return-void
 .end method
@@ -563,13 +563,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-static {p1}, LJAVARuntime/AtmosphericScattering;->ENUMCONVERT(LJAVARuntime/AtmosphericScattering$CloudType;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
+    invoke-static {p1}, LJAVARuntime/AtmosphericScattering;->ENUMCONVERT(LJAVARuntime/AtmosphericScattering$CloudType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setCirrusClouds(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setCirrusClouds(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)V
 
     return-void
 .end method
@@ -596,13 +596,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-static {p1}, LJAVARuntime/AtmosphericScattering;->ENUMCONVERT(LJAVARuntime/AtmosphericScattering$CloudType;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
+    invoke-static {p1}, LJAVARuntime/AtmosphericScattering;->ENUMCONVERT(LJAVARuntime/AtmosphericScattering$CloudType;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setCumulusClouds(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setCumulusClouds(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering$l;)V
 
     return-void
 .end method
@@ -629,9 +629,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setEnableMoonball(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setEnableMoonball(Z)V
 
     return-void
 .end method
@@ -658,9 +658,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setEnableSunball(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setEnableSunball(Z)V
 
     return-void
 .end method
@@ -689,11 +689,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setGroundColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setGroundColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -729,9 +729,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setLux(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setLux(F)V
 
     return-void
 .end method
@@ -758,9 +758,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setMaxResolutionID(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setMaxResolutionID(I)V
 
     return-void
 .end method
@@ -789,11 +789,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setRayLeigh(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setRayLeigh(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -829,9 +829,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setSkyboxSimulationSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setSkyboxSimulationSpeed(F)V
 
     return-void
 .end method
@@ -858,9 +858,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
+    iget-object v0, p0, LJAVARuntime/AtmosphericScattering;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setWetness(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/AtmosphericScattering;->setWetness(F)V
 
     return-void
 .end method

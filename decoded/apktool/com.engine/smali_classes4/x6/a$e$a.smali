@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/World/a$k;
+.implements Lcom/itsmagic/engine/Engines/Engine/World/a$k;
 
 
 # annotations
@@ -42,14 +42,14 @@
 
 
 # virtual methods
-.method public onFailed()Lcom/engine/Engines/Engine/World/World;
+.method public onFailed()Lcom/itsmagic/engine/Engines/Engine/World/World;
     .locals 3
 
     iget-object v0, p0, Lx6/a$e$a;->a:Lx6/a$e;
 
     iget-object v0, v0, Lx6/a$e;->c:Lx6/a;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 
@@ -61,17 +61,17 @@
 
     iget-object v0, p0, Lx6/a$e$a;->a:Lx6/a$e;
 
-    iget-object v0, v0, Lx6/a$e;->b:Lcom/engine/Engines/Engine/World/World;
+    iget-object v0, v0, Lx6/a$e;->b:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     const-string v2, "World.world"
 
-    iput-object v2, v0, Lcom/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
+    iput-object v2, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
 
-    iput-object v1, v0, Lcom/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
+    iput-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/World/World;->createExampleWhenOpen:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->createExampleWhenOpen:Z
 
     return-object v0
 .end method

@@ -59,11 +59,11 @@
 
     iget-object v0, p1, LJ5/b$m;->d:LJ5/b;
 
-    iget-object v0, v0, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, v0, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     const/4 v1, 0x0
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
 
     iget-object p1, p1, LJ5/b$m;->b:Landroid/widget/TextView;
 

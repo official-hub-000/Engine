@@ -27,7 +27,7 @@
 
     invoke-super {p0}, Lf6/b;->a()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->z()Z
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->z()Z
 
     move-result v0
 
@@ -35,13 +35,13 @@
 
     if-nez v0, :cond_3
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->v()I
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->v()I
 
     move-result v0
 
     if-lez v0, :cond_4
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->t()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->t()Ljava/lang/String;
 
     move-result-object v2
 
@@ -171,7 +171,7 @@
 
     invoke-virtual {v6, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->x()F
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->x()F
 
     move-result v1
 
@@ -212,7 +212,7 @@
 
     invoke-virtual {v2, v9}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->x()F
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->x()F
 
     move-result v1
 
@@ -241,7 +241,7 @@
     invoke-virtual {p0, v1}, Lf6/b;->n(Ljava/lang/String;)V
 
     :goto_0
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->s()I
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->s()I
 
     move-result v1
 
@@ -296,7 +296,7 @@
 
     :cond_4
     :goto_1
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->u()F
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->u()F
 
     move-result v0
 
@@ -312,13 +312,13 @@
 
     const-string v0, ""
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
 
     invoke-virtual {p0, v0}, Lf6/b;->o(Ljava/lang/String;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->LOADING_WORLD:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->LOADING_WORLD:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 

@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,23 +30,23 @@
     .locals 1
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, p0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    check-cast v0, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    iput-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iput-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -61,15 +61,15 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iput-object p1, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;)LJAVARuntime/SoundPlayer$Mode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;)LJAVARuntime/SoundPlayer$Mode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -92,7 +92,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/SoundPlayer$Mode;)Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;
+.method private static ENUMCONVERT(LJAVARuntime/SoundPlayer$Mode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -108,7 +108,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;
 
     move-result-object p0
 
@@ -149,19 +149,19 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->diameter:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->diameter:F
 
     return v0
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
     return-object v0
 .end method
@@ -173,13 +173,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->getMode()Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->getMode()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/SoundPlayer;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;)LJAVARuntime/SoundPlayer$Mode;
+    invoke-static {v0}, LJAVARuntime/SoundPlayer;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;)LJAVARuntime/SoundPlayer$Mode;
 
     move-result-object v0
 
@@ -193,9 +193,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->getPitch()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->getPitch()F
 
     move-result v0
 
@@ -209,9 +209,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->getSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->getSpeed()F
 
     move-result v0
 
@@ -225,9 +225,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->getVolume()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->getVolume()F
 
     move-result v0
 
@@ -241,9 +241,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isDestroyOnFinish()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isDestroyOnFinish()Z
 
     move-result v0
 
@@ -257,9 +257,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isLoop()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isLoop()Z
 
     move-result v0
 
@@ -273,9 +273,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isPaused()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isPaused()Z
 
     move-result v0
 
@@ -289,9 +289,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isPlaying()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isPlaying()Z
 
     move-result v0
 
@@ -305,9 +305,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isStopped()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->isStopped()Z
 
     move-result v0
 
@@ -319,9 +319,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->pause()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->pause()V
 
     return-void
 .end method
@@ -331,9 +331,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->play()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->play()V
 
     return-void
 .end method
@@ -357,9 +357,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->seekTo(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->seekTo(I)V
 
     return-void
 .end method
@@ -386,9 +386,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setDestroyOnFinish(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setDestroyOnFinish(Z)V
 
     return-void
 .end method
@@ -415,9 +415,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->diameter:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->diameter:F
 
     return-void
 .end method
@@ -444,9 +444,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setLoop(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setLoop(Z)V
 
     return-void
 .end method
@@ -473,13 +473,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-static {p1}, LJAVARuntime/SoundPlayer;->ENUMCONVERT(LJAVARuntime/SoundPlayer$Mode;)Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;
+    invoke-static {p1}, LJAVARuntime/SoundPlayer;->ENUMCONVERT(LJAVARuntime/SoundPlayer$Mode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setMode(Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setMode(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer$q;)V
 
     return-void
 .end method
@@ -506,9 +506,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setPitch(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setPitch(F)V
 
     return-void
 .end method
@@ -537,7 +537,7 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
     if-nez p1, :cond_0
 
@@ -557,7 +557,7 @@
     move-object p1, v1
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->useIOFile(Ljava/io/File;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->useIOFile(Ljava/io/File;)V
 
     return-void
 .end method
@@ -586,13 +586,13 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
     invoke-virtual {p1}, Lub/a;->getFilePath()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setFile(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setFile(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -619,9 +619,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setSpeed(F)V
 
     return-void
 .end method
@@ -648,9 +648,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setVolume(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->setVolume(F)V
 
     return-void
 .end method
@@ -660,9 +660,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->stop()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->stop()V
 
     return-void
 .end method
@@ -672,9 +672,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
+    iget-object v0, p0, LJAVARuntime/SoundPlayer;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->play()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundPlayer;->play()V
 
     return-void
 .end method

@@ -67,13 +67,13 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lt8/j;->J(Ljava/lang/String;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-static {p1}, Lt8/j;->J(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object p1
 
     if-eqz p1, :cond_1
 
-    iget-boolean p1, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
+    iget-boolean p1, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
 
     if-eqz p1, :cond_0
 

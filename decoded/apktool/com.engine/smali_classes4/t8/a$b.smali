@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a(Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;I)Ljava/lang/String;
+.method public abstract a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;I)Ljava/lang/String;
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

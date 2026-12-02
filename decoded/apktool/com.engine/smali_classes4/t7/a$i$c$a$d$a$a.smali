@@ -45,7 +45,7 @@
 .method public run()V
     .locals 5
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->n0()V
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->n0()V
 
     invoke-static {}, Lfc/a;->G()V
 
@@ -61,7 +61,7 @@
 
     const/4 v4, 0x0
 
-    invoke-static {v2, v3, v4, v0, v1}, Lcom/engine/Engines/Engine/World/a;->J(Ljava/lang/String;Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;Z)V
+    invoke-static {v2, v3, v4, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/World/a;->J(Ljava/lang/String;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;Z)V
 
     return-void
 .end method

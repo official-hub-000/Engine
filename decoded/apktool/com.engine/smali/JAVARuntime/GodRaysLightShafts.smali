@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/GodRaysLightShafts;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;)V
+    invoke-direct {p0, v0}, LJAVARuntime/GodRaysLightShafts;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iput-object p1, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -95,9 +95,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getDecay()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getDecay()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getDensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getDensity()F
 
     move-result v0
 
@@ -143,9 +143,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getExposure()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getExposure()F
 
     move-result v0
 
@@ -167,9 +167,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getIntensity()F
 
     move-result v0
 
@@ -191,9 +191,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getThreshold()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getThreshold()F
 
     move-result v0
 
@@ -215,9 +215,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getWeight()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->getWeight()F
 
     move-result v0
 
@@ -254,9 +254,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setDecay(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setDecay(F)V
 
     return-void
 .end method
@@ -291,9 +291,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setDensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setDensity(F)V
 
     return-void
 .end method
@@ -328,9 +328,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setExposure(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setExposure(F)V
 
     return-void
 .end method
@@ -365,9 +365,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setIntensity(F)V
 
     return-void
 .end method
@@ -402,9 +402,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setThreshold(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setThreshold(F)V
 
     return-void
 .end method
@@ -439,9 +439,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
+    iget-object v0, p0, LJAVARuntime/GodRaysLightShafts;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setWeight(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GodRaysLightShafts;->setWeight(F)V
 
     return-void
 .end method

@@ -33,7 +33,7 @@
 
     invoke-direct {v0}, Lv9/a$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     new-instance v0, Lv9/a$b;
 

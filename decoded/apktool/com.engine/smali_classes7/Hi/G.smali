@@ -537,7 +537,7 @@
     return v0
 .end method
 
-.method public static d(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;IIIILHi/h;[F[FFFFI)V
+.method public static d(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;IIIILHi/h;[F[FFFFI)V
     .locals 27
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -598,21 +598,21 @@
 
     mul-int/lit8 v5, p1, 0x3
 
-    invoke-static {v3, v0, v5}, LHi/I;->d([FLcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v3, v0, v5}, LHi/I;->d([FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
-    invoke-static {v4, v0, v5}, LHi/I;->d([FLcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v4, v0, v5}, LHi/I;->d([FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
     mul-int/lit8 v6, p2, 0x3
 
-    invoke-static {v3, v0, v6}, LHi/I;->k([FLcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v3, v0, v6}, LHi/I;->k([FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
     mul-int/lit8 v13, p3, 0x3
 
-    invoke-static {v3, v0, v13}, LHi/I;->k([FLcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v3, v0, v13}, LHi/I;->k([FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
-    invoke-static {v4, v0, v6}, LHi/I;->i([FLcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v4, v0, v6}, LHi/I;->i([FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
-    invoke-static {v4, v0, v13}, LHi/I;->i([FLcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v4, v0, v13}, LHi/I;->i([FLcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
     invoke-static {v8, v1, v3, v4}, LHi/G;->c([F[F[F[F)Z
 
@@ -661,13 +661,13 @@
 
     new-array v2, v2, [F
 
-    invoke-static {v2, v4, v0, v5}, LHi/I;->b([FILcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v2, v4, v0, v5}, LHi/I;->b([FILcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
-    invoke-static {v2, v10, v0, v6}, LHi/I;->b([FILcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v2, v10, v0, v6}, LHi/I;->b([FILcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
     const/4 v5, 0x6
 
-    invoke-static {v2, v5, v0, v13}, LHi/I;->b([FILcom/engine/Engines/Native/Base/NativeFloatBuffer;I)V
+    invoke-static {v2, v5, v0, v13}, LHi/I;->b([FILcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;I)V
 
     const/16 v0, 0x15
 
@@ -1087,7 +1087,7 @@
     return-void
 .end method
 
-.method public static e(LHi/h;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;IIIIILHi/N;)V
+.method public static e(LHi/h;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;IIIIILHi/N;)V
     .locals 14
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1146,14 +1146,14 @@
 
     move/from16 v11, p6
 
-    invoke-static/range {v0 .. v11}, LHi/G;->d(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;IIIILHi/h;[F[FFFFI)V
+    invoke-static/range {v0 .. v11}, LHi/G;->d(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;IIIILHi/h;[F[FFFFI)V
 
     invoke-virtual {v12, v13}, LHi/N;->g(Ljava/lang/String;)V
 
     return-void
 .end method
 
-.method public static f(LHi/h;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;[IIILHi/N;)V
+.method public static f(LHi/h;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;[IIILHi/N;)V
     .locals 19
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1207,19 +1207,19 @@
 
     mul-int/lit8 v0, v11, 0x3
 
-    invoke-virtual {v13, v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v13, v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v1
 
     add-int/lit8 v2, v0, 0x1
 
-    invoke-virtual {v13, v2}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v13, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v2
 
     add-int/lit8 v0, v0, 0x2
 
-    invoke-virtual {v13, v0}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v13, v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v3
 
@@ -1243,7 +1243,7 @@
 
     move/from16 v11, p5
 
-    invoke-static/range {v0 .. v11}, LHi/G;->d(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;IIIILHi/h;[F[FFFFI)V
+    invoke-static/range {v0 .. v11}, LHi/G;->d(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;IIIILHi/h;[F[FFFFI)V
 
     add-int/lit8 v11, v18, 0x1
 
@@ -1257,7 +1257,7 @@
     return-void
 .end method
 
-.method public static g(LHi/h;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;[IIILHi/N;)V
+.method public static g(LHi/h;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;[IIILHi/N;)V
     .locals 18
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1331,7 +1331,7 @@
 
     move/from16 v11, p4
 
-    invoke-static/range {v0 .. v11}, LHi/G;->d(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;IIIILHi/h;[F[FFFFI)V
+    invoke-static/range {v0 .. v11}, LHi/G;->d(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;IIIILHi/h;[F[FFFFI)V
 
     add-int/lit8 v11, v17, 0x1
 

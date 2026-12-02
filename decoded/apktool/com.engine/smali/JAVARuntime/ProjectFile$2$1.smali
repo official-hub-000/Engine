@@ -66,7 +66,7 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 4
 
     :try_start_0
@@ -87,15 +87,15 @@
     if-eqz v0, :cond_0
 
     :try_start_1
-    new-instance v2, Lcom/engine/Engines/Utils/Variable;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual {v0}, Lub/a;->getFilePath()Ljava/lang/String;
 
     move-result-object v0
 
-    sget-object v3, Lcom/engine/Engines/Utils/Variable$a;->File:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v3, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->File:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v2, v1, v0, v3}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v2, v1, v0, v3}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object v2
 
@@ -105,11 +105,11 @@
     goto :goto_0
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    sget-object v2, Lcom/engine/Engines/Utils/Variable$a;->File:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->File:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {v0, v1, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {v0, v1, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Utils/Variable$a;)V
     :try_end_1
     .catch Ljava/lang/IllegalAccessException; {:try_start_1 .. :try_end_1} :catch_0
 
@@ -123,7 +123,7 @@
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -136,13 +136,13 @@
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Utils/Variable;->e()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;->e()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v0}, Lcd/b;->t(Ljava/lang/String;)Ljava/lang/String;
 
@@ -158,7 +158,7 @@
 
     new-instance v1, LJAVARuntime/ProjectFile;
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-direct {v1, v0, p1}, LJAVARuntime/ProjectFile;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 

@@ -20,11 +20,11 @@
 .method public final compare(Ljava/lang/Object;Ljava/lang/Object;)I
     .locals 0
 
-    check-cast p1, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    check-cast p2, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    check-cast p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    invoke-static {p1, p2}, Lt6/f;->m1(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)I
+    invoke-static {p1, p2}, Lt6/f;->m1(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)I
 
     move-result p1
 

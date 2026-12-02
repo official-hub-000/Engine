@@ -26,7 +26,7 @@
 
 .field public g:LIc/a;
 
-.field public h:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+.field public h:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
 .field public i:Lbc/d;
 
@@ -1049,10 +1049,10 @@
     return-object v0
 .end method
 
-.method public l()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+.method public l()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
     .locals 1
 
-    iget-object v0, p0, LUb/g;->h:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    iget-object v0, p0, LUb/g;->h:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     return-object v0
 .end method
@@ -1237,21 +1237,21 @@
     invoke-virtual {v2, v3}, Lcom/google/android/filament/VertexBuffer$b;->f(Lcom/google/android/filament/VertexBuffer$c;)Lcom/google/android/filament/VertexBuffer$b;
 
     :cond_0
-    new-instance v2, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
-    invoke-direct {v2, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;-><init>(Lcom/google/android/filament/VertexBuffer$b;)V
+    invoke-direct {v2, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;-><init>(Lcom/google/android/filament/VertexBuffer$b;)V
 
     const/4 v1, 0x0
 
     move-object/from16 v3, p4
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;->t(ILjava/nio/ByteBuffer;)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;->t(ILjava/nio/ByteBuffer;)V
 
     const/4 v1, 0x1
 
     move-object/from16 v3, p5
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;->x(ILjava/nio/ShortBuffer;)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;->x(ILjava/nio/ShortBuffer;)V
 
     if-eqz p3, :cond_1
 
@@ -1259,7 +1259,7 @@
 
     move-object/from16 v3, p6
 
-    invoke-virtual {v2, v1, v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;->t(ILjava/nio/ByteBuffer;)V
+    invoke-virtual {v2, v1, v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;->t(ILjava/nio/ByteBuffer;)V
 
     :cond_1
     if-eqz p7, :cond_2
@@ -1294,7 +1294,7 @@
 
     invoke-virtual {v3, v1}, Lbc/d;->t(Ljava/nio/ByteBuffer;)V
 
-    iput-object v2, v0, LUb/g;->h:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
+    iput-object v2, v0, LUb/g;->h:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;
 
     iput-object v3, v0, LUb/g;->i:Lbc/d;
 
@@ -1302,7 +1302,7 @@
 
     if-eqz v1, :cond_3
 
-    invoke-interface {v1, v2, v3}, LUb/g$a;->a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;)V
+    invoke-interface {v1, v2, v3}, LUb/g$a;->a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;)V
 
     :cond_3
     return-void

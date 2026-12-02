@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public abstract a(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

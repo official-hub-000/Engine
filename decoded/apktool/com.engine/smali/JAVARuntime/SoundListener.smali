@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,16 +24,16 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/SoundListener;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;)V
+    invoke-direct {p0, v0}, LJAVARuntime/SoundListener;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -48,16 +48,16 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/SoundListener;->component:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
+    iput-object p1, p0, LJAVARuntime/SoundListener;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -89,12 +89,12 @@
     return p1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/SoundListener;->component:Lcom/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
+    iget-object v0, p0, LJAVARuntime/SoundListener;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Sound/SoundListener;
 
     return-object v0
 .end method

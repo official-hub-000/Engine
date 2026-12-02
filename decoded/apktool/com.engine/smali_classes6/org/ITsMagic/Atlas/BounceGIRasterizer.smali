@@ -47,7 +47,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;"
         }
     .end annotation
@@ -84,7 +84,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;",
             "LLb/d;",
             ")V"
@@ -352,39 +352,39 @@
     return v5
 
     :cond_0
-    iget-object v6, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v6, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v6, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v6, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v6
 
-    iget-object v7, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v7, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v7, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v7, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v7
 
-    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v8, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v8, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v1
 
-    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v8, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v8, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v8
 
-    iget-object v9, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v9, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v9, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v9, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v9
 
-    iget-object v10, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v10, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v10
 
@@ -433,25 +433,25 @@
     return v5
 
     :cond_4
-    iget-object v12, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v12, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v12, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v12, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v12
 
-    iget-object v13, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v13, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v13, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v13, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v13
 
-    iget-object v14, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v14, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v14, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v14, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v14
 
-    iget-object v15, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v15, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     sub-float v12, v12, p2
 
@@ -459,11 +459,11 @@
 
     sub-float v14, v14, p4
 
-    invoke-virtual {v15, v12, v13, v14}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v15, v12, v13, v14}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v12, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v12, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v12
 
@@ -491,21 +491,21 @@
 
     double-to-float v14, v14
 
-    iget-object v15, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v15, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v15, v14}, Lcom/engine/Engines/Engine/Vector/Vector3;->r0(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v15, v14}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->r0(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v15, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v15, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v15}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v15
 
     mul-float v15, v15, p5
 
-    iget-object v11, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v11, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v11
 
@@ -513,9 +513,9 @@
 
     add-float/2addr v15, v11
 
-    iget-object v11, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v11, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v11
 
@@ -534,15 +534,15 @@
     return v5
 
     :cond_7
-    iget-object v15, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v15, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v15, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v15, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v15
 
-    iget-object v5, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v5, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v5
 
@@ -550,15 +550,15 @@
 
     mul-float/2addr v15, v5
 
-    iget-object v5, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v5, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v5, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v5, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v5
 
-    iget-object v13, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v13, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v13}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v13}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v13
 
@@ -568,15 +568,15 @@
 
     add-float/2addr v15, v5
 
-    iget-object v3, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v3, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v3, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v3, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v2
 
-    iget-object v3, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v3
 
@@ -603,11 +603,11 @@
     :cond_8
     if-eqz p12, :cond_9
 
-    iget-object v3, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v3, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v5, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v5, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v13, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v13, v4, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-object/from16 p1, p0
 
@@ -621,7 +621,7 @@
 
     move-object/from16 p6, p13
 
-    invoke-virtual/range {p1 .. p6}, Lorg/ITsMagic/Atlas/BounceGIRasterizer;->q(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FLorg/ITsMagic/Atlas/BounceGIRasterizer$l;)Z
+    invoke-virtual/range {p1 .. p6}, Lorg/ITsMagic/Atlas/BounceGIRasterizer;->q(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLorg/ITsMagic/Atlas/BounceGIRasterizer$l;)Z
 
     move-result v3
 
@@ -735,57 +735,57 @@
 
     move-object/from16 v11, p8
 
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v10
 
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v9
 
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v8
 
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v7
 
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v6
 
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v5
 
-    iget-object v0, v11, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v11, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v10, v9, v8}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v10, v9, v8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v0, v11, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v11, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v7, v6, v5}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v7, v6, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     mul-float v16, v12, v12
 
-    iget-object v0, v11, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v11, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-object/from16 v1, p3
 
-    invoke-virtual {v1, v0, v12}, Lorg/ITsMagic/Atlas/BounceGIRasterizer$j;->e(Lcom/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
+    invoke-virtual {v1, v0, v12}, Lorg/ITsMagic/Atlas/BounceGIRasterizer$j;->e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
 
     move-result-object v4
 
@@ -1172,17 +1172,17 @@
     goto :goto_7
 
     :goto_6
-    iget-object v4, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->k:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v4, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->k:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move/from16 v5, p1
 
-    invoke-virtual {v4, v5}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v4, v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v4
 
-    iget-object v3, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->l:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v3, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->l:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v3, v5}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v3, v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v3
 
@@ -1255,11 +1255,11 @@
 
     new-array v3, v2, [F
 
-    iget-object p2, p2, Lorg/ITsMagic/Atlas/BounceGIRasterizer$g;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p2, p2, Lorg/ITsMagic/Atlas/BounceGIRasterizer$g;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const/4 v4, 0x0
 
-    invoke-virtual {p2, v4, v3, v4, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->a0(I[FII)V
+    invoke-virtual {p2, v4, v3, v4, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->a0(I[FII)V
 
     move p2, v4
 
@@ -1350,9 +1350,9 @@
 
     if-ge v1, v3, :cond_1
 
-    iget-object v3, p1, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->j:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v3, p1, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->j:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v3, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v3, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v3
 
@@ -1360,11 +1360,11 @@
 
     if-lez v3, :cond_0
 
-    iget-object v3, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->a:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v3, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     iget v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->b:I
 
-    invoke-virtual {v3, v4, v1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v3, v4, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
     iget v3, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->b:I
 
@@ -1428,17 +1428,17 @@
     invoke-direct {v3, v4}, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;-><init>(I)V
 
     :try_start_0
-    iget-object v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->j:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->j:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const-wide/16 v5, 0x0
 
-    invoke-static {v4, v5, v6}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v4, v5, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v7
 
-    iget-object v4, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->a:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v4, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v4, v5, v6}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v4, v5, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v16
 
@@ -1470,21 +1470,21 @@
     goto :goto_0
 
     :cond_0
-    iget-object v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v4, v5, v6}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v4, v5, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v9
 
-    iget-object v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v4, v5, v6}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v4, v5, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v11
 
-    iget-object v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v4, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v4, v5, v6}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v4, v5, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v13
 
@@ -1591,21 +1591,21 @@
 
     invoke-direct {v14, v1}, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;-><init>(I)V
 
-    new-instance v13, Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    new-instance v13, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-direct {v13, v1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
+    invoke-direct {v13, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
 
     const/4 v1, -0x1
 
-    invoke-virtual {v13, v1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->Q(I)V
+    invoke-virtual {v13, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->Q(I)V
 
-    new-instance v39, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v39, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct/range {v39 .. v39}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct/range {v39 .. v39}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    new-instance v40, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v40, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct/range {v40 .. v40}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct/range {v40 .. v40}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     const/4 v11, 0x0
 
@@ -2476,7 +2476,7 @@
     move/from16 v37, v55
 
     :try_start_2
-    invoke-virtual/range {v1 .. v37}, Lorg/ITsMagic/Atlas/BounceGIRasterizer;->z(IIIIFFFLLb/d;LLb/d;LLb/d;Lcom/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;FLcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFF)V
+    invoke-virtual/range {v1 .. v37}, Lorg/ITsMagic/Atlas/BounceGIRasterizer;->z(IIIIFFFLLb/d;LLb/d;LLb/d;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFF)V
 
     move/from16 v1, v87
 
@@ -2735,7 +2735,7 @@
 
     move/from16 v37, v55
 
-    invoke-virtual/range {v1 .. v37}, Lorg/ITsMagic/Atlas/BounceGIRasterizer;->z(IIIIFFFLLb/d;LLb/d;LLb/d;Lcom/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;FLcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFF)V
+    invoke-virtual/range {v1 .. v37}, Lorg/ITsMagic/Atlas/BounceGIRasterizer;->z(IIIIFFFLLb/d;LLb/d;LLb/d;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFF)V
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
@@ -2802,7 +2802,7 @@
 
     move-object/from16 v85, v14
 
-    invoke-virtual/range {v83 .. v83}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
+    invoke-virtual/range {v83 .. v83}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
 
     return-object v85
 
@@ -2815,7 +2815,7 @@
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     :goto_c
-    invoke-virtual/range {v83 .. v83}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
+    invoke-virtual/range {v83 .. v83}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
 
     throw v0
 .end method
@@ -2892,39 +2892,39 @@
     return v5
 
     :cond_0
-    iget-object v6, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v6, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v6, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v6, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v6
 
-    iget-object v7, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v7, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v7, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v7, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v7
 
-    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v8, p1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v8, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v1
 
-    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v8, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v8, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v8
 
-    iget-object v9, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v9, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v9, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v9, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v9
 
-    iget-object v10, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v10, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v10
 
@@ -2971,25 +2971,25 @@
     return v5
 
     :cond_1
-    iget-object v7, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v7, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v7, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v7, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v7
 
     sub-float/2addr v7, p2
 
-    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v8, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v8, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v8, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v8
 
     sub-float/2addr v8, p3
 
-    iget-object v3, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v3, v3, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v3, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v3, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v2
 
@@ -3171,27 +3171,27 @@
 
     if-ge v6, v13, :cond_1
 
-    iget-object v13, v1, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->a:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v13, v1, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v13, v6}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v13, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v13
 
-    iget-object v14, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v14, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v14, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v14, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v14
 
-    iget-object v15, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v15, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v15, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v15, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v15
 
-    iget-object v2, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v2, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v2, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v2
 
@@ -3241,25 +3241,25 @@
 
     if-ge v2, v3, :cond_2
 
-    iget-object v3, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v3, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v3, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v3, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v3
 
     move/from16 v16, v10
 
-    iget-object v10, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v10, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v10
 
     move/from16 v17, v11
 
-    iget-object v11, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v11, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v11, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v11, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v11
 
@@ -3304,23 +3304,23 @@
 
     if-lez v0, :cond_3
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/AABB;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1, v7, v8, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v1, v7, v8, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move/from16 v10, v16
 
     move/from16 v11, v17
 
-    invoke-direct {v2, v10, v11, v12}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v10, v11, v12}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Engine/Vector/AABB;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v0, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/AABB;->getRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->getRadius()F
 
     move-result v0
 
@@ -3330,19 +3330,19 @@
     const/4 v0, 0x0
 
     :goto_2
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/AABB;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v2, v13, v14, v15}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v13, v14, v15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    new-instance v3, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v3, v4, v5, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v3, v4, v5, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v1, v2, v3}, Lcom/engine/Engines/Engine/Vector/AABB;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v1, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/AABB;->getRadius()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/AABB;->getRadius()F
 
     move-result v1
 
@@ -3429,7 +3429,7 @@
     return p1
 .end method
 
-.method public final q(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FLorg/ITsMagic/Atlas/BounceGIRasterizer$l;)Z
+.method public final q(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLorg/ITsMagic/Atlas/BounceGIRasterizer$l;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3461,19 +3461,19 @@
     :cond_0
     iget-object p5, p5, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->a:Lqa/c;
 
-    invoke-virtual {p5}, Lqa/c;->u()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p5}, Lqa/c;->u()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v1
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1, p2, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->H(Lcom/engine/Engines/Engine/Vector/Vector3;F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, p2, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->H(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p5}, Lqa/c;->s()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p5}, Lqa/c;->s()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1, p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     sub-float/2addr p4, v0
 
@@ -3505,17 +3505,17 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Engines/Engine/Vertex/BVHMesh;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;
 
     if-eqz p2, :cond_3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->M()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->M()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object p3
 
     if-eqz p3, :cond_3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->H()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->H()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object p3
 
@@ -3526,7 +3526,7 @@
     :cond_2
     sget-object p3, LJAVARuntime/Vertex$RayMode;->ClosestPoint:LJAVARuntime/Vertex$RayMode;
 
-    invoke-virtual {p2, p5, p3, v2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->i0(Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
+    invoke-virtual {p2, p5, p3, v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->i0(Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
 
     move-result-object p2
 
@@ -3741,7 +3741,7 @@
     return p1
 .end method
 
-.method public u(LGb/p;LGb/p;LGb/p;LGb/p;Ljava/util/List;FLcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;FZLorg/ITsMagic/Atlas/a$c;)V
+.method public u(LGb/p;LGb/p;LGb/p;LGb/p;Ljava/util/List;FLcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;FZLorg/ITsMagic/Atlas/a$c;)V
     .locals 24
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3780,7 +3780,7 @@
             "Ljava/util/List<",
             "Lch/h;",
             ">;F",
-            "Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;",
             "FZ",
             "Lorg/ITsMagic/Atlas/a$c;",
             ")V"
@@ -3810,7 +3810,7 @@
     goto/16 :goto_c
 
     :cond_0
-    invoke-static/range {p7 .. p7}, Lorg/ITsMagic/Atlas/BounceGIRasterizer$d;->a(Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;)Lorg/ITsMagic/Atlas/BounceGIRasterizer$d;
+    invoke-static/range {p7 .. p7}, Lorg/ITsMagic/Atlas/BounceGIRasterizer$d;->a(Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;)Lorg/ITsMagic/Atlas/BounceGIRasterizer$d;
 
     move-result-object v13
 
@@ -4008,9 +4008,9 @@
 
     if-ge v3, v0, :cond_8
 
-    iget-object v0, v9, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->a:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v9, Lorg/ITsMagic/Atlas/BounceGIRasterizer$f;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v0, v3}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v0, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v0
 
@@ -4319,11 +4319,11 @@
     return-void
 
     :cond_1
-    iget-object v2, v14, Lorg/ITsMagic/Atlas/BounceGIRasterizer$g;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v14, Lorg/ITsMagic/Atlas/BounceGIRasterizer$g;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const/4 v3, 0x0
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->U(F)V
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->U(F)V
 
     invoke-static {}, Lea/b;->a()I
 
@@ -4362,95 +4362,95 @@
     invoke-interface {v11, v9, v12, v3, v1}, Lorg/ITsMagic/Atlas/a$c;->a(IIFLjava/lang/String;)V
 
     :cond_2
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const-wide/16 v3, 0x0
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v46
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v48
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v50
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v52
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v54
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v56
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v58
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v60
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v62
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->k:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->k:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v64
 
-    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->l:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v1, v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->l:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v66
 
-    iget-object v1, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->c:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v1, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v68
 
-    iget-object v1, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v1, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v70
 
-    iget-object v1, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v1, v13, Lorg/ITsMagic/Atlas/BounceGIRasterizer$i;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v72
 
-    iget-object v1, v14, Lorg/ITsMagic/Atlas/BounceGIRasterizer$g;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v14, Lorg/ITsMagic/Atlas/BounceGIRasterizer$g;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v1, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v74
 
@@ -5041,7 +5041,7 @@
     return p1
 .end method
 
-.method public final z(IIIIFFFLLb/d;LLb/d;LLb/d;Lcom/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;FLcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFF)V
+.method public final z(IIIIFFFLLb/d;LLb/d;LLb/d;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFF)V
     .locals 21
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -5234,7 +5234,7 @@
 
     move-object/from16 v11, p14
 
-    invoke-virtual {v11, v10, v14, v15}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v11, v10, v14, v15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     mul-float v10, p25, p5
 
@@ -5266,9 +5266,9 @@
 
     add-float v15, v15, v17
 
-    invoke-virtual {v8, v10, v14, v15}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v8, v10, v14, v15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual/range {p15 .. p15}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual/range {p15 .. p15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v10
 
@@ -5284,12 +5284,12 @@
 
     move/from16 v15, p36
 
-    invoke-virtual {v8, v10, v14, v15}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v8, v10, v14, v15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     goto :goto_2
 
     :cond_2
-    invoke-virtual/range {p15 .. p15}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual/range {p15 .. p15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_2
     const/4 v10, 0x0
@@ -5366,7 +5366,7 @@
 
     add-int/2addr v9, v1
 
-    invoke-virtual {v6, v9}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v6, v9}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v10
 
@@ -5374,7 +5374,7 @@
 
     iget v10, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->m:I
 
-    invoke-virtual {v6, v9, v10}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v6, v9, v10}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
     iget v6, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->m:I
 
@@ -5385,61 +5385,61 @@
     iput v6, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->m:I
 
     :cond_6
-    iget-object v6, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->k:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v6, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->k:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v6, v10, v1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v6, v10, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->l:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->l:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v1, v10, v2}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v1, v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {p14 .. p14}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
-
-    move-result v2
-
-    invoke-virtual {v1, v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {p14 .. p14}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p14 .. p14}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v2
 
-    invoke-virtual {v1, v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v1, v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {p14 .. p14}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
-
-    move-result v2
-
-    invoke-virtual {v1, v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {p15 .. p15}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p14 .. p14}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
-    invoke-virtual {v1, v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v1, v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {p15 .. p15}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
-
-    move-result v2
-
-    invoke-virtual {v1, v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {p15 .. p15}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p14 .. p14}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v2
 
-    invoke-virtual {v1, v10, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v1, v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    invoke-virtual/range {p15 .. p15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
+
+    move-result v2
+
+    invoke-virtual {v1, v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    invoke-virtual/range {p15 .. p15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
+
+    move-result v2
+
+    invoke-virtual {v1, v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    invoke-virtual/range {p15 .. p15}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
+
+    move-result v2
+
+    invoke-virtual {v1, v10, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
     move/from16 v1, p13
 
@@ -5475,19 +5475,19 @@
 
     add-float/2addr v3, v5
 
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v1, v10, v14}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v1, v10, v14}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v1, v10, v15}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v1, v10, v15}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->i:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v1, v10, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v1, v10, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->j:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, v7, Lorg/ITsMagic/Atlas/BounceGIRasterizer$k;->j:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const v2, 0x3e59b3d0    # 0.2126f
 
@@ -5505,7 +5505,7 @@
 
     add-float/2addr v14, v3
 
-    invoke-virtual {v1, v10, v14}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v1, v10, v14}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
     return-void
 .end method

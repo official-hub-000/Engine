@@ -6,7 +6,7 @@
 # instance fields
 .field public a:Z
 
-.field public b:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
 .field public c:Z
 

@@ -42,34 +42,34 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
     iget-object v0, p0, Lla/m$a$a;->a:Lla/m$a;
 
-    iget-object v0, v0, Lla/m$a;->a:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, v0, Lla/m$a;->a:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz v0, :cond_0
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v2, "temp"
 
-    invoke-direct {v1, v2, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct {v1, v2, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-object v1
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v1, ""
 
-    invoke-direct {v0, v1, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -84,13 +84,13 @@
 
     iget-object v0, p0, Lla/m$a$a;->a:Lla/m$a;
 
-    iget-object v0, v0, Lla/m$a;->a:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, v0, Lla/m$a;->a:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->color_value:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->color_value:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     :cond_0
     return-void

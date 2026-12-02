@@ -14,7 +14,7 @@
 
 
 # virtual methods
-.method public a(ZLjava/lang/String;[Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+.method public a(ZLjava/lang/String;[Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -89,7 +89,7 @@
 
     iput-object v1, p1, Lt8/e;->a:Ljava/lang/String;
 
-    iget-object v1, p4, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object v1, p4, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     invoke-interface {v1, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 

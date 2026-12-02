@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LD5/c;->o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LD5/c;->o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -65,13 +65,13 @@
 
     iget-object p1, p0, LD5/c$f;->a:LD5/c;
 
-    invoke-static {p1}, LD5/c;->H(LD5/c;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {p1}, LD5/c;->H(LD5/c;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object p1
 
     const/4 p2, 0x0
 
-    iput-boolean p2, p1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->I:Z
+    iput-boolean p2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->I:Z
 
     iget-object p1, p0, LD5/c$f;->a:LD5/c;
 

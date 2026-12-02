@@ -18,7 +18,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+.method public a(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,7 +48,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v2
 
@@ -77,7 +77,7 @@
     move v2, v1
 
     :goto_0
-    invoke-virtual {p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
 
     move-result v3
 
@@ -85,7 +85,7 @@
 
     if-ge v1, v3, :cond_4
 
-    invoke-virtual {p2, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {p2, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v3
 
@@ -186,7 +186,7 @@
     return-void
 .end method
 
-.method public b(Ljava/lang/String;Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+.method public b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -216,7 +216,7 @@
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->i()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->i()I
 
     move-result v2
 
@@ -245,7 +245,7 @@
     move v2, v1
 
     :goto_0
-    invoke-virtual {p2}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->i()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->i()I
 
     move-result v3
 
@@ -253,7 +253,7 @@
 
     if-ge v1, v3, :cond_4
 
-    invoke-virtual {p2, v1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {p2, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v3
 

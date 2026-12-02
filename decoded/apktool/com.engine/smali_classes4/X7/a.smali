@@ -12,9 +12,9 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+.field public a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
 
-.field public b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+.field public b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
 .field public c:Lm6/a;
 
@@ -34,10 +34,10 @@
     iput-object v0, p0, LX7/a;->c:Lm6/a;
 
     .line 23
-    iput-object v0, p0, LX7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+    iput-object v0, p0, LX7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
 
     .line 24
-    iput-object v0, p0, LX7/a;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object v0, p0, LX7/a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     const/4 v0, 0x2
 
@@ -67,10 +67,10 @@
     iput-object v0, p0, LX7/a;->c:Lm6/a;
 
     .line 18
-    iput-object v0, p0, LX7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+    iput-object v0, p0, LX7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
 
     .line 19
-    iput-object v0, p0, LX7/a;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object v0, p0, LX7/a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     .line 20
     iput p1, p0, LX7/a;->d:I
@@ -78,7 +78,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -93,12 +93,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    iput-object p1, p0, LX7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+    iput-object p1, p0, LX7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
 
     const/4 p1, 0x0
 
     .line 3
-    iput-object p1, p0, LX7/a;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object p1, p0, LX7/a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     .line 4
     iput-object p1, p0, LX7/a;->c:Lm6/a;
@@ -111,7 +111,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -128,10 +128,10 @@
     const/4 v0, 0x0
 
     .line 7
-    iput-object v0, p0, LX7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+    iput-object v0, p0, LX7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
 
     .line 8
-    iput-object p1, p0, LX7/a;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object p1, p0, LX7/a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     .line 9
     iput-object v0, p0, LX7/a;->c:Lm6/a;
@@ -164,10 +164,10 @@
     const/4 p1, 0x0
 
     .line 13
-    iput-object p1, p0, LX7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+    iput-object p1, p0, LX7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
 
     .line 14
-    iput-object p1, p0, LX7/a;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object p1, p0, LX7/a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     const/4 p1, 0x1
 
@@ -187,18 +187,18 @@
     return-object v0
 .end method
 
-.method public b()Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+.method public b()Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
     .locals 1
 
-    iget-object v0, p0, LX7/a;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iget-object v0, p0, LX7/a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     return-object v0
 .end method
 
-.method public c()Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+.method public c()Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
     .locals 1
 
-    iget-object v0, p0, LX7/a;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
+    iget-object v0, p0, LX7/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/Objects/Product;
 
     return-object v0
 .end method

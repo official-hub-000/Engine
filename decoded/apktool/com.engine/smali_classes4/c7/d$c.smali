@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lc7/d;->t(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
+    value = Lc7/d;->t(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -28,7 +28,7 @@
 
 .field public final synthetic f:Ljava/util/List;
 
-.field public final synthetic g:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+.field public final synthetic g:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
 .field public final synthetic h:Ljava/lang/String;
 
@@ -36,7 +36,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lc7/d;Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
+.method public constructor <init>(Lc7/d;Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -79,7 +79,7 @@
 
     iput-object p6, p0, Lc7/d$c;->f:Ljava/util/List;
 
-    iput-object p7, p0, Lc7/d$c;->g:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    iput-object p7, p0, Lc7/d$c;->g:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
     iput-object p8, p0, Lc7/d$c;->h:Ljava/lang/String;
 
@@ -106,11 +106,11 @@
 
     iget-object v5, p0, Lc7/d$c;->f:Ljava/util/List;
 
-    iget-object v6, p0, Lc7/d$c;->g:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
+    iget-object v6, p0, Lc7/d$c;->g:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;
 
     iget-object v7, p0, Lc7/d$c;->h:Ljava/lang/String;
 
-    invoke-virtual/range {v0 .. v7}, Lc7/d;->m(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
+    invoke-virtual/range {v0 .. v7}, Lc7/d;->m(Ljava/lang/String;Ljava/lang/String;IILjava/util/List;Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
     .catch Ljava/lang/Error; {:try_start_0 .. :try_end_0} :catch_0

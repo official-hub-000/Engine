@@ -10,7 +10,7 @@
 .method public abstract b()LD4/b;
 .end method
 
-.method public abstract c()Lcom/engine/Activities/Editor/Interface/Areas/SplitArea;
+.method public abstract c()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/SplitArea;
 .end method
 
 .method public abstract d()V

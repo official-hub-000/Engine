@@ -345,7 +345,7 @@
     return-object p1
 .end method
 
-.method public restore(Lcom/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
+.method public restore(Lcom/itsmagic/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -363,7 +363,7 @@
     return-object p1
 .end method
 
-.method public save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/engine/Engines/Utils/Variable;
+.method public save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

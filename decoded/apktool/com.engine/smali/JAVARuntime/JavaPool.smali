@@ -33,7 +33,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/JP;->acquireNoFactory(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->acquireNoFactory(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
@@ -77,7 +77,7 @@
     if-eqz p1, :cond_0
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/FloatArrayJP;->acquireZeroFill(I)[F
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/FloatArrayJP;->acquireZeroFill(I)[F
 
     move-result-object p0
 
@@ -85,7 +85,7 @@
 
     .line 3
     :cond_0
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/FloatArrayJP;->acquire(I)[F
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/FloatArrayJP;->acquire(I)[F
 
     move-result-object p0
 
@@ -103,7 +103,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -119,7 +119,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/FloatArrayJP;->release([F)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/FloatArrayJP;->release([F)V
 
     return-void
 .end method

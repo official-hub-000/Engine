@@ -94,7 +94,7 @@
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_TITTLE": "ऐप का पैकेज आईडी चुनें",
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_TEXT": "यह इंस्टॉलेशन के दौरान उपयोग होने वाले Android app id को नियंत्रित करता है। अलग पैकेज आईडी कई एक्सपोर्ट किए गए APK को एक ही डिवाइस पर साथ रहने देती हैं।",
     "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_LABEL": "पैकेज आईडी",
-    "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_HINT": "com.engine.myproject",
+    "ASSISTANCE_EXPORT_STAGE_PACKAGE_ID_HINT": "com.itsmagic.myproject",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_TITTLE": "एक्सपोर्टर की उन्नत सेटिंग्स",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_TEXT": "APK बनाने से पहले वैकल्पिक एक्सपोर्ट चरणों को समायोजित करें।",
     "ASSISTANCE_EXPORT_STAGE_ADVANCED_VULKAN_SHADER_PRECACHE": "Vulkan shader pre-cache बनाएं",

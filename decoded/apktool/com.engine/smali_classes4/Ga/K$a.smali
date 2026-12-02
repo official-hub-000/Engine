@@ -66,12 +66,12 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .locals 1
 
     iget-object v0, p0, LGa/K$a;->a:Ljava/lang/Class;
 
-    invoke-static {v0}, LGa/K;->a(Ljava/lang/Class;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-static {v0}, LGa/K;->a(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object v0
 
@@ -85,7 +85,7 @@
             "()",
             "Ljava/lang/Class<",
             "+",
-            "Lcom/engine/Engines/Engine/NoCode/NoCodeNode;",
+            "Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;",
             ">;"
         }
     .end annotation
@@ -103,7 +103,7 @@
     return-object v0
 .end method
 
-.method public d(Lcom/google/gson/JsonObject;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.method public d(Lcom/google/gson/JsonObject;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -124,7 +124,7 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     return-object p1
 .end method

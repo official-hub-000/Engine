@@ -95,9 +95,9 @@
 
     iget-object p2, p2, LP4/a$b;->b:LP4/b;
 
-    iget-object p2, p2, LP4/b;->b:Lcom/engine/Engines/Engine/Animation/Frame;
+    iget-object p2, p2, LP4/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;
 
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Animation/Frame;->x(I)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/Frame;->x(I)V
 
     iget-object p1, p0, LP4/a$b$a$a$a;->c:LP4/a$b$a$a;
 
@@ -107,14 +107,14 @@
 
     iget-object p1, p1, LP4/a$b;->b:LP4/b;
 
-    iget-object p1, p1, LP4/b;->d:Lcom/engine/Engines/Engine/Animation/AnimationData;
+    iget-object p1, p1, LP4/b;->d:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/AnimationData;->z()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationData;->z()V
 
     :cond_0
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->T2()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->T2()V
 
     goto :goto_0
 

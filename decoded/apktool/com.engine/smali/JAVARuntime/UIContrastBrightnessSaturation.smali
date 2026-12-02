@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIContrastBrightnessSaturation;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIContrastBrightnessSaturation;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+    iput-object p1, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->getBrightness()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->getBrightness()F
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->getContrast()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->getContrast()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->getSaturation()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->getSaturation()F
 
     move-result v0
 
@@ -150,9 +150,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->setBrightness(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->setBrightness(F)V
 
     return-void
 .end method
@@ -179,9 +179,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->setContrast(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->setContrast(F)V
 
     return-void
 .end method
@@ -208,9 +208,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
+    iget-object v0, p0, LJAVARuntime/UIContrastBrightnessSaturation;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->setSaturation(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/UI/UIContrastBrightnessSaturation;->setSaturation(F)V
 
     return-void
 .end method

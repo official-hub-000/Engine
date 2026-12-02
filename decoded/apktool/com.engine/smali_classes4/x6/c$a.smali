@@ -61,7 +61,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->A()Z
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->A()Z
 
     move-result v0
 
@@ -72,7 +72,7 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {}, Lcom/engine/Engines/Engine/World/a;->A()Z
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/World/a;->A()Z
 
     move-result v0
 
@@ -90,7 +90,7 @@
 
     iget-object v0, p0, Lx6/c$a;->c:Lx6/c;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     const/4 v0, 0x0
 

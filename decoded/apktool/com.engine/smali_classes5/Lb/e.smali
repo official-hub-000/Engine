@@ -166,7 +166,7 @@
 
     move-result-object p2
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
 
     goto :goto_2
 
@@ -193,7 +193,7 @@
 
     move-result-object p2
     :try_end_1
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_1 .. :try_end_1} :catch_1
 
     goto :goto_2
 

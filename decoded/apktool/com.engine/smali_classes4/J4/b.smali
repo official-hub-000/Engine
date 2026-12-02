@@ -1,5 +1,5 @@
 .class public LJ4/b;
-.super Lcom/engine/Activities/Editor/Interface/Panel/Panel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;
 .source "SourceFile"
 
 
@@ -25,7 +25,7 @@
 
     invoke-direct {v0, v2, v1}, LI4/g;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Interface/Panel/Panel;-><init>(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;-><init>(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
     return-void
 .end method
@@ -117,15 +117,15 @@
 
     check-cast p2, Landroid/widget/LinearLayout;
 
-    iput-object p2, p0, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->b:Landroid/widget/LinearLayout;
+    iput-object p2, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->b:Landroid/widget/LinearLayout;
 
     invoke-virtual {p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    iget-object p1, p0, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->b:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->b:Landroid/widget/LinearLayout;
 
-    invoke-static {p1, p3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->c(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p1, p3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->c(Landroid/view/View;Landroid/content/Context;)V
 
-    iget-object p1, p0, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->b:Landroid/widget/LinearLayout;
+    iget-object p1, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->b:Landroid/widget/LinearLayout;
 
     return-object p1
 .end method
@@ -159,11 +159,11 @@
 
     move-result-object p2
 
-    iput-object p2, p0, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->c:Landroid/view/View;
+    iput-object p2, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->c:Landroid/view/View;
 
     invoke-virtual {p1, p2}, Landroid/view/ViewGroup;->addView(Landroid/view/View;)V
 
-    iget-object p1, p0, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->c:Landroid/view/View;
+    iget-object p1, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->c:Landroid/view/View;
 
     const p2, 0x7f09051e
 
@@ -173,18 +173,18 @@
 
     check-cast p1, Landroid/widget/TextView;
 
-    iput-object p1, p0, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->e:Landroid/widget/TextView;
+    iput-object p1, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->e:Landroid/widget/TextView;
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->S()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->S()Ljava/lang/String;
 
     move-result-object p2
 
     invoke-virtual {p1, p2}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
     :cond_0
-    iget-object p1, p0, Lcom/engine/Activities/Editor/Interface/Panel/Panel;->c:Landroid/view/View;
+    iget-object p1, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;->c:Landroid/view/View;
 
     return-object p1
 .end method

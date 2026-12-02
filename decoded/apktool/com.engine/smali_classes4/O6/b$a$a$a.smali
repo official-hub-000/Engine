@@ -69,7 +69,7 @@
 
     invoke-direct {v0, p0}, LO6/b$a$a$a$a;-><init>(LO6/b$a$a$a;)V
 
-    invoke-static {p1, v0}, Lcom/engine/Core/Components/ProjectController/a;->e0(Ljava/lang/String;Lcom/engine/Core/Components/ProjectController/a$e;)V
+    invoke-static {p1, v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->e0(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/ProjectController/a$e;)V
 
     return-void
 .end method

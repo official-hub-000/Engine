@@ -24,33 +24,33 @@
     return-void
 .end method
 
-.method public static synthetic a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/google/gson/JsonArray;)V
+.method public static synthetic a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/google/gson/JsonArray;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lc4/b;->e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/google/gson/JsonArray;)V
+    invoke-static {p0, p1}, Lc4/b;->e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/google/gson/JsonArray;)V
 
     return-void
 .end method
 
-.method public static synthetic b(Lcom/google/gson/JsonArray;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public static synthetic b(Lcom/google/gson/JsonArray;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
 
-    invoke-static {p0, p1}, Lc4/b;->d(Lcom/google/gson/JsonArray;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {p0, p1}, Lc4/b;->d(Lcom/google/gson/JsonArray;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method
 
-.method public static synthetic c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+.method public static synthetic c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
     .locals 0
 
-    invoke-static {p0}, Lc4/b;->k(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+    invoke-static {p0}, Lc4/b;->k(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static d(Lcom/google/gson/JsonArray;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public static d(Lcom/google/gson/JsonArray;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -65,7 +65,7 @@
 
     if-eqz p1, :cond_1
 
-    invoke-static {p1}, Lrb/e;->G(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p1}, Lrb/e;->G(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -80,7 +80,7 @@
 
     const-string v1, "name"
 
-    invoke-static {p1}, Lc4/b;->k(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+    invoke-static {p1}, Lc4/b;->k(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -88,7 +88,7 @@
 
     const-string v1, "SINGLE_GUID"
 
-    invoke-static {p1}, Lc4/b;->l(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+    invoke-static {p1}, Lc4/b;->l(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -101,7 +101,7 @@
     return-void
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/google/gson/JsonArray;)V
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/google/gson/JsonArray;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -116,7 +116,7 @@
 
     if-eqz p0, :cond_1
 
-    invoke-static {p0}, Lrb/e;->G(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p0}, Lrb/e;->G(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -125,22 +125,22 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {p1, p0}, Lc4/b;->d(Lcom/google/gson/JsonArray;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {p1, p0}, Lc4/b;->d(Lcom/google/gson/JsonArray;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     const/4 v0, 0x0
 
     :goto_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v1
 
     if-ge v0, v1, :cond_1
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-static {v1, p1}, Lc4/b;->e(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/google/gson/JsonArray;)V
+    invoke-static {v1, p1}, Lc4/b;->e(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/google/gson/JsonArray;)V
 
     add-int/lit8 v0, v0, 0x1
 
@@ -330,7 +330,7 @@
     return-object p0
 .end method
 
-.method public static k(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+.method public static k(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -349,7 +349,7 @@
 
     :cond_0
     :try_start_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object p0
     :try_end_0
@@ -367,7 +367,7 @@
     return-object v0
 .end method
 
-.method public static l(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+.method public static l(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -383,7 +383,7 @@
     if-eqz p0, :cond_2
 
     :try_start_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object v1
 
@@ -392,11 +392,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getGuid()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->y()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->y()Ljava/lang/String;
 
     move-result-object p0
     :try_end_0

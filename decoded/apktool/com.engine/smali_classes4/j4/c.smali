@@ -50,7 +50,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
+.method public a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -67,7 +67,7 @@
 
     iget-object v0, p0, Lj4/c;->c:Lj4/f;
 
-    invoke-interface {v0, p1, p2, p3}, Lj4/f;->a(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
+    invoke-interface {v0, p1, p2, p3}, Lj4/f;->a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;)V
 
     return-void
 .end method

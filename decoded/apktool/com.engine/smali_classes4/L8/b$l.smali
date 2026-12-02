@@ -53,11 +53,11 @@
 
     sget-object v0, Lm8/b;->g:LL8/c;
 
-    iget-object v0, v0, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v0, v0, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     const/4 v1, -0x1
 
-    iput v1, v0, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
+    iput v1, v0, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
 
     iget-object v0, p0, LL8/b$l;->b:LL8/b;
 
@@ -139,9 +139,9 @@
 
     sget-object v2, Lm8/b;->g:LL8/c;
 
-    iget-object v2, v2, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v2, v2, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
-    iget-object v2, v2, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->localProjectName:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->localProjectName:Ljava/lang/String;
 
     invoke-virtual {p2, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -162,11 +162,11 @@
 
     sget-object v0, Lm8/b;->g:LL8/c;
 
-    iget-object v0, v0, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v0, v0, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     const/4 v1, 0x3
 
-    iput v1, v0, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
+    iput v1, v0, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->status:I
 
     iget-object v0, p0, LL8/b$l;->b:LL8/b;
 
@@ -176,7 +176,7 @@
 
     invoke-static {v0, v1, v2}, LL8/b;->q(LL8/b;Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-static {}, LW4/b;->t1()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, LW4/b;->t1()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     iget-object v0, p0, LL8/b$l;->b:LL8/b;
 

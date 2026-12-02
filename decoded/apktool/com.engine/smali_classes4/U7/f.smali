@@ -47,7 +47,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v3
 
@@ -95,7 +95,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v4
 
@@ -137,20 +137,20 @@
 
     move-result-object v0
 
-    const-class v2, Lcom/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;
+    const-class v2, Lcom/itsmagic/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;
 
     invoke-virtual {v0, p0, v2}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;
+    check-cast p0, Lcom/itsmagic/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;
 
     if-nez p0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;->a()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;->a()I
 
     move-result p0
 
@@ -166,7 +166,7 @@
     return-void
 .end method
 
-.method public static b(Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;)V
+.method public static b(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/ThumbBuilder/Core/Manifest;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -203,7 +203,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 

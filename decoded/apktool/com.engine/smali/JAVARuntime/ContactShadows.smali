@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/ContactShadows;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;)V
+    invoke-direct {p0, v0}, LJAVARuntime/ContactShadows;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iput-object p1, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctContactDistanceMax()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctContactDistanceMax()F
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctDepthBias()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctDepthBias()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctDepthSlopeBias()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctDepthSlopeBias()F
 
     move-result v0
 
@@ -135,9 +135,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctIntensity()F
 
     move-result v0
 
@@ -151,9 +151,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctLightCone()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctLightCone()F
 
     move-result v0
 
@@ -167,9 +167,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctRayCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctRayCount()I
 
     move-result v0
 
@@ -183,9 +183,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctSampleCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctSampleCount()I
 
     move-result v0
 
@@ -199,9 +199,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctShadowDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->getSsctShadowDistance()F
 
     move-result v0
 
@@ -230,9 +230,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctContactDistanceMax(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctContactDistanceMax(F)V
 
     return-void
 .end method
@@ -259,9 +259,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctDepthBias(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctDepthBias(F)V
 
     return-void
 .end method
@@ -288,9 +288,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctDepthSlopeBias(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctDepthSlopeBias(F)V
 
     return-void
 .end method
@@ -317,9 +317,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctIntensity(F)V
 
     return-void
 .end method
@@ -346,9 +346,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctLightCone(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctLightCone(F)V
 
     return-void
 .end method
@@ -375,9 +375,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctRayCount(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctRayCount(I)V
 
     return-void
 .end method
@@ -404,9 +404,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctSampleCount(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctSampleCount(I)V
 
     return-void
 .end method
@@ -433,9 +433,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
+    iget-object v0, p0, LJAVARuntime/ContactShadows;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctShadowDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ContactShadows;->setSsctShadowDistance(F)V
 
     return-void
 .end method

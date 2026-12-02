@@ -40,7 +40,7 @@
     const/4 v1, 0x0
 
     :try_start_0
-    invoke-static {v1}, LAb/a;->b(Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;)Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    invoke-static {v1}, LAb/a;->b(Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;)Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
     monitor-exit v0
 
@@ -68,7 +68,7 @@
     const/4 v1, 0x0
 
     :try_start_0
-    invoke-static {v1}, LAb/a;->b(Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;)Lcom/engine/Engines/Engine/SaveGame/SaveGameFile;
+    invoke-static {v1}, LAb/a;->b(Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;)Lcom/itsmagic/engine/Engines/Engine/SaveGame/SaveGameFile;
 
     monitor-exit v0
 

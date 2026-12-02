@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/GaussianBlur;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;)V
+    invoke-direct {p0, v0}, LJAVARuntime/GaussianBlur;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,18 +73,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+    iput-object p1, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;)LJAVARuntime/GaussianBlur$Quality;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;)LJAVARuntime/GaussianBlur$Quality;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -107,7 +107,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/GaussianBlur$Quality;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;
+.method private static ENUMCONVERT(LJAVARuntime/GaussianBlur$Quality;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -123,7 +123,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;
 
     move-result-object p0
 
@@ -139,9 +139,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->getBlurRadius()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->getBlurRadius()F
 
     move-result v0
 
@@ -155,9 +155,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->getIntensity()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->getIntensity()F
 
     move-result v0
 
@@ -171,13 +171,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->getQuality()Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->getQuality()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/GaussianBlur;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;)LJAVARuntime/GaussianBlur$Quality;
+    invoke-static {v0}, LJAVARuntime/GaussianBlur;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;)LJAVARuntime/GaussianBlur$Quality;
 
     move-result-object v0
 
@@ -206,9 +206,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->setBlurRadius(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->setBlurRadius(F)V
 
     return-void
 .end method
@@ -235,9 +235,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->setIntensity(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->setIntensity(F)V
 
     return-void
 .end method
@@ -264,13 +264,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
+    iget-object v0, p0, LJAVARuntime/GaussianBlur;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;
 
-    invoke-static {p1}, LJAVARuntime/GaussianBlur;->ENUMCONVERT(LJAVARuntime/GaussianBlur$Quality;)Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;
+    invoke-static {p1}, LJAVARuntime/GaussianBlur;->ENUMCONVERT(LJAVARuntime/GaussianBlur$Quality;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->setQuality(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur;->setQuality(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/GaussianBlur$e;)V
 
     return-void
 .end method

@@ -52,11 +52,11 @@
     return-object p0
 
     :cond_0
-    new-instance p0, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
+    new-instance p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
 
     const-string v0, "Failed to inspect prompt files: invalid response."
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
 
     throw p0
 .end method
@@ -98,20 +98,20 @@
     return-object v0
 
     :catch_0
-    new-instance p0, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
+    new-instance p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
 
     const-string v0, "Failed to inspect prompt files: invalid response."
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
 
     throw p0
 
     :cond_0
-    new-instance p0, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
+    new-instance p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;
 
     const-string v0, "Failed to inspect prompt files: empty response."
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/StopOnOrchestrator;-><init>(Ljava/lang/String;)V
 
     throw p0
 .end method

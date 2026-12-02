@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/Box;)V
+.method public abstract a(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentVertexBuffer;Lbc/d;Lcom/google/android/filament/Box;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

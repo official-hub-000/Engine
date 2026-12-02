@@ -69,15 +69,15 @@
 
     iget-object v0, p0, Lw7/a$a$d;->b:Lw7/a$a;
 
-    iget-object v0, v0, Lw7/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lw7/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-interface {p1, v0}, Lqb/d;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-interface {p1, v0}, Lqb/d;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/q;->a(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/q;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
 
     move-result v0
 
@@ -85,9 +85,9 @@
 
     iget-object v0, p0, Lw7/a$a$d;->b:Lw7/a$a;
 
-    iget-object v0, v0, Lw7/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lw7/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     :cond_0
     return-void

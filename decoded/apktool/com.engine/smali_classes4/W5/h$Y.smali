@@ -45,7 +45,7 @@
 
 
 # virtual methods
-.method public b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,7 +63,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object v1
 
@@ -94,7 +94,7 @@
 
     iget-object v0, v0, LW5/b;->c:LX5/k;
 
-    invoke-interface {v0, p1}, LX5/k;->set(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-interface {v0, p1}, LX5/k;->set(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     return-void
 .end method

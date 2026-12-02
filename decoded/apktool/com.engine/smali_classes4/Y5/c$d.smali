@@ -85,7 +85,7 @@
 
     iget-object p1, p0, LY5/c$d;->b:Landroid/view/View;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->c(Landroid/view/View;)Lcom/google/android/material/textfield/TextInputEditText;
 
     move-result-object p1
 
@@ -123,11 +123,11 @@
 
     iget-object p2, p2, LW5/b;->b:LX5/h;
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-direct {v0, v1, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v0, v1, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
-    invoke-interface {p2, v0}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p2, v0}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     invoke-static {p1}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
@@ -135,7 +135,7 @@
 
     iget-object p2, p0, LY5/c$d;->b:Landroid/view/View;
 
-    invoke-static {p1, p2}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     goto :goto_0
 
@@ -144,21 +144,21 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-direct {p2, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p2, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
-    invoke-interface {p1, p2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p1, p2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     iget-object p1, p0, LY5/c$d;->a:LW5/b;
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-direct {p2, v1, v2}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {p2, v1, v2}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
-    invoke-interface {p1, p2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p1, p2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     invoke-static {v2}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
@@ -166,7 +166,7 @@
 
     iget-object p2, p0, LY5/c$d;->b:Landroid/view/View;
 
-    invoke-static {p1, p2}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     :cond_1
     :goto_0

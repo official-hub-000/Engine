@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.field public transient panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -26,12 +26,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 7
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     const/4 v0, 0x0
 
     .line 8
-    iput-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iput-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     return-void
 .end method
@@ -54,12 +54,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -77,10 +77,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iput-object p1, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     return-void
 .end method
@@ -90,9 +90,9 @@
 .method public blink()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->i()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->i()V
 
     return-void
 .end method
@@ -100,13 +100,13 @@
 .method public copy()LJAVARuntime/EditorPanel;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->g1()LJAVARuntime/EditorPanel;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->g1()LJAVARuntime/EditorPanel;
 
     move-result-object v0
 
@@ -131,11 +131,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, p1, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
+    invoke-virtual {v0, p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
 
     move-result-object p1
 
@@ -175,11 +175,11 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, p1, p2, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->x(LJAVARuntime/GUIUtils$TouchFilter;IZ)LCc/h;
+    invoke-virtual {v0, p1, p2, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->x(LJAVARuntime/GUIUtils$TouchFilter;IZ)LCc/h;
 
     move-result-object p1
 
@@ -218,18 +218,18 @@
     if-eqz p1, :cond_1
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     iget-object p1, p1, LJAVARuntime/Touch;->touch:LCc/h;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Z(LCc/h;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->Z(LCc/h;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
     .line 2
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object p1
 
@@ -276,20 +276,20 @@
     if-eqz p1, :cond_1
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     iget-object p1, p1, LJAVARuntime/Touch;->touch:LCc/h;
 
-    iget-object p2, p2, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p2, p2, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
     .line 5
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object p1
 
@@ -326,9 +326,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->H()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->H()I
 
     move-result v0
 
@@ -340,9 +340,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->J()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->J()I
 
     move-result v0
 
@@ -354,9 +354,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->K()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->K()I
 
     move-result v0
 
@@ -368,9 +368,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->L()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->L()I
 
     move-result v0
 
@@ -390,9 +390,9 @@
         value = "Retorna o t\u00edtulo do painel do editor."
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->X()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->X()Ljava/lang/String;
 
     move-result-object v0
 
@@ -433,9 +433,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->R()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->R()I
 
     move-result v0
 
@@ -447,9 +447,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->c0()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->c0()I
 
     move-result v0
 
@@ -461,9 +461,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->e0()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->e0()I
 
     move-result v0
 
@@ -475,9 +475,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->g0()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->g0()I
 
     move-result v0
 
@@ -487,9 +487,9 @@
 .method public isAllowCloseX()Z
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j0()Z
 
     move-result v0
 
@@ -501,9 +501,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->l0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->l0()Z
 
     move-result v0
 
@@ -515,9 +515,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->p0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->p0()Z
 
     move-result v0
 
@@ -547,11 +547,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     iget-object p1, p1, LJAVARuntime/Touch;->touch:LCc/h;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->r0(LCc/h;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->r0(LCc/h;)Z
 
     move-result p1
 
@@ -572,9 +572,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
 
     move-result v0
 
@@ -584,9 +584,9 @@
 .method public requestDetach()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     return-void
 .end method
@@ -602,14 +602,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->U0(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->U0(Z)V
 
     return-void
 .end method
 
-.method public setPanel(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+.method public setPanel(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -623,7 +623,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iput-object p1, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
     return-void
 .end method
@@ -642,9 +642,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     return-void
 .end method
@@ -677,9 +677,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    iget-object v0, p0, LJAVARuntime/EditorPanel;->panel:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
 
     return-void
 .end method

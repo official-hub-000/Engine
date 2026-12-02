@@ -16,11 +16,11 @@
     .locals 1
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchBrokenPixelDistortion;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchBrokenPixelDistortion;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchBrokenPixelDistortion;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchBrokenPixelDistortion;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/DigitalGlitchBrokenPixelDistortion;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchBrokenPixelDistortion;)V
+    invoke-direct {p0, v0}, LJAVARuntime/DigitalGlitchBrokenPixelDistortion;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchBrokenPixelDistortion;)V
 
     return-void
 .end method
@@ -45,7 +45,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchBrokenPixelDistortion;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/DigitalGlitchBrokenPixelDistortion;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,7 +57,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/BaseDigitalGlitchEffect;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/AbstractDigitalGlitchEffect;)V
+    invoke-direct {p0, p1}, LJAVARuntime/BaseDigitalGlitchEffect;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/Glitch/AbstractDigitalGlitchEffect;)V
 
     return-void
 .end method

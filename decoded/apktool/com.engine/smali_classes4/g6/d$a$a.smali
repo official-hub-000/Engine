@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lg6/d$a;->d(Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
+    value = Lg6/d$a;->d(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

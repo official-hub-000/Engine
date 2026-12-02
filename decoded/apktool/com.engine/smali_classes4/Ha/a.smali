@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;Ljava/util/List;)V
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;Ljava/util/List;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -30,15 +30,15 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
             "Ljava/lang/String;",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Animation/d;",
+            "Lcom/itsmagic/engine/Engines/Engine/Animation/d;",
             ">;)V"
         }
     .end annotation
 
-    invoke-static {p0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p0}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -49,9 +49,9 @@
     goto :goto_2
 
     :cond_0
-    sget-object v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->AnimationPlayer:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->AnimationPlayer:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->v0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Ljava/util/List;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->v0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Ljava/util/List;
 
     move-result-object p0
 
@@ -68,18 +68,18 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    instance-of v2, v1, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    instance-of v2, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
     if-nez v2, :cond_1
 
     goto :goto_1
 
     :cond_1
-    check-cast v1, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->findAnimation(Ljava/lang/String;)Lcom/engine/Engines/Engine/Animation/d;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->findAnimation(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
     move-result-object v1
 

@@ -14,7 +14,7 @@
     .end annotation
 .end field
 
-.field public b:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
 
 # direct methods
@@ -52,10 +52,10 @@
     return-object v0
 .end method
 
-.method public b()Lcom/engine/Engines/Engine/Animation/AnimationMask;
+.method public b()Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
     .locals 1
 
-    iget-object v0, p0, Lc9/b;->b:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iget-object v0, p0, Lc9/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     return-object v0
 .end method
@@ -65,12 +65,12 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Lc9/b;->d(Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-virtual {p0, v0}, Lc9/b;->d(Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -100,7 +100,7 @@
 
     check-cast v1, Lc9/c;
 
-    invoke-virtual {v1, p1}, Lc9/c;->y(Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-virtual {v1, p1}, Lc9/c;->y(Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     add-int/lit8 v0, v0, 0x1
 
@@ -113,16 +113,16 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lc9/b;->b:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iput-object v0, p0, Lc9/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/JavaPool/MiniJP;->release(Ljava/lang/Object;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;->release(Ljava/lang/Object;)V
 
     goto :goto_1
 
     :cond_1
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
     :goto_1
     return-void
@@ -137,12 +137,12 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Lc9/b;->b:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iput-object v0, p0, Lc9/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     return-void
 .end method
 
-.method public f(Lcom/engine/Engines/Engine/Animation/AnimationMask;)V
+.method public f(Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -153,7 +153,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lc9/b;->b:Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    iput-object p1, p0, Lc9/b;->b:Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     return-void
 .end method

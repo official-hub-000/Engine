@@ -54,7 +54,7 @@
 
     iget-object v0, v0, LD5/a$e;->a:LD5/a;
 
-    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
     move-result-object v0
 
@@ -64,11 +64,11 @@
 
     iget-object v0, v0, LD5/a$e;->a:LD5/a;
 
-    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
     move-result-object v0
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushSize:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushSize:F
 
     goto :goto_0
 
@@ -90,7 +90,7 @@
 
     iget-object v0, v0, LD5/a$e;->a:LD5/a;
 
-    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
     move-result-object v0
 
@@ -100,11 +100,11 @@
 
     iget-object v0, v0, LD5/a$e;->a:LD5/a;
 
-    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
+    invoke-static {v0}, LD5/a;->H(LD5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/ObjectPool;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushSize:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->brushSize:F
 
     return v0
 

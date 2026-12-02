@@ -21,7 +21,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/function/Function<",
         "Ljava/lang/String;",
-        "Lcom/engine/Activities/Editor/Extensions/VCS/HashData;",
+        "Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;",
         ">;"
     }
 .end annotation
@@ -64,7 +64,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;)Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+.method public a(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -75,9 +75,9 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    new-instance p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
-    invoke-direct {p1}, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;-><init>()V
 
     iget-object v0, p0, LB4/f$b;->b:Ljava/io/File;
 
@@ -85,7 +85,7 @@
 
     move-result-wide v0
 
-    iput-wide v0, p1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iput-wide v0, p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     iget-object v0, p0, LB4/f$b;->b:Ljava/io/File;
 
@@ -93,7 +93,7 @@
 
     move-result-wide v0
 
-    iput-wide v0, p1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->fileSizeBytes:J
+    iput-wide v0, p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->fileSizeBytes:J
 
     return-object p1
 .end method
@@ -111,7 +111,7 @@
 
     check-cast p1, Ljava/lang/String;
 
-    invoke-virtual {p0, p1}, LB4/f$b;->a(Ljava/lang/String;)Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    invoke-virtual {p0, p1}, LB4/f$b;->a(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
     move-result-object p1
 

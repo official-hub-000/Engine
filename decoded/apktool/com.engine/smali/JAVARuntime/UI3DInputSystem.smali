@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UI3DInputSystem;-><init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UI3DInputSystem;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UI3DInputSystem;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
+    iput-object p1, p0, LJAVARuntime/UI3DInputSystem;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UI3DInputSystem;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
+    iget-object v0, p0, LJAVARuntime/UI3DInputSystem;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;->getMaxHitDistance()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;->getMaxHitDistance()F
 
     move-result v0
 
@@ -119,9 +119,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UI3DInputSystem;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
+    iget-object v0, p0, LJAVARuntime/UI3DInputSystem;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;->setMaxHitDistance(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UI3DInputSystem;->setMaxHitDistance(F)V
 
     return-void
 .end method

@@ -61,7 +61,7 @@
     invoke-direct {p0}, LJAVARuntime/GizmoElement;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     new-instance v0, LJAVARuntime/Vector3;
@@ -138,7 +138,7 @@
     invoke-direct {p0}, LJAVARuntime/GizmoElement;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 12
     new-instance v0, LJAVARuntime/Vector3;
@@ -221,7 +221,7 @@
     invoke-direct {p0}, LJAVARuntime/GizmoElement;-><init>()V
 
     .line 21
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 22
     new-instance v0, LJAVARuntime/Vector3;
@@ -310,7 +310,7 @@
     invoke-direct {p0}, LJAVARuntime/GizmoElement;-><init>()V
 
     .line 32
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 33
     new-instance v0, LJAVARuntime/Vector3;
@@ -492,17 +492,17 @@
 
     iget-object v2, p0, LJAVARuntime/GizmoTransform;->rotation:LJAVARuntime/Quaternion;
 
-    iget-object v2, v2, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v2, v2, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-static {v0, v1, v2}, LWc/c;->k([F[FLcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-static {v0, v1, v2}, LWc/c;->k([F[FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     iget-object v0, p0, LJAVARuntime/GizmoTransform;->matrix:[F
 
     iget-object v1, p0, LJAVARuntime/GizmoTransform;->scale:LJAVARuntime/Vector3;
 
-    iget-object v1, v1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, v1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {v0, v1}, LWc/c;->q([FLcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-static {v0, v1}, LWc/c;->q([FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     :cond_2
     iget-object v0, p0, LJAVARuntime/GizmoTransform;->matrix:[F
@@ -604,21 +604,21 @@
 
     iget-object p1, p0, LJAVARuntime/GizmoTransform;->position:LJAVARuntime/Vector3;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, LMb/f;->M1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1}, LMb/f;->M1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object p1, p0, LJAVARuntime/GizmoTransform;->rotation:LJAVARuntime/Quaternion;
 
-    iget-object p1, p1, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object p1, p1, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {v0, p1}, LMb/f;->A1(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {v0, p1}, LMb/f;->A1(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     iget-object p1, p0, LJAVARuntime/GizmoTransform;->scale:LJAVARuntime/Vector3;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, LMb/f;->D1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, p1}, LMb/f;->D1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
@@ -745,9 +745,9 @@
     .line 3
     iget-object v0, p0, LJAVARuntime/GizmoTransform;->rotation:LJAVARuntime/Quaternion;
 
-    iget-object v0, v0, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v0, v0, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->I(FFF)V
 
     return-void
 .end method
@@ -781,9 +781,9 @@
     .line 4
     iget-object v0, p0, LJAVARuntime/GizmoTransform;->rotation:LJAVARuntime/Quaternion;
 
-    iget-object v0, v0, LJAVARuntime/Quaternion;->instance:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v0, v0, LJAVARuntime/Quaternion;->instance:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->G0(FFFF)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->G0(FFFF)V
 
     return-void
 .end method

@@ -30,7 +30,7 @@
 
 .field public Y:Landroid/widget/ImageView;
 
-.field public Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+.field public Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
 .field public a0:Z
 
@@ -290,9 +290,9 @@
 
     iget-object v0, p0, La6/a;->X:Landroid/widget/ImageView;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -315,9 +315,9 @@
 
     iget-object v0, p0, La6/a;->X:Landroid/widget/ImageView;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->MID_ICON_TINT:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
@@ -362,7 +362,7 @@
 
     move-result-object v2
 
-    iget-object v3, v2, Lgc/Y0;->b:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iget-object v3, v2, Lgc/Y0;->b:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     if-eqz v3, :cond_1
 
@@ -370,25 +370,25 @@
 
     new-instance v5, LW5/a;
 
-    sget-object v6, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOISE:LKc/b;
+    sget-object v6, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOISE:LKc/b;
 
-    invoke-static {v6}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v6}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v6
 
     const/4 v7, 0x1
 
-    iget-object v8, v3, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;->inspectorEditor:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    iget-object v8, v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;->inspectorEditor:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
-    invoke-direct {v5, v6, v7, v8}, LW5/a;-><init>(Ljava/lang/String;ZLcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
+    invoke-direct {v5, v6, v7, v8}, LW5/a;-><init>(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;)V
 
     invoke-direct {v4, v5}, LW5/b;-><init>(LW5/a;)V
 
     iget-object v5, v4, LW5/b;->Q:LW5/a;
 
-    sget-object v6, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+    sget-object v6, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
 
-    invoke-static {v6}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v6}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v6
 
@@ -402,7 +402,7 @@
 
     invoke-direct {v6, p0, v2}, La6/a$h;-><init>(La6/a;Lgc/Y0;)V
 
-    invoke-static {v3, v6}, Lf7/b;->f(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
+    invoke-static {v3, v6}, Lf7/b;->f(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Lf7/b$z;)Ljava/util/List;
 
     move-result-object v2
 
@@ -443,7 +443,7 @@
 
     if-eqz v0, :cond_3
 
-    iget-object v3, p0, La6/a;->Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    iget-object v3, p0, La6/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     invoke-virtual {v3, v1}, Landroid/view/View;->setVisibility(I)V
 
@@ -512,7 +512,7 @@
 
     iget-object v6, p0, La6/a;->b0:Landroid/content/Context;
 
-    invoke-static {v6}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v6}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -546,7 +546,7 @@
 
     iget-object v7, p0, La6/a;->b0:Landroid/content/Context;
 
-    invoke-static {v7}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -577,7 +577,7 @@
 
     iget-object v7, p0, La6/a;->b0:Landroid/content/Context;
 
-    invoke-static {v7}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -600,9 +600,9 @@
     :goto_1
     iget-object v1, p0, La6/a;->Y:Landroid/widget/ImageView;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BACKGROUND:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BACKGROUND:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v3
 
@@ -625,13 +625,13 @@
 
     iget-object v3, p0, La6/a;->V:La6/a$k;
 
-    invoke-interface {v3}, La6/a$k;->h()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-interface {v3}, La6/a$k;->h()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v3
 
     if-eqz v3, :cond_4
 
-    iget-object v3, p0, La6/a;->Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    iget-object v3, p0, La6/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     invoke-virtual {v3, v1}, Landroid/view/View;->setVisibility(I)V
 
@@ -649,11 +649,11 @@
 
     iget-object v3, p0, La6/a;->V:La6/a$k;
 
-    invoke-interface {v3}, La6/a$k;->h()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-interface {v3}, La6/a$k;->h()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v3
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     invoke-virtual {v1, v3}, Landroid/view/View;->setBackgroundColor(I)V
 
@@ -676,7 +676,7 @@
 
     invoke-virtual {v3, v1}, Landroid/widget/ImageView;->setVisibility(I)V
 
-    iget-object v1, p0, La6/a;->Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    iget-object v1, p0, La6/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     invoke-virtual {v1, v2}, Landroid/view/View;->setVisibility(I)V
 
@@ -687,7 +687,7 @@
     goto :goto_2
 
     :cond_5
-    iget-object v3, p0, La6/a;->Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    iget-object v3, p0, La6/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     invoke-virtual {v3, v1}, Landroid/view/View;->setVisibility(I)V
 
@@ -912,7 +912,7 @@
         }
     .end annotation
 
-    invoke-static {p1, p2}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
+    invoke-static {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/a;->b(Landroid/view/View;Landroid/content/Context;)V
 
     const p3, 0x7f0901d9
 
@@ -980,9 +980,9 @@
 
     move-result-object p3
 
-    check-cast p3, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    check-cast p3, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
-    iput-object p3, p0, La6/a;->Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    iput-object p3, p0, La6/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     const/high16 v0, 0x40800000    # 4.0f
 
@@ -992,9 +992,9 @@
 
     int-to-float v1, v1
 
-    invoke-virtual {p3, v1}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomRight(F)V
+    invoke-virtual {p3, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusBottomRight(F)V
 
-    iget-object p3, p0, La6/a;->Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    iget-object p3, p0, La6/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     invoke-static {v0}, LWc/b;->k0(F)I
 
@@ -1002,9 +1002,9 @@
 
     int-to-float v0, v0
 
-    invoke-virtual {p3, v0}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopRight(F)V
+    invoke-virtual {p3, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setRadiusTopRight(F)V
 
-    iget-object p3, p0, La6/a;->Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    iget-object p3, p0, La6/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     iget-object v0, p0, La6/a;->V:La6/a$k;
 
@@ -1012,15 +1012,15 @@
 
     move-result v0
 
-    invoke-virtual {p3, v0}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setValue(F)V
+    invoke-virtual {p3, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setValue(F)V
 
-    iget-object p3, p0, La6/a;->Z:Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;
+    iget-object p3, p0, La6/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;
 
     new-instance v0, La6/a$d;
 
     invoke-direct {v0, p0}, La6/a$d;-><init>(La6/a;)V
 
-    invoke-virtual {p3, v0}, Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setOnValueChangeListener(Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;)V
+    invoke-virtual {p3, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar;->setOnValueChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;)V
 
     invoke-virtual {p0}, La6/a;->F()V
 
@@ -1062,7 +1062,7 @@
 
     const/4 v1, 0x0
 
-    iput-object v1, v0, Lgc/Y0;->b:Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    iput-object v1, v0, Lgc/Y0;->b:Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
     iget-object v0, p0, La6/a;->V:La6/a$k;
 

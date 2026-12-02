@@ -1,5 +1,5 @@
 .class public Le4/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -30,11 +30,11 @@
 
     const-string v1, "Coding"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     return-void
 .end method
@@ -69,7 +69,7 @@
 
     sget-object v4, Lt8/j;->r:Ljava/util/List;
 
-    iget-object v5, v3, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v5, v3, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     invoke-interface {v4, v5}, Ljava/util/List;->contains(Ljava/lang/Object;)Z
 
@@ -111,7 +111,7 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    check-cast v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move v4, v1
 
@@ -134,7 +134,7 @@
 
     check-cast v6, Le4/b;
 
-    iget-object v6, v6, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v6, v6, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     if-ne v6, v3, :cond_3
 
@@ -148,7 +148,7 @@
     :cond_4
     if-nez v5, :cond_2
 
-    iget-object v4, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v4, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     const-string v5, "_I"
 
@@ -158,7 +158,7 @@
 
     if-nez v4, :cond_5
 
-    iget-object v4, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v4, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     const-string v5, "_JContainer"
 
@@ -168,7 +168,7 @@
 
     if-nez v4, :cond_5
 
-    iget-object v4, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v4, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     const-string v5, "R"
 
@@ -184,7 +184,7 @@
     if-eqz v4, :cond_2
 
     :cond_6
-    iget-object v4, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
+    iget-object v4, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
 
     const-string v5, ".lua"
 
@@ -199,7 +199,7 @@
     :cond_7
     new-instance v4, Le4/b;
 
-    invoke-direct {v4, v3}, Le4/b;-><init>(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+    invoke-direct {v4, v3}, Le4/b;-><init>(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
 
     invoke-interface {v0, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -221,7 +221,7 @@
     return-void
 .end method
 
-.method public static n1(Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static n1(Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -250,7 +250,7 @@
 
     move-result v2
 
-    invoke-static {p0, v0, p1, v1, v2}, LL4/a;->g(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, v0, p1, v1, v2}, LL4/a;->g(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
@@ -262,7 +262,7 @@
 .method public A0()Landroid/view/View;
     .locals 5
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0059
 
@@ -290,7 +290,7 @@
 
     new-instance v3, Landroidx/recyclerview/widget/LinearLayoutManager;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
@@ -304,7 +304,7 @@
 
     new-instance v1, Lu7/a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -349,7 +349,7 @@
     return-object v0
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 1
 
     new-instance v0, Le4/a;
@@ -362,7 +362,7 @@
 .method public l1()V
     .locals 0
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->l1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->l1()V
 
     invoke-direct {p0}, Le4/a;->m1()V
 

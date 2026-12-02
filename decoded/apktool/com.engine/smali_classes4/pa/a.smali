@@ -15,11 +15,11 @@
 .method public static a()V
     .locals 0
 
-    invoke-static {}, Lcom/engine/Engines/Engine/JavaPool/JP;->endFrame()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->endFrame()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/JavaPool/ListJP;->endFrame()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/ListJP;->endFrame()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/JavaPool/FloatArrayJP;->endFrame()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/FloatArrayJP;->endFrame()V
 
     return-void
 .end method
@@ -27,11 +27,11 @@
 .method public static b()V
     .locals 0
 
-    invoke-static {}, Lcom/engine/Engines/Engine/JavaPool/JP;->startFrame()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->startFrame()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/JavaPool/ListJP;->startFrame()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/ListJP;->startFrame()V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/JavaPool/FloatArrayJP;->startFrame()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/FloatArrayJP;->startFrame()V
 
     return-void
 .end method

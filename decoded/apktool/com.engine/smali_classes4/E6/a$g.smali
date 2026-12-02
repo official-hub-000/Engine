@@ -69,18 +69,18 @@
     return-void
 .end method
 
-.method public static synthetic b(LE6/a$g;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public static synthetic b(LE6/a$g;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, LE6/a$g;->f(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    invoke-virtual {p0, p1}, LE6/a$g;->f(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 
     return-void
 .end method
 
-.method public static synthetic c(LE6/a$g;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public static synthetic c(LE6/a$g;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, LE6/a$g;->d(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    invoke-virtual {p0, p1}, LE6/a$g;->d(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 
     return-void
 .end method
@@ -106,7 +106,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, LX7/a;->b()Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    invoke-virtual {p1}, LX7/a;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     move-result-object p1
 
@@ -114,7 +114,7 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p1, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->images:Ljava/util/List;
+    iget-object v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->images:Ljava/util/List;
 
     if-eqz v0, :cond_0
 
@@ -124,7 +124,7 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p1, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->images:Ljava/util/List;
+    iget-object v0, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->images:Ljava/util/List;
 
     invoke-interface {v0, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
 
@@ -132,7 +132,7 @@
 
     check-cast v0, Ljava/lang/String;
 
-    invoke-static {p1, v0}, Ln6/b;->I(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1, v0}, Ln6/b;->I(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -170,14 +170,14 @@
 
     new-instance v0, LE6/a$g$a;
 
-    invoke-direct {v0, p0, p1}, LE6/a$g$a;-><init>(LE6/a$g;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    invoke-direct {v0, p0, p1}, LE6/a$g$a;-><init>(LE6/a$g;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 
     invoke-virtual {p2, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
     return-void
 .end method
 
-.method public final d(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public final d(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -188,13 +188,13 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->id:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->id:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/PackageManager/n;->n()Lcom/engine/Activities/Editor/Extensions/PackageManager/n;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/n;->n()Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/n;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/n;->l(Ljava/lang/String;)Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/n;->l(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage;
 
     move-result-object p1
 
@@ -203,17 +203,17 @@
     const/4 v0, 0x0
 
     :goto_0
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage;->i()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage;->i()I
 
     move-result v1
 
     if-ge v0, v1, :cond_0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage;->h(I)Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage;->h(I)Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;
 
     move-result-object v1
 
-    invoke-virtual {p0, v1}, LE6/a$g;->e(Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;)V
+    invoke-virtual {p0, v1}, LE6/a$g;->e(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;)V
 
     add-int/lit8 v0, v0, 0x1
 
@@ -223,7 +223,7 @@
     return-void
 .end method
 
-.method public final e(Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;)V
+.method public final e(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -237,17 +237,17 @@
     const/4 v0, 0x0
 
     :goto_0
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;->e()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;->e()I
 
     move-result v1
 
     if-ge v0, v1, :cond_1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;->d(I)Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;->d(I)Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;->f()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;->f()Ljava/lang/String;
 
     move-result-object v2
 
@@ -259,11 +259,11 @@
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;->g()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;->g()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-static {p1}, Lcom/engine/Core/Components/ProjectController/a;->O(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->O(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -273,12 +273,12 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p1, v1, v0}, Lcom/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/b$g;)V
+    invoke-static {p1, v1, v0}, Lcom/itsmagic/engine/Engines/Engine/World/b;->h(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/b$g;)V
 
     return-void
 
     :cond_0
-    invoke-virtual {p0, v1}, LE6/a$g;->e(Lcom/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;)V
+    invoke-virtual {p0, v1}, LE6/a$g;->e(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/ImportedPackage$SFile;)V
 
     add-int/lit8 v0, v0, 0x1
 
@@ -288,7 +288,7 @@
     return-void
 .end method
 
-.method public final f(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+.method public final f(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -304,7 +304,7 @@
     return-void
 
     :cond_0
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->b0()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->b0()Z
 
     move-result v0
 
@@ -332,9 +332,9 @@
 
     new-instance v1, LE6/a$g$b;
 
-    invoke-direct {v1, p0, p1, v0}, LE6/a$g$b;-><init>(LE6/a$g;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;LG7/a;)V
+    invoke-direct {v1, p0, p1, v0}, LE6/a$g$b;-><init>(LE6/a$g;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;LG7/a;)V
 
-    invoke-static {p1, v1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/g;->R1(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p;)Lcom/engine/Activities/Editor/Extensions/PackageManager/g$o;
+    invoke-static {p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g;->R1(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p;)Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$o;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

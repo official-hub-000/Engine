@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,11 +30,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIController;-><init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIController;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
 
     return-void
 .end method
@@ -59,7 +59,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -74,18 +74,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iput-object p1, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;)LJAVARuntime/UIController$ResolutionMode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;)LJAVARuntime/UIController$ResolutionMode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -108,7 +108,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/UIController$ResolutionMode;)Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;
+.method private static ENUMCONVERT(LJAVARuntime/UIController$ResolutionMode;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -124,7 +124,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;
 
     move-result-object p0
 
@@ -138,9 +138,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->emitTouch()Lla/r;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->emitTouch()Lla/r;
 
     move-result-object v0
 
@@ -165,9 +165,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFixedResolutionPixelsHeight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFixedResolutionPixelsHeight()I
 
     move-result v0
 
@@ -181,9 +181,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFixedResolutionPixelsWidth()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFixedResolutionPixelsWidth()I
 
     move-result v0
 
@@ -197,9 +197,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBuffer()Ldc/a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBuffer()Ldc/a;
 
     move-result-object v0
 
@@ -224,9 +224,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferH()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferH()I
 
     move-result v0
 
@@ -240,9 +240,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferW()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferW()I
 
     move-result v0
 
@@ -256,9 +256,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFreeResolutionPixels()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFreeResolutionPixels()I
 
     move-result v0
 
@@ -272,9 +272,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getImageRatio()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getImageRatio()F
 
     move-result v0
 
@@ -288,9 +288,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getPxSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getPxSize()F
 
     move-result v0
 
@@ -304,9 +304,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getRenderTextureFile()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getRenderTextureFile()Ljava/lang/String;
 
     move-result-object v0
 
@@ -320,13 +320,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getResolutionMode()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getResolutionMode()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIController;->ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;)LJAVARuntime/UIController$ResolutionMode;
+    invoke-static {v0}, LJAVARuntime/UIController;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;)LJAVARuntime/UIController$ResolutionMode;
 
     move-result-object v0
 
@@ -340,9 +340,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getResolutionPercentage()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getResolutionPercentage()F
 
     move-result v0
 
@@ -370,17 +370,17 @@
 
     if-eqz p1, :cond_1
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     iget-object p1, p1, LJAVARuntime/Touch;->touch:LCc/h;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getTouchPosInVec2(LCc/h;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getTouchPosInVec2(LCc/h;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object p1
 
@@ -420,9 +420,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getVirtualToucheAt(I)LCc/h;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getVirtualToucheAt(I)LCc/h;
 
     move-result-object p1
 
@@ -447,9 +447,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isAllowScreenTouch()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isAllowScreenTouch()Z
 
     move-result v0
 
@@ -463,9 +463,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isDrawToScreen()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isDrawToScreen()Z
 
     move-result v0
 
@@ -493,9 +493,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->dpToPx(F)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->dpToPx(F)F
 
     move-result p1
 
@@ -523,9 +523,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->dpToPx(I)I
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->dpToPx(I)I
 
     move-result p1
 
@@ -553,11 +553,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     iget-object p1, p1, LJAVARuntime/Touch;->touch:LCc/h;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->releaseTouch(LCc/h;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->releaseTouch(LCc/h;)V
 
     return-void
 
@@ -593,9 +593,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setAllowScreenTouch(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setAllowScreenTouch(Z)V
 
     return-void
 .end method
@@ -622,9 +622,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setDrawToScreen(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setDrawToScreen(Z)V
 
     return-void
 .end method
@@ -651,9 +651,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setFixedResolutionPixelsHeight(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setFixedResolutionPixelsHeight(I)V
 
     return-void
 .end method
@@ -680,9 +680,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setFixedResolutionPixelsWidth(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setFixedResolutionPixelsWidth(I)V
 
     return-void
 .end method
@@ -709,9 +709,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setFreeResolutionPixels(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setFreeResolutionPixels(I)V
 
     return-void
 .end method
@@ -738,9 +738,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setPxSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setPxSize(F)V
 
     return-void
 .end method
@@ -775,9 +775,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setRenderTextureFile(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setRenderTextureFile(Ljava/lang/String;)V
 
     return-void
 
@@ -813,13 +813,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-static {p1}, LJAVARuntime/UIController;->ENUMCONVERT(LJAVARuntime/UIController$ResolutionMode;)Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;
+    invoke-static {p1}, LJAVARuntime/UIController;->ENUMCONVERT(LJAVARuntime/UIController$ResolutionMode;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setResolutionMode(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setResolutionMode(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;)V
 
     return-void
 .end method
@@ -846,9 +846,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->setResolutionPercentage(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->setResolutionPercentage(F)V
 
     return-void
 .end method
@@ -858,9 +858,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    iget-object v0, p0, LJAVARuntime/UIController;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->virtualTouchsCount()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->virtualTouchsCount()I
 
     move-result v0
 

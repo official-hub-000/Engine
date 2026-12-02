@@ -16,7 +16,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "LZ5/c$m0<",
-        "Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$c;",
+        "Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$c;",
         ">;"
     }
 .end annotation
@@ -55,7 +55,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$c;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$c;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -68,11 +68,11 @@
 
     iget-object v0, p0, Lf7/c$p;->a:Lf7/c;
 
-    invoke-static {v0}, Lf7/c;->o1(Lf7/c;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v0}, Lf7/c;->o1(Lf7/c;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->rotate:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$c;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->rotate:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$c;
 
     iget-object p1, p0, Lf7/c$p;->a:Lf7/c;
 
@@ -94,9 +94,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$c;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$c;
 
-    invoke-virtual {p0, p1}, Lf7/c$p;->d(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$c;)V
+    invoke-virtual {p0, p1}, Lf7/c$p;->d(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$c;)V
 
     return-void
 .end method

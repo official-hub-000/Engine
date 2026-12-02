@@ -67,7 +67,7 @@
 
     iget-object p1, p0, Lw7/a$a$e;->b:Lw7/a$a;
 
-    iget-object p1, p1, Lw7/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lw7/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iget-object v0, p0, Lw7/a$a$e;->a:Ljava/lang/String;
 
@@ -75,7 +75,7 @@
 
     invoke-direct {v1, p0}, Lw7/a$a$e$a;-><init>(Lw7/a$a$e;)V
 
-    invoke-static {p1, v0, v1}, Lt8/j;->F0(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;LF8/a;)V
+    invoke-static {p1, v0, v1}, Lt8/j;->F0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/String;LF8/a;)V
 
     return-void
 .end method

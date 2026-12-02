@@ -36,7 +36,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;"
         }
     .end annotation
@@ -69,7 +69,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;)V"
         }
     .end annotation
@@ -237,57 +237,57 @@
 
     move-object/from16 v12, p8
 
-    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v11
 
-    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v10
 
-    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v9
 
-    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v8
 
-    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v7
 
-    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, v13}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, v13}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v6
 
-    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v11, v10, v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v11, v10, v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v8, v7, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v8, v7, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     mul-float v16, v15, v15
 
-    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-object/from16 v1, p3
 
-    invoke-virtual {v1, v0, v15}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$f;->e(Lcom/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
+    invoke-virtual {v1, v0, v15}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$f;->e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
 
     move-result-object v5
 
@@ -599,17 +599,17 @@
     return-void
 
     :cond_8
-    iget-object v2, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->g:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v2, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move/from16 v3, p1
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v2
 
-    iget-object v4, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->h:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v4, v14, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v4, v3}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {v4, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v3
 
@@ -668,11 +668,11 @@
 
     new-array v3, v2, [F
 
-    iget-object p2, p2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$c;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p2, p2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$c;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const/4 v4, 0x0
 
-    invoke-virtual {p2, v4, v3, v4, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->a0(I[FII)V
+    invoke-virtual {p2, v4, v3, v4, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->a0(I[FII)V
 
     move p2, v4
 
@@ -770,21 +770,21 @@
 
     invoke-direct {v14, v1}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;-><init>(I)V
 
-    new-instance v13, Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    new-instance v13, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-direct {v13, v1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
+    invoke-direct {v13, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;-><init>(I)V
 
     const/4 v1, -0x1
 
-    invoke-virtual {v13, v1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->Q(I)V
+    invoke-virtual {v13, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->Q(I)V
 
-    new-instance v34, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v34, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct/range {v34 .. v34}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct/range {v34 .. v34}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    new-instance v35, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v35, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct/range {v35 .. v35}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct/range {v35 .. v35}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     const/4 v11, 0x0
 
@@ -1650,7 +1650,7 @@
     move/from16 v32, v67
 
     :try_start_2
-    invoke-virtual/range {v1 .. v32}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer;->q(IIILcom/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFFFFF)V
+    invoke-virtual/range {v1 .. v32}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer;->q(IIILcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFFFFF)V
 
     move/from16 v1, v83
 
@@ -1899,7 +1899,7 @@
 
     move/from16 v29, v56
 
-    invoke-virtual/range {v1 .. v32}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer;->q(IIILcom/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFFFFF)V
+    invoke-virtual/range {v1 .. v32}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer;->q(IIILcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFFFFF)V
     :try_end_2
     .catch Ljava/lang/RuntimeException; {:try_start_2 .. :try_end_2} :catch_1
     .catchall {:try_start_2 .. :try_end_2} :catchall_1
@@ -1959,7 +1959,7 @@
 
     move-object/from16 v81, v14
 
-    invoke-virtual/range {v80 .. v80}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
+    invoke-virtual/range {v80 .. v80}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
 
     return-object v81
 
@@ -1972,7 +1972,7 @@
     .catchall {:try_start_3 .. :try_end_3} :catchall_1
 
     :goto_d
-    invoke-virtual/range {v80 .. v80}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
+    invoke-virtual/range {v80 .. v80}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->destroy()V
 
     throw v0
 .end method
@@ -2003,7 +2003,7 @@
     return p1
 .end method
 
-.method public final h(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FLorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;)Z
+.method public final h(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2035,19 +2035,19 @@
     :cond_0
     iget-object p5, p5, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->a:Lqa/c;
 
-    invoke-virtual {p5}, Lqa/c;->u()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p5}, Lqa/c;->u()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v1
 
-    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v1, p2, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->H(Lcom/engine/Engines/Engine/Vector/Vector3;F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, p2, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->H(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p5}, Lqa/c;->s()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p5}, Lqa/c;->s()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1, p3}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, p3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     sub-float/2addr p4, v0
 
@@ -2070,17 +2070,17 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Engines/Engine/Vertex/BVHMesh;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;
 
     if-eqz p2, :cond_2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->M()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->M()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     move-result-object p3
 
     if-eqz p3, :cond_2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->H()Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->H()Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     move-result-object p3
 
@@ -2091,7 +2091,7 @@
     :cond_1
     sget-object p3, LJAVARuntime/Vertex$RayMode;->ClosestPoint:LJAVARuntime/Vertex$RayMode;
 
-    invoke-virtual {p2, p5, p3, v2}, Lcom/engine/Engines/Engine/Vertex/BVHMesh;->i0(Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
+    invoke-virtual {p2, p5, p3, v2}, Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;->i0(Lqa/c;LJAVARuntime/Vertex$RayMode;Z)Lqa/a;
 
     move-result-object p2
 
@@ -2375,7 +2375,7 @@
     return-object v14
 .end method
 
-.method public k(LGb/p;Ljava/util/List;FFLcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;Lorg/ITsMagic/Atlas/a$c;)V
+.method public k(LGb/p;Ljava/util/List;FFLcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;Lorg/ITsMagic/Atlas/a$c;)V
     .locals 19
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2403,7 +2403,7 @@
             "Ljava/util/List<",
             "Lch/h;",
             ">;FF",
-            "Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;",
             "Lorg/ITsMagic/Atlas/a$c;",
             ")V"
         }
@@ -2430,7 +2430,7 @@
     goto/16 :goto_6
 
     :cond_0
-    invoke-static/range {p5 .. p5}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$b;->a(Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;)Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$b;
+    invoke-static/range {p5 .. p5}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$b;->a(Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;)Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$b;
 
     move-result-object v13
 
@@ -2737,11 +2737,11 @@
     return-void
 
     :cond_1
-    iget-object v2, v13, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$c;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v13, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$c;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const/4 v3, 0x0
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->U(F)V
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->U(F)V
 
     invoke-static {}, Lea/b;->a()I
 
@@ -2780,77 +2780,77 @@
     invoke-interface {v10, v1, v11, v3, v0}, Lorg/ITsMagic/Atlas/a$c;->a(IIFLjava/lang/String;)V
 
     :cond_2
-    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const-wide/16 v3, 0x0
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v39
 
-    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v41
 
-    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v43
 
-    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v45
 
-    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v47
 
-    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v49
 
-    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->g:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v51
 
-    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->h:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v15, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v53
 
-    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$e;->c:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$e;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v55
 
-    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$e;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$e;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v57
 
-    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$e;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v12, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$e;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/engine/Engines/Native/Base/NativeIntBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->W(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;J)J
 
     move-result-wide v59
 
-    iget-object v0, v13, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$c;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v13, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$c;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-static {v0, v3, v4}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;J)J
+    invoke-static {v0, v3, v4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->f0(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;J)J
 
     move-result-wide v61
 
@@ -3246,25 +3246,25 @@
     return v4
 
     :cond_0
-    iget-object v5, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v5, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v5, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v5, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v5
 
-    iget-object v6, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v6, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v6, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v6, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v6
 
-    iget-object v7, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v7, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v7, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v7, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v7
 
-    iget-object v8, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v8, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     sub-float/2addr v5, p3
 
@@ -3272,11 +3272,11 @@
 
     sub-float/2addr v7, p5
 
-    invoke-virtual {v8, v5, v6, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v8, v5, v6, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v5, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v5, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v5
 
@@ -3301,21 +3301,21 @@
 
     double-to-float v5, v5
 
-    iget-object v6, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v6, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v6, v5}, Lcom/engine/Engines/Engine/Vector/Vector3;->r0(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v6, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->r0(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v6, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v6, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v6
 
     mul-float v6, v6, p6
 
-    iget-object v7, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v7, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v7
 
@@ -3323,9 +3323,9 @@
 
     add-float/2addr v6, v7
 
-    iget-object v7, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v7, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v7
 
@@ -3344,15 +3344,15 @@
     return v4
 
     :cond_2
-    iget-object v7, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v7, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v7, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v7, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v7
 
-    iget-object v8, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v8, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v8
 
@@ -3360,15 +3360,15 @@
 
     mul-float/2addr v7, v8
 
-    iget-object v8, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v8, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v8, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v8, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v8
 
-    iget-object v9, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v9, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v9}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v9}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v9
 
@@ -3378,15 +3378,15 @@
 
     add-float/2addr v7, v8
 
-    iget-object v2, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v2, v2, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v2, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v2, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v1
 
-    iget-object v2, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v2
 
@@ -3407,11 +3407,11 @@
     return v4
 
     :cond_3
-    iget-object v2, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v2, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v7, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v7, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v8, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v8, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-object p1, p0
 
@@ -3425,7 +3425,7 @@
 
     move-object/from16 p6, p12
 
-    invoke-virtual/range {p1 .. p6}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer;->h(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FLorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;)Z
+    invoke-virtual/range {p1 .. p6}, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer;->h(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$h;)Z
 
     move-result v2
 
@@ -3557,7 +3557,7 @@
     return-void
 .end method
 
-.method public final q(IIILcom/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFFFFF)V
+.method public final q(IIILcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FFFFFFFFFFFFFFFFFFFFFFFF)V
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3670,7 +3670,7 @@
 
     move-object/from16 v8, p6
 
-    invoke-virtual {v8, v5, v6, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v8, v5, v6, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     mul-float v5, p17, p29
 
@@ -3702,9 +3702,9 @@
 
     add-float/2addr v7, v9
 
-    invoke-virtual {v4, v5, v6, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4, v5, v6, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v5
 
@@ -3720,19 +3720,19 @@
 
     move/from16 v7, p28
 
-    invoke-virtual {v4, v5, v6, v7}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4, v5, v6, v7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     goto :goto_0
 
     :cond_0
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :goto_0
     mul-int v5, v1, p3
 
     add-int/2addr v5, v0
 
-    invoke-virtual {p4, v5}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
+    invoke-virtual {p4, v5}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->T(I)I
 
     move-result v6
 
@@ -3740,7 +3740,7 @@
 
     iget v6, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->i:I
 
-    invoke-virtual {p4, v5, v6}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {p4, v5, v6}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
     iget v2, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->i:I
 
@@ -3749,61 +3749,61 @@
     iput v2, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->i:I
 
     :cond_1
-    iget-object v2, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->g:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v2, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v2, v6, p1}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v2, v6, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->h:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    invoke-virtual {v0, v6, p2}, Lcom/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
+    invoke-virtual {v0, v6, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;->h0(II)V
 
-    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {p6 .. p6}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
-
-    move-result v1
-
-    invoke-virtual {v0, v6, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {p6 .. p6}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual/range {p6 .. p6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
-    invoke-virtual {v0, v6, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v0, v6, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {p6 .. p6}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
-
-    move-result v1
-
-    invoke-virtual {v0, v6, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual/range {p6 .. p6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v1
 
-    invoke-virtual {v0, v6, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v0, v6, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
-    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
-
-    move-result v1
-
-    invoke-virtual {v0, v6, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
-
-    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
-
-    invoke-virtual/range {p7 .. p7}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual/range {p6 .. p6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v1
 
-    invoke-virtual {v0, v6, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+    invoke-virtual {v0, v6, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
+
+    move-result v1
+
+    invoke-virtual {v0, v6, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
+
+    move-result v1
+
+    invoke-virtual {v0, v6, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
+
+    iget-object v0, v3, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    invoke-virtual/range {p7 .. p7}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
+
+    move-result v1
+
+    invoke-virtual {v0, v6, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->w0(IF)V
 
     return-void
 .end method

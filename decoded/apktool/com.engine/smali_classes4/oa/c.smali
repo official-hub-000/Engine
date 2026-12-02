@@ -17,7 +17,7 @@
 
     invoke-direct {v0}, Loa/b;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/World/a;->g(LWb/j;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/World/a;->g(LWb/j;)V
 
     return-void
 .end method
@@ -67,7 +67,7 @@
     if-eqz v2, :cond_6
 
     :try_start_0
-    iget-object v3, v2, Lt8/r;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v3, v2, Lt8/r;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     if-nez v3, :cond_0
 
@@ -81,7 +81,7 @@
     goto :goto_4
 
     :cond_1
-    invoke-virtual {v3, v2}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->i(Ljava/lang/Class;)Ljava/util/List;
+    invoke-virtual {v3, v2}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->i(Ljava/lang/Class;)Ljava/util/List;
 
     move-result-object v2
 
@@ -221,9 +221,9 @@
 
     iget-object v3, v2, Lt8/r;->c:Ljava/lang/Class;
 
-    iget-object v2, v2, Lt8/r;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v2, v2, Lt8/r;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    invoke-virtual {v2, v3}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->i(Ljava/lang/Class;)Ljava/util/List;
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->i(Ljava/lang/Class;)Ljava/util/List;
 
     move-result-object v2
 

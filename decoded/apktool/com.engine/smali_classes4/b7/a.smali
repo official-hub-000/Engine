@@ -1,5 +1,5 @@
 .class public Lb7/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -10,13 +10,13 @@
 
 
 # instance fields
-.field public W:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.field public W:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
 .field public X:Lorg/blacksquircle/ui/language/base/model/ColorScheme;
 
 .field public Y:Lorg/blacksquircle/ui/editorkit/widget/TextProcessor;
 
-.field public Z:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.field public Z:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
 .field public final a0:Ljava/lang/String;
 
@@ -51,7 +51,7 @@
 
     const-string v1, "LineTipPanel"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     sget-object v0, Lorg/blacksquircle/ui/editorkit/utils/EditorTheme;->INSTANCE:Lorg/blacksquircle/ui/editorkit/utils/EditorTheme;
 
@@ -63,7 +63,7 @@
 
     const/4 v0, 0x0
 
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     iput-object p1, p0, Lb7/a;->a0:Ljava/lang/String;
 
@@ -72,10 +72,10 @@
     return-void
 .end method
 
-.method public static synthetic m1(Lb7/a;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static synthetic m1(Lb7/a;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 0
 
-    iput-object p1, p0, Lb7/a;->Z:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iput-object p1, p0, Lb7/a;->Z:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-object p1
 .end method
@@ -137,7 +137,7 @@
 .method public A0()Landroid/view/View;
     .locals 4
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0053
 
@@ -203,17 +203,17 @@
 .method public k1()V
     .locals 0
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
 
     invoke-static {}, Ld8/c;->e()V
 
     return-void
 .end method
 
-.method public q1()Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.method public q1()Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
     .locals 2
 
-    iget-object v0, p0, Lb7/a;->W:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Lb7/a;->W:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     if-nez v0, :cond_1
 
@@ -229,11 +229,11 @@
 
     iget-object v0, p0, Lb7/a;->b0:Ljava/lang/String;
 
-    invoke-static {v0}, Lt8/j;->J(Ljava/lang/String;)Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    invoke-static {v0}, Lt8/j;->J(Ljava/lang/String;)Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     move-result-object v0
 
-    iput-object v0, p0, Lb7/a;->W:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object v0, p0, Lb7/a;->W:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     if-eqz v0, :cond_0
 
@@ -241,7 +241,7 @@
 
     invoke-direct {v1, p0}, Lb7/a$e;-><init>(Lb7/a;)V
 
-    iput-object v1, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->k:LF8/f;
+    iput-object v1, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->k:LF8/f;
 
     goto :goto_0
 
@@ -254,12 +254,12 @@
 
     :cond_1
     :goto_0
-    iget-object v0, p0, Lb7/a;->W:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Lb7/a;->W:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     return-object v0
 .end method
 
-.method public r1()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public r1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 5
 
     iget-object v0, p0, Lb7/a;->Y:Lorg/blacksquircle/ui/editorkit/widget/TextProcessor;
@@ -368,9 +368,9 @@
 
     invoke-virtual {v1, v2}, Ljava/io/PrintStream;->println(Ljava/lang/String;)V
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v1, v4, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
+    invoke-direct {v1, v4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
 
     return-object v1
 
@@ -431,15 +431,15 @@
 .method public u1()V
     .locals 3
 
-    sget-object v0, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a;->a:Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a$a;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a$a;
 
     iget-object v1, p0, Lb7/a;->Y:Lorg/blacksquircle/ui/editorkit/widget/TextProcessor;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-virtual {v0, v1, v2}, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a$a;->f(Lorg/blacksquircle/ui/editorkit/widget/TextProcessor;Landroid/content/Context;)V
+    invoke-virtual {v0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/a$a;->f(Lorg/blacksquircle/ui/editorkit/widget/TextProcessor;Landroid/content/Context;)V
 
     return-void
 .end method

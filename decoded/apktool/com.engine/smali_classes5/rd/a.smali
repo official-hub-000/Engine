@@ -882,7 +882,7 @@
 
     invoke-direct {v3}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -923,7 +923,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -1120,7 +1120,7 @@
 
     invoke-direct {v6}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -1795,7 +1795,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -1855,7 +1855,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1879,7 +1879,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1991,7 +1991,7 @@
 
     :goto_2
     :try_start_5
-    invoke-static {v2}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     sget-object v5, Ljava/lang/System;->err:Ljava/io/PrintStream;
 
@@ -2041,7 +2041,7 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -2074,7 +2074,7 @@
 
     invoke-virtual {p0}, Ljava/lang/Throwable;->printStackTrace()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/TextOutputActivity;->h(Ljava/lang/Throwable;)V
 
     return v1
 
@@ -2125,7 +2125,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -2161,13 +2161,13 @@
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/World/World;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/World/World;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/World/World;-><init>()V
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/World/World;->createExampleWhenOpen:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->createExampleWhenOpen:Z
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -2181,9 +2181,9 @@
 
     move-result-object v1
 
-    iput-object v1, v0, Lcom/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
+    iput-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
 
-    iput-object p0, v0, Lcom/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
+    iput-object p0, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
 
     sget-object v1, Lm8/b;->e:Ln8/a;
 

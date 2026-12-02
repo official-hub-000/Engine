@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer$b;
+.implements Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer$b;
 
 
 # annotations

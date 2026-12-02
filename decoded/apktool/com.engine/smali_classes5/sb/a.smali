@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static final g:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;
+.field public static final g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;
 
 
 # instance fields
@@ -12,7 +12,7 @@
 
 .field public final c:Ljava/lang/Object;
 
-.field public d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public e:I
 
@@ -25,7 +25,7 @@
 
     invoke-direct {v0}, Lsb/a$a;-><init>()V
 
-    sput-object v0, Lsb/a;->g:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;
+    sput-object v0, Lsb/a;->g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;
 
     return-void
 .end method
@@ -80,7 +80,7 @@
     const/4 v1, 0x0
 
     :try_start_0
-    iput-object v1, p0, Lsb/a;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v1, p0, Lsb/a;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-virtual {p0}, Lsb/a;->w()V
 
@@ -106,9 +106,9 @@
     monitor-enter v0
 
     :try_start_0
-    iget-object v1, p0, Lsb/a;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, Lsb/a;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v1}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -142,15 +142,15 @@
     throw v1
 .end method
 
-.method public t()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public t()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 1
 
-    iget-object v0, p0, Lsb/a;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Lsb/a;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     return-object v0
 .end method
 
-.method public u()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public u()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 2
 
     iget-object v0, p0, Lsb/a;->c:Ljava/lang/Object;
@@ -158,17 +158,17 @@
     monitor-enter v0
 
     :try_start_0
-    iget-object v1, p0, Lsb/a;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, Lsb/a;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v1}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
     if-eqz v1, :cond_0
 
-    iget-object v1, p0, Lsb/a;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, Lsb/a;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
@@ -184,11 +184,11 @@
     :cond_0
     invoke-virtual {p0}, Lsb/a;->v()V
 
-    iget-object v1, p0, Lsb/a;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, Lsb/a;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
@@ -228,13 +228,13 @@
 
     const/4 v1, 0x0
 
-    sget-object v2, Lsb/a;->g:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;
+    sget-object v2, Lsb/a;->g:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;
 
-    invoke-static {v0, v1, v1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->d0(Ljava/lang/String;ZZLcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v0, v1, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->d0(Ljava/lang/String;ZZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
-    iput-object v0, p0, Lsb/a;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p0, Lsb/a;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-static {}, LWc/d;->b()I
 
@@ -271,9 +271,9 @@
     monitor-enter v0
 
     :try_start_0
-    iget-object v1, p0, Lsb/a;->d:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, Lsb/a;->d:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v1}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 

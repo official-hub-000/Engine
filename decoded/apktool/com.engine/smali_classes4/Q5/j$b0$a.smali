@@ -86,7 +86,7 @@
 
     if-eqz v0, :cond_2
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/x;->c()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->c()V
 
     invoke-static {}, Led/e;->f()V
 

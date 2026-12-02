@@ -49,7 +49,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
@@ -93,7 +93,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 9
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 10
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
@@ -138,7 +138,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 13
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 14
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
@@ -186,7 +186,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 17
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 18
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
@@ -196,7 +196,7 @@
     .line 19
     iget-object p5, p5, LJAVARuntime/Texture;->instance:LGb/p;
 
-    instance-of v0, p5, Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    instance-of v0, p5, Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     if-eqz v0, :cond_0
 
@@ -205,7 +205,7 @@
 
     move-object v6, p5
 
-    check-cast v6, Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    check-cast v6, Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     move-object v1, v0
 
@@ -217,7 +217,7 @@
 
     move v5, p4
 
-    invoke-direct/range {v1 .. v6}, Ldc/a;-><init>(IIIILcom/engine/Engines/Engine/Texture/DepthTexture;)V
+    invoke-direct/range {v1 .. v6}, Ldc/a;-><init>(IIIILcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;)V
 
     iput-object v0, p0, LJAVARuntime/FrameBuffer;->frameBuffer:Ldc/a;
 
@@ -262,7 +262,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/FrameBuffer;->frameBuffer:Ldc/a;
@@ -338,7 +338,7 @@
 
     const/4 v3, 0x0
 
-    invoke-virtual/range {v1 .. v6}, LGb/p;->L(IIIILcom/engine/Engines/Engine/Texture/Data/a$b;)V
+    invoke-virtual/range {v1 .. v6}, LGb/p;->L(IIIILcom/itsmagic/engine/Engines/Engine/Texture/Data/a$b;)V
 
     return-void
 
@@ -367,7 +367,7 @@
     .line 2
     iget-object v0, p0, LJAVARuntime/FrameBuffer;->frameBuffer:Ldc/a;
 
-    invoke-virtual {v0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
@@ -410,7 +410,7 @@
     .line 4
     iget-object v0, p0, LJAVARuntime/FrameBuffer;->frameBuffer:Ldc/a;
 
-    invoke-virtual {v0, p1}, Ldc/a;->m(I)Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0, p1}, Ldc/a;->m(I)Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object p1
 
@@ -456,7 +456,7 @@
 
     iget-object v2, p0, LJAVARuntime/FrameBuffer;->frameBuffer:Ldc/a;
 
-    invoke-virtual {v2, v1}, Ldc/a;->m(I)Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v2, v1}, Ldc/a;->m(I)Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v2
 
@@ -517,7 +517,7 @@
 
     iget-object v0, p0, LJAVARuntime/FrameBuffer;->frameBuffer:Ldc/a;
 
-    invoke-virtual {v0}, Ldc/a;->n()Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    invoke-virtual {v0}, Ldc/a;->n()Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     move-result-object v0
 

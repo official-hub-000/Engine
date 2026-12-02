@@ -9,13 +9,13 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public final b:LVc/c;
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LVc/c<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             ">;"
         }
     .end annotation
@@ -25,7 +25,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LVc/c<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
             ">;"
         }
     .end annotation
@@ -35,7 +35,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LVc/c<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;",
             ">;"
         }
     .end annotation
@@ -43,7 +43,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -74,7 +74,7 @@
 
     iput-object v0, p0, Lta/m;->d:LVc/c;
 
-    iput-object p1, p0, Lta/m;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, Lta/m;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-void
 .end method
@@ -87,7 +87,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/Vertex;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;",
             ">;"
         }
     .end annotation
@@ -107,7 +107,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;",
             ">;"
         }
     .end annotation
@@ -127,7 +127,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;",
             ">;"
         }
     .end annotation

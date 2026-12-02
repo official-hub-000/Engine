@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
 
 .field public final synthetic c:Lo4/b$d$a;
 
 
 # direct methods
-.method public constructor <init>(Lo4/b$d$a;Lcom/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;)V
+.method public constructor <init>(Lo4/b$d$a;Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Lo4/b$d$a$b;->c:Lo4/b$d$a;
 
-    iput-object p2, p0, Lo4/b$d$a$b;->b:Lcom/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
+    iput-object p2, p0, Lo4/b$d$a$b;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -63,13 +63,13 @@
 
     invoke-virtual {v0}, Lp7/g;->n1()V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_GITHUB_WARNING_TITLE:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_GITHUB_WARNING_TITLE:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
-    iget-object v1, p0, Lo4/b$d$a$b;->b:Lcom/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
+    iget-object v1, p0, Lo4/b$d$a$b;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
 
     invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
@@ -77,7 +77,7 @@
 
     if-eqz v1, :cond_1
 
-    iget-object v1, p0, Lo4/b$d$a$b;->b:Lcom/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
+    iget-object v1, p0, Lo4/b$d$a$b;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
 
     invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
@@ -96,7 +96,7 @@
     goto :goto_0
 
     :cond_0
-    iget-object v1, p0, Lo4/b$d$a$b;->b:Lcom/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
+    iget-object v1, p0, Lo4/b$d$a$b;->b:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/StoreGitHubPublisher$PublishException;
 
     invoke-virtual {v1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
 
@@ -110,9 +110,9 @@
 
     :cond_1
     :goto_0
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_GITHUB_ERROR_GENERIC:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->STORE_GITHUB_ERROR_GENERIC:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 

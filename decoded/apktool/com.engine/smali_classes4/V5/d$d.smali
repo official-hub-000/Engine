@@ -59,11 +59,11 @@
 
     iget-object p3, p0, LV5/d$d;->a:LV5/d;
 
-    invoke-static {p3}, LV5/d;->i(LV5/d;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p3}, LV5/d;->i(LV5/d;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p3
 
-    invoke-static {p3}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p3}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result p3
 
@@ -73,11 +73,11 @@
 
     iget-object p3, p0, LV5/d$d;->a:LV5/d;
 
-    invoke-static {p3}, LV5/d;->i(LV5/d;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p3}, LV5/d;->i(LV5/d;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p3
 
-    invoke-static {p1, p2, p3}, Lw7/a;->c(Landroid/view/View;LL4/a$e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {p1, p2, p3}, Lw7/a;->c(Landroid/view/View;LL4/a$e;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_0
 

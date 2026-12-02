@@ -330,7 +330,7 @@
     return-object p1
 .end method
 
-.method public restore(Lcom/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
+.method public restore(Lcom/itsmagic/engine/Engines/Utils/Variable;Lg9/q;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -343,13 +343,13 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->type:Lcom/engine/Engines/Utils/Variable$a;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->type:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    sget-object v1, Lcom/engine/Engines/Utils/Variable$a;->String:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->String:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     if-ne v0, v1, :cond_0
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz v0, :cond_0
 
@@ -359,30 +359,30 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
-    sget-object v1, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-static {v0, v1}, LWb/k;->c(Ljava/lang/String;Lcom/engine/Engines/Engine/World/World;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-static {v0, v1}, LWb/k;->c(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/World/World;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object p1
 
     return-object p1
 
     :cond_0
-    iget-object v0, p1, Lcom/engine/Engines/Utils/Variable;->type:Lcom/engine/Engines/Utils/Variable$a;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->type:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    sget-object v1, Lcom/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     if-ne v0, v1, :cond_2
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz p1, :cond_2
 
@@ -397,21 +397,21 @@
 
     move-result-object v0
 
-    const-class v1, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;
+    const-class v1, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;
 
     invoke-virtual {v0, p1, v1}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;
 
     if-eqz p1, :cond_2
 
     if-eqz p2, :cond_1
 
-    iget-object p2, p2, Lg9/q;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p2, Lg9/q;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->i(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->i(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_0
 
@@ -422,13 +422,13 @@
 
     :cond_1
     :goto_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->g()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->g()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
     if-eqz p1, :cond_2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object p1
     :try_end_0
@@ -445,7 +445,7 @@
     return-object p1
 .end method
 
-.method public save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/engine/Engines/Utils/Variable;
+.method public save(Ljava/lang/String;Ljava/lang/Object;Lg9/q;)Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -465,19 +465,19 @@
 
     if-eqz p2, :cond_1
 
-    new-instance v0, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;
 
-    invoke-virtual {p2}, LJAVARuntime/Component;->getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p2}, LJAVARuntime/Component;->getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p2
 
-    invoke-direct {v0, p2}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {v0, p2}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     if-eqz p3, :cond_0
 
-    iget-object p2, p3, Lg9/q;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p2, p3, Lg9/q;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->i(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->i(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_0
 
@@ -488,19 +488,19 @@
 
     :cond_0
     :goto_0
-    invoke-virtual {v0}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->j()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->j()V
 
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->k()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Utils/ObjectReferencing/AdvComponentReference;->k()Ljava/lang/String;
 
     move-result-object p3
 
-    invoke-direct {p2, p1, p3}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p2, p1, p3}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    sget-object p3, Lcom/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object p3, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    iput-object p3, p2, Lcom/engine/Engines/Utils/Variable;->type:Lcom/engine/Engines/Utils/Variable$a;
+    iput-object p3, p2, Lcom/itsmagic/engine/Engines/Utils/Variable;->type:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -510,13 +510,13 @@
     invoke-virtual {p2}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_1
-    new-instance p2, Lcom/engine/Engines/Utils/Variable;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string p3, ""
 
-    sget-object v0, Lcom/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->ObjectReferenceJson:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
-    invoke-direct {p2, p1, p3, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Utils/Variable$a;)V
+    invoke-direct {p2, p1, p3, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Utils/Variable$a;)V
 
     return-object p2
 .end method

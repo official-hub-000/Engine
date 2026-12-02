@@ -1,5 +1,5 @@
 .class public Lx4/d;
-.super Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 .source "SourceFile"
 
 
@@ -9,7 +9,7 @@
 
     const-string v0, "Java"
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -42,11 +42,11 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/GameSettings;->d()Lcom/engine/Engines/Engine/Settings/JavaSettings;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->d()Lcom/itsmagic/engine/Engines/Engine/Settings/JavaSettings;
 
     move-result-object v1
 
@@ -54,7 +54,7 @@
 
     invoke-direct {v2, p0}, Lx4/d$a;-><init>(Lx4/d;)V
 
-    invoke-virtual {v1, p1, v2}, Lcom/engine/Engines/Engine/Settings/JavaSettings;->a(Landroid/content/Context;LCb/a;)Ljava/util/List;
+    invoke-virtual {v1, p1, v2}, Lcom/itsmagic/engine/Engines/Engine/Settings/JavaSettings;->a(Landroid/content/Context;LCb/a;)Ljava/util/List;
 
     move-result-object p1
 

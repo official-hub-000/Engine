@@ -86,9 +86,9 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, p1, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->a:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v0, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v0
 
@@ -96,9 +96,9 @@
 
     move-result v0
 
-    iget-object v1, p1, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, p1, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {v1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result v1
 
@@ -106,9 +106,9 @@
 
     move-result v1
 
-    iget-object p1, p1, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object p1, p1, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$g;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->X(I)F
 
     move-result p1
 
@@ -200,7 +200,7 @@
     return-wide p1
 .end method
 
-.method public e(Lcom/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
+.method public e(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Ljava/util/List;
     .locals 9
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -216,7 +216,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             "F)",
             "Ljava/util/List<",
             "Ljava/lang/Integer;",
@@ -246,7 +246,7 @@
 
     move-result p2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v1
 
@@ -254,7 +254,7 @@
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
@@ -262,7 +262,7 @@
 
     move-result v2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result p1
 

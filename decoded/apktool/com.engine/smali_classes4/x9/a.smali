@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
 .field public b:F
 
@@ -41,11 +41,11 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;-><init>()V
 
-    iput-object v0, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iput-object v0, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
     const/4 v0, 0x0
 
@@ -90,7 +90,7 @@
 
 
 # virtual methods
-.method public final c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public final c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -133,7 +133,7 @@
 
     invoke-virtual {v1, v0}, Lcom/jme3/bullet/collision/PhysicsCollisionObject;->setFriction(F)V
 
-    invoke-virtual {p0, p1}, Lx9/a;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p0, p1}, Lx9/a;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-virtual {p0}, Lx9/a;->r()V
 
@@ -164,7 +164,7 @@
     throw v0
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -184,7 +184,7 @@
     :cond_0
     const-class v0, Lcom/jme3/math/Vector3f;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -192,7 +192,7 @@
 
     const-class v1, Lcom/jme3/math/Quaternion;
 
-    invoke-static {v1}, Lcom/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object v1
 
@@ -200,9 +200,9 @@
 
     iget-object v2, p0, Lx9/a;->d:Lcom/jme3/bullet/objects/PhysicsRigidBody;
 
-    iget-object v3, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v3, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v3, v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->J0(Lcom/jme3/math/Vector3f;)Lcom/jme3/math/Vector3f;
+    invoke-virtual {v3, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->J0(Lcom/jme3/math/Vector3f;)Lcom/jme3/math/Vector3f;
 
     move-result-object v3
 
@@ -210,17 +210,17 @@
 
     iget-object v2, p0, Lx9/a;->d:Lcom/jme3/bullet/objects/PhysicsRigidBody;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Q0(Lcom/jme3/math/Quaternion;)Lcom/jme3/math/Quaternion;
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->Q0(Lcom/jme3/math/Quaternion;)Lcom/jme3/math/Quaternion;
 
     move-result-object p1
 
     invoke-virtual {v2, p1}, Lcom/jme3/bullet/objects/PhysicsRigidBody;->setPhysicsRotation(Lcom/jme3/math/Quaternion;)V
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
-    invoke-static {v1}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
     return-void
 .end method
@@ -236,13 +236,13 @@
 
     invoke-direct {v0, v1, v2}, Lx9/a;-><init>(Lcom/jme3/bullet/collision/shapes/CollisionShape;Ljava/lang/Object;)V
 
-    iget-object v1, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v1, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->b()Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->b()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
     move-result-object v1
 
-    iput-object v1, v0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iput-object v1, v0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
     iget v1, p0, Lx9/a;->c:F
 
@@ -255,7 +255,7 @@
     return-object v0
 .end method
 
-.method public f(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -454,7 +454,7 @@
     return-void
 .end method
 
-.method public o(Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
+.method public o(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -465,7 +465,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iput-object p1, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
     iget-object p1, p0, Lx9/a;->d:Lcom/jme3/bullet/objects/PhysicsRigidBody;
 
@@ -563,7 +563,7 @@
     return-void
 .end method
 
-.method public q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -585,7 +585,7 @@
     :cond_0
     if-nez v0, :cond_1
 
-    invoke-virtual {p0, p1}, Lx9/a;->c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p0, p1}, Lx9/a;->c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     const/4 p1, 0x1
 
@@ -600,21 +600,21 @@
 
     iget v0, p0, Lx9/a;->e:I
 
-    iget-object v1, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v1, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->i()Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->i()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->c:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->c:I
 
     if-ne v0, v1, :cond_0
 
     iget v0, p0, Lx9/a;->f:I
 
-    iget-object v1, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v1, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->i()Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->i()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v1
 
@@ -625,19 +625,19 @@
     if-eq v0, v1, :cond_1
 
     :cond_0
-    iget-object v0, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v0, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->i()Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->i()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->c:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;->c:I
 
     iput v0, p0, Lx9/a;->e:I
 
-    iget-object v0, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v0, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->i()Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->i()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     move-result-object v0
 
@@ -647,15 +647,15 @@
 
     iput v0, p0, Lx9/a;->f:I
 
-    iget-object v0, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v0, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->g()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->g()I
 
     move-result v0
 
-    iget-object v1, p0, Lx9/a;->a:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+    iget-object v1, p0, Lx9/a;->a:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->h()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->h()I
 
     move-result v1
 

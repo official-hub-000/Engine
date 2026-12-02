@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/ChromaticAberration;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;)V
+    invoke-direct {p0, v0}, LJAVARuntime/ChromaticAberration;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
+    iput-object p1, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
+    iget-object v0, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->getFalloff()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->getFalloff()F
 
     move-result v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
+    iget-object v0, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->getStrength()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->getStrength()F
 
     move-result v0
 
@@ -134,9 +134,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
+    iget-object v0, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->setFalloff(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->setFalloff(F)V
 
     return-void
 .end method
@@ -163,9 +163,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
+    iget-object v0, p0, LJAVARuntime/ChromaticAberration;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->setStrength(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/ChromaticAberration;->setStrength(F)V
 
     return-void
 .end method

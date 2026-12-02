@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIImage;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIImage;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iput-object p1, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getBorder()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getBorder()F
 
     move-result v0
 
@@ -104,15 +104,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -139,15 +139,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getOffset()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getOffset()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -166,9 +166,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getTexture()LGb/p;
 
     move-result-object v0
 
@@ -201,15 +201,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getTilling()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getTilling()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -236,9 +236,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->isFlipX()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->isFlipX()Z
 
     move-result v0
 
@@ -260,9 +260,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->isFlipY()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->isFlipY()Z
 
     move-result v0
 
@@ -291,9 +291,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setBorder(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setBorder(F)V
 
     return-void
 .end method
@@ -322,11 +322,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -370,9 +370,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setFlipX(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setFlipX(Z)V
 
     return-void
 .end method
@@ -407,9 +407,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setFlipY(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setFlipY(Z)V
 
     return-void
 .end method
@@ -446,11 +446,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setOffset(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setOffset(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 
@@ -488,11 +488,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setTexture(LGb/p;)V
 
     return-void
 
@@ -538,11 +538,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+    iget-object v0, p0, LJAVARuntime/UIImage;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;
 
-    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p1, p1, LJAVARuntime/Vector2;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setTilling(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIImage;->setTilling(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     return-void
 

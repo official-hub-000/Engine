@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public final b:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
 .field public final c:Ljava/lang/String;
 
@@ -100,11 +100,11 @@
     invoke-direct {v2, p1}, Ljava/io/FileInputStream;-><init>(Ljava/io/File;)V
 
     .line 44
-    invoke-static {v2}, LHb/e;->g(Ljava/io/InputStream;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v2}, LHb/e;->g(Ljava/io/InputStream;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v2
 
-    iput-object v2, p0, LHb/h;->b:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iput-object v2, p0, LHb/h;->b:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
     :try_end_2
     .catch Ljava/io/IOException; {:try_start_2 .. :try_end_2} :catch_2
 
@@ -115,14 +115,14 @@
 
     .line 46
     :try_start_3
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->c()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->c()I
 
     move-result v4
 
     if-lez v4, :cond_4
 
     .line 47
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->c()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->c()I
 
     move-result v3
 
@@ -153,11 +153,11 @@
 
     .line 51
     :goto_0
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->i()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->i()I
 
     move-result v2
     :try_end_3
@@ -436,11 +436,11 @@
     move-result-object v2
 
     .line 11
-    invoke-static {v2}, LHb/e;->g(Ljava/io/InputStream;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v2}, LHb/e;->g(Ljava/io/InputStream;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v2
 
-    iput-object v2, p0, LHb/h;->b:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iput-object v2, p0, LHb/h;->b:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
     :try_end_1
     .catch Ljava/io/IOException; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -450,14 +450,14 @@
     if-eqz v2, :cond_5
 
     .line 13
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->c()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->c()I
 
     move-result v4
 
     if-lez v4, :cond_4
 
     .line 14
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->c()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->c()I
 
     move-result v3
 
@@ -483,11 +483,11 @@
 
     .line 18
     :goto_0
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->i()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->i()I
 
     move-result v2
 
@@ -712,10 +712,10 @@
     return v0
 .end method
 
-.method public g()Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+.method public g()Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
     .locals 1
 
-    iget-object v0, p0, LHb/h;->b:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v0, p0, LHb/h;->b:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     return-object v0
 .end method

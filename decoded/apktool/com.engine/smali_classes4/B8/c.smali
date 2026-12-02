@@ -10,7 +10,7 @@
 
 .field public c:Ljava/lang/String;
 
-.field public d:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.field public d:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
 
 # direct methods
@@ -43,9 +43,9 @@
 
     invoke-direct {v0, v1}, LB8/c;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, LB8/c;->d:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v1, p0, LB8/c;->d:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iput-object v1, v0, LB8/c;->d:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object v1, v0, LB8/c;->d:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     iget-object v1, p0, LB8/c;->a:Ljava/lang/String;
 

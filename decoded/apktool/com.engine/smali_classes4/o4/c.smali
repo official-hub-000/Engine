@@ -1,5 +1,5 @@
 .class public Lo4/c;
-.super Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 .source "SourceFile"
 
 
@@ -9,7 +9,7 @@
 
     const-string v0, "Language"
 
-    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
+    invoke-direct {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;-><init>(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -42,7 +42,7 @@
 
     invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->s()Ljava/util/List;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->s()Ljava/util/List;
 
     move-result-object v1
 
@@ -65,9 +65,9 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;
+    check-cast v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;->a()Ljava/lang/String;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;->a()Ljava/lang/String;
 
     move-result-object v3
 
@@ -82,11 +82,11 @@
 
     invoke-direct {v3, p0, v1, p1}, Lo4/c$a;-><init>(Lo4/c;Ljava/util/List;Landroid/content/Context;)V
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->p()Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->p()Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;->a()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$d;->a()Ljava/lang/String;
 
     move-result-object v4
 

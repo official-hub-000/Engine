@@ -71,7 +71,7 @@
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -108,11 +108,11 @@
 
     if-nez v1, :cond_1
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->b()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->b()I
 
     move-result v1
 
@@ -172,11 +172,11 @@
 
     check-cast p0, LGb/g;
 
-    invoke-virtual {p0}, LGb/g;->G0()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {p0}, LGb/g;->G0()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->E()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->E()Z
 
     move-result v0
 

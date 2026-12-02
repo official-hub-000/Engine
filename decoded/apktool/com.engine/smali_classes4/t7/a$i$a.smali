@@ -74,7 +74,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p1, v1, v0}, Lcom/engine/Engines/Engine/World/a;->K(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {p1, v1, v0}, Lcom/itsmagic/engine/Engines/Engine/World/a;->K(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Extensions/AIAgent/u;
+.implements Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/u;
 
 
 # annotations

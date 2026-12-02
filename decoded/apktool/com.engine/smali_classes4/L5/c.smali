@@ -27,22 +27,22 @@
 
     move-result-object v0
 
-    iget-object v1, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     const/4 v2, 0x0
 
-    iput v2, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
+    iput v2, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->buildType:I
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v3
 
-    iput-object v3, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b:Ljava/lang/String;
+    iput-object v3, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b:Ljava/lang/String;
 
     :try_start_0
-    iget-object v1, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionCode:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionCode:Ljava/lang/String;
 
     const/4 v3, 0x1
 
@@ -58,41 +58,41 @@
 
     div-float/2addr v4, v5
 
-    iget-object v5, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v5, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {v5}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
 
     move-result-object v5
 
-    invoke-virtual {v5, v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->e(Z)V
+    invoke-virtual {v5, v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->e(Z)V
 
-    iget-object v3, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v3, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-virtual {v3}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->b()Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;
 
     move-result-object v3
 
-    invoke-virtual {v3, v2}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->f(Z)V
+    invoke-virtual {v3, v2}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/Orientations;->f(Z)V
 
-    iget-object v2, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v2, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     invoke-static {v1}, Ljava/lang/String;->valueOf(I)Ljava/lang/String;
 
     move-result-object v1
 
-    iput-object v1, v2, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionCode:Ljava/lang/String;
+    iput-object v1, v2, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionCode:Ljava/lang/String;
 
-    iget-object v1, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     invoke-static {v4}, Ljava/lang/String;->valueOf(F)Ljava/lang/String;
 
     move-result-object v2
 
-    iput-object v2, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionName:Ljava/lang/String;
+    iput-object v2, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->versionName:Ljava/lang/String;
 
-    iget-object v1, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->offlinePackageId:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->offlinePackageId:Ljava/lang/String;
 
     if-eqz v1, :cond_0
 
@@ -115,9 +115,9 @@
 
     :cond_0
     :goto_0
-    iget-object v1, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v2
 
@@ -125,26 +125,26 @@
 
     move-result-object v2
 
-    iput-object v2, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->offlinePackageId:Ljava/lang/String;
+    iput-object v2, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->offlinePackageId:Ljava/lang/String;
 
     :cond_1
-    iget-object v1, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     iget-object v2, p0, LK5/a;->b:Landroid/content/Context;
 
-    invoke-static {v1, v2}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->d(Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;Landroid/content/Context;)V
+    invoke-static {v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->d(Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;Landroid/content/Context;)V
 
     new-instance v3, LL8/b;
 
-    iget-object v1, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v1, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    iget-object v4, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
+    iget-object v4, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->worldZero:Ljava/lang/String;
 
-    iget-object v5, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appName:Ljava/lang/String;
+    iget-object v5, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appName:Ljava/lang/String;
 
-    iget-object v6, v1, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->offlinePackageId:Ljava/lang/String;
+    iget-object v6, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->offlinePackageId:Ljava/lang/String;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->e()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->e()Z
 
     move-result v7
 

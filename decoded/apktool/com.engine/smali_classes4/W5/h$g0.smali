@@ -3,7 +3,7 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;
+.implements Lcom/itsmagic/engine/Activities/Editor/Utils/SeekBar/SeekBar$a;
 
 
 # annotations
@@ -65,7 +65,7 @@
 
     iget-object v0, p2, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     iget p2, p2, LW5/b;->u:F
 
@@ -73,9 +73,9 @@
 
     const-string p2, ""
 
-    invoke-direct {v1, p2, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
+    invoke-direct {v1, p2, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;F)V
 
-    invoke-interface {v0, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v0, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     return-void
 .end method

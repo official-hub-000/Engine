@@ -10,7 +10,7 @@
 .method public abstract b()LD4/b;
 .end method
 
-.method public abstract c(Lcom/engine/Activities/Editor/Interface/Areas/Area;)V
+.method public abstract c(Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/Area;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

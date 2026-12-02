@@ -37,7 +37,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;)Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$b;
+.method public static a(Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;)Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -50,7 +50,7 @@
 
     if-nez p0, :cond_0
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->BALANCED:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;->BALANCED:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$q;
 
     :cond_0
     sget-object v0, Lorg/ITsMagic/Atlas/AmbientOcclusionRasterizer$a;->a:[I

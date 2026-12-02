@@ -54,7 +54,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -69,11 +69,11 @@
 
     iget-object v0, v0, LC5/b$n;->a:LC5/b;
 
-    invoke-static {v0}, LC5/b;->I(LC5/b;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v0}, LC5/b;->I(LC5/b;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object p1, p0, LC5/b$n$a;->a:Lc8/c;
 
@@ -81,11 +81,11 @@
 
     iget-object v0, v0, LC5/b$n;->a:LC5/b;
 
-    invoke-static {v0}, LC5/b;->I(LC5/b;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v0}, LC5/b;->I(LC5/b;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Lc8/c;->c0(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+    invoke-virtual {p1, v0}, Lc8/c;->c0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
 
     return-void
 .end method

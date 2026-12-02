@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -26,14 +26,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -59,14 +59,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 62
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 63
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(F)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(F)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -95,16 +95,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 50
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 51
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, v1, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -136,16 +136,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 32
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 33
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, p3, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -180,14 +180,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -222,16 +222,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 11
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 12
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p4, p4
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -263,18 +263,18 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 41
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 42
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p3, p3
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, p3, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -309,18 +309,18 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 14
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 15
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p3, p3
 
     int-to-float p4, p4
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -349,18 +349,18 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 56
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 57
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p2, p2
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, v1, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -392,18 +392,18 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 38
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 39
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p2, p2
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, p3, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -435,10 +435,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 47
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 48
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p2, p2
 
@@ -446,9 +446,9 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, p3, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -483,10 +483,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 17
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 18
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p2, p2
 
@@ -494,9 +494,9 @@
 
     int-to-float p4, p4
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -522,16 +522,16 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 65
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 66
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(F)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(F)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -560,18 +560,18 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 53
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 54
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, v1, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -603,18 +603,18 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 35
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 36
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, p3, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -649,10 +649,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 23
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 24
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
@@ -660,9 +660,9 @@
 
     int-to-float p4, p4
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -691,10 +691,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 59
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 60
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
@@ -702,9 +702,9 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, v1, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, v1, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -736,10 +736,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 44
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 45
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
@@ -747,9 +747,9 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, p1, p2, p3, v1}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -784,10 +784,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 26
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 27
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
@@ -795,9 +795,9 @@
 
     int-to-float p4, p4
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -832,10 +832,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 29
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 30
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
@@ -843,9 +843,9 @@
 
     int-to-float p3, p3
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -880,10 +880,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 20
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 21
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     int-to-float p1, p1
 
@@ -893,14 +893,14 @@
 
     int-to-float p4, p4
 
-    invoke-direct {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
-    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/Vector4;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -918,10 +918,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iput-object p1, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     return-void
 .end method
@@ -933,9 +933,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/Vector4;->w:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->w:F
 
     return v0
 .end method
@@ -945,9 +945,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/Vector4;->x:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->x:F
 
     return v0
 .end method
@@ -957,9 +957,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/Vector4;->y:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->y:F
 
     return v0
 .end method
@@ -969,9 +969,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/Vector4;->z:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->z:F
 
     return v0
 .end method
@@ -994,9 +994,9 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector4;->y(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->y(F)V
 
     return-void
 .end method
@@ -1028,9 +1028,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/Vector/Vector4;->z(FFFF)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->z(FFFF)V
 
     return-void
 .end method
@@ -1053,11 +1053,11 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iget-object p1, p1, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object p1, p1, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector4;->B(Lcom/engine/Engines/Engine/Vector/Vector4;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->B(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;)V
 
     return-void
 .end method
@@ -1082,9 +1082,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/Vector4;->w:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->w:F
 
     return-void
 .end method
@@ -1109,9 +1109,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/Vector4;->x:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->x:F
 
     return-void
 .end method
@@ -1136,9 +1136,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/Vector4;->y:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->y:F
 
     return-void
 .end method
@@ -1163,9 +1163,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/engine/Engines/Engine/Vector/Vector4;
+    iget-object v0, p0, LJAVARuntime/Vector4;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    iput p1, v0, Lcom/engine/Engines/Engine/Vector/Vector4;->z:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->z:F
 
     return-void
 .end method

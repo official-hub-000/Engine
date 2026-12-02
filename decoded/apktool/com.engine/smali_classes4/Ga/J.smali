@@ -21,7 +21,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/Material/Material;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -44,11 +44,11 @@
     :try_start_0
     const-string v0, "Color"
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v1
 
-    invoke-virtual {p0, v0, v1}, Lcom/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p0, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -58,11 +58,11 @@
     :try_start_1
     const-string v0, "color"
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p0, v0, p1}, Lcom/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p0, v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->h0(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 
@@ -72,7 +72,7 @@
     return-void
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/Boolean;
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/Boolean;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -87,13 +87,13 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
     new-instance p2, LGa/J$f;
 
-    invoke-direct {p2, p0}, LGa/J$f;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p2, p0}, LGa/J$f;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p2}, LGa/J;->g([Ljava/lang/String;LGa/J$k;)Ljava/lang/Object;
 
@@ -104,7 +104,7 @@
     return-object p0
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/Material/Material;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -125,13 +125,13 @@
     :try_start_0
     const-string v1, "Color"
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/Material/Material;->C(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->C(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v1
 
     if-eqz v1, :cond_1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
     :try_end_0
@@ -144,13 +144,13 @@
     :try_start_1
     const-string v1, "color"
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/Material/Material;->C(Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->C(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
     if-eqz p0, :cond_2
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
     :try_end_1
@@ -163,7 +163,7 @@
     return-object v0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -185,23 +185,23 @@
     return-object v0
 
     :cond_0
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
     new-instance p2, LGa/J$a;
 
-    invoke-direct {p2, p0}, LGa/J$a;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p2, p0}, LGa/J$a;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p2}, LGa/J;->g([Ljava/lang/String;LGa/J$k;)Ljava/lang/Object;
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz p2, :cond_1
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
@@ -227,7 +227,7 @@
 
     const-string p1, "emissiveFallback"
 
-    invoke-static {p0, p1}, LGa/J;->q(Lcom/engine/Engines/Engine/Material/Material;Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p0, p1}, LGa/J;->q(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
@@ -242,7 +242,7 @@
     return-object v0
 .end method
 
-.method public static e(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Enum;)Ljava/lang/Enum;
+.method public static e(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Enum;)Ljava/lang/Enum;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -266,7 +266,7 @@
             "<T:",
             "Ljava/lang/Enum<",
             "TT;>;>(",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             "[",
             "Ljava/lang/String;",
             "[",
@@ -276,7 +276,7 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LGa/J;->l(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->l(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -449,7 +449,7 @@
     return-object v0
 .end method
 
-.method public static h(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static h(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -460,7 +460,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, LGa/J;->j(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/util/List;
+    invoke-static {p0}, LGa/J;->j(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/util/List;
 
     move-result-object p0
 
@@ -479,9 +479,9 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/Material/Material;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-static {v0}, LGa/J;->c(Lcom/engine/Engines/Engine/Material/Material;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v0}, LGa/J;->c(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
@@ -495,7 +495,7 @@
     return-object p0
 .end method
 
-.method public static i(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/Float;
+.method public static i(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/Float;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -510,13 +510,13 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
     new-instance p2, LGa/J$d;
 
-    invoke-direct {p2, p0}, LGa/J$d;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p2, p0}, LGa/J$d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p2}, LGa/J;->g([Ljava/lang/String;LGa/J$k;)Ljava/lang/Object;
 
@@ -527,7 +527,7 @@
     return-object p0
 .end method
 
-.method public static j(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/util/List;
+.method public static j(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/util/List;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -541,10 +541,10 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/NoCode/NoCodeData;",
+            "Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;",
             ")",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             ">;"
         }
     .end annotation
@@ -555,11 +555,11 @@
 
     if-eqz p0, :cond_4
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-static {v1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {v1}, Lrb/e;->J(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -568,13 +568,13 @@
     goto :goto_2
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p0
 
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->ModelRenderer:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->ModelRenderer:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->v0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Ljava/util/List;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->v0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Ljava/util/List;
 
     move-result-object v1
 
@@ -594,15 +594,15 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    instance-of v3, v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    instance-of v3, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
     if-eqz v3, :cond_1
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMaterial()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->getMaterial()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v2
 
@@ -613,9 +613,9 @@
     goto :goto_0
 
     :cond_2
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->SkinnedModelRenderer:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->SkinnedModelRenderer:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->v0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Ljava/util/List;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->v0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Ljava/util/List;
 
     move-result-object p0
 
@@ -635,15 +635,15 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    instance-of v2, v1, Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
+    instance-of v2, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
 
     if-eqz v2, :cond_3
 
-    check-cast v1, Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;->getMaterial()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/SkinnedModelRenderer;->getMaterial()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v1
 
@@ -658,7 +658,7 @@
     return-object v0
 .end method
 
-.method public static k(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;)Ljava/lang/String;
+.method public static k(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;)Ljava/lang/String;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -681,7 +681,7 @@
 
     :cond_0
     :try_start_0
-    const-class v1, Lcom/engine/Engines/Engine/Material/Material;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const-string v2, "serializedShaderEntries"
 
@@ -733,13 +733,13 @@
     :cond_3
     const-string v4, "String"
 
-    invoke-static {v3, v4, p0}, Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;->d(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;
+    invoke-static {v3, v4, p0}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;->d(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;)Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;
 
     move-result-object v3
 
     if-eqz v3, :cond_4
 
-    invoke-static {v3}, Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;->s(Lcom/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;->s(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/SerializableShaderEntry;)Ljava/lang/String;
 
     move-result-object p0
     :try_end_0
@@ -759,7 +759,7 @@
     return-object v0
 .end method
 
-.method public static l(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;
+.method public static l(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)Ljava/lang/String;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -774,13 +774,13 @@
         }
     .end annotation
 
-    invoke-static {p0}, LGa/J;->n(Lcom/engine/Engines/Engine/Material/Material;)Z
+    invoke-static {p0}, LGa/J;->n(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    invoke-static {p0, p2}, LGa/J;->k(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0, p2}, LGa/J;->k(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -789,7 +789,7 @@
     :cond_0
     new-instance p2, LGa/J$h;
 
-    invoke-direct {p2, p0}, LGa/J$h;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p2, p0}, LGa/J$h;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p2}, LGa/J;->g([Ljava/lang/String;LGa/J$k;)Ljava/lang/Object;
 
@@ -800,7 +800,7 @@
     return-object p0
 .end method
 
-.method public static m(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)LGb/p;
+.method public static m(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)LGb/p;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -815,13 +815,13 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
     new-instance p2, LGa/J$b;
 
-    invoke-direct {p2, p0}, LGa/J$b;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p2, p0}, LGa/J$b;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p2}, LGa/J;->g([Ljava/lang/String;LGa/J$k;)Ljava/lang/Object;
 
@@ -832,7 +832,7 @@
     return-object p0
 .end method
 
-.method public static n(Lcom/engine/Engines/Engine/Material/Material;)Z
+.method public static n(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -845,17 +845,17 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Material/Material;->I()Lmc/l;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->I()Lmc/l;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Material/Material;->I()Lmc/l;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->I()Lmc/l;
 
     move-result-object p0
 
-    invoke-interface {p0}, Lmc/l;->j()Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    invoke-interface {p0}, Lmc/l;->j()Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     move-result-object p0
 
@@ -872,7 +872,7 @@
     return p0
 .end method
 
-.method public static o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+.method public static o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -887,7 +887,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, LGa/J;->n(Lcom/engine/Engines/Engine/Material/Material;)Z
+    invoke-static {p0}, LGa/J;->n(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Z
 
     move-result p0
 
@@ -902,7 +902,7 @@
     return-object p1
 .end method
 
-.method public static p(Lcom/engine/Engines/Engine/Material/Material;Ljava/lang/String;)LGb/n;
+.method public static p(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/lang/String;)LGb/n;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -915,7 +915,7 @@
         }
     .end annotation
 
-    invoke-static {p0}, LGa/J;->n(Lcom/engine/Engines/Engine/Material/Material;)Z
+    invoke-static {p0}, LGa/J;->n(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Z
 
     move-result v0
 
@@ -926,11 +926,11 @@
     return-object v1
 
     :cond_0
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Material/Material;->I()Lmc/l;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->I()Lmc/l;
 
     move-result-object p0
 
-    invoke-interface {p0}, Lmc/l;->j()Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
+    invoke-interface {p0}, Lmc/l;->j()Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;
 
     move-result-object p0
 
@@ -979,7 +979,7 @@
     return-object v1
 .end method
 
-.method public static q(Lcom/engine/Engines/Engine/Material/Material;Ljava/lang/String;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static q(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -992,7 +992,7 @@
         }
     .end annotation
 
-    invoke-static {p0, p1}, LGa/J;->p(Lcom/engine/Engines/Engine/Material/Material;Ljava/lang/String;)LGb/n;
+    invoke-static {p0, p1}, LGa/J;->p(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/lang/String;)LGb/n;
 
     move-result-object p0
 
@@ -1006,13 +1006,13 @@
     const/4 v0, 0x0
 
     :try_start_0
-    invoke-virtual {p0, v0, v0}, LGb/n;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0, v0, v0}, LGb/n;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
     :try_end_0
@@ -1023,7 +1023,7 @@
     return-object p1
 .end method
 
-.method public static r(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Z)V
+.method public static r(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Z)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1040,7 +1040,7 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
@@ -1050,14 +1050,14 @@
 
     new-instance p3, LGa/J$g;
 
-    invoke-direct {p3, p0}, LGa/J$g;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p3, p0}, LGa/J$g;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p2, p3}, LGa/J;->u([Ljava/lang/String;Ljava/lang/Object;LGa/J$l;)Z
 
     return-void
 .end method
 
-.method public static s(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public static s(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1081,17 +1081,17 @@
     goto :goto_1
 
     :cond_0
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p2
 
     new-instance v0, LGa/J$j;
 
-    invoke-direct {v0, p0}, LGa/J$j;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {v0, p0}, LGa/J$j;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p2, v0}, LGa/J;->u([Ljava/lang/String;Ljava/lang/Object;LGa/J$l;)Z
 
@@ -1121,7 +1121,7 @@
 
     const-string v1, "emissiveFallback"
 
-    invoke-static {p0, v1, p3}, LGa/J;->y(Lcom/engine/Engines/Engine/Material/Material;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)Z
+    invoke-static {p0, v1, p3}, LGa/J;->y(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Z
 
     move-result v1
 
@@ -1139,7 +1139,7 @@
     return-void
 .end method
 
-.method public static t(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/Enum;)V
+.method public static t(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/Enum;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1159,7 +1159,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/Material/Material;",
+            "Lcom/itsmagic/engine/Engines/Engine/Material/Material;",
             "[",
             "Ljava/lang/String;",
             "[",
@@ -1178,7 +1178,7 @@
 
     move-result-object p3
 
-    invoke-static {p0, p1, p2, p3}, LGa/J;->w(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)V
+    invoke-static {p0, p1, p2, p3}, LGa/J;->w(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1260,7 +1260,7 @@
     return v0
 .end method
 
-.method public static v(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;F)V
+.method public static v(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;F)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1277,7 +1277,7 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
@@ -1287,14 +1287,14 @@
 
     new-instance p3, LGa/J$e;
 
-    invoke-direct {p3, p0}, LGa/J$e;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p3, p0}, LGa/J$e;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p2, p3}, LGa/J;->u([Ljava/lang/String;Ljava/lang/Object;LGa/J$l;)Z
 
     return-void
 .end method
 
-.method public static w(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)V
+.method public static w(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1311,20 +1311,20 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
     new-instance p2, LGa/J$i;
 
-    invoke-direct {p2, p0}, LGa/J$i;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p2, p0}, LGa/J$i;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p3, p2}, LGa/J;->u([Ljava/lang/String;Ljava/lang/Object;LGa/J$l;)Z
 
     return-void
 .end method
 
-.method public static x(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;LGb/p;)V
+.method public static x(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;LGb/p;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1341,20 +1341,20 @@
         }
     .end annotation
 
-    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
+    invoke-static {p0, p1, p2}, LGa/J;->o(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)[Ljava/lang/String;
 
     move-result-object p1
 
     new-instance p2, LGa/J$c;
 
-    invoke-direct {p2, p0}, LGa/J$c;-><init>(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-direct {p2, p0}, LGa/J$c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     invoke-static {p1, p3, p2}, LGa/J;->u([Ljava/lang/String;Ljava/lang/Object;LGa/J$l;)Z
 
     return-void
 .end method
 
-.method public static y(Lcom/engine/Engines/Engine/Material/Material;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)Z
+.method public static y(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1369,7 +1369,7 @@
         }
     .end annotation
 
-    invoke-static {p0, p1}, LGa/J;->p(Lcom/engine/Engines/Engine/Material/Material;Ljava/lang/String;)LGb/n;
+    invoke-static {p0, p1}, LGa/J;->p(Lcom/itsmagic/engine/Engines/Engine/Material/Material;Ljava/lang/String;)LGb/n;
 
     move-result-object p0
 
@@ -1381,11 +1381,11 @@
 
     :cond_0
     :try_start_0
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p2
 
-    invoke-virtual {p0, p1, p1, p2}, LGb/n;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p0, p1, p1, p2}, LGb/n;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     invoke-virtual {p0}, LGb/n;->apply()V
     :try_end_0

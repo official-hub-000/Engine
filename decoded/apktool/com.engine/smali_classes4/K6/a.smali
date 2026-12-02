@@ -52,7 +52,7 @@
 
     iget-object v0, p0, LK6/a;->b:Ljava/util/Map;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/GC/SGC;->captureConcreteCountByTypeSimpleName(Ljava/util/Map;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/GC/SGC;->captureConcreteCountByTypeSimpleName(Ljava/util/Map;)V
 
     iget-object v0, p0, LK6/a;->b:Ljava/util/Map;
 

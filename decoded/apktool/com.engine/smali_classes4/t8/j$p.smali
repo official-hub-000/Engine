@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lt8/j;->r0(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+    value = Lt8/j;->r0(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.field public final synthetic b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lt8/j$p;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object p1, p0, Lt8/j$p;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -59,9 +59,9 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lt8/j$p;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v1, p0, Lt8/j$p;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v1, v1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -75,15 +75,15 @@
 
     invoke-static {v0}, Lt8/j;->h0(Ljava/lang/String;)V
 
-    iget-object v0, p0, Lt8/j$p;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Lt8/j$p;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     const/4 v1, 0x0
 
-    iput-boolean v1, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
 
-    iput-boolean v1, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
 
-    iput-boolean v1, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
 
     sget-object v2, Lt8/j;->s:Ljava/util/List;
 
@@ -93,7 +93,7 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lt8/j$p;->b:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, p0, Lt8/j$p;->b:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     invoke-interface {v2, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -115,7 +115,7 @@
 
     if-nez v0, :cond_5
 
-    invoke-static {}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->O()Z
 
     move-result v0
 
@@ -139,9 +139,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    check-cast v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v3, v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
+    iget-object v3, v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
 
     const-string v4, "_PROJECT"
 
@@ -151,14 +151,14 @@
 
     if-nez v3, :cond_1
 
-    iget-object v3, v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
+    iget-object v3, v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->d:Ljava/util/List;
 
     if-eqz v3, :cond_2
 
     invoke-interface {v3}, Ljava/util/List;->clear()V
 
     :cond_2
-    iput-boolean v1, v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
+    iput-boolean v1, v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->i:Z
 
     goto :goto_1
 

@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LE5/d;->Q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;FIZLcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Z
+    value = LE5/d;->Q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;FIZLcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Z
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
 .field public final synthetic c:LE5/d;
 
 
 # direct methods
-.method public constructor <init>(LE5/d;Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
+.method public constructor <init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LE5/d$i;->c:LE5/d;
 
-    iput-object p2, p0, LE5/d$i;->b:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    iput-object p2, p0, LE5/d$i;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

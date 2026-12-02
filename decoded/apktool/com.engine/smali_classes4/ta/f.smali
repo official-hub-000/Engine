@@ -7,7 +7,7 @@
 .method public abstract a()V
 .end method
 
-.method public abstract b()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public abstract b()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 .end method
 
 .method public abstract c()Ljava/lang/String;

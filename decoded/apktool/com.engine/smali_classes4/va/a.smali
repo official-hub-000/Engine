@@ -8,7 +8,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             ">;"
         }
     .end annotation
@@ -18,7 +18,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             ">;"
         }
     .end annotation
@@ -48,7 +48,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Engines/Engine/Vector/Vector3;)Lva/a;
+.method public a(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lva/a;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -108,7 +108,7 @@
 
     move-result-object v4
 
-    check-cast v4, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move v5, v0
 
@@ -129,11 +129,11 @@
 
     move-result-object v6
 
-    check-cast v6, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v6, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eq v6, v4, :cond_0
 
-    invoke-virtual {v4, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;->r2(Lcom/engine/Engines/Engine/Vector/Vector3;)F
+    invoke-virtual {v4, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->r2(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
 
     move-result v7
 
@@ -145,11 +145,11 @@
 
     invoke-interface {v7, v6}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v4, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;->G(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->G(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v6, 0x40000000    # 2.0f
 
-    invoke-virtual {v4, v6}, Lcom/engine/Engines/Engine/Vector/Vector3;->r0(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v4, v6}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->r0(F)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :cond_0
     add-int/lit8 v5, v5, 0x1
@@ -193,7 +193,7 @@
     return-void
 .end method
 
-.method public c(I)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public c(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -210,7 +210,7 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p1
 .end method

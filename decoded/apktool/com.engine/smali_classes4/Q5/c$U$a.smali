@@ -100,9 +100,9 @@
     :cond_0
     if-lez p1, :cond_1
 
-    new-instance p1, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;-><init>()V
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -122,7 +122,7 @@
 
     move-result-object p2
 
-    invoke-static {p1, p2}, LGb/j;->L0(Lcom/engine/Engines/Engine/Texture/Noise/NoiseData;Ljava/lang/String;)V
+    invoke-static {p1, p2}, LGb/j;->L0(Lcom/itsmagic/engine/Engines/Engine/Texture/Noise/NoiseData;Ljava/lang/String;)V
 
     new-instance p2, Ljava/lang/StringBuilder;
 

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,16 +24,16 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/RouteFollower;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;)V
+    invoke-direct {p0, v0}, LJAVARuntime/RouteFollower;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -48,16 +48,16 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iput-object p1, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -94,15 +94,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestPoint()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestPoint()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -119,21 +119,21 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestIndex()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestIndex()I
 
     move-result v0
 
     return v0
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
     return-object v0
 .end method
@@ -145,15 +145,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestPoint()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestPoint()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -172,9 +172,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestIndex()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestIndex()I
 
     move-result v0
 
@@ -186,15 +186,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestPoint()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestPoint()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object v0
 
@@ -211,9 +211,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestIndex()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->findNearestIndex()I
 
     move-result v0
 
@@ -227,21 +227,21 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->getRoute()Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->getRoute()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->getRoute()Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->getRoute()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v0
 
@@ -260,9 +260,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->isShouldWalk()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->isShouldWalk()Z
 
     move-result v0
 
@@ -274,9 +274,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->isPathFinished()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->isPathFinished()Z
 
     move-result v0
 
@@ -307,20 +307,20 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object v0, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
-    iget-object p1, p1, LJAVARuntime/Route;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;
+    iget-object p1, p1, LJAVARuntime/Route;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->setTarget(Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->setTarget(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/RouteFollower;->component:Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
+    iget-object p1, p0, LJAVARuntime/RouteFollower;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->setTarget(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/RouteFollower;->setTarget(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     :goto_0
     return-void

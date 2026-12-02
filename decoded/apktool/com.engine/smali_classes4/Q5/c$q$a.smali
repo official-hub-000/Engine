@@ -104,7 +104,7 @@
 
     iget-object v1, v1, LQ5/c$q;->b:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -140,15 +140,15 @@
 
     if-eqz v0, :cond_1
 
-    new-instance v0, Lcom/engine/Engines/Engine/World/World;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/World/World;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/World/World;-><init>()V
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/World/World;->createExampleWhenOpen:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->createExampleWhenOpen:Z
 
-    iput-object p2, v0, Lcom/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
+    iput-object p2, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
@@ -166,7 +166,7 @@
 
     iget-object v3, v3, LQ5/c$q;->b:Landroid/content/Context;
 
-    invoke-static {v3}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -192,7 +192,7 @@
 
     move-result-object p2
 
-    iput-object p2, v0, Lcom/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
+    iput-object p2, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
 
     invoke-static {}, Ln8/a;->m()Lcom/google/gson/Gson;
 
@@ -202,15 +202,15 @@
 
     move-result-object p2
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
 
-    iget-object v2, v0, Lcom/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
+    iget-object v2, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
 
     invoke-static {v1, v2, p2}, Ln8/a;->d(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)Z
 
     const-string p2, "NEW_WORLD"
 
-    invoke-static {p2}, Lcom/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
+    invoke-static {p2}, Lcom/itsmagic/engine/Activities/Editor/Utils/c;->a(Ljava/lang/String;)Z
 
     iget-object p2, p0, LQ5/c$q$a;->c:LQ5/c$q;
 
@@ -222,13 +222,13 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v2, v0, Lcom/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
+    iget-object v2, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
     invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object p1, v0, Lcom/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
+    iget-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
 
     invoke-virtual {v1, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

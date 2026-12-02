@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lq9/b$b;->set(Lcom/engine/Engines/Utils/Variable;)V
+    value = Lq9/b$b;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Utils/Variable;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
 .field public final synthetic c:Lq9/b$b;
 
 
 # direct methods
-.method public constructor <init>(Lq9/b$b;Lcom/engine/Engines/Utils/Variable;)V
+.method public constructor <init>(Lq9/b$b;Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Lq9/b$b$a;->c:Lq9/b$b;
 
-    iput-object p2, p0, Lq9/b$b$a;->b:Lcom/engine/Engines/Utils/Variable;
+    iput-object p2, p0, Lq9/b$b$a;->b:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -82,9 +82,9 @@
 
     iget-object v1, v1, Lq9/b$b;->b:Ljava/lang/String;
 
-    iget-object v3, p0, Lq9/b$b$a;->b:Lcom/engine/Engines/Utils/Variable;
+    iget-object v3, p0, Lq9/b$b$a;->b:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object v3, v3, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v3, v3, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-virtual {v2, v1, v3}, Lorg/luaj/vm2/LuaValue;->set(Ljava/lang/String;Ljava/lang/String;)V
     :try_end_0

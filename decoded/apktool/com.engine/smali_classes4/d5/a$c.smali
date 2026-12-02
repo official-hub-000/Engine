@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
+.field public a:Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
 
 .field public b:Landroid/view/View;
 
@@ -48,9 +48,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
 
-    iput-object p1, p0, Ld5/a$c;->a:Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
+    iput-object p1, p0, Ld5/a$c;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
 
     return-void
 .end method

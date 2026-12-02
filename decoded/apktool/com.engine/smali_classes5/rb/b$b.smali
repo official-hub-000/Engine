@@ -19,9 +19,9 @@
 
 .field public final b:LMb/f;
 
-.field public final c:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final d:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.field public final d:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
 .field public final e:[F
 
@@ -48,18 +48,18 @@
     iput-object v0, p0, Lrb/b$b;->b:LMb/f;
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lrb/b$b;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lrb/b$b;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
 
-    iput-object v0, p0, Lrb/b$b;->d:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iput-object v0, p0, Lrb/b$b;->d:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     const/16 v0, 0x10
 
@@ -104,18 +104,18 @@
     return-object p0
 .end method
 
-.method public static synthetic d(Lrb/b$b;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public static synthetic d(Lrb/b$b;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 0
 
-    iget-object p0, p0, Lrb/b$b;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p0, p0, Lrb/b$b;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p0
 .end method
 
-.method public static synthetic e(Lrb/b$b;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public static synthetic e(Lrb/b$b;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 0
 
-    iget-object p0, p0, Lrb/b$b;->d:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object p0, p0, Lrb/b$b;->d:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     return-object p0
 .end method

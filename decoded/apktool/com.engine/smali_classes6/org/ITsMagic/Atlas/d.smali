@@ -35,17 +35,17 @@
     return-object p0
 .end method
 
-.method public static synthetic b(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)Ljava/lang/Object;
+.method public static synthetic b(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)Ljava/lang/Object;
     .locals 0
 
-    invoke-static/range {p0 .. p10}, Lorg/ITsMagic/Atlas/d;->i(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)Ljava/lang/Object;
+    invoke-static/range {p0 .. p10}, Lorg/ITsMagic/Atlas/d;->i(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static c(LLb/d;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+.method public static c(LLb/d;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -80,7 +80,7 @@
 
     const/4 v4, 0x0
 
-    invoke-virtual {p1, v4, v3, v4, v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->a0(I[FII)V
+    invoke-virtual {p1, v4, v3, v4, v2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->a0(I[FII)V
 
     move p1, v4
 
@@ -286,7 +286,7 @@
             "Ljava/util/List<",
             "TT;>;",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;",
             "Lorg/ITsMagic/Atlas/d$b;",
             "Lorg/ITsMagic/Atlas/d$c<",
@@ -613,7 +613,7 @@
     return-object p0
 .end method
 
-.method public static synthetic i(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)Ljava/lang/Object;
+.method public static synthetic i(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)Ljava/lang/Object;
     .locals 11
     .annotation system Ldalvik/annotation/Throws;
         value = {
@@ -645,7 +645,7 @@
 
     move-object/from16 v10, p6
 
-    invoke-interface/range {v3 .. v10}, Lorg/ITsMagic/Atlas/d$c;->c(Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;IIILcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-interface/range {v3 .. v10}, Lorg/ITsMagic/Atlas/d$c;->c(Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;IIILcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     if-eqz v1, :cond_0
 
@@ -725,7 +725,7 @@
             "Ljava/util/List<",
             "TT;>;I",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;",
             "Lorg/ITsMagic/Atlas/d$b;",
             "Lorg/ITsMagic/Atlas/d$c<",
@@ -922,7 +922,7 @@
 
     move-object/from16 v13, p6
 
-    new-instance v14, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    new-instance v14, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     invoke-virtual/range {p0 .. p0}, LLb/d;->p()I
 
@@ -942,12 +942,12 @@
 
     move-result v1
 
-    invoke-direct {v14, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;-><init>(I)V
+    invoke-direct {v14, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;-><init>(I)V
 
     const/4 v1, 0x0
 
     :try_start_0
-    invoke-virtual {v14, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->U(F)V
+    invoke-virtual {v14, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->U(F)V
 
     move-object/from16 v15, p1
 
@@ -1103,7 +1103,7 @@
 
     move/from16 v12, v18
 
-    invoke-direct/range {v1 .. v12}, Lch/l;-><init>(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)V
+    invoke-direct/range {v1 .. v12}, Lch/l;-><init>(Lorg/ITsMagic/Atlas/d$c;Lorg/ITsMagic/Atlas/d$a;Lorg/ITsMagic/Atlas/d$d;Lorg/ITsMagic/Atlas/d$e;LLb/d;Lorg/ITsMagic/Atlas/d$f;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lorg/ITsMagic/Atlas/a$c;ILjava/util/concurrent/atomic/AtomicInteger;I)V
 
     invoke-static/range {v19 .. v19}, Lea/b;->c(Ljava/util/concurrent/Callable;)Ljava/util/concurrent/Future;
 
@@ -1174,7 +1174,7 @@
     :cond_4
     move-object/from16 v1, p0
 
-    invoke-static {v1, v14}, Lorg/ITsMagic/Atlas/d;->c(LLb/d;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-static {v1, v14}, Lorg/ITsMagic/Atlas/d;->c(LLb/d;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     if-eqz v13, :cond_6
 
@@ -1199,12 +1199,12 @@
 
     :cond_6
     :goto_4
-    invoke-virtual {v14}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->destroy()V
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->destroy()V
 
     return-void
 
     :goto_5
-    invoke-virtual {v14}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->destroy()V
+    invoke-virtual {v14}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;->destroy()V
 
     throw v0
 .end method

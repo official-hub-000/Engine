@@ -1,12 +1,12 @@
 .class public Lf5/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
 # instance fields
 .field public final W:Ljava/lang/String;
 
-.field public X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+.field public X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
 .field public Y:Landroid/widget/LinearLayout;
 
@@ -49,7 +49,7 @@
 
     const/4 v1, 0x0
 
-    invoke-direct {p0, v1, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v1, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     new-instance v0, Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -67,14 +67,14 @@
 
     const/4 v0, 0x0
 
-    invoke-super {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     iput-object p1, p0, Lf5/a;->W:Ljava/lang/String;
 
     return-void
 .end method
 
-.method public static G1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static G1(Landroid/view/View;LL4/a$e;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -117,7 +117,7 @@
 
     invoke-direct {v2, p2}, Lf5/a;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p0, v2, p1, v0, v1}, LL4/a;->g(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p0, v2, p1, v0, v1}, LL4/a;->g(Landroid/view/View;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
@@ -142,7 +142,7 @@
     throw p0
 .end method
 
-.method public static H1(Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+.method public static H1(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -179,7 +179,7 @@
 
     invoke-direct {v2, p0}, Lf5/a;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v2, v0, v1}, LL4/a;->m(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v2, v0, v1}, LL4/a;->m(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;FF)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p0
 
@@ -211,10 +211,10 @@
     return-void
 .end method
 
-.method public static synthetic o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+.method public static synthetic o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
     .locals 0
 
-    iget-object p0, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object p0, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     return-object p0
 .end method
@@ -266,7 +266,7 @@
 .method public A0()Landroid/view/View;
     .locals 3
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0062
 
@@ -280,7 +280,7 @@
 
     invoke-virtual {p0}, Lf5/a;->D1()V
 
-    iget-object v1, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v1, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     if-eqz v1, :cond_0
 
@@ -293,7 +293,7 @@
 
     invoke-static {v1}, Ld8/c;->s0(Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     :goto_0
     return-object v0
@@ -360,13 +360,13 @@
 
     invoke-direct {v0}, Ljava/util/LinkedList;-><init>()V
 
-    iget-object v1, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v1, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->e()Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->e()Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     move-result-object v1
 
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->PANORAMA:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->PANORAMA:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     if-ne v1, v2, :cond_0
 
@@ -378,7 +378,7 @@
 
     sget-object v3, LW5/b$a;->Texture:LW5/b$a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
@@ -391,13 +391,13 @@
     goto/16 :goto_0
 
     :cond_0
-    iget-object v1, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v1, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->e()Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->e()Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     move-result-object v1
 
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->SIX_FACES:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;->SIX_FACES:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     if-ne v1, v2, :cond_1
 
@@ -409,7 +409,7 @@
 
     sget-object v3, LW5/b$a;->Texture:LW5/b$a;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
@@ -427,7 +427,7 @@
 
     const-string v4, "negative X"
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v5
 
@@ -443,7 +443,7 @@
 
     const-string v4, "positive Y"
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v5
 
@@ -459,7 +459,7 @@
 
     const-string v4, "negative Y"
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v5
 
@@ -475,7 +475,7 @@
 
     const-string v4, "positive Z"
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v5
 
@@ -491,7 +491,7 @@
 
     const-string v4, "negative Z"
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v5
 
@@ -509,13 +509,13 @@
 
     sget-object v0, Lf5/a$l;->c:[I
 
-    iget-object v1, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v1, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->wrap:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->wrap:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -565,7 +565,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -585,19 +585,19 @@
 
     invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    invoke-static {v0}, LHb/e;->f(Ljava/io/File;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v0}, LHb/e;->f(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v0
 
-    iput-object v0, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iput-object v0, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;-><init>()V
 
-    iput-object v0, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iput-object v0, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -634,7 +634,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -654,9 +654,9 @@
 
     invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
 
-    iget-object v1, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v1, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-static {v0, v1}, LHb/e;->l(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;)V
+    invoke-static {v0, v1}, LHb/e;->l(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;)V
 
     return-void
 .end method
@@ -721,11 +721,11 @@
 
     if-ne v0, v1, :cond_1
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const/4 v1, 0x0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
@@ -738,9 +738,9 @@
 
     if-ne v0, v1, :cond_2
 
-    iget-object v2, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v2, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v5
 
@@ -757,11 +757,11 @@
     goto :goto_0
 
     :cond_2
-    iget-object v2, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v2, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const/4 v5, 0x1
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v6
 
@@ -790,15 +790,15 @@
 
     iput-object v0, p0, Lf5/a;->b0:Ljava/util/List;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SOURCE_MODE:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->SOURCE_MODE:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 
-    iget-object v2, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v2, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->e()Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->e()Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     move-result-object v2
 
@@ -806,7 +806,7 @@
 
     invoke-direct {v3, p0}, Lf5/a$o;-><init>(Lf5/a;)V
 
-    const-class v4, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig$a;
 
     invoke-static {v1, v4, v2, v3}, LZ5/c;->f(Ljava/lang/String;Ljava/lang/Class;Ljava/lang/Object;LZ5/c$p0;)LW5/b;
 
@@ -826,7 +826,7 @@
 
     invoke-direct {v5}, Ljava/util/ArrayList;-><init>()V
 
-    sget-object v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
     array-length v1, v0
 
@@ -872,15 +872,15 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v6, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget-object v7, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v7, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v7
 
-    iget v7, v7, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v7, v7, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v6, v6, v7
 
@@ -888,15 +888,15 @@
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    sget-object v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
+    sget-object v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->s:[I
 
-    iget-object v6, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v6, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v6
 
-    iget v6, v6, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
+    iget v6, v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->maxResolutionID:I
 
     aget v3, v3, v6
 
@@ -991,13 +991,13 @@
 .method public final K1()V
     .locals 4
 
-    iget-object v0, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v0, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
     if-eqz v0, :cond_0
 
@@ -1005,13 +1005,13 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v1, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v1, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1019,13 +1019,13 @@
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v2, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v2, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v2
 
-    iget v2, v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
 
     invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1037,25 +1037,25 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v3, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v3, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v3
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
     invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v1, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v1, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
 
     invoke-virtual {v2, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -1119,11 +1119,11 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -1157,7 +1157,7 @@
 .method public j1()V
     .locals 3
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j1()V
 
     iget-object v0, p0, Lf5/a;->c0:Ljava/util/concurrent/atomic/AtomicBoolean;
 
@@ -1219,7 +1219,7 @@
     throw v1
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 2
 
     new-instance v0, Lf5/a;
@@ -1446,11 +1446,11 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -1504,7 +1504,7 @@
 
     move-result-object v0
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
@@ -1575,13 +1575,13 @@
 
     sget-object v0, Lf5/a$l;->b:[I
 
-    iget-object v1, p0, Lf5/a;->X:Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    iget-object v1, p0, Lf5/a;->X:Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->m()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->j()Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
     move-result-object v1
 

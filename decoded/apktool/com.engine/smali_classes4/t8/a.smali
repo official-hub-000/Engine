@@ -21,7 +21,7 @@
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+.method public static a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,12 +36,12 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, v0}, Lt8/a;->b(Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Lt8/a$a;)V
+    invoke-static {p0, p1, v0}, Lt8/a;->b(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Lt8/a$a;)V
 
     return-void
 .end method
 
-.method public static b(Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Lt8/a$a;)V
+.method public static b(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Lt8/a$a;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -56,11 +56,11 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->referencedClasses:Ljava/util/List;
+    iget-object v0, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->referencedClasses:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    iget-object v0, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-static {p0}, Lt8/a;->g(Ljava/lang/String;)Ljava/lang/String;
 
@@ -91,9 +91,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    check-cast v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v3, v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v3, v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {v3, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -103,7 +103,7 @@
 
     if-eq v2, p1, :cond_0
 
-    iget-object v3, v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v3, v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-static {p0, v3}, Lt8/a;->c([Ljava/lang/String;Ljava/lang/String;)I
 
@@ -111,17 +111,17 @@
 
     if-ltz v3, :cond_0
 
-    iget-object v4, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->referencedClasses:Ljava/util/List;
+    iget-object v4, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->referencedClasses:Ljava/util/List;
 
-    iget-object v5, v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v5, v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-interface {v4, v5}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     if-eqz p2, :cond_0
 
-    iget-object v4, v2, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v4, v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
-    invoke-interface {p2, v4, v2, v3}, Lt8/a$a;->a(Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;I)V
+    invoke-interface {p2, v4, v2, v3}, Lt8/a$a;->a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;I)V
 
     :cond_0
     add-int/lit8 v1, v1, 0x1
@@ -288,7 +288,7 @@
     return p0
 .end method
 
-.method public static d(Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Lt8/a$b;)Ljava/lang/String;
+.method public static d(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Lt8/a$b;)Ljava/lang/String;
     .locals 10
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -303,11 +303,11 @@
         }
     .end annotation
 
-    iget-object v0, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->referencedClasses:Ljava/util/List;
+    iget-object v0, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->referencedClasses:Ljava/util/List;
 
     invoke-interface {v0}, Ljava/util/List;->clear()V
 
-    iget-object v0, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v0, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-static {p0}, Lt8/a;->g(Ljava/lang/String;)Ljava/lang/String;
 
@@ -342,9 +342,9 @@
 
     move-result-object v6
 
-    check-cast v6, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    check-cast v6, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v7, v6, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v7, v6, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {v7, v0}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
 
@@ -354,7 +354,7 @@
 
     if-eq v6, p1, :cond_0
 
-    iget-object v7, v6, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v7, v6, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-static {v2, v7}, Lt8/a;->c([Ljava/lang/String;Ljava/lang/String;)I
 
@@ -362,17 +362,17 @@
 
     if-ltz v7, :cond_0
 
-    iget-object v8, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->referencedClasses:Ljava/util/List;
+    iget-object v8, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->referencedClasses:Ljava/util/List;
 
-    iget-object v9, v6, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v9, v6, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-interface {v8, v9}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     if-eqz p2, :cond_0
 
-    iget-object v8, v6, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v8, v6, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
-    invoke-interface {p2, v8, v6, v7}, Lt8/a$b;->a(Ljava/lang/String;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;I)Ljava/lang/String;
+    invoke-interface {p2, v8, v6, v7}, Lt8/a$b;->a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;I)Ljava/lang/String;
 
     move-result-object v8
 
@@ -380,7 +380,7 @@
 
     aget-object v5, v2, v7
 
-    iget-object v6, v6, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v6, v6, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {v5, v6, v8}, Ljava/lang/String;->replace(Ljava/lang/CharSequence;Ljava/lang/CharSequence;)Ljava/lang/String;
 

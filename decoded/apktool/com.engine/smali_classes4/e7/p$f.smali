@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
 
 .field public final synthetic b:Le7/p;
 
 
 # direct methods
-.method public constructor <init>(Le7/p;Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;)V
+.method public constructor <init>(Le7/p;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Le7/p$f;->b:Le7/p;
 
-    iput-object p2, p0, Le7/p$f;->a:Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
+    iput-object p2, p0, Le7/p$f;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -54,19 +54,19 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 2
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     const-string v1, ""
 
-    invoke-direct {v0, v1, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v1, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -77,11 +77,11 @@
         }
     .end annotation
 
-    iget-object p1, p0, Le7/p$f;->a:Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
+    iget-object p1, p0, Le7/p$f;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
 
     const-string v0, ""
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;->P(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;->P(Ljava/lang/String;)V
 
     iget-object p1, p0, Le7/p$f;->b:Le7/p;
 

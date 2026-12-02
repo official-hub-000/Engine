@@ -69,7 +69,7 @@
 
     const/4 v2, 0x1
 
-    invoke-static {v0, v2, v1}, Lcom/engine/Engines/Engine/World/a;->K(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/World/a;->K(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
 
     goto :goto_0
 

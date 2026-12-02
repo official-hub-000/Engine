@@ -102,7 +102,7 @@
     :try_start_0
     iget-object p1, p0, LJ5/b$d;->b:LJ5/b;
 
-    iget-object p2, p1, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p2, p1, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     invoke-static {p1}, LJ5/b;->s1(LJ5/b;)Landroid/widget/EditText;
 
@@ -120,11 +120,11 @@
 
     move-result-object p1
 
-    iput-object p1, p2, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->companyName:Ljava/lang/String;
+    iput-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->companyName:Ljava/lang/String;
 
     iget-object p1, p0, LJ5/b$d;->b:LJ5/b;
 
-    iget-object p2, p1, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p2, p1, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     invoke-static {p1}, LJ5/b;->t1(LJ5/b;)Landroid/widget/EditText;
 
@@ -142,11 +142,11 @@
 
     move-result-object p1
 
-    iput-object p1, p2, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appNameP:Ljava/lang/String;
+    iput-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appNameP:Ljava/lang/String;
 
     iget-object p1, p0, LJ5/b$d;->b:LJ5/b;
 
-    iget-object p2, p1, LJ5/b;->W:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object p2, p1, LJ5/b;->W:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     invoke-static {p1}, LJ5/b;->u1(LJ5/b;)Landroid/widget/EditText;
 
@@ -160,7 +160,7 @@
 
     move-result-object p1
 
-    iput-object p1, p2, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appName:Ljava/lang/String;
+    iput-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->appName:Ljava/lang/String;
 
     iget-object p1, p0, LJ5/b$d;->b:LJ5/b;
 

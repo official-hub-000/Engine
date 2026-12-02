@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LE5/d$x;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+    value = LE5/d$x;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
 .field public final synthetic c:LE5/d$x;
 
 
 # direct methods
-.method public constructor <init>(LE5/d$x;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+.method public constructor <init>(LE5/d$x;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, LE5/d$x$a;->c:LE5/d$x;
 
-    iput-object p2, p0, LE5/d$x$a;->b:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iput-object p2, p0, LE5/d$x$a;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -57,13 +57,13 @@
 .method public run()V
     .locals 3
 
-    iget-object v0, p0, LE5/d$x$a;->b:Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    iget-object v0, p0, LE5/d$x$a;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     invoke-static {}, Ld8/c;->t()Landroid/content/Context;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getCoordiantesEntriesForFP(Landroid/content/Context;)Ljava/util/List;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getCoordiantesEntriesForFP(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object v0
 
@@ -75,19 +75,19 @@
 
     move-result-object v0
 
-    iget-object v1, v0, La5/c;->Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iget-object v1, v0, La5/c;->Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     const/4 v2, 0x1
 
-    invoke-virtual {v1, v2}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
 
-    iget-object v1, v0, La5/c;->Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iget-object v1, v0, La5/c;->Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v1, v2}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->E1(Z)V
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->E1(Z)V
 
-    iget-object v0, v0, La5/c;->Y:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    iget-object v0, v0, La5/c;->Y:Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;
 
     return-void
 .end method

@@ -57,11 +57,11 @@
 
     iget-object v0, v0, LD5/e$b;->b:LD5/e;
 
-    invoke-static {v0}, LD5/e;->H(LD5/e;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/e;->H(LD5/e;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->selectedBrushID:I
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->selectedBrushID:I
 
     return-void
 .end method
@@ -73,11 +73,11 @@
 
     iget-object v0, v0, LD5/e$b;->b:LD5/e;
 
-    invoke-static {v0}, LD5/e;->H(LD5/e;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/e;->H(LD5/e;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->selectedBrushID:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->selectedBrushID:I
 
     return v0
 .end method

@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIJoystick;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIJoystick;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iput-object p1, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,15 +88,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getBackgroundColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getBackgroundColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -115,9 +115,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getBackgroundTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getBackgroundTexture()LGb/p;
 
     move-result-object v0
 
@@ -142,9 +142,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getHandleSizePercentage()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getHandleSizePercentage()F
 
     move-result v0
 
@@ -158,15 +158,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getHandlerColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getHandlerColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -185,9 +185,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getHandlerTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getHandlerTexture()LGb/p;
 
     move-result-object v0
 
@@ -208,13 +208,13 @@
 .method public getValue()LJAVARuntime/Vector2;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getAxisValue()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getAxisValue()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->h1()LJAVARuntime/Vector2;
 
     move-result-object v0
 
@@ -245,11 +245,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setBackgroundColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setBackgroundColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -287,11 +287,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setBackgroundTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setBackgroundTexture(LGb/p;)V
 
     return-void
 
@@ -327,9 +327,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setHandleSizePercentage(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setHandleSizePercentage(F)V
 
     return-void
 .end method
@@ -358,11 +358,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setHandlerColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setHandlerColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -400,11 +400,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+    iget-object v0, p0, LJAVARuntime/UIJoystick;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setHandlerTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->setHandlerTexture(LGb/p;)V
 
     return-void
 

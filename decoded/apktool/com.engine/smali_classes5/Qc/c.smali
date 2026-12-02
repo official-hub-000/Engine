@@ -98,7 +98,7 @@
 
     invoke-direct {v0}, LQc/c$a;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
 
     return-void
 .end method
@@ -305,7 +305,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LQc/c$e;->b(LQc/c$e;)Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    invoke-static {v0}, LQc/c$e;->b(LQc/c$e;)Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     move-result-object v0
 
@@ -315,7 +315,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, LQc/c$e;->b(LQc/c$e;)Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    invoke-static {v0}, LQc/c$e;->b(LQc/c$e;)Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     move-result-object v0
 
@@ -332,11 +332,11 @@
 
     move-result-object p0
 
-    invoke-static {p0}, LQc/c$e;->b(LQc/c$e;)Lcom/engine/Engines/Native/Base/NativeShortBuffer;
+    invoke-static {p0}, LQc/c$e;->b(LQc/c$e;)Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Native/Base/NativeShortBuffer;->destroyImmediate()V
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeShortBuffer;->destroyImmediate()V
 
     :cond_1
     :goto_0
@@ -506,11 +506,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Lcom/engine/Engines/Sound/Imported/b;->g(Ljava/io/File;)Lcom/engine/Engines/Sound/Imported/b;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->g(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Sound/Imported/b;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
 
     move-result-object p0
 
@@ -553,11 +553,11 @@
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Lcom/engine/Engines/Sound/Imported/b;->h(Ljava/lang/String;)Lcom/engine/Engines/Sound/Imported/b;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->h(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Sound/Imported/b;
 
     move-result-object p0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
 
     move-result-object p0
 
@@ -710,7 +710,7 @@
     return-void
 .end method
 
-.method public static m(Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;)Z
+.method public static m(Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -723,7 +723,7 @@
 
     if-eqz p0, :cond_0
 
-    iget p0, p0, Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;->durationSeconds:F
+    iget p0, p0, Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;->durationSeconds:F
 
     const/high16 v0, 0x40a00000    # 5.0f
 
@@ -930,7 +930,7 @@
     if-eqz p1, :cond_0
 
     :try_start_0
-    invoke-static {p1}, Lcom/engine/Engines/Sound/Imported/d;->c(Ljava/io/File;)Lcom/engine/Engines/Sound/Imported/d$b;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->c(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
     move-result-object v0
 
@@ -947,14 +947,14 @@
     goto/16 :goto_5
 
     :cond_0
-    invoke-static {p0}, Lcom/engine/Engines/Sound/Imported/d;->d(Ljava/lang/String;)Lcom/engine/Engines/Sound/Imported/d$b;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->d(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
     move-result-object v0
 
     :goto_0
-    iget-object v1, v0, Lcom/engine/Engines/Sound/Imported/d$b;->b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
-    invoke-static {v1}, LQc/c;->m(Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;)Z
+    invoke-static {v1}, LQc/c;->m(Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;)Z
 
     move-result v1
 
@@ -968,14 +968,14 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/d$b;)V
+    invoke-direct {p0, p1, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)V
 
     goto :goto_1
 
     :cond_1
     new-instance p1, LOc/d;
 
-    invoke-direct {p1, p0, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/d$b;)V
+    invoke-direct {p1, p0, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)V
 
     move-object p0, p1
 
@@ -985,9 +985,9 @@
     return-void
 
     :cond_2
-    iget-object p1, v0, Lcom/engine/Engines/Sound/Imported/d$b;->a:Lcom/engine/Engines/Sound/Imported/b;
+    iget-object p1, v0, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->a:Lcom/itsmagic/engine/Engines/Sound/Imported/b;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
 
     move-result-object p1
 
@@ -1076,9 +1076,9 @@
 
     invoke-direct {p1, v1}, LQc/c$f;-><init>(LQc/c$a;)V
 
-    iget-object v1, v0, Lcom/engine/Engines/Sound/Imported/d$b;->a:Lcom/engine/Engines/Sound/Imported/b;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->a:Lcom/itsmagic/engine/Engines/Sound/Imported/b;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
 
     move-result-object v1
 
@@ -1111,7 +1111,7 @@
     :try_start_4
     new-instance v1, LQc/c$c;
 
-    invoke-direct {v1, v0, p1, p2, p0}, LQc/c$c;-><init>(Lcom/engine/Engines/Sound/Imported/d$b;LQc/c$f;LQc/c$d;Ljava/lang/String;)V
+    invoke-direct {v1, v0, p1, p2, p0}, LQc/c$c;-><init>(Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;LQc/c$f;LQc/c$d;Ljava/lang/String;)V
 
     invoke-static {v1}, Lea/b;->d(Ljava/lang/Runnable;)V
     :try_end_4
@@ -1171,7 +1171,7 @@
     if-eqz p1, :cond_0
 
     :try_start_0
-    invoke-static {p1}, Lcom/engine/Engines/Sound/Imported/d;->c(Ljava/io/File;)Lcom/engine/Engines/Sound/Imported/d$b;
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->c(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
     move-result-object v0
 
@@ -1188,14 +1188,14 @@
     goto/16 :goto_6
 
     :cond_0
-    invoke-static {p0}, Lcom/engine/Engines/Sound/Imported/d;->d(Ljava/lang/String;)Lcom/engine/Engines/Sound/Imported/d$b;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Sound/Imported/d;->d(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
     move-result-object v0
 
     :goto_0
-    iget-object v1, v0, Lcom/engine/Engines/Sound/Imported/d$b;->b:Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;
 
-    invoke-static {v1}, LQc/c;->m(Lcom/engine/Engines/Sound/Imported/ImportedAudioHeader;)Z
+    invoke-static {v1}, LQc/c;->m(Lcom/itsmagic/engine/Engines/Sound/Imported/ImportedAudioHeader;)Z
 
     move-result v1
 
@@ -1209,14 +1209,14 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/d$b;)V
+    invoke-direct {p0, p1, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)V
 
     goto :goto_1
 
     :cond_1
     new-instance p1, LOc/d;
 
-    invoke-direct {p1, p0, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Sound/Imported/d$b;)V
+    invoke-direct {p1, p0, v0}, LOc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)V
 
     move-object p0, p1
 
@@ -1224,9 +1224,9 @@
     return-object p0
 
     :cond_2
-    iget-object p1, v0, Lcom/engine/Engines/Sound/Imported/d$b;->a:Lcom/engine/Engines/Sound/Imported/b;
+    iget-object p1, v0, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->a:Lcom/itsmagic/engine/Engines/Sound/Imported/b;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
 
     move-result-object p1
 
@@ -1333,7 +1333,7 @@
 
     :cond_6
     :goto_4
-    invoke-static {v0}, Lcom/engine/Engines/Sound/Imported/f;->a(Lcom/engine/Engines/Sound/Imported/d$b;)Lcom/engine/Engines/Sound/Imported/f$a;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Sound/Imported/f;->a(Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;
 
     move-result-object p1
 
@@ -1343,9 +1343,9 @@
 
     invoke-direct {v1, v2}, LQc/c$f;-><init>(LQc/c$a;)V
 
-    iget-object v0, v0, Lcom/engine/Engines/Sound/Imported/d$b;->a:Lcom/engine/Engines/Sound/Imported/b;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;->a:Lcom/itsmagic/engine/Engines/Sound/Imported/b;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Sound/Imported/b;->a()Ljava/lang/String;
 
     move-result-object v0
 
@@ -1363,7 +1363,7 @@
     :try_start_5
     new-instance v3, LQc/c$e;
 
-    invoke-direct {v3, p1, v2}, LQc/c$e;-><init>(Lcom/engine/Engines/Sound/Imported/f$a;LQc/c$a;)V
+    invoke-direct {v3, p1, v2}, LQc/c$e;-><init>(Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;LQc/c$a;)V
 
     invoke-static {v1, v3}, LQc/c$f;->c(LQc/c$f;LQc/c$e;)LQc/c$e;
 

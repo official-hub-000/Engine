@@ -8,7 +8,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
             ">;"
         }
     .end annotation
@@ -20,7 +20,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LV7/l<",
-            "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
             ">;"
         }
     .end annotation
@@ -31,9 +31,9 @@
 .method public constructor <init>()V
     .locals 2
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PROJECT_SETTINGS:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->PROJECT_SETTINGS:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 

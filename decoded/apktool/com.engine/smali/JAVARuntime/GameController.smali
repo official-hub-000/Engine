@@ -24,12 +24,12 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;)LJAVARuntime/GameController$GraphicsMode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;)LJAVARuntime/GameController$GraphicsMode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -52,7 +52,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/GameController$GraphicsMode;)Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;
+.method private static ENUMCONVERT(LJAVARuntime/GameController$GraphicsMode;)Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -68,7 +68,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;
 
     move-result-object p0
 
@@ -82,19 +82,19 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->a()Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->a()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/GameController;->ENUMCONVERT(Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;)LJAVARuntime/GameController$GraphicsMode;
+    invoke-static {v0}, LJAVARuntime/GameController;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;)LJAVARuntime/GameController$GraphicsMode;
 
     move-result-object v0
 
@@ -114,15 +114,15 @@
         value = "Retorna o n\u00famero m\u00e1ximo de frames por segundo permitido."
     .end annotation
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->c()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->c()I
 
     move-result v0
 
@@ -179,15 +179,15 @@
         value = "Verifica se o limite de frames est\u00e1 ativado."
     .end annotation
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->e()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->e()Z
 
     move-result v0
 
@@ -235,15 +235,15 @@
         }
     .end annotation
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->f(Z)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->f(Z)V
 
     return-void
 .end method
@@ -270,19 +270,19 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    invoke-static {p0}, LJAVARuntime/GameController;->ENUMCONVERT(LJAVARuntime/GameController$GraphicsMode;)Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;
+    invoke-static {p0}, LJAVARuntime/GameController;->ENUMCONVERT(LJAVARuntime/GameController$GraphicsMode;)Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;
 
     move-result-object p0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->g(Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->g(Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;)V
 
     return-void
 .end method
@@ -309,15 +309,15 @@
         }
     .end annotation
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0, p0}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->h(I)V
+    invoke-virtual {v0, p0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->h(I)V
 
     return-void
 .end method

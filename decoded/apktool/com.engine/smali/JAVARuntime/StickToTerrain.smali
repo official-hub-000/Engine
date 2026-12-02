@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/StickToTerrain;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)V
+    invoke-direct {p0, v0}, LJAVARuntime/StickToTerrain;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/StickToTerrain;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
+    iput-object p1, p0, LJAVARuntime/StickToTerrain;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method

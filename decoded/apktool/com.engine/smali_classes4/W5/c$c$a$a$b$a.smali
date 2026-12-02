@@ -55,9 +55,9 @@
 
     iget-object v0, v0, LW5/c$c;->b:LW5/d;
 
-    iget-object v0, v0, LW5/d;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, LW5/d;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->J0()Lcom/engine/Engines/Engine/ObjectOriented/Components/a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->J0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/a;
 
     move-result-object v0
 
@@ -71,9 +71,9 @@
 
     iget-object v1, v1, LW5/c$c;->b:LW5/d;
 
-    iget-object v1, v1, LW5/d;->b:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v1, v1, LW5/d;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/a;->B(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/a;->B(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     new-instance v0, LW5/c$c$a$a$b$a$a;
 

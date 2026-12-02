@@ -32,17 +32,17 @@
 
     invoke-super {p0}, Ld6/b;->g()V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->LOADING_EDITOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->LOADING_EDITOR:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
     invoke-virtual {p0, v0}, Ld6/b;->k(Ljava/lang/String;)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CHECKING_ASSETS:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->CHECKING_ASSETS:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -100,7 +100,7 @@
 
     invoke-direct {v3, p0, v0, v2}, Le6/c$a;-><init>(Le6/c;Ljava/io/File;Ljava/io/File;)V
 
-    invoke-static {v1, v3}, Lcom/engine/Activities/Editor/Utils/p$b;->a(Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/p$b$d;)V
+    invoke-static {v1, v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$b;->a(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/p$b$d;)V
 
     goto :goto_0
 
@@ -132,7 +132,7 @@
 
     invoke-direct {v3, p0, v0, v2}, Le6/c$c;-><init>(Le6/c;Ljava/io/File;Ljava/io/File;)V
 
-    invoke-static {v1, v3}, Lcom/engine/Activities/Editor/Utils/p$b;->a(Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/p$b$d;)V
+    invoke-static {v1, v3}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$b;->a(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/p$b$d;)V
 
     :goto_0
     return-void
@@ -155,9 +155,9 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DOWNLOADING_REQUIRED_ASSETS:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->DOWNLOADING_REQUIRED_ASSETS:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -181,7 +181,7 @@
 
     invoke-direct/range {v1 .. v6}, Le6/c$d;-><init>(Le6/c;Ljava/io/File;Ljava/io/File;Ljava/lang/String;Z)V
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Utils/p$b;->b(Lcom/engine/Activities/Editor/Utils/g$d;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$b;->b(Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;)V
 
     return-void
 .end method

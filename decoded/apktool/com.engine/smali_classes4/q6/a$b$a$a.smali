@@ -127,7 +127,7 @@
 
     iget-object p1, p1, Lq6/a$b;->g:LL4/a$e;
 
-    invoke-static {p2, v0, p1}, Lq6/a;->m1(Lq6/a;Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p2, v0, p1}, Lq6/a;->m1(Lq6/a;Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

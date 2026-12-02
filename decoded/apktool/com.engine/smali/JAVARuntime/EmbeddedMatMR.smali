@@ -31,7 +31,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -42,11 +42,11 @@
     .locals 1
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/EmbeddedMatMR;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
+    invoke-direct {p0, v0}, LJAVARuntime/EmbeddedMatMR;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
 
     return-void
 .end method
@@ -63,11 +63,11 @@
     .end annotation
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/EmbeddedMatMR;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
+    invoke-direct {p0, v0}, LJAVARuntime/EmbeddedMatMR;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
 
     .line 6
     invoke-virtual {p0, p1}, LJAVARuntime/EmbeddedMatMR;->setVertex(LJAVARuntime/Vertex;)V
@@ -75,7 +75,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -90,13 +90,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iput-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -127,74 +127,74 @@
     goto :goto_0
 
     :pswitch_0
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const-string v0, "@@ASSET@@Engine/Primitives/Models/square90.obj"
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
 
     goto :goto_0
 
     :pswitch_1
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const-string v0, "@@ASSET@@Engine/Primitives/Models/square.obj"
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
 
     goto :goto_0
 
     :pswitch_2
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const-string v0, "@@ASSET@@Engine/Primitives/Models/torus.obj"
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
 
     goto :goto_0
 
     :pswitch_3
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const-string v0, "@@ASSET@@Engine/Primitives/Models/circle.obj"
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
 
     goto :goto_0
 
     :pswitch_4
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const-string v0, "@@ASSET@@Engine/Primitives/Models/cylinder.obj"
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
 
     goto :goto_0
 
     :pswitch_5
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const-string v0, "@@ASSET@@Engine/Primitives/Models/cone.obj"
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
 
     goto :goto_0
 
     :pswitch_6
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const-string v0, "@@ASSET@@Engine/Primitives/Models/sphere.obj"
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
 
     goto :goto_0
 
     :pswitch_7
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const-string v0, "@@ASSET@@Engine/Primitives/Models/cube.obj"
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMeshFile(Ljava/lang/String;)V
 
     :goto_0
     return-void
@@ -239,12 +239,12 @@
     return p1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     return-object v0
 .end method
@@ -256,13 +256,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->E:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->E:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->p0()LJAVARuntime/Material;
 
     move-result-object v0
 
@@ -281,15 +281,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->getOutlineColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->getOutlineColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -306,9 +306,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->getOutlineScale()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->getOutlineScale()F
 
     move-result v0
 
@@ -322,9 +322,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->getRenderMatrix()[F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->getRenderMatrix()[F
 
     move-result-object v0
 
@@ -338,15 +338,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->getVertex()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->getVertex()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object v0
 
@@ -365,9 +365,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->isCastShadow()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->isCastShadow()Z
 
     move-result v0
 
@@ -381,9 +381,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->isEnableOutline()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->isEnableOutline()Z
 
     move-result v0
 
@@ -412,9 +412,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setCastShadow(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setCastShadow(Z)V
 
     return-void
 .end method
@@ -441,9 +441,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setEnableOutline(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setEnableOutline(Z)V
 
     return-void
 .end method
@@ -472,20 +472,20 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    iget-object p1, p1, LJAVARuntime/Material;->material:Lcom/engine/Engines/Engine/Material/Material;
+    iget-object p1, p1, LJAVARuntime/Material;->material:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMaterial(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMaterial(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMaterial(Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setMaterial(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     :goto_0
     return-void
@@ -565,11 +565,11 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setOutlineColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setOutlineColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
@@ -596,9 +596,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setOutlineScale(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setOutlineScale(F)V
 
     return-void
 .end method
@@ -625,9 +625,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setRenderMatrix([F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setRenderMatrix([F)V
 
     return-void
 .end method
@@ -656,24 +656,24 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object v0, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     new-instance v1, Ls9/a;
 
-    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    invoke-direct {v1, p1}, Ls9/a;-><init>(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    invoke-direct {v1, p1}, Ls9/a;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setModel(Ls9/a;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setModel(Ls9/a;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+    iget-object p1, p0, LJAVARuntime/EmbeddedMatMR;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setModel(Ls9/a;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->setModel(Ls9/a;)V
 
     :goto_0
     return-void

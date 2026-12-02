@@ -27,7 +27,7 @@
 
     invoke-direct {p0, v0}, LRa/e;-><init>(Ljava/lang/String;)V
 
-    iput-object v0, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
+    iput-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
 
     return-void
 .end method
@@ -67,7 +67,7 @@
 .method public i0()V
     .locals 7
 
-    invoke-virtual {p0}, LRa/e;->G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p0}, LRa/e;->G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
@@ -75,33 +75,33 @@
 
     aget-object v0, v0, v1
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
 
     move-result-object v0
 
-    instance-of v2, v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    instance-of v2, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
     const/4 v3, 0x0
 
     if-eqz v2, :cond_1
 
-    check-cast v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->u()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->u()F
 
     move-result v2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->u()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->u()F
 
     move-result v4
 
     mul-float/2addr v2, v4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->v()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->v()F
 
     move-result v4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->v()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->v()F
 
     move-result v5
 
@@ -109,11 +109,11 @@
 
     add-float/2addr v2, v4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->w()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->w()F
 
     move-result v4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->w()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->w()F
 
     move-result v5
 
@@ -121,11 +121,11 @@
 
     add-float/2addr v2, v4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->t()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->t()F
 
     move-result v4
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->t()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->t()F
 
     move-result v5
 
@@ -145,40 +145,40 @@
 
     if-nez v3, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>()V
 
     goto :goto_2
 
     :cond_0
-    new-instance v3, Lcom/engine/Engines/Engine/Vector/Vector4;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->u()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->u()F
 
     move-result v4
 
     div-float/2addr v4, v2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->v()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->v()F
 
     move-result v5
 
     div-float/2addr v5, v2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->w()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->w()F
 
     move-result v6
 
     div-float/2addr v6, v2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector4;->t()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;->t()F
 
     move-result v0
 
     div-float/2addr v0, v2
 
-    invoke-direct {v3, v4, v5, v6, v0}, Lcom/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
+    invoke-direct {v3, v4, v5, v6, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector4;-><init>(FFFF)V
 
     :goto_0
     move-object v0, v3
@@ -186,30 +186,30 @@
     goto :goto_2
 
     :cond_1
-    instance-of v2, v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    instance-of v2, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eqz v2, :cond_2
 
-    check-cast v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->C1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->C1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
     goto :goto_2
 
     :cond_2
-    instance-of v2, v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    instance-of v2, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-eqz v2, :cond_4
 
-    check-cast v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v2, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v2, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     mul-float/2addr v2, v2
 
-    iget v4, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v4, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     mul-float/2addr v4, v4
 
@@ -227,24 +227,24 @@
 
     if-nez v3, :cond_3
 
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
     goto :goto_2
 
     :cond_3
-    new-instance v3, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v4, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v4, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     div-float/2addr v4, v2
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     div-float/2addr v0, v2
 
-    invoke-direct {v3, v4, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
+    invoke-direct {v3, v4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
 
     goto :goto_0
 
@@ -272,26 +272,26 @@
     move-result-object v0
 
     :goto_2
-    invoke-virtual {p0}, LRa/e;->K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p0}, LRa/e;->K()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v2
 
     aget-object v2, v2, v1
 
-    invoke-virtual {p0, v2, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->u0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;Ljava/lang/Object;)V
+    invoke-virtual {p0, v2, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->u0(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;Ljava/lang/Object;)V
 
-    invoke-virtual {p0}, LRa/e;->K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p0}, LRa/e;->K()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
     aget-object v0, v0, v1
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->v(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->v(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;)V
 
     return-void
 .end method
 
-.method public y(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public y(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -302,9 +302,9 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_NORMALIZE:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_NORMALIZE:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p1
 

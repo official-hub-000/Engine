@@ -124,7 +124,7 @@
 
     invoke-direct {v1, p0}, Lk6/b$c;-><init>(Lk6/b;)V
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Utils/p$i;->o(Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/p$i$H;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/p$i;->o(Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/p$i$H;)V
 
     return v2
 
@@ -133,9 +133,9 @@
 
     iget-object v0, p0, Lk6/b;->e:Landroid/widget/EditText;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVALID_EMAIL_WARNING:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVALID_EMAIL_WARNING:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v1
 

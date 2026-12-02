@@ -1,5 +1,5 @@
 .class public LQ4/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -23,7 +23,7 @@
 
     const-string v1, "Animation Graph editor"
 
-    invoke-direct {p0, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-void
 .end method
@@ -70,7 +70,7 @@
 .method public A0()Landroid/view/View;
     .locals 8
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0032
 
@@ -110,31 +110,31 @@
 
     new-instance v1, LN7/c;
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     const/high16 v3, 0x42700000    # 60.0f
 
     const/high16 v4, 0x43480000    # 200.0f
 
-    invoke-direct {v2, v3, v4}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
+    invoke-direct {v2, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
 
     const-string v3, "Entry"
 
-    invoke-direct {v1, v3, v2}, LN7/c;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v1, v3, v2}, LN7/c;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     new-instance v2, LN7/c;
 
-    new-instance v3, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     const/high16 v4, 0x43960000    # 300.0f
 
     const/high16 v5, 0x43200000    # 160.0f
 
-    invoke-direct {v3, v4, v5}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
+    invoke-direct {v3, v4, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
 
     const-string v4, "New State"
 
-    invoke-direct {v2, v4, v3}, LN7/c;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-direct {v2, v4, v3}, LN7/c;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     iget-object v3, p0, LQ4/a;->W:LN7/f;
 
@@ -154,7 +154,7 @@
 
     new-instance v2, Lc8/h;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v3
 
@@ -164,7 +164,7 @@
 
     invoke-direct {v1}, Ljava/util/ArrayList;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->A()Landroid/app/Activity;
 
     move-result-object v3
 
@@ -192,9 +192,9 @@
 
     move-result-object v4
 
-    sget-object v5, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BACKGROUND:LKc/b;
+    sget-object v5, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BACKGROUND:LKc/b;
 
-    invoke-static {v5}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v5}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v5
 
@@ -243,7 +243,7 @@
     return-object v0
 .end method
 
-.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.method public k()Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
     .locals 1
 
     new-instance v0, LQ4/a;
@@ -256,13 +256,13 @@
 .method public k1()V
     .locals 1
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
 
     iget-object v0, p0, LQ4/a;->W:LN7/f;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0, p0}, LN7/f;->z(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+    invoke-virtual {v0, p0}, LN7/f;->z(Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
 
     :cond_0
     return-void
@@ -285,11 +285,11 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v2
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -325,7 +325,7 @@
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
+    invoke-virtual {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
 
     :cond_0
     return-void

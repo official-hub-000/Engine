@@ -184,7 +184,7 @@
     return-void
 .end method
 
-.method public onStart(Landroid/content/Context;Landroid/view/LayoutInflater;LQ6/f;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+.method public onStart(Landroid/content/Context;Landroid/view/LayoutInflater;LQ6/f;Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

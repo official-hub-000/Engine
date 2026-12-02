@@ -301,7 +301,7 @@
     return-object p0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;ILwa/D;)Lwa/H;
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;ILwa/D;)Lwa/H;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -318,7 +318,7 @@
 
     if-eqz p2, :cond_0
 
-    invoke-interface {p2}, Lwa/D;->a()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    invoke-interface {p2}, Lwa/D;->a()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     move-result-object v0
 
@@ -335,11 +335,11 @@
     goto :goto_2
 
     :cond_1
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
 
     move-result-object p0
 
-    invoke-virtual {v0, p0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->Q(Ljava/lang/String;I)Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;
+    invoke-virtual {v0, p0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->Q(Ljava/lang/String;I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;
 
     move-result-object p0
 
@@ -350,9 +350,9 @@
     return-object p0
 
     :cond_2
-    iget-object p1, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->fromNodeId:Ljava/lang/String;
+    iget-object p1, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->fromNodeId:Ljava/lang/String;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->V(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->V(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object p1
 
@@ -367,7 +367,7 @@
     :cond_3
     check-cast p1, Lwa/k;
 
-    iget p0, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->fromSlot:I
+    iget p0, p0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->fromSlot:I
 
     invoke-interface {p1, p0, p2}, Lwa/k;->b(ILwa/D;)Lwa/H;
 

@@ -4,27 +4,27 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-.field public b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-.field public c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-.field public d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+.field public d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-.field public e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-.field public f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-.field public g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-.field public h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
 .field public i:I
 
 .field public j:I
 
-.field public final k:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public final k:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
 .field public l:I
 
@@ -47,13 +47,13 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const/16 v1, 0x10
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;-><init>(I)V
 
-    iput-object v0, p0, Le9/f;->k:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, Le9/f;->k:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const/16 v0, -0x3e7
 
@@ -83,21 +83,21 @@
 
     const/4 v0, 0x0
 
-    iput-object v0, p0, Le9/f;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+    iput-object v0, p0, Le9/f;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
 
-    iput-object v0, p0, Le9/f;->b:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object v0, p0, Le9/f;->b:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iput-object v0, p0, Le9/f;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, Le9/f;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iput-object v0, p0, Le9/f;->d:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object v0, p0, Le9/f;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    iput-object v0, p0, Le9/f;->e:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, Le9/f;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iput-object v0, p0, Le9/f;->f:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, Le9/f;->f:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iput-object v0, p0, Le9/f;->g:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, Le9/f;->g:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iput-object v0, p0, Le9/f;->h:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object v0, p0, Le9/f;->h:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     const/4 v0, 0x0
 

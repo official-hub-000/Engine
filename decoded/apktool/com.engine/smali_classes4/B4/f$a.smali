@@ -21,7 +21,7 @@
         "Ljava/lang/Object;",
         "Ljava/util/function/Function<",
         "Ljava/lang/String;",
-        "Lcom/engine/Activities/Editor/Extensions/VCS/HashData;",
+        "Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;",
         ">;"
     }
 .end annotation
@@ -52,7 +52,7 @@
 
 
 # virtual methods
-.method public a(Ljava/lang/String;)Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+.method public a(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,9 +63,9 @@
         }
     .end annotation
 
-    new-instance p1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    new-instance p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
-    invoke-direct {p1}, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;-><init>()V
 
     return-object p1
 .end method
@@ -83,7 +83,7 @@
 
     check-cast p1, Ljava/lang/String;
 
-    invoke-virtual {p0, p1}, LB4/f$a;->a(Ljava/lang/String;)Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    invoke-virtual {p0, p1}, LB4/f$a;->a(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
     move-result-object p1
 

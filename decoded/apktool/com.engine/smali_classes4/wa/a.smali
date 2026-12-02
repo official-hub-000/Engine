@@ -492,7 +492,7 @@
 
     if-nez p0, :cond_0
 
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_NUMBER:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_NUMBER:LKc/b;
 
     const-string v0, "Number"
 
@@ -573,7 +573,7 @@
     return-object p0
 
     :pswitch_0
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_ANY_COMPONENT:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_ANY_COMPONENT:LKc/b;
 
     const-string v0, "Any Component"
 
@@ -584,7 +584,7 @@
     return-object p0
 
     :pswitch_1
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_POPUP_DIALOG_TYPE:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_POPUP_DIALOG_TYPE:LKc/b;
 
     const-string v0, "Popup Dialog Type"
 
@@ -595,7 +595,7 @@
     return-object p0
 
     :pswitch_2
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_INPUT_DIALOG_TYPE:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_INPUT_DIALOG_TYPE:LKc/b;
 
     const-string v0, "Input Dialog Type"
 
@@ -606,7 +606,7 @@
     return-object p0
 
     :pswitch_3
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_UV_SOURCE:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_UV_SOURCE:LKc/b;
 
     const-string v0, "UV Source"
 
@@ -617,7 +617,7 @@
     return-object p0
 
     :pswitch_4
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_BLENDING_MODE:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_BLENDING_MODE:LKc/b;
 
     const-string v0, "Blending Mode"
 
@@ -628,7 +628,7 @@
     return-object p0
 
     :pswitch_5
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_COLOR_GRADIENT:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_COLOR_GRADIENT:LKc/b;
 
     const-string v0, "Color Gradient"
 
@@ -639,7 +639,7 @@
     return-object p0
 
     :pswitch_6
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_SOUND_FILE:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_SOUND_FILE:LKc/b;
 
     const-string v0, "Sound File"
 
@@ -650,7 +650,7 @@
     return-object p0
 
     :pswitch_7
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_WORLD_FILE:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_WORLD_FILE:LKc/b;
 
     const-string v0, "World File"
 
@@ -661,7 +661,7 @@
     return-object p0
 
     :pswitch_8
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_OBJECT_FILE:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_OBJECT_FILE:LKc/b;
 
     const-string v0, "Object File"
 
@@ -672,7 +672,7 @@
     return-object p0
 
     :pswitch_9
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_GAME_OBJECT:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_GAME_OBJECT:LKc/b;
 
     const-string v0, "Game Object"
 
@@ -683,7 +683,7 @@
     return-object p0
 
     :pswitch_a
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_QUATERNION:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_QUATERNION:LKc/b;
 
     const-string v0, "Quaternion"
 
@@ -694,7 +694,7 @@
     return-object p0
 
     :pswitch_b
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_FLOAT4:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_FLOAT4:LKc/b;
 
     const-string v0, "Number 4"
 
@@ -705,7 +705,7 @@
     return-object p0
 
     :pswitch_c
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_FLOAT3:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_FLOAT3:LKc/b;
 
     const-string v0, "Number 3"
 
@@ -716,7 +716,7 @@
     return-object p0
 
     :pswitch_d
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_FLOAT2:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_FLOAT2:LKc/b;
 
     const-string v0, "Number 2"
 
@@ -727,7 +727,7 @@
     return-object p0
 
     :pswitch_e
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_NUMBER01:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_NUMBER01:LKc/b;
 
     const-string v0, "Number 01"
 
@@ -738,7 +738,7 @@
     return-object p0
 
     :pswitch_f
-    sget-object p0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_BIG_NUMBER:LKc/b;
+    sget-object p0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_BIG_NUMBER:LKc/b;
 
     const-string v0, "Big Number"
 
@@ -792,7 +792,7 @@
 
     invoke-direct {p0}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_LIST:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_TYPE_LIST:LKc/b;
 
     const-string v1, "List"
 
@@ -972,17 +972,17 @@
 .method public static j()Z
     .locals 1
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->translateNoCodeV2:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->translateNoCodeV2:Z
 
     if-eqz v0, :cond_0
 
@@ -1018,7 +1018,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p0
 

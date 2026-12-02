@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lrb/e$a$m$b$a$a$b;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    value = Lrb/e$a$m$b$a$a$b;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

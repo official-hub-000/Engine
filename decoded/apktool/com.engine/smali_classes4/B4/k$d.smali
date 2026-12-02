@@ -1,5 +1,5 @@
 .class public LB4/k$d;
-.super Lcom/engine/Engines/Engine/Modules/UpdateModule;
+.super Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, LB4/k$d;->d:LB4/k;
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Modules/UpdateModule;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;-><init>()V
 
     return-void
 .end method

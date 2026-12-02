@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LC5/a$a;->c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+    value = LC5/a$a;->c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -49,7 +49,7 @@
 
     iget-object v0, v0, LC5/a$a;->a:LC5/a;
 
-    invoke-static {v0}, LC5/a;->r1(LC5/a;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LC5/a;->r1(LC5/a;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -59,11 +59,11 @@
 
     iget-object v0, v0, LC5/a$a;->a:LC5/a;
 
-    invoke-static {v0}, LC5/a;->r1(LC5/a;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, LC5/a;->r1(LC5/a;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->s0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->s0()V
 
     iget-object v0, p0, LC5/a$a$c;->b:LC5/a$a;
 
@@ -71,7 +71,7 @@
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, LC5/a;->s1(LC5/a;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, v1}, LC5/a;->s1(LC5/a;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     :cond_0
     return-void

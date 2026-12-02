@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lz5/c;->H(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = Lz5/c;->H(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+.field public final synthetic a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
 .field public final synthetic b:Lc8/o;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lc8/o;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lc8/o;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lz5/c$m;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    iput-object p1, p0, Lz5/c$m;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     iput-object p2, p0, Lz5/c$m;->b:Lc8/o;
 
@@ -75,19 +75,19 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p0, Lz5/c$m;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    iget-object p1, p0, Lz5/c$m;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
-    sget-object p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->SnapToScale:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->SnapToScale:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     const/4 p3, 0x1
 
     const/4 p4, 0x0
 
-    invoke-virtual {p1, p2, p4, p3}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->P1(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;ZZ)V
+    invoke-virtual {p1, p2, p4, p3}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->P1(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;ZZ)V
 
-    iget-object p1, p0, Lz5/c$m;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    iget-object p1, p0, Lz5/c$m;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->snapToScaleConfigs:Ly5/a;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->snapToScaleConfigs:Ly5/a;
 
     iput-boolean p4, p1, Ly5/a;->a:Z
 

@@ -46,23 +46,23 @@
     .locals 2
 
     :try_start_0
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/engine/Engines/Engine/Settings/GraphicsSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->c()Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;
 
     move-result-object v0
 
-    sget-object v1, Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;->Lite:Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;->Lite:Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Settings/GraphicsSettings;->g(Lcom/engine/Engines/Engine/Settings/GraphicsSettings$e;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->g(Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;)V
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->j()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->j()V
 
     new-instance v0, Lt7/a$c$a$a$a;
 

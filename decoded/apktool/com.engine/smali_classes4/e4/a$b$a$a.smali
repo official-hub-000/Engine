@@ -57,9 +57,9 @@
 
     iget-object v0, v0, Le4/a$b$a;->b:Le4/b;
 
-    iget-object v0, v0, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v0, v0, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v0, v0, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
 
     invoke-static {p1, v0}, LQ5/j;->l(Landroid/view/View;Ljava/lang/String;)V
 

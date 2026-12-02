@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+.field public final synthetic a:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
 .field public final synthetic b:LW5/b;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(LY5/a;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;LW5/b;)V
+.method public constructor <init>(LY5/a;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;LW5/b;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,7 +49,7 @@
 
     iput-object p1, p0, LY5/a$b;->c:LY5/a;
 
-    iput-object p2, p0, LY5/a$b;->a:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iput-object p2, p0, LY5/a$b;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     iput-object p3, p0, LY5/a$b;->b:LW5/b;
 
@@ -64,17 +64,17 @@
     .locals 3
 
     :try_start_0
-    iget-object v0, p0, LY5/a$b;->a:Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    iget-object v0, p0, LY5/a$b;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     iget-object v1, p0, LY5/a$b;->b:LW5/b;
 
     iget-object v1, v1, LW5/b;->b:LX5/h;
 
-    invoke-interface {v1}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {v1}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object v1
 
-    iget-object v1, v1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const-string v2, "true"
 
@@ -82,7 +82,7 @@
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

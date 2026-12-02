@@ -50,7 +50,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     iput-object p1, p0, LJAVARuntime/CompoundVertex;->instance:LTb/b;
@@ -78,11 +78,11 @@
 
     iget-object v0, p0, LJAVARuntime/CompoundVertex;->instance:LTb/b;
 
-    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p1, p1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
-    iget-object p2, p2, LJAVARuntime/Transform;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p2, p2, LJAVARuntime/Transform;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v0, p1, p2}, LTb/b;->a(Lcom/engine/Engines/Engine/Vertex/Vertex;Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;)LTb/b$a;
+    invoke-virtual {v0, p1, p2}, LTb/b;->a(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;)LTb/b$a;
 
     move-result-object p1
 
@@ -98,11 +98,11 @@
 
     iget-object v0, p0, LJAVARuntime/CompoundVertex;->instance:LTb/b;
 
-    invoke-virtual {v0}, LTb/b;->b()Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-virtual {v0}, LTb/b;->b()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object v0
 

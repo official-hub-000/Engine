@@ -47,7 +47,7 @@
 
     iget-object v0, p0, Lc6/b$a;->b:Lc6/b;
 
-    invoke-static {v0}, Lc6/b;->m1(Lc6/b;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, Lc6/b;->m1(Lc6/b;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
@@ -55,17 +55,17 @@
 
     iget-object v0, p0, Lc6/b$a;->b:Lc6/b;
 
-    invoke-static {v0}, Lc6/b;->m1(Lc6/b;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0}, Lc6/b;->m1(Lc6/b;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->s0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Areas/PanelArea;->s0()V
 
     iget-object v0, p0, Lc6/b$a;->b:Lc6/b;
 
     const/4 v1, 0x0
 
-    invoke-static {v0, v1}, Lc6/b;->n1(Lc6/b;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {v0, v1}, Lc6/b;->n1(Lc6/b;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     :cond_0
     return-void

@@ -290,7 +290,7 @@
 
     if-ge v4, v5, :cond_1
 
-    invoke-virtual {v3, v4}, Ldc/a;->m(I)Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v3, v4}, Ldc/a;->m(I)Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v5
 
@@ -316,7 +316,7 @@
 
     if-eqz v4, :cond_2
 
-    invoke-virtual {v3}, Ldc/a;->n()Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    invoke-virtual {v3}, Ldc/a;->n()Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     move-result-object v4
 
@@ -326,7 +326,7 @@
 
     if-nez v4, :cond_2
 
-    invoke-virtual {v3}, Ldc/a;->n()Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    invoke-virtual {v3}, Ldc/a;->n()Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     move-result-object v3
 
@@ -391,7 +391,7 @@
 
     if-ge v4, v5, :cond_1
 
-    invoke-virtual {v3, v4}, Ldc/a;->m(I)Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v3, v4}, Ldc/a;->m(I)Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v5
 
@@ -411,7 +411,7 @@
 
     if-eqz v4, :cond_2
 
-    invoke-virtual {v3}, Ldc/a;->n()Lcom/engine/Engines/Engine/Texture/DepthTexture;
+    invoke-virtual {v3}, Ldc/a;->n()Lcom/itsmagic/engine/Engines/Engine/Texture/DepthTexture;
 
     move-result-object v3
 

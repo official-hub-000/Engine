@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LC5/b$o$a;->set(Lcom/engine/Engines/Utils/Variable;)V
+    value = LC5/b$o$a;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

@@ -4,13 +4,13 @@
 
 
 # instance fields
-.field public final d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public final d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-.field public final e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+.field public final e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;IF)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;IF)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -28,22 +28,22 @@
     .end annotation
 
     .line 1
-    invoke-static {p1}, LFi/j;->c(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)[F
+    invoke-static {p1}, LFi/j;->c(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)[F
 
     move-result-object v0
 
     invoke-direct {p0, p3, p4, v0}, LFi/a;-><init>(IF[F)V
 
     .line 2
-    iput-object p1, p0, LFi/g;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p1, p0, LFi/g;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     .line 3
-    iput-object p2, p0, LFi/g;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object p2, p0, LFi/g;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;[FIF)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;[FIF)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -66,10 +66,10 @@
     invoke-direct {p0, p4, p5, p3}, LFi/a;-><init>(IF[F)V
 
     .line 5
-    iput-object p1, p0, LFi/g;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p1, p0, LFi/g;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     .line 6
-    iput-object p2, p0, LFi/g;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object p2, p0, LFi/g;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     return-void
 .end method
@@ -89,9 +89,9 @@
         }
     .end annotation
 
-    iget-object v1, p0, LFi/g;->d:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, p0, LFi/g;->d:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    iget-object v2, p0, LFi/g;->e:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v2, p0, LFi/g;->e:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
     iget v3, p0, LFi/a;->a:I
 
@@ -113,7 +113,7 @@
 
     move-object v5, p2
 
-    invoke-static/range {v0 .. v5}, LHi/B;->A(LHi/h;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/engine/Engines/Native/Base/NativeIntBuffer;IILHi/N;)V
+    invoke-static/range {v0 .. v5}, LHi/B;->A(LHi/h;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;IILHi/N;)V
 
     return-void
 .end method

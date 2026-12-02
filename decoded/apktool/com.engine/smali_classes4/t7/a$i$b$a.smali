@@ -59,7 +59,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/x;->c()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->c()V
 
     new-instance v0, Lt7/a$i$b$a$a;
 
@@ -67,7 +67,7 @@
 
     const/4 v1, 0x1
 
-    invoke-static {p1, v1, v0}, Lcom/engine/Engines/Engine/World/a;->K(Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {p1, v1, v0}, Lcom/itsmagic/engine/Engines/Engine/World/a;->K(Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
 
     return-void
 .end method

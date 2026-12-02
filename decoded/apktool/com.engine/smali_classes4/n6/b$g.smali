@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Ln6/b;->Z(Z)Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Database;
+    value = Ln6/b;->Z(Z)Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Database;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Predicate<",
-        "Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;",
+        "Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;",
         ">;"
     }
 .end annotation
@@ -37,7 +37,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
+.method public a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -48,7 +48,7 @@
         }
     .end annotation
 
-    iget p1, p1, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->appMajorVersion:I
+    iget p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;->appMajorVersion:I
 
     const/4 v0, 0x2
 
@@ -76,9 +76,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    invoke-virtual {p0, p1}, Ln6/b$g;->a(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
+    invoke-virtual {p0, p1}, Ln6/b$g;->a(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)Z
 
     move-result p1
 

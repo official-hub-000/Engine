@@ -73,7 +73,7 @@
 
     iget-object v1, p0, LQ5/j$S;->b:Landroid/content/Context;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -93,7 +93,7 @@
 
     move-result-object p1
 
-    invoke-static {p1}, Lcom/engine/Core/Components/ProjectController/a;->g0(Ljava/lang/String;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->g0(Ljava/lang/String;)V
 
     return-void
 .end method

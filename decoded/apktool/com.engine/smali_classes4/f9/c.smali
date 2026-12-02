@@ -28,7 +28,7 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.method public a()Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
     .locals 1
 
     const/4 v0, 0x0

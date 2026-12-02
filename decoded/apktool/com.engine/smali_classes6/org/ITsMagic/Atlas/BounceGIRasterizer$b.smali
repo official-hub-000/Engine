@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->values()[Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->values()[Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$b;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->SHORT:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->SHORT:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$b;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->BALANCED:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->BALANCED:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$b;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->LONG:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;->LONG:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$r;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

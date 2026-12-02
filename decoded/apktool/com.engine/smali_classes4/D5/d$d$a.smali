@@ -57,11 +57,11 @@
 
     iget-object v0, v0, LD5/d$d;->a:LD5/d;
 
-    invoke-static {v0}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v0}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v0
 
-    iput p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushIntensity:F
+    iput p1, v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushIntensity:F
 
     return-void
 .end method

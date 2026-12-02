@@ -29,11 +29,11 @@
 
 .field public static final H:I = 0x8
 
-.field public static final I:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static final I:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public static final J:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static final J:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public static final K:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public static final K:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public static final x:F = 5000.0f
 
@@ -107,11 +107,11 @@
 
 .field public r:LGb/p;
 
-.field public s:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public s:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public t:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public t:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public u:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public u:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public v:LE5/c;
 
@@ -122,53 +122,53 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_BUTTONS_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_BUTTONS_COLOR:LKc/b;
 
     sput-object v0, LE5/d;->y:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_PRESSED_BUTTONS_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_PRESSED_BUTTONS_COLOR:LKc/b;
 
     sput-object v0, LE5/d;->z:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_BUTTONS_TEXT_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_BUTTONS_TEXT_COLOR:LKc/b;
 
     sput-object v0, LE5/d;->A:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_BUTTONS_OUTLINE_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_BUTTONS_OUTLINE_COLOR:LKc/b;
 
     sput-object v0, LE5/d;->B:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_PRESSED_BUTTONS_OUTLINE_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_PRESSED_BUTTONS_OUTLINE_COLOR:LKc/b;
 
     sput-object v0, LE5/d;->C:LKc/b;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_BACKGROUND_COLOR:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->UI_EDITOR_BACKGROUND_COLOR:LKc/b;
 
     sput-object v0, LE5/d;->D:LKc/b;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v2, 0xff
 
-    invoke-direct {v1, v2, v2, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v1, v2, v2, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    sput-object v1, LE5/d;->I:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v1, LE5/d;->I:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    sput-object v1, LE5/d;->J:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v1, LE5/d;->J:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
-    invoke-direct {v1, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    sput-object v1, LE5/d;->K:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sput-object v1, LE5/d;->K:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -257,10 +257,10 @@
     return-object p1
 .end method
 
-.method public static synthetic J(LE5/d;)Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+.method public static synthetic J(LE5/d;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
     .locals 0
 
-    invoke-virtual {p0}, LE5/d;->T()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-virtual {p0}, LE5/d;->T()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object p0
 
@@ -342,7 +342,7 @@
     return-void
 .end method
 
-.method public final K(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;ZLcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+.method public final K(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;ZLcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -363,7 +363,7 @@
 
     const/4 v1, 0x1
 
-    invoke-virtual {p1, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
+    invoke-virtual {p1, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
 
     move-result-object v0
 
@@ -383,25 +383,25 @@
 
     if-nez p2, :cond_0
 
-    new-instance p2, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {p2}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    invoke-virtual {p1, v0, p2}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p1, v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
+    iget-object p1, p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
 
-    iget-object p1, p1, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object p1, p1, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/engine/Engines/Engine/Vector/Vector2;)Lqa/d;
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lqa/d;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lqa/d;->t()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lqa/d;->t()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p2
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result p2
 
@@ -409,17 +409,17 @@
 
     float-to-int p2, p2
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferH()I
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferH()I
 
     move-result v0
 
     int-to-float v0, v0
 
-    invoke-virtual {p1}, Lqa/d;->t()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lqa/d;->t()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p1
 
@@ -427,9 +427,9 @@
 
     float-to-int p1, v0
 
-    iget-object p3, p3, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p3, p3, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p0, p3, p2, p1}, LE5/d;->a0(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;II)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, p3, p2, p1}, LE5/d;->a0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;II)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 
@@ -437,7 +437,7 @@
 
     new-instance p2, LE5/d$a;
 
-    invoke-direct {p2, p0, p1}, LE5/d$a;-><init>(LE5/d;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {p2, p0, p1}, LE5/d$a;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-static {p2}, Ld8/c;->h0(Ljava/lang/Runnable;)V
 
@@ -445,7 +445,7 @@
     return-void
 .end method
 
-.method public final L(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public final L(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .locals 12
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -456,13 +456,13 @@
         }
     .end annotation
 
-    const-class v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     const/4 v1, 0x0
 
@@ -471,30 +471,30 @@
     return v1
 
     :cond_0
-    sget-object v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-nez v2, :cond_1
 
     return v1
 
     :cond_1
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
 
     move-result-object v3
 
     invoke-virtual {v3}, Lma/b;->c()I
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
 
     move-result-object v0
 
@@ -510,7 +510,7 @@
 
     invoke-direct {v7, v3}, LJAVARuntime/Vector3;-><init>(F)V
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v3
 
@@ -522,7 +522,7 @@
 
     invoke-virtual {v7, v3}, LJAVARuntime/Vector3;->setX(F)V
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v3
 
@@ -550,7 +550,7 @@
 
     move v6, v11
 
-    invoke-virtual/range {v3 .. v10}, LE5/d;->R(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
+    invoke-virtual/range {v3 .. v10}, LE5/d;->R(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
 
     move-result v8
 
@@ -562,14 +562,14 @@
 
     move-object v9, v2
 
-    invoke-virtual/range {v3 .. v9}, LE5/d;->Q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;FIZLcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Z
+    invoke-virtual/range {v3 .. v9}, LE5/d;->Q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;FIZLcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Z
 
     move-result p1
 
     return p1
 .end method
 
-.method public final M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+.method public final M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -592,13 +592,13 @@
 
     new-instance v0, LJAVARuntime/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->f()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->f()I
 
     move-result v1
 
     neg-int v1, v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->g()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->g()I
 
     move-result p1
 
@@ -626,7 +626,7 @@
 
     invoke-virtual {v0, p3, p2, v1}, LJAVARuntime/Vector3;->subLocal(FFF)V
 
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v2
 
@@ -634,7 +634,7 @@
 
     const/4 v4, 0x1
 
-    invoke-virtual {v2, v3, v4}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
+    invoke-virtual {v2, v3, v4}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
 
     move-result-object v2
 
@@ -661,13 +661,13 @@
 
     new-instance p2, LJAVARuntime/GizmoObject;
 
-    sget-object p3, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CIRCLE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object p3, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CIRCLE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
-    invoke-static {p3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p3}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p3
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object p3
 
@@ -710,7 +710,7 @@
     return p4
 .end method
 
-.method public final N(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;FFZLcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public final N(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;FFZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .locals 14
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -735,15 +735,15 @@
 
     move-object/from16 v9, p5
 
-    sget-object v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
     move-object v10, v0
 
-    check-cast v10, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    check-cast v10, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     const/4 v0, 0x0
 
@@ -752,7 +752,7 @@
     return v0
 
     :cond_0
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     invoke-virtual {p0}, LE5/d;->W()F
 
@@ -770,7 +770,7 @@
 
     invoke-direct {v1, v2}, LJAVARuntime/Vector3;-><init>(F)V
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v2
 
@@ -782,7 +782,7 @@
 
     invoke-virtual {v1, v2}, LJAVARuntime/Vector3;->setX(F)V
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v2
 
@@ -794,25 +794,25 @@
 
     invoke-virtual {v1, v2}, LJAVARuntime/Vector3;->setY(F)V
 
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAnchor:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAnchor:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     const/4 v2, 0x1
 
     if-eqz v1, :cond_5
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftTarget()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftTarget()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
     if-eq v3, v9, :cond_2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightTarget()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightTarget()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
@@ -830,13 +830,13 @@
     move v3, v0
 
     :goto_1
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopTarget()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopTarget()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
     if-eq v4, v9, :cond_4
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomTarget()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomTarget()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
@@ -874,13 +874,13 @@
     :cond_6
     if-eqz v0, :cond_7
 
-    invoke-virtual {p0, v10}, LE5/d;->Z(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p0, v10}, LE5/d;->Z(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
     new-instance v6, LE5/d$b;
 
-    invoke-direct {v6, p0, v9, p1}, LE5/d$b;-><init>(LE5/d;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v6, p0, v9, p1}, LE5/d$b;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     move-object v0, p0
 
@@ -892,17 +892,17 @@
 
     move v5, v11
 
-    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
 
-    invoke-virtual {p0, v10}, LE5/d;->U(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p0, v10}, LE5/d;->U(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
     new-instance v6, LE5/d$c;
 
-    invoke-direct {v6, p0, v9, p1}, LE5/d$c;-><init>(LE5/d;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v6, p0, v9, p1}, LE5/d$c;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
 
     :cond_7
     iget-object v0, v7, LE5/d;->w:LE5/a;
@@ -918,13 +918,13 @@
     :cond_8
     if-eqz v12, :cond_9
 
-    invoke-virtual {p0, v10}, LE5/d;->X(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p0, v10}, LE5/d;->X(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
     new-instance v6, LE5/d$d;
 
-    invoke-direct {v6, p0, v9, p1}, LE5/d$d;-><init>(LE5/d;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v6, p0, v9, p1}, LE5/d$d;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     move-object v0, p0
 
@@ -936,23 +936,23 @@
 
     move v5, v11
 
-    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
 
-    invoke-virtual {p0, v10}, LE5/d;->Y(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p0, v10}, LE5/d;->Y(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
     new-instance v6, LE5/d$e;
 
-    invoke-direct {v6, p0, v9, p1}, LE5/d$e;-><init>(LE5/d;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v6, p0, v9, p1}, LE5/d$e;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
 
     :cond_9
     return p4
 .end method
 
-.method public final O(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public final O(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .locals 12
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -963,13 +963,13 @@
         }
     .end annotation
 
-    const-class v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     const/4 v1, 0x0
 
@@ -978,24 +978,24 @@
     return v1
 
     :cond_0
-    sget-object v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
     move-object v5, v2
 
-    check-cast v5, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    check-cast v5, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-nez v5, :cond_1
 
     return v1
 
     :cond_1
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
 
     move-result-object v2
 
@@ -1005,7 +1005,7 @@
 
     int-to-float v2, v2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
 
     move-result-object v0
 
@@ -1021,7 +1021,7 @@
 
     invoke-direct {v7, v3}, LJAVARuntime/Vector3;-><init>(F)V
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v3
 
@@ -1033,7 +1033,7 @@
 
     invoke-virtual {v7, v3}, LJAVARuntime/Vector3;->setX(F)V
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v3
 
@@ -1057,36 +1057,36 @@
 
     move-object v4, p1
 
-    invoke-virtual/range {v3 .. v10}, LE5/d;->R(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
+    invoke-virtual/range {v3 .. v10}, LE5/d;->R(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
 
     move-result v3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V0()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V0()Z
 
     move-result v4
 
     if-eqz v4, :cond_4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->O0()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
     move v10, v3
 
     :goto_0
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v3
 
     if-ge v1, v3, :cond_3
 
-    invoke-virtual {v4, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {v4, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v7
 
     if-eq v7, p1, :cond_2
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->isEnabled()Z
 
     move-result v3
 
@@ -1100,7 +1100,7 @@
 
     move-object v11, p1
 
-    invoke-virtual/range {v6 .. v11}, LE5/d;->N(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;FFZLcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-virtual/range {v6 .. v11}, LE5/d;->N(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;FFZLcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v10
 
@@ -1141,21 +1141,21 @@
 
     new-instance v0, LJAVARuntime/Vector3;
 
-    invoke-virtual {p1}, Lla/j;->c()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p1}, Lla/j;->c()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->f()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->f()I
 
     move-result v1
 
     neg-int v1, v1
 
-    invoke-virtual {p1}, Lla/j;->c()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p1}, Lla/j;->c()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->g()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->g()I
 
     move-result p1
 
@@ -1183,7 +1183,7 @@
 
     invoke-virtual {v0, p3, p2, v1}, LJAVARuntime/Vector3;->subLocal(FFF)V
 
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v2
 
@@ -1191,7 +1191,7 @@
 
     const/4 v4, 0x1
 
-    invoke-virtual {v2, v3, v4}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
+    invoke-virtual {v2, v3, v4}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
 
     move-result-object v2
 
@@ -1218,13 +1218,13 @@
 
     new-instance p2, LJAVARuntime/GizmoObject;
 
-    sget-object p3, Lcom/engine/Engines/Engine/Vertex/Vertex$v;->CIRCLE:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    sget-object p3, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;->CIRCLE:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
-    invoke-static {p3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    invoke-static {p3}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->I1(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     move-result-object p3
 
-    invoke-virtual {p3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
+    invoke-virtual {p3}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->C2()LJAVARuntime/Vertex;
 
     move-result-object p3
 
@@ -1268,7 +1268,7 @@
     return p4
 .end method
 
-.method public final Q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;FIZLcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Z
+.method public final Q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;FIZLcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Z
     .locals 15
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1303,17 +1303,17 @@
 
     float-to-int v9, v0
 
-    sget-object v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAnchor:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAnchor:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
     move-object/from16 v1, p1
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
     move-object v10, v0
 
-    check-cast v10, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+    check-cast v10, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
 
     const/4 v0, 0x0
 
@@ -1321,7 +1321,7 @@
 
     move-object/from16 v1, p2
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraZoom:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraZoom:F
 
     const v2, 0x3a83126f    # 0.001f
 
@@ -1343,13 +1343,13 @@
     move v2, v0
 
     :goto_0
-    invoke-virtual {v10, v1, v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->drawGizmos(FZ)V
+    invoke-virtual {v10, v1, v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->drawGizmos(FZ)V
 
     iget-object v1, v7, LE5/d;->v:LE5/c;
 
     if-ne v1, v3, :cond_5
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopAnchorPoints()Lla/j;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopAnchorPoints()Lla/j;
 
     move-result-object v1
 
@@ -1363,7 +1363,7 @@
     move v11, v0
 
     :goto_1
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftAnchorPoints()Lla/j;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftAnchorPoints()Lla/j;
 
     move-result-object v1
 
@@ -1377,7 +1377,7 @@
     move v12, v0
 
     :goto_2
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightAnchorPoints()Lla/j;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightAnchorPoints()Lla/j;
 
     move-result-object v1
 
@@ -1391,7 +1391,7 @@
     move v13, v0
 
     :goto_3
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomAnchorPoints()Lla/j;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomAnchorPoints()Lla/j;
 
     move-result-object v1
 
@@ -1405,13 +1405,13 @@
     move v14, v0
 
     :goto_4
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopAnchorPoints()Lla/j;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getTopAnchorPoints()Lla/j;
 
     move-result-object v1
 
     new-instance v6, LE5/d$f;
 
-    invoke-direct {v6, p0, v10}, LE5/d$f;-><init>(LE5/d;Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
+    invoke-direct {v6, p0, v10}, LE5/d$f;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
 
     move-object v0, p0
 
@@ -1427,37 +1427,37 @@
 
     move-result v4
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomAnchorPoints()Lla/j;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getBottomAnchorPoints()Lla/j;
 
     move-result-object v1
 
     new-instance v6, LE5/d$g;
 
-    invoke-direct {v6, p0, v10}, LE5/d$g;-><init>(LE5/d;Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
+    invoke-direct {v6, p0, v10}, LE5/d$g;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
 
     invoke-virtual/range {v0 .. v6}, LE5/d;->P(Lla/j;FIZILjava/lang/Runnable;)Z
 
     move-result v4
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightAnchorPoints()Lla/j;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getRightAnchorPoints()Lla/j;
 
     move-result-object v1
 
     new-instance v6, LE5/d$h;
 
-    invoke-direct {v6, p0, v10}, LE5/d$h;-><init>(LE5/d;Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
+    invoke-direct {v6, p0, v10}, LE5/d$h;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
 
     invoke-virtual/range {v0 .. v6}, LE5/d;->P(Lla/j;FIZILjava/lang/Runnable;)Z
 
     move-result v4
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftAnchorPoints()Lla/j;
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->getLeftAnchorPoints()Lla/j;
 
     move-result-object v1
 
     new-instance v6, LE5/d$i;
 
-    invoke-direct {v6, p0, v10}, LE5/d$i;-><init>(LE5/d;Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
+    invoke-direct {v6, p0, v10}, LE5/d$i;-><init>(LE5/d;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;)V
 
     invoke-virtual/range {v0 .. v6}, LE5/d;->P(Lla/j;FIZILjava/lang/Runnable;)Z
 
@@ -1487,7 +1487,7 @@
 
     if-nez v0, :cond_6
 
-    invoke-virtual {p0, v8}, LE5/d;->Z(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p0, v8}, LE5/d;->Z(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
@@ -1505,12 +1505,12 @@
 
     move v5, v9
 
-    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
 
     :cond_6
     if-nez v12, :cond_7
 
-    invoke-virtual {p0, v8}, LE5/d;->X(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p0, v8}, LE5/d;->X(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
@@ -1528,12 +1528,12 @@
 
     move v5, v9
 
-    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
 
     :cond_7
     if-nez v13, :cond_8
 
-    invoke-virtual {p0, v8}, LE5/d;->Y(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p0, v8}, LE5/d;->Y(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
@@ -1551,12 +1551,12 @@
 
     move v5, v9
 
-    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
 
     :cond_8
     if-nez v14, :cond_9
 
-    invoke-virtual {p0, v8}, LE5/d;->U(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    invoke-virtual {p0, v8}, LE5/d;->U(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
     move-result-object v1
 
@@ -1574,13 +1574,13 @@
 
     move v5, v9
 
-    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
+    invoke-virtual/range {v0 .. v6}, LE5/d;->M(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;FIZILjava/lang/Runnable;)Z
 
     :cond_9
     return v10
 .end method
 
-.method public final R(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
+.method public final R(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
     .locals 19
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1606,8 +1606,8 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
-            "Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            "Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;",
             "I",
             "LJAVARuntime/Vector3;",
             "Z",
@@ -1625,13 +1625,13 @@
 
     move-object/from16 v2, p2
 
-    const-class v3, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {v1, v3}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v1, v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     const/4 v4, 0x0
 
@@ -1640,13 +1640,13 @@
     return v4
 
     :cond_0
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
 
     move-result-object v5
 
     invoke-virtual {v5}, Lma/b;->c()I
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
 
     move-result-object v3
 
@@ -1656,7 +1656,7 @@
 
     int-to-float v3, v3
 
-    invoke-virtual/range {p0 .. p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual/range {p0 .. p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v5
 
@@ -1692,7 +1692,7 @@
 
     invoke-direct {v9}, LJAVARuntime/Vector3;-><init>()V
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v10
 
@@ -1706,7 +1706,7 @@
 
     invoke-virtual {v9, v10}, LJAVARuntime/Vector3;->setX(F)V
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v10
 
@@ -1749,7 +1749,7 @@
     goto :goto_0
 
     :cond_1
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v10
 
@@ -1759,7 +1759,7 @@
 
     add-int/2addr v10, v7
 
-    invoke-virtual/range {p2 .. p2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual/range {p2 .. p2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v7
 
@@ -1855,13 +1855,13 @@
     :goto_1
     sget-object v12, LJAVARuntime/GUIUtils$TouchFilter;->Down:LJAVARuntime/GUIUtils$TouchFilter;
 
-    invoke-virtual {v5, v12, v10}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
+    invoke-virtual {v5, v12, v10}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
 
     move-result-object v12
 
     sget-object v13, LJAVARuntime/GUIUtils$TouchFilter;->Up:LJAVARuntime/GUIUtils$TouchFilter;
 
-    invoke-virtual {v5, v13, v10}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
+    invoke-virtual {v5, v13, v10}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->y(LJAVARuntime/GUIUtils$TouchFilter;Z)LCc/h;
 
     move-result-object v5
 
@@ -1924,7 +1924,7 @@
 
     iget-object v3, v4, LE5/b;->c:LCc/h;
 
-    invoke-virtual {v4, v1, v2, v3}, LE5/b;->c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;LCc/h;)V
+    invoke-virtual {v4, v1, v2, v3}, LE5/b;->c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;LCc/h;)V
 
     const/4 v3, 0x0
 
@@ -1943,7 +1943,7 @@
 
     iget-object v3, v4, LE5/b;->c:LCc/h;
 
-    invoke-virtual {v3}, LCc/h;->i()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v3}, LCc/h;->i()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v3
 
@@ -1951,7 +1951,7 @@
 
     iget-object v6, v4, LE5/b;->c:LCc/h;
 
-    invoke-virtual {v4, v1, v2, v3, v6}, LE5/b;->b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;Lcom/engine/Engines/Engine/Vector/Vector2;LCc/h;)V
+    invoke-virtual {v4, v1, v2, v3, v6}, LE5/b;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;LCc/h;)V
 
     goto :goto_3
 
@@ -1979,7 +1979,7 @@
 
     iput-object v12, v4, LE5/b;->c:LCc/h;
 
-    invoke-virtual {v4, v1, v2, v12}, LE5/b;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;LCc/h;)V
+    invoke-virtual {v4, v1, v2, v12}, LE5/b;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;LCc/h;)V
 
     :cond_6
     invoke-virtual {v9}, LJAVARuntime/Vector3;->copy()LJAVARuntime/Vector3;
@@ -1996,7 +1996,7 @@
 
     new-instance v3, LE5/d$o;
 
-    invoke-direct {v3, v0, v4, v1, v2}, LE5/d$o;-><init>(LE5/d;LE5/b;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
+    invoke-direct {v3, v0, v4, v1, v2}, LE5/d$o;-><init>(LE5/d;LE5/b;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)V
 
     invoke-static {v3}, Ld8/c;->h0(Ljava/lang/Runnable;)V
 
@@ -2048,9 +2048,9 @@
 
     move-result-object v3
 
-    iget-object v5, v0, LE5/d;->t:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v5, v0, LE5/d;->t:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v5
 
@@ -2071,9 +2071,9 @@
 
     move-result-object v3
 
-    iget-object v5, v0, LE5/d;->s:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v5, v0, LE5/d;->s:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v5
 
@@ -2128,9 +2128,9 @@
 
     move-result-object v1
 
-    iget-object v4, v0, LE5/d;->u:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v4, v0, LE5/d;->u:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v4
 
@@ -2160,7 +2160,7 @@
     return v13
 .end method
 
-.method public final S(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public final S(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .locals 13
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2171,13 +2171,13 @@
         }
     .end annotation
 
-    const-class v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     const/4 v1, 0x0
 
@@ -2186,30 +2186,30 @@
     return v1
 
     :cond_0
-    sget-object v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-nez v2, :cond_1
 
     return v1
 
     :cond_1
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
 
     move-result-object v3
 
     invoke-virtual {v3}, Lma/b;->c()I
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getControllerScreenRect()Lma/b;
 
     move-result-object v0
 
@@ -2225,7 +2225,7 @@
 
     invoke-direct {v11, v3}, LJAVARuntime/Vector3;-><init>(F)V
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v3
 
@@ -2237,7 +2237,7 @@
 
     invoke-virtual {v11, v3}, LJAVARuntime/Vector3;->setX(F)V
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v3
 
@@ -2267,7 +2267,7 @@
 
     move-object v7, v11
 
-    invoke-virtual/range {v3 .. v10}, LE5/d;->R(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
+    invoke-virtual/range {v3 .. v10}, LE5/d;->R(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
 
     move-result v8
 
@@ -2275,7 +2275,7 @@
 
     sget-object v10, LE5/d$E;->BottomCenter:LE5/d$E;
 
-    invoke-virtual/range {v3 .. v10}, LE5/d;->R(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
+    invoke-virtual/range {v3 .. v10}, LE5/d;->R(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;ILJAVARuntime/Vector3;ZLjava/util/List;LE5/d$E;)Z
 
     move-result v8
 
@@ -2287,18 +2287,18 @@
 
     move-object v9, v2
 
-    invoke-virtual/range {v3 .. v9}, LE5/d;->Q(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;FIZLcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Z
+    invoke-virtual/range {v3 .. v9}, LE5/d;->Q(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;FIZLcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Z
 
     move-result p1
 
     return p1
 .end method
 
-.method public final T()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+.method public final T()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
     .locals 4
 
     :try_start_0
-    const-class v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     invoke-static {v0}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -2317,11 +2317,11 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v3
     :try_end_0
@@ -2350,7 +2350,7 @@
     return-object v0
 .end method
 
-.method public final U(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+.method public final U(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2361,11 +2361,11 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;-><init>()V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v1
 
@@ -2375,7 +2375,7 @@
 
     int-to-float v1, v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v2
 
@@ -2393,9 +2393,9 @@
 
     float-to-int v1, v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->j(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->j(I)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v1
 
@@ -2403,7 +2403,7 @@
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object p1
 
@@ -2413,7 +2413,7 @@
 
     add-int/2addr v1, p1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
 
     return-object v0
 .end method
@@ -2435,15 +2435,15 @@
 
     move-result v0
 
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v1
 
-    iget-object v1, v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
+    iget-object v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
 
-    iget-object v1, v1, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object v1, v1, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectHeight()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getScaledRectHeight()F
 
     move-result v1
 
@@ -2453,11 +2453,11 @@
 
     mul-float/2addr v0, v2
 
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraZoom:F
+    iget v1, v1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraZoom:F
 
     mul-float/2addr v0, v1
 
@@ -2468,7 +2468,7 @@
     return v0
 .end method
 
-.method public final X(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+.method public final X(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2479,11 +2479,11 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;-><init>()V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v1
 
@@ -2491,9 +2491,9 @@
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->j(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->j(I)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v1
 
@@ -2503,7 +2503,7 @@
 
     int-to-float v1, v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object p1
 
@@ -2521,12 +2521,12 @@
 
     float-to-int p1, v1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
 
     return-object v0
 .end method
 
-.method public final Y(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+.method public final Y(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2537,11 +2537,11 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;-><init>()V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v1
 
@@ -2549,7 +2549,7 @@
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v2
 
@@ -2559,9 +2559,9 @@
 
     add-int/2addr v1, v2
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->j(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->j(I)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v1
 
@@ -2571,7 +2571,7 @@
 
     int-to-float v1, v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object p1
 
@@ -2589,12 +2589,12 @@
 
     float-to-int p1, v1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
 
     return-object v0
 .end method
 
-.method public final Z(Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+.method public final Z(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2605,11 +2605,11 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;-><init>()V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v1
 
@@ -2619,7 +2619,7 @@
 
     int-to-float v1, v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v2
 
@@ -2637,9 +2637,9 @@
 
     float-to-int v1, v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->j(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->j(I)V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object p1
 
@@ -2647,12 +2647,12 @@
 
     move-result p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->k(I)V
 
     return-object v0
 .end method
 
-.method public a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+.method public a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2665,13 +2665,13 @@
 
     if-eqz p1, :cond_0
 
-    sget-object v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIController:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIController:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->p0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->p0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     if-eqz p1, :cond_0
 
@@ -2689,7 +2689,7 @@
     return p1
 .end method
 
-.method public a0(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;II)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public a0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;II)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2704,7 +2704,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->N()I
 
     move-result v0
 
@@ -2713,11 +2713,11 @@
     :goto_0
     if-ltz v0, :cond_1
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->M(I)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
-    invoke-virtual {p0, v1, p2, p3}, LE5/d;->a0(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;II)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-virtual {p0, v1, p2, p3}, LE5/d;->a0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;II)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v1
 
@@ -2731,23 +2731,23 @@
     goto :goto_0
 
     :cond_1
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->o1()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->o1()Z
 
     move-result v0
 
     if-eqz v0, :cond_2
 
-    sget-object v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIRect:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
 
     move-result-object v0
 
@@ -2802,51 +2802,51 @@
 
     iput-object v0, p0, LE5/d;->v:LE5/c;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     sget-object v1, LE5/d;->y:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    iput-object v0, p0, LE5/d;->s:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LE5/d;->s:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     sget-object v1, LE5/d;->z:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    iput-object v0, p0, LE5/d;->t:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LE5/d;->t:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    iput-object v0, p0, LE5/d;->u:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LE5/d;->u:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    sget-object v0, LE5/d;->K:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LE5/d;->K:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     sget-object v1, LE5/d;->D:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/4 v0, 0x0
 
@@ -2886,7 +2886,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v0
 
@@ -2904,25 +2904,25 @@
 
     if-eqz v1, :cond_0
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector2;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;-><init>()V
 
-    invoke-virtual {v0, p1, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/engine/Engines/Engine/Vector/Vector2;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0, p1, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->a0(LCc/h;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget-object p1, v0, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
+    iget-object p1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
 
-    iget-object p1, p1, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object p1, p1, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/engine/Engines/Engine/Vector/Vector2;)Lqa/d;
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->screenPointToWorldRay(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)Lqa/d;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lqa/d;->t()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lqa/d;->t()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
@@ -2930,11 +2930,11 @@
 
     float-to-int v0, v0
 
-    invoke-virtual {p1}, Lqa/d;->t()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1}, Lqa/d;->t()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result p1
 
@@ -2981,21 +2981,21 @@
 
     invoke-direct {p0}, LE5/d;->c0()V
 
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v0
 
     const/4 v1, 0x0
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraPitch:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraPitch:F
 
-    iput v1, v0, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraYaw:F
+    iput v1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraYaw:F
 
-    iget-object v1, v0, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->selectedPosition:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->selectedPosition:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const v2, 0x459c1800    # 4995.0f
 
-    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     iget-boolean v1, p0, LE5/d;->n:Z
 
@@ -3018,29 +3018,29 @@
 
     iget-object v3, v1, Lq8/a;->a:Lq8/b;
 
-    iget-object v3, v3, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v3, v3, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    const-class v4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class v4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     if-eqz v3, :cond_5
 
     iput-boolean v2, p0, LE5/d;->n:Z
 
-    invoke-virtual {v3, v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v3, v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->q0(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     const/4 v5, 0x1
 
     if-eqz v3, :cond_1
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getResolutionMode()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getResolutionMode()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;
 
     move-result-object v3
 
-    sget-object v6, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;->FixedResolution:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController$r;
+    sget-object v6, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;->FixedResolution:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController$r;
 
     if-ne v3, v6, :cond_1
 
@@ -3072,9 +3072,9 @@
     :cond_2
     iget-object v1, v1, Lq8/a;->a:Lq8/b;
 
-    iget-object v1, v1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p0, v1}, LE5/d;->O(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-virtual {p0, v1}, LE5/d;->O(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -3083,9 +3083,9 @@
     :cond_3
     iget-object v1, v1, Lq8/a;->a:Lq8/b;
 
-    iget-object v1, v1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p0, v1}, LE5/d;->L(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-virtual {p0, v1}, LE5/d;->L(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -3094,9 +3094,9 @@
     :cond_4
     iget-object v1, v1, Lq8/a;->a:Lq8/b;
 
-    iget-object v1, v1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, v1, Lq8/b;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p0, v1}, LE5/d;->S(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-virtual {p0, v1}, LE5/d;->S(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v1
 
@@ -3125,21 +3125,21 @@
 
     move-result-object v4
 
-    check-cast v4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     if-eqz v4, :cond_7
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v5
 
     if-eqz v5, :cond_7
 
-    invoke-virtual {p0}, Lz5/d;->h()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
+    invoke-virtual {p0}, Lz5/d;->h()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;
 
     move-result-object v5
 
-    invoke-virtual {v5}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->v0()Z
 
     move-result v5
 
@@ -3149,11 +3149,11 @@
 
     iget v6, v5, LE5/d$D;->b:I
 
-    iput v6, v4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->V:I
+    iput v6, v4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->V:I
 
     iget v5, v5, LE5/d$D;->c:I
 
-    iput v5, v4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->W:I
+    iput v5, v4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->W:I
 
     goto :goto_3
 
@@ -3165,14 +3165,14 @@
     :cond_6
     const/4 v5, -0x1
 
-    iput v5, v4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->V:I
+    iput v5, v4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->V:I
 
-    iput v5, v4, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->W:I
+    iput v5, v4, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->W:I
 
     :goto_3
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->updateOnEditor()V
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->updateOnEditor()V
 
-    invoke-virtual {p0, v0, v1, v4}, LE5/d;->K(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;ZLcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    invoke-virtual {p0, v0, v1, v4}, LE5/d;->K(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;ZLcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3188,10 +3188,10 @@
     return-void
 .end method
 
-.method public g()Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
+.method public g()Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
     .locals 1
 
-    sget-object v0, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;->S:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker;->S:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Axis/MousePicker/MousePicker$i;
 
     return-object v0
 .end method
@@ -3209,7 +3209,7 @@
 
     sget-object v0, LE5/d;->B:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -3221,7 +3221,7 @@
 
     sget-object v0, LE5/d;->C:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -3233,7 +3233,7 @@
 
     sget-object v0, LE5/d;->A:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
@@ -3245,14 +3245,14 @@
 
     sget-object v0, LE5/d;->y:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
     return v0
 .end method
 
-.method public o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3274,12 +3274,12 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lz5/d;->o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-super {p0, p1, p2, p3}, Lz5/d;->o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     new-instance p3, Lc8/k;
 
@@ -3362,7 +3362,7 @@
     return-void
 .end method
 
-.method public r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 11
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3384,12 +3384,12 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
-    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-super {p0, p1, p2, p3}, Lz5/d;->r(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     new-instance p3, Lc8/k;
 
@@ -3439,17 +3439,17 @@
 
     move-result-object p3
 
-    new-instance v6, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    sget-object v7, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v7}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v8
 
-    invoke-direct {v6, v8}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v6, v8}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    invoke-virtual {p3, v6}, Lc8/c;->c0(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+    invoke-virtual {p3, v6}, Lc8/c;->c0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
 
     move-result-object p3
 
@@ -3513,15 +3513,15 @@
 
     move-result-object p3
 
-    new-instance v6, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v7}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v10
 
-    invoke-direct {v6, v10}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v6, v10}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    invoke-virtual {p3, v6}, Lc8/c;->c0(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+    invoke-virtual {p3, v6}, Lc8/c;->c0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
 
     move-result-object p3
 
@@ -3581,15 +3581,15 @@
 
     move-result-object p3
 
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v7}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v6
 
-    invoke-direct {v2, v6}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v2, v6}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    invoke-virtual {p3, v2}, Lc8/c;->c0(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
+    invoke-virtual {p3, v2}, Lc8/c;->c0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/c;
 
     move-result-object p3
 
@@ -3653,15 +3653,15 @@
 
     move-result-object p3
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v7}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v7}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v2
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    invoke-virtual {p3, v1}, Lc8/e;->b0(Lcom/engine/Engines/Engine/Color/ColorINT;)Lc8/e;
+    invoke-virtual {p3, v1}, Lc8/e;->b0(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lc8/e;
 
     move-result-object p3
 
@@ -3696,7 +3696,7 @@
     return-void
 .end method
 
-.method public s(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public s(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3710,7 +3710,7 @@
     .end annotation
 
     :try_start_0
-    const-class p1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    const-class p1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     invoke-static {p1}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -3729,11 +3729,11 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v2
 
@@ -3741,9 +3741,9 @@
 
     const/4 v2, -0x1
 
-    iput v2, v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->V:I
+    iput v2, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->V:I
 
-    iput v2, v1, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->W:I
+    iput v2, v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->W:I
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -3764,13 +3764,13 @@
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
 
     :cond_1
-    iget-object p1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
+    iget-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
 
-    iget-object p1, p1, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object p1, p1, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
-    sget-object p2, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Perspective:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
+    sget-object p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Perspective:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setProjection(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setProjection(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;)V
 
     invoke-virtual {p0}, LE5/d;->b0()V
 
@@ -3783,7 +3783,7 @@
     return-void
 .end method
 
-.method public u(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public u(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -3796,43 +3796,43 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Disable:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;->Disable:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;
 
     const/4 v0, 0x1
 
-    invoke-virtual {p2, p1, v0, v0}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->P1(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;ZZ)V
+    invoke-virtual {p2, p1, v0, v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->P1(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView$j;ZZ)V
 
-    iget-object p1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
+    iget-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->Z:LH5/d;
 
-    iget-object p1, p1, LH5/d;->a:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
+    iget-object p1, p1, LH5/d;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;
 
-    sget-object v1, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Orthographic:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;->Orthographic:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setProjection(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->setProjection(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera$G;)V
 
     const/4 p1, 0x0
 
-    iput p1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraPitch:F
+    iput p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraPitch:F
 
-    iput p1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraYaw:F
+    iput p1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraYaw:F
 
-    invoke-virtual {p0}, LE5/d;->T()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-virtual {p0}, LE5/d;->T()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferW()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferW()I
 
     move-result v1
 
     int-to-float v1, v1
 
-    iput v1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraZoom:F
+    iput v1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->cameraZoom:F
 
-    iget-object v1, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->selectedPosition:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->selectedPosition:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferW()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferW()I
 
     move-result v2
 
@@ -3844,7 +3844,7 @@
 
     div-float/2addr v2, v3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferH()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getFrameBufferH()I
 
     move-result p1
 
@@ -3854,7 +3854,7 @@
 
     const v3, 0x459c1800    # 4995.0f
 
-    invoke-virtual {v1, v2, p1, v3}, Lcom/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v1, v2, p1, v3}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->T1(FFF)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     :cond_0
     iget-object p1, p0, LE5/d;->g:Ljava/util/List;
@@ -3881,7 +3881,7 @@
 
     move-result-object v5
 
-    invoke-direct {v4, p0, v1, v5, p2}, LE5/d$v;-><init>(LE5/d;ILGb/p;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v4, p0, v1, v5, p2}, LE5/d$v;-><init>(LE5/d;ILGb/p;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     invoke-interface {p1, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
@@ -4047,75 +4047,75 @@
 .method public v()V
     .locals 2
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     sget-object v1, LE5/d;->y:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    iput-object v0, p0, LE5/d;->s:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LE5/d;->s:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     sget-object v1, LE5/d;->z:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    iput-object v0, p0, LE5/d;->t:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LE5/d;->t:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    iput-object v0, p0, LE5/d;->u:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, LE5/d;->u:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    sget-object v0, LE5/d;->K:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LE5/d;->K:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     sget-object v1, LE5/d;->D:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->V(I)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
 
-.method public w()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    sget-object v0, LE5/d;->I:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LE5/d;->I:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object v0
 .end method
 
-.method public x()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public x()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    sget-object v0, LE5/d;->J:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LE5/d;->J:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object v0
 .end method
 
-.method public y()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public y()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    sget-object v0, LE5/d;->K:Lcom/engine/Engines/Engine/Color/ColorINT;
+    sget-object v0, LE5/d;->K:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object v0
 .end method

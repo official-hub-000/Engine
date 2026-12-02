@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lfc/d;->e(Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/lang/String;)V
+    value = Lfc/d;->e(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/lang/String;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -34,11 +34,11 @@
 
 .field public final synthetic c:Ljava/util/List;
 
-.field public final synthetic d:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+.field public final synthetic d:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
 
 # direct methods
-.method public constructor <init>(Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;)V
+.method public constructor <init>(Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -67,7 +67,7 @@
 
     iput-object p3, p0, Lfc/d$a;->c:Ljava/util/List;
 
-    iput-object p4, p0, Lfc/d$a;->d:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iput-object p4, p0, Lfc/d$a;->d:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -140,9 +140,9 @@
 
     iput-object p2, v0, Lfc/b;->b:Ljava/lang/String;
 
-    iget-object p2, p0, Lfc/d$a;->d:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iget-object p2, p0, Lfc/d$a;->d:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
-    iget-object p2, p2, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->precision:Ljava/util/Map;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->precision:Ljava/util/Map;
 
     invoke-interface {p2, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 
@@ -152,9 +152,9 @@
 
     iput-object p2, v0, Lfc/b;->c:Ljava/lang/String;
 
-    iget-object p2, p0, Lfc/d$a;->d:Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
+    iget-object p2, p0, Lfc/d$a;->d:Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;
 
-    iget-object p2, p2, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->defaults:Ljava/util/Map;
+    iget-object p2, p2, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->defaults:Ljava/util/Map;
 
     invoke-interface {p2, p1}, Ljava/util/Map;->get(Ljava/lang/Object;)Ljava/lang/Object;
 

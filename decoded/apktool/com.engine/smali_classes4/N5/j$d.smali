@@ -1,11 +1,11 @@
 .class public LN5/j$d;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LN5/j;->z1(Lcom/engine/Engines/Engine/Gradient/Entry;)V
+    value = LN5/j;->z1(Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -15,13 +15,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/Gradient/Entry;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
 .field public final synthetic c:LN5/j;
 
 
 # direct methods
-.method public constructor <init>(LN5/j;Lcom/engine/Engines/Engine/Gradient/Entry;)V
+.method public constructor <init>(LN5/j;Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -36,9 +36,9 @@
 
     iput-object p1, p0, LN5/j$d;->c:LN5/j;
 
-    iput-object p2, p0, LN5/j$d;->b:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iput-object p2, p0, LN5/j$d;->b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -56,15 +56,15 @@
         }
     .end annotation
 
-    iget-object v0, p0, LN5/j$d;->b:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object v0, p0, LN5/j$d;->b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Entry;->c()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->c()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     iget-object v1, p0, LN5/j$d;->c:LN5/j;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v1
 
@@ -74,7 +74,7 @@
 
     invoke-direct {v3, p0}, LN5/j$d$a;-><init>(LN5/j$d;)V
 
-    invoke-static {v0, p1, v1, v2, v3}, LN5/f;->I1(Lcom/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
+    invoke-static {v0, p1, v1, v2, v3}, LN5/f;->I1(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Landroid/view/View;Landroid/content/Context;LL4/a$e;LN5/f$j;)V
 
     return-void
 .end method

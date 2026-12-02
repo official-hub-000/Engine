@@ -46,15 +46,15 @@
 
     iget-object v0, p0, LJAVARuntime/Camera$InternalFiltering;->this$0:LJAVARuntime/Camera;
 
-    iget-object v0, v0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, v0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->overrideAmbientLight()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->overrideAmbientLight()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-nez v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -73,9 +73,9 @@
 
     iget-object v0, p0, LJAVARuntime/Camera$InternalFiltering;->this$0:LJAVARuntime/Camera;
 
-    iget-object v0, v0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, v0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->renderFog()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->renderFog()Z
 
     move-result v0
 
@@ -89,9 +89,9 @@
 
     iget-object v0, p0, LJAVARuntime/Camera$InternalFiltering;->this$0:LJAVARuntime/Camera;
 
-    iget-object v0, v0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, v0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->renderGizmos()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->renderGizmos()Z
 
     move-result v0
 
@@ -105,9 +105,9 @@
 
     iget-object v0, p0, LJAVARuntime/Camera$InternalFiltering;->this$0:LJAVARuntime/Camera;
 
-    iget-object v0, v0, LJAVARuntime/Camera;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, v0, LJAVARuntime/Camera;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->allowPostProcessing()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->allowPostProcessing()Z
 
     move-result v0
 

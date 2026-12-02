@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -29,11 +29,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIProgressBar;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIProgressBar;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;)V
 
     return-void
 .end method
@@ -58,7 +58,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,13 +73,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iput-object p1, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -139,15 +139,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getBackgroundColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getBackgroundColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -166,9 +166,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getBackgroundTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getBackgroundTexture()LGb/p;
 
     move-result-object v0
 
@@ -193,9 +193,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getBorder()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getBorder()F
 
     move-result v0
 
@@ -209,15 +209,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getHandlerColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getHandlerColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -236,9 +236,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getHandlerTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getHandlerTexture()LGb/p;
 
     move-result-object v0
 
@@ -263,9 +263,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getJRPaddingBottom()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getJRPaddingBottom()I
 
     move-result v0
 
@@ -279,9 +279,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getJRPaddingLeft()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getJRPaddingLeft()I
 
     move-result v0
 
@@ -295,9 +295,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getJRPaddingRight()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getJRPaddingRight()I
 
     move-result v0
 
@@ -311,9 +311,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getJRPaddingTop()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getJRPaddingTop()I
 
     move-result v0
 
@@ -327,9 +327,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getOrientation()Lha/a;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getOrientation()Lha/a;
 
     move-result-object v0
 
@@ -347,9 +347,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getValue()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->getValue()F
 
     move-result v0
 
@@ -363,9 +363,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->isReverse()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->isReverse()Z
 
     move-result v0
 
@@ -396,11 +396,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setBackgroundColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setBackgroundColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -438,11 +438,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setBackgroundTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setBackgroundTexture(LGb/p;)V
 
     return-void
 
@@ -478,9 +478,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setBorder(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setBorder(F)V
 
     return-void
 .end method
@@ -509,11 +509,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setHandlerColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setHandlerColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -551,11 +551,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setHandlerTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setHandlerTexture(LGb/p;)V
 
     return-void
 
@@ -591,9 +591,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setJRPaddingBottom(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setJRPaddingBottom(I)V
 
     return-void
 .end method
@@ -620,9 +620,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setJRPaddingLeft(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setJRPaddingLeft(I)V
 
     return-void
 .end method
@@ -649,9 +649,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setJRPaddingRight(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setJRPaddingRight(I)V
 
     return-void
 .end method
@@ -678,9 +678,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setJRPaddingTop(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setJRPaddingTop(I)V
 
     return-void
 .end method
@@ -707,13 +707,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
     invoke-static {p1}, LJAVARuntime/UIProgressBar;->ENUMCONVERT(LJAVARuntime/UIProgressBar$Orientation;)Lha/a;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setOrientation(Lha/a;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setOrientation(Lha/a;)V
 
     return-void
 .end method
@@ -740,9 +740,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setReverse(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setReverse(Z)V
 
     return-void
 .end method
@@ -769,9 +769,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
+    iget-object v0, p0, LJAVARuntime/UIProgressBar;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setValue(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIProgressBar;->setValue(F)V
 
     return-void
 .end method

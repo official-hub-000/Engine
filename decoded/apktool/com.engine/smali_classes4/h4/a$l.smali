@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lh4/a;->f(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
+    value = Lh4/a;->f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/util/List;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lh4/a$l;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p1, p0, Lh4/a$l;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -59,13 +59,13 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->Road:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;->Road:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
     new-instance v0, Lh4/a$l$a;
 
     invoke-direct {v0, p0}, Lh4/a$l$a;-><init>(Lh4/a$l;)V
 
-    invoke-static {p1, v0}, Lcom/engine/Activities/Editor/Utils/H;->a(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;LWb/b;)V
+    invoke-static {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Utils/H;->a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;LWb/b;)V
 
     return-void
 .end method

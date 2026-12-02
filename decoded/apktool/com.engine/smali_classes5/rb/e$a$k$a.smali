@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;
 
 .field public final synthetic b:Lrb/e$a$k;
 
 
 # direct methods
-.method public constructor <init>(Lrb/e$a$k;Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;)V
+.method public constructor <init>(Lrb/e$a$k;Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Lrb/e$a$k$a;->b:Lrb/e$a$k;
 
-    iput-object p2, p0, Lrb/e$a$k$a;->a:Lcom/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;
+    iput-object p2, p0, Lrb/e$a$k$a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/SkinnedModelRenderer/Armature;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -84,9 +84,9 @@
 
     iget-object v0, v0, Lrb/e$a$k;->a:Lrb/e$a;
 
-    iget-object v0, v0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lrb/e$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object v0
 

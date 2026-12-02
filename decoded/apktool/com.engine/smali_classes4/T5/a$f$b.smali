@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/World/a$k;
+.implements Lcom/itsmagic/engine/Engines/Engine/World/a$k;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LT5/a$f;->onFailed()Lcom/engine/Engines/Engine/World/World;
+    value = LT5/a$f;->onFailed()Lcom/itsmagic/engine/Engines/Engine/World/World;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public onFailed()Lcom/engine/Engines/Engine/World/World;
+.method public onFailed()Lcom/itsmagic/engine/Engines/Engine/World/World;
     .locals 1
 
     const/4 v0, 0x0

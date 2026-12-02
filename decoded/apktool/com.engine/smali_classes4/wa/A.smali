@@ -7,11 +7,11 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -24,22 +24,22 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lwa/A;->a:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iput-object p1, p0, Lwa/A;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
     .locals 1
 
-    iget-object v0, p0, Lwa/A;->a:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Lwa/A;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     return-object v0
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/NoCode/NoCodeNode;I)Lwa/H;
+.method public b(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;I)Lwa/H;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -59,15 +59,15 @@
     return-object p1
 
     :cond_0
-    iget-object v0, p0, Lwa/A;->a:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object v0, p0, Lwa/A;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->C()Ljava/lang/String;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1, p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->Q(Ljava/lang/String;I)Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;
+    invoke-virtual {v0, v1, p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->Q(Ljava/lang/String;I)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;
 
     move-result-object v0
 
@@ -79,7 +79,7 @@
     :goto_0
     if-nez v0, :cond_3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->G()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object p1
 
@@ -95,7 +95,7 @@
 
     if-eqz p1, :cond_2
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;->type:Lwa/H;
 
     return-object p1
 
@@ -105,11 +105,11 @@
     return-object p1
 
     :cond_3
-    iget-object p1, p0, Lwa/A;->a:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+    iget-object p1, p0, Lwa/A;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;
 
-    iget-object p2, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->fromNodeId:Ljava/lang/String;
+    iget-object p2, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->fromNodeId:Ljava/lang/String;
 
-    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->V(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;->V(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;
 
     move-result-object p1
 
@@ -120,9 +120,9 @@
     return-object p1
 
     :cond_4
-    iget p2, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->fromSlot:I
+    iget p2, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNodeConnection;->fromSlot:I
 
-    invoke-virtual {p1, p2, p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->p0(ILwa/D;)Lwa/H;
+    invoke-virtual {p1, p2, p0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeNode;->p0(ILwa/D;)Lwa/H;
 
     move-result-object p1
 

@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p;
+.implements Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Ls6/d;->R1(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    value = Ls6/d;->R1(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+.field public final synthetic a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
 .field public final synthetic b:LG7/a;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(Ls6/d;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;LG7/a;)V
+.method public constructor <init>(Ls6/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;LG7/a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,7 +49,7 @@
 
     iput-object p1, p0, Ls6/d$g;->c:Ls6/d;
 
-    iput-object p2, p0, Ls6/d$g;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object p2, p0, Ls6/d$g;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     iput-object p3, p0, Ls6/d$g;->b:LG7/a;
 
@@ -97,7 +97,7 @@
 .method public b()V
     .locals 1
 
-    invoke-static {}, Lp6/a;->m1()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {}, Lp6/a;->m1()Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     iget-object v0, p0, Ls6/d$g;->b:LG7/a;
 
@@ -106,7 +106,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
+.method public d(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -117,15 +117,15 @@
         }
     .end annotation
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Import:Lcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;->Import:Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;
 
     if-ne p1, v0, :cond_0
 
     iget-object p1, p0, Ls6/d$g;->c:Ls6/d;
 
-    iget-object v0, p0, Ls6/d$g;->a:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iget-object v0, p0, Ls6/d$g;->a:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
-    invoke-static {p1, v0}, Ls6/d;->s1(Ls6/d;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
+    invoke-static {p1, v0}, Ls6/d;->s1(Ls6/d;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;)V
 
     iget-object p1, p0, Ls6/d$g;->b:LG7/a;
 
@@ -135,7 +135,7 @@
     return-void
 .end method
 
-.method public e(IJJLcom/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
+.method public e(IJJLcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/g$p$a;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

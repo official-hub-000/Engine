@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Animation/c;->values()[Lcom/engine/Engines/Engine/Animation/c;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Animation/c;->values()[Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$m;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Engines/Engine/Animation/c;->VEC3:Lcom/engine/Engines/Engine/Animation/c;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Animation/c;->VEC3:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$m;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/Animation/c;->VEC2:Lcom/engine/Engines/Engine/Animation/c;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Animation/c;->VEC2:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$m;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/Animation/c;->QUAT:Lcom/engine/Engines/Engine/Animation/c;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Animation/c;->QUAT:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -81,7 +81,7 @@
     :try_start_3
     sget-object v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$m;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/Animation/c;->COLOR:Lcom/engine/Engines/Engine/Animation/c;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Animation/c;->COLOR:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -97,7 +97,7 @@
     :try_start_4
     sget-object v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$m;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/Animation/c;->FLOAT:Lcom/engine/Engines/Engine/Animation/c;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Animation/c;->FLOAT:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -113,7 +113,7 @@
     :try_start_5
     sget-object v0, Lorg/ITsMagic/ModelImporter/NativeModelImporter$m;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/Animation/c;->INT:Lcom/engine/Engines/Engine/Animation/c;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Animation/c;->INT:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

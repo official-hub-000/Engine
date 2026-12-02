@@ -77,9 +77,9 @@
 
     iget-object v1, v1, LC5/b$o;->b:LC5/b;
 
-    iget-object v0, v0, LC5/b$o$a$a;->b:Lcom/engine/Engines/Utils/Variable;
+    iget-object v0, v0, LC5/b$o$a$a;->b:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object v0, v0, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     invoke-static {v1, v0}, LC5/b;->W(LC5/b;Ljava/lang/String;)Ljava/lang/String;
 

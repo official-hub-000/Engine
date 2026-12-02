@@ -18,9 +18,9 @@
 
 .field public c:Landroid/app/Activity;
 
-.field public d:Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.field public d:Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 
-.field public e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+.field public e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
 .field public f:LK5/a$a;
 
@@ -59,19 +59,19 @@
 
     iget-object v0, p0, LK5/a;->b:Landroid/content/Context;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->c(Landroid/content/Context;)Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->c(Landroid/content/Context;)Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     move-result-object v0
 
-    iput-object v0, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iput-object v0, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
-    invoke-direct {v0}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;-><init>()V
 
-    iput-object v0, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iput-object v0, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     :cond_0
     return-void
@@ -118,11 +118,11 @@
 .method public d()Z
     .locals 2
 
-    iget-object v0, p0, LK5/a;->e:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iget-object v0, p0, LK5/a;->e:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     iget-object v1, p0, LK5/a;->b:Landroid/content/Context;
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->d(Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;Landroid/content/Context;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;->d(Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;Landroid/content/Context;)V
 
     const/4 v0, 0x1
 

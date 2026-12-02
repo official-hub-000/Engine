@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIWebView;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIWebView;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iput-object p1, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->getFps()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->getFps()I
 
     move-result v0
 
@@ -102,9 +102,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->getLoadedUrl()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->getLoadedUrl()Ljava/lang/String;
 
     move-result-object v0
 
@@ -118,9 +118,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->getTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->getTexture()LGb/p;
 
     move-result-object v0
 
@@ -145,9 +145,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->getUrl()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->getUrl()Ljava/lang/String;
 
     move-result-object v0
 
@@ -159,9 +159,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->isAllowHibernate()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->isAllowHibernate()Z
 
     move-result v0
 
@@ -173,9 +173,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->isEnableVirtualKeyboard()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->isEnableVirtualKeyboard()Z
 
     move-result v0
 
@@ -204,9 +204,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setAllowHibernate(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setAllowHibernate(Z)V
 
     return-void
 .end method
@@ -233,9 +233,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setEnableVirtualKeyboard(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setEnableVirtualKeyboard(Z)V
 
     return-void
 .end method
@@ -262,9 +262,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setFps(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setFps(I)V
 
     return-void
 .end method
@@ -296,9 +296,9 @@
     const-string p1, ""
 
     :cond_0
-    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
+    iget-object v0, p0, LJAVARuntime/UIWebView;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setUrl(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIWebView;->setUrl(Ljava/lang/String;)V
 
     return-void
 .end method

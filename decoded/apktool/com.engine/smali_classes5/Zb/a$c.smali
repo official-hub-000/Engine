@@ -47,17 +47,17 @@
     .locals 2
 
     :try_start_0
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-eqz v0, :cond_0
 
     sget v1, LZb/a$c;->a:I
 
-    iput v1, v0, Lcom/engine/Engines/Engine/World/World;->c:I
+    iput v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->c:I
 
     sget v1, LZb/a$c;->b:I
 
-    iput v1, v0, Lcom/engine/Engines/Engine/World/World;->d:I
+    iput v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->d:I
 
     goto :goto_0
 

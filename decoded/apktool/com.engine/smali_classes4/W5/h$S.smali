@@ -175,15 +175,15 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    new-instance v2, Lcom/engine/Engines/Utils/Variable;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     invoke-virtual {p1}, Lsd/b;->f()Ljava/lang/String;
 
     move-result-object p1
 
-    invoke-direct {v2, v1, p1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, v1, p1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {v0, v2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v0, v2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     goto :goto_3
 
@@ -192,11 +192,11 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    new-instance v2, Lcom/engine/Engines/Utils/Variable;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-direct {v2, v1, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v2, v1, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
-    invoke-interface {p1, v2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {p1, v2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     :try_end_4
     .catch Ljava/lang/Exception; {:try_start_4 .. :try_end_4} :catch_3
     .catch Ljava/lang/Error; {:try_start_4 .. :try_end_4} :catch_2

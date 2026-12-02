@@ -61,7 +61,7 @@
 
     const/4 v2, 0x0
 
-    invoke-static {}, Lh4/a;->m()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {}, Lh4/a;->m()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v3
 
@@ -69,21 +69,21 @@
 
     new-instance v4, Ljava/util/LinkedList;
 
-    new-instance v5, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     const/16 v6, 0x78
 
-    invoke-direct {v5, v6, v6}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;-><init>(II)V
+    invoke-direct {v5, v6, v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;-><init>(II)V
 
-    new-instance v6, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRadioGroup;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRadioGroup;
 
-    invoke-direct {v6}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRadioGroup;-><init>()V
+    invoke-direct {v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRadioGroup;-><init>()V
 
-    new-instance v7, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
+    new-instance v7, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;
 
-    invoke-direct {v7}, Lcom/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;-><init>()V
+    invoke-direct {v7}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Layouts/UIVerticalLayout;-><init>()V
 
-    new-array v8, v0, [Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    new-array v8, v0, [Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     aput-object v5, v8, v2
 
@@ -99,27 +99,27 @@
 
     const-string v5, "RadioGroup"
 
-    invoke-static {v5, v3, v4}, Lf4/b;->g(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/util/List;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v5, v3, v4}, Lf4/b;->g(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/util/List;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v4
 
     new-instance v5, Ljava/util/LinkedList;
 
-    new-instance v6, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
     const/16 v7, 0x28
 
-    invoke-direct {v6, v7, v7}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;-><init>(II)V
+    invoke-direct {v6, v7, v7}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;-><init>(II)V
 
-    new-instance v8, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRadioButton;
+    new-instance v8, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRadioButton;
 
-    invoke-direct {v8}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRadioButton;-><init>()V
+    invoke-direct {v8}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRadioButton;-><init>()V
 
-    new-instance v9, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    new-instance v9, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-direct {v9}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;-><init>()V
+    invoke-direct {v9}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;-><init>()V
 
-    new-array v10, v0, [Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiComponent;
+    new-array v10, v0, [Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiComponent;
 
     aput-object v6, v10, v2
 
@@ -135,25 +135,25 @@
 
     const-string v6, "Radio 1"
 
-    invoke-static {v6, v3, v5}, Lf4/b;->g(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/util/List;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v6, v3, v5}, Lf4/b;->g(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/util/List;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v5
 
     new-instance v6, Ljava/util/LinkedList;
 
-    new-instance v8, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+    new-instance v8, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;
 
-    invoke-direct {v8, v7, v7}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;-><init>(II)V
+    invoke-direct {v8, v7, v7}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIRect;-><init>(II)V
 
-    new-instance v7, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRadioButton;
+    new-instance v7, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRadioButton;
 
-    invoke-direct {v7}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIRadioButton;-><init>()V
+    invoke-direct {v7}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIRadioButton;-><init>()V
 
-    new-instance v9, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    new-instance v9, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-direct {v9}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;-><init>()V
+    invoke-direct {v9}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;-><init>()V
 
-    new-array v0, v0, [Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiComponent;
+    new-array v0, v0, [Lcom/itsmagic/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiComponent;
 
     aput-object v8, v0, v2
 
@@ -169,17 +169,17 @@
 
     const-string p1, "Radio 2"
 
-    invoke-static {p1, v3, v6}, Lf4/b;->g(Ljava/lang/String;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/util/List;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p1, v3, v6}, Lf4/b;->g(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/util/List;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 
-    invoke-virtual {v5, v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v5, v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
-    invoke-virtual {p1, v4}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {p1, v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     new-instance p1, Lh4/a$u$a$o$a;
 
-    invoke-direct {p1, p0, v4}, Lh4/a$u$a$o$a;-><init>(Lh4/a$u$a$o;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {p1, p0, v4}, Lh4/a$u$a$o$a;-><init>(Lh4/a$u$a$o;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-static {p1}, Lb9/a;->H(Ljava/lang/Runnable;)V
 
@@ -189,23 +189,23 @@
 
     iget-object p1, p1, Lh4/a$u$a;->b:Lh4/a$u;
 
-    iget-object p1, p1, Lh4/a$u;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lh4/a$u;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {v4, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-virtual {v4, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     iget-object p1, p0, Lh4/a$u$a$o;->a:Lh4/a$u$a;
 
     iget-object p1, p1, Lh4/a$u$a;->b:Lh4/a$u;
 
-    iget-object p1, p1, Lh4/a$u;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object p1, p1, Lh4/a$u;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getEditor()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getEditor()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;
 
     move-result-object p1
 
-    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/InspectorEditor;->i(Z)V
 
     goto :goto_0
 

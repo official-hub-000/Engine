@@ -6,7 +6,7 @@
 # instance fields
 .field public final b:Landroid/graphics/Paint;
 
-.field public c:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+.field public c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
 .field public d:Z
 
@@ -44,9 +44,9 @@
     iput-object p1, p0, Le7/w;->b:Landroid/graphics/Paint;
 
     .line 3
-    sget-object p1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
-    iput-object p1, p0, Le7/w;->c:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iput-object p1, p0, Le7/w;->c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     const/high16 p1, 0x3f800000    # 1.0f
 
@@ -85,9 +85,9 @@
     iput-object p1, p0, Le7/w;->b:Landroid/graphics/Paint;
 
     .line 8
-    sget-object p1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
-    iput-object p1, p0, Le7/w;->c:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iput-object p1, p0, Le7/w;->c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     const/high16 p1, 0x3f800000    # 1.0f
 
@@ -102,7 +102,7 @@
 
 
 # virtual methods
-.method public a(Le7/p;ZILcom/engine/Engines/Graphics/ShaderGraph/C;)V
+.method public a(Le7/p;ZILcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -129,7 +129,7 @@
 
     iput-boolean p1, p0, Le7/w;->g:Z
 
-    invoke-virtual {p0, p4}, Le7/w;->setType(Lcom/engine/Engines/Graphics/ShaderGraph/C;)V
+    invoke-virtual {p0, p4}, Le7/w;->setType(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
 
     return-void
 .end method
@@ -157,9 +157,9 @@
 
     iput-boolean p1, p0, Le7/w;->g:Z
 
-    sget-object p1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->BRANCH:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->BRANCH:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
-    invoke-virtual {p0, p1}, Le7/w;->setType(Lcom/engine/Engines/Graphics/ShaderGraph/C;)V
+    invoke-virtual {p0, p1}, Le7/w;->setType(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
 
     return-void
 .end method
@@ -201,9 +201,9 @@
 
     iget-object v0, p0, Le7/w;->b:Landroid/graphics/Paint;
 
-    iget-object v1, p0, Le7/w;->c:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iget-object v1, p0, Le7/w;->c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
-    invoke-static {v1}, Lcom/engine/Engines/Graphics/ShaderGraph/i;->a(Lcom/engine/Engines/Graphics/ShaderGraph/C;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/i;->a(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)I
 
     move-result v1
 
@@ -230,10 +230,10 @@
     return v0
 .end method
 
-.method public getType()Lcom/engine/Engines/Graphics/ShaderGraph/C;
+.method public getType()Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
     .locals 1
 
-    iget-object v0, p0, Le7/w;->c:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iget-object v0, p0, Le7/w;->c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     return-object v0
 .end method
@@ -313,7 +313,7 @@
     return-void
 .end method
 
-.method public setType(Lcom/engine/Engines/Graphics/ShaderGraph/C;)V
+.method public setType(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -329,14 +329,14 @@
     goto :goto_0
 
     :cond_0
-    sget-object p1, Lcom/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    sget-object p1, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;->NUMBER:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     :goto_0
-    iput-object p1, p0, Le7/w;->c:Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    iput-object p1, p0, Le7/w;->c:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     iget-object v0, p0, Le7/w;->b:Landroid/graphics/Paint;
 
-    invoke-static {p1}, Lcom/engine/Engines/Graphics/ShaderGraph/i;->a(Lcom/engine/Engines/Graphics/ShaderGraph/C;)I
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/i;->a(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;)I
 
     move-result p1
 

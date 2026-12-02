@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+.method public static a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -31,28 +31,28 @@
             "Ljava/lang/Object;",
             ">(",
             "Ljava/lang/Class;",
-            "Lcom/engine/Engines/Engine/JavaPool/MiniJP;",
+            "Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;",
             ")TT;"
         }
     .end annotation
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/JavaPool/MiniJP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 
     :cond_0
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->acquire(Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static b(Lc9/b;FLjava/util/Map;Ljava/util/List;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+.method public static b(Lc9/b;FLjava/util/Map;Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -83,7 +83,7 @@
             "Ljava/util/List<",
             "Lc9/c;",
             ">;",
-            "Lcom/engine/Engines/Engine/JavaPool/MiniJP;",
+            "Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;",
             ")V"
         }
     .end annotation
@@ -132,7 +132,7 @@
 
     if-nez v5, :cond_1
 
-    invoke-static {v2, p4}, Lc9/d;->c(Lc9/c;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Lc9/c;
+    invoke-static {v2, p4}, Lc9/d;->c(Lc9/c;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Lc9/c;
 
     move-result-object v2
 
@@ -167,14 +167,14 @@
 
     invoke-interface {p2, v2}, Ljava/util/Map;->remove(Ljava/lang/Object;)Ljava/lang/Object;
 
-    invoke-virtual {v5, p4}, Lc9/c;->y(Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-virtual {v5, p4}, Lc9/c;->y(Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     goto :goto_2
 
     :cond_2
     const-class v4, Lc9/c;
 
-    invoke-static {v4, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v4, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object v4
 
@@ -186,7 +186,7 @@
 
     move-result v3
 
-    invoke-static {v5, v2, v4, v3, p4}, Lc9/d;->g(Lc9/c;Lc9/c;Lc9/c;FLcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-static {v5, v2, v4, v3, p4}, Lc9/d;->g(Lc9/c;Lc9/c;Lc9/c;FLcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     invoke-static {v6}, LWc/b;->I(F)F
 
@@ -214,7 +214,7 @@
     invoke-interface {p3, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
     :goto_1
-    invoke-virtual {v5, p4}, Lc9/c;->y(Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-virtual {v5, p4}, Lc9/c;->y(Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     :goto_2
     add-int/lit8 v1, v1, 0x1
@@ -225,7 +225,7 @@
     return-void
 .end method
 
-.method public static c(Lc9/c;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Lc9/c;
+.method public static c(Lc9/c;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Lc9/c;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -240,7 +240,7 @@
 
     const-class v0, Lc9/c;
 
-    invoke-static {v0, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v0, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -270,11 +270,11 @@
 
     invoke-virtual {v0, v1}, Lc9/c;->E(Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lc9/c;->p()Lcom/engine/Engines/Engine/Animation/c;
+    invoke-virtual {p0}, Lc9/c;->p()Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     move-result-object v1
 
-    invoke-virtual {v0, v1}, Lc9/c;->P(Lcom/engine/Engines/Engine/Animation/c;)V
+    invoke-virtual {v0, v1}, Lc9/c;->P(Lcom/itsmagic/engine/Engines/Engine/Animation/c;)V
 
     invoke-virtual {p0}, Lc9/c;->m()I
 
@@ -310,7 +310,7 @@
 
     invoke-virtual {v0, v1}, Lc9/c;->S(F)V
 
-    invoke-virtual {p0}, Lc9/c;->p()Lcom/engine/Engines/Engine/Animation/c;
+    invoke-virtual {p0}, Lc9/c;->p()Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     move-result-object v1
 
@@ -341,103 +341,103 @@
     goto/16 :goto_0
 
     :pswitch_1
-    invoke-virtual {p0}, Lc9/c;->o()Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    invoke-virtual {p0}, Lc9/c;->o()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    new-instance p1, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;-><init>()V
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->n(Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->n(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
 
-    invoke-virtual {v0, p1}, Lc9/c;->O(Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
+    invoke-virtual {v0, p1}, Lc9/c;->O(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
 
     goto :goto_0
 
     :pswitch_2
-    invoke-virtual {p0}, Lc9/c;->d()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p0}, Lc9/c;->d()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    const-class v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v1, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v1, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    invoke-virtual {v0, p1}, Lc9/c;->C(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lc9/c;->C(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     goto :goto_0
 
     :pswitch_3
-    invoke-virtual {p0}, Lc9/c;->n()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {p0}, Lc9/c;->n()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    const-class v1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-static {v1, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v1, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->H0(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->H0(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
-    invoke-virtual {v0, p1}, Lc9/c;->N(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {v0, p1}, Lc9/c;->N(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     goto :goto_0
 
     :pswitch_4
-    invoke-virtual {p0}, Lc9/c;->q()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p0}, Lc9/c;->q()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    const-class v1, Lcom/engine/Engines/Engine/Vector/Vector2;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-static {v1, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v1, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/Vector/Vector2;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
-    invoke-virtual {v0, p1}, Lc9/c;->Q(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {v0, p1}, Lc9/c;->Q(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     goto :goto_0
 
     :pswitch_5
-    invoke-virtual {p0}, Lc9/c;->r()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0}, Lc9/c;->r()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
     if-eqz p0, :cond_1
 
-    const-class v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    const-class v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {v1, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v1, p1}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->U1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lc9/c;->R(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lc9/c;->R(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_0
 
@@ -517,7 +517,7 @@
 
     if-eqz p1, :cond_2
 
-    invoke-virtual {p1}, Lc9/b;->b()Lcom/engine/Engines/Engine/Animation/AnimationMask;
+    invoke-virtual {p1}, Lc9/b;->b()Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;
 
     move-result-object p1
 
@@ -539,7 +539,7 @@
 
     move-result-object p0
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/Animation/AnimationMask;->f(LKc/b;)F
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/Animation/AnimationMask;->f(LKc/b;)F
 
     move-result p0
 
@@ -581,14 +581,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, p2, v0}, Lc9/d;->f(Lc9/b;Lc9/b;FLcom/engine/Engines/Engine/JavaPool/MiniJP;)Lc9/b;
+    invoke-static {p0, p1, p2, v0}, Lc9/d;->f(Lc9/b;Lc9/b;FLcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Lc9/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static f(Lc9/b;Lc9/b;FLcom/engine/Engines/Engine/JavaPool/MiniJP;)Lc9/b;
+.method public static f(Lc9/b;Lc9/b;FLcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Lc9/b;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -611,7 +611,7 @@
 
     const-class v0, Lc9/b;
 
-    invoke-static {v0, p3}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v0, p3}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object v0
 
@@ -629,9 +629,9 @@
 
     sub-float/2addr v3, p2
 
-    invoke-static {p0, v3, v1, v2, p3}, Lc9/d;->b(Lc9/b;FLjava/util/Map;Ljava/util/List;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-static {p0, v3, v1, v2, p3}, Lc9/d;->b(Lc9/b;FLjava/util/Map;Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
-    invoke-static {p1, p2, v1, v2, p3}, Lc9/d;->b(Lc9/b;FLjava/util/Map;Ljava/util/List;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-static {p1, p2, v1, v2, p3}, Lc9/d;->b(Lc9/b;FLjava/util/Map;Ljava/util/List;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     const/4 p0, 0x0
 
@@ -680,7 +680,7 @@
     throw p0
 .end method
 
-.method public static g(Lc9/c;Lc9/c;Lc9/c;FLcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+.method public static g(Lc9/c;Lc9/c;Lc9/c;FLcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -723,11 +723,11 @@
 
     invoke-virtual {p2, v0}, Lc9/c;->E(Ljava/lang/String;)V
 
-    invoke-virtual {p0}, Lc9/c;->p()Lcom/engine/Engines/Engine/Animation/c;
+    invoke-virtual {p0}, Lc9/c;->p()Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     move-result-object v0
 
-    invoke-virtual {p2, v0}, Lc9/c;->P(Lcom/engine/Engines/Engine/Animation/c;)V
+    invoke-virtual {p2, v0}, Lc9/c;->P(Lcom/itsmagic/engine/Engines/Engine/Animation/c;)V
 
     const/high16 v0, 0x3f800000    # 1.0f
 
@@ -973,7 +973,7 @@
     invoke-virtual {p2, v0}, Lc9/c;->G(Z)V
 
     :goto_5
-    invoke-virtual {p0}, Lc9/c;->p()Lcom/engine/Engines/Engine/Animation/c;
+    invoke-virtual {p0}, Lc9/c;->p()Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     move-result-object v0
 
@@ -1041,11 +1041,11 @@
     goto/16 :goto_f
 
     :pswitch_1
-    invoke-static {p0}, Lc9/c;->T(Lc9/c;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    invoke-static {p0}, Lc9/c;->T(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     move-result-object p0
 
-    invoke-static {p1}, Lc9/c;->T(Lc9/c;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    invoke-static {p1}, Lc9/c;->T(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     move-result-object p1
 
@@ -1053,70 +1053,70 @@
 
     if-nez p1, :cond_d
 
-    invoke-virtual {p2, v2}, Lc9/c;->O(Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
+    invoke-virtual {p2, v2}, Lc9/c;->O(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
 
     goto/16 :goto_f
 
     :cond_d
     if-eqz p0, :cond_e
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->i()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->i()I
 
     move-result p4
 
     goto :goto_7
 
     :cond_e
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->i()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->i()I
 
     move-result p4
 
     :goto_7
     if-eqz p0, :cond_f
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->k()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->k()I
 
     move-result v0
 
     goto :goto_8
 
     :cond_f
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->k()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->k()I
 
     move-result v0
 
     :goto_8
     if-eqz p0, :cond_10
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->j()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->j()I
 
     move-result v1
 
     goto :goto_9
 
     :cond_10
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->j()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->j()I
 
     move-result v1
 
     :goto_9
     if-eqz p0, :cond_11
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->b()I
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->b()I
 
     move-result p0
 
     goto :goto_a
 
     :cond_11
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->b()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->b()I
 
     move-result p0
 
     :goto_a
     if-eqz p1, :cond_12
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->i()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->i()I
 
     move-result v2
 
@@ -1128,7 +1128,7 @@
     :goto_b
     if-eqz p1, :cond_13
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->k()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->k()I
 
     move-result v3
 
@@ -1140,7 +1140,7 @@
     :goto_c
     if-eqz p1, :cond_14
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->j()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->j()I
 
     move-result v4
 
@@ -1152,7 +1152,7 @@
     :goto_d
     if-eqz p1, :cond_15
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;->b()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;->b()I
 
     move-result p1
 
@@ -1162,7 +1162,7 @@
     move p1, p0
 
     :goto_e
-    new-instance v5, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     int-to-float v6, p4
 
@@ -1228,113 +1228,113 @@
 
     float-to-int p0, p0
 
-    invoke-direct {v5, p4, v0, v1, p0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;-><init>(IIII)V
+    invoke-direct {v5, p4, v0, v1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;-><init>(IIII)V
 
-    invoke-virtual {p2, v5}, Lc9/c;->O(Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
+    invoke-virtual {p2, v5}, Lc9/c;->O(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
 
     goto/16 :goto_f
 
     :pswitch_2
-    const-class v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v0, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v0, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object p4
 
-    check-cast p4, Lcom/engine/Engines/Engine/Color/ColorINT;
+    check-cast p4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {p0}, Lc9/c;->a(Lc9/c;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p0}, Lc9/c;->a(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p0
 
-    invoke-static {p1}, Lc9/c;->a(Lc9/c;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p1}, Lc9/c;->a(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-static {p0, p1, p3, p4}, Lh9/a;->f(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;FLcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {p0, p1, p3, p4}, Lh9/a;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;FLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {p2, p4}, Lc9/c;->C(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p2, p4}, Lc9/c;->C(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     goto/16 :goto_f
 
     :pswitch_3
-    const-class v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-static {v0, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v0, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object p4
 
-    check-cast p4, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    check-cast p4, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-static {p0}, Lc9/c;->w(Lc9/c;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p0}, Lc9/c;->w(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p0
 
-    invoke-static {p1}, Lc9/c;->w(Lc9/c;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {p1}, Lc9/c;->w(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object p1
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;->m1()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;->m1()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     move-result-object v0
 
-    invoke-static {p0, p1, p3, v0, p4}, Lcom/engine/Engines/Engine/Quaternion/c;->j(Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;FLcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-static {p0, p1, p3, v0, p4}, Lcom/itsmagic/engine/Engines/Engine/Quaternion/c;->j(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;FLcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
-    invoke-virtual {p2, p4}, Lc9/c;->N(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    invoke-virtual {p2, p4}, Lc9/c;->N(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
 
     goto :goto_f
 
     :pswitch_4
-    const-class v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-static {v0, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v0, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object p4
 
-    check-cast p4, Lcom/engine/Engines/Engine/Vector/Vector2;
+    check-cast p4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    invoke-static {p0}, Lc9/c;->U(Lc9/c;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {p0}, Lc9/c;->U(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p0
 
-    invoke-static {p1}, Lc9/c;->U(Lc9/c;)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {p1}, Lc9/c;->U(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p1
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Vector/Vector2;->l1()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->l1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
-    invoke-static {p0, p1, p3, v0, p4}, LMb/i;->p(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;FLcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-static {p0, p1, p3, v0, p4}, LMb/i;->p(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;FLcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
-    invoke-virtual {p2, p4}, Lc9/c;->Q(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+    invoke-virtual {p2, p4}, Lc9/c;->Q(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
 
     goto :goto_f
 
     :pswitch_5
-    const-class v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {v0, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
+    invoke-static {v0, p4}, Lc9/d;->a(Ljava/lang/Class;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)Ljava/lang/Object;
 
     move-result-object p4
 
-    check-cast p4, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast p4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-static {p0}, Lc9/c;->V(Lc9/c;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p0}, Lc9/c;->V(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p0
 
-    invoke-static {p1}, Lc9/c;->V(Lc9/c;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {p1}, Lc9/c;->V(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object p1
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Vector/Vector3;->Z2()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Z2()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
-    invoke-static {p0, p1, p3, v0, p4}, LMb/i;->q(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;FLcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-static {p0, p1, p3, v0, p4}, LMb/i;->q(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;FLcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
-    invoke-virtual {p2, p4}, Lc9/c;->R(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p2, p4}, Lc9/c;->R(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     goto :goto_f
 

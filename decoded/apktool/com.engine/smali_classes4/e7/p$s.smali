@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Graphics/ShaderGraph/z;
+.implements Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/z;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Le7/p;->i0(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphSlot;ZIILcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    value = Le7/p;->i0(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphSlot;ZIILcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
 .field public final synthetic b:Le7/p;
 
 
 # direct methods
-.method public constructor <init>(Le7/p;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
+.method public constructor <init>(Le7/p;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Le7/p$s;->b:Le7/p;
 
-    iput-object p2, p0, Le7/p$s;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iput-object p2, p0, Le7/p$s;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -54,15 +54,15 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+.method public a()Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
     .locals 1
 
-    iget-object v0, p0, Le7/p$s;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v0, p0, Le7/p$s;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     return-object v0
 .end method
 
-.method public b(Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;I)Lcom/engine/Engines/Graphics/ShaderGraph/C;
+.method public b(Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;I)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -77,9 +77,9 @@
 
     iget-object v0, p0, Le7/p$s;->b:Le7/p;
 
-    iget-object v1, p0, Le7/p$s;->a:Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    iget-object v1, p0, Le7/p$s;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
-    invoke-static {v0, v1, p1, p2}, Le7/p;->j(Le7/p;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;I)Lcom/engine/Engines/Graphics/ShaderGraph/C;
+    invoke-static {v0, v1, p1, p2}, Le7/p;->j(Le7/p;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;I)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/C;
 
     move-result-object p1
 

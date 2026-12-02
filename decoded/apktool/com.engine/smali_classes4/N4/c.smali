@@ -43,7 +43,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;",
             ">;"
         }
     .end annotation
@@ -144,11 +144,11 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->f()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->f()I
 
     move-result p1
 
@@ -161,7 +161,7 @@
     return p1
 .end method
 
-.method public h(Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
+.method public h(Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -222,11 +222,11 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
+    check-cast v1, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->f()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->f()I
 
     move-result v1
 
@@ -280,9 +280,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
+    check-cast v2, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->d()Ljava/lang/String;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->d()Ljava/lang/String;
 
     move-result-object v2
 
@@ -309,7 +309,7 @@
         value = {
             "()",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;",
             ">;"
         }
     .end annotation
@@ -365,7 +365,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;",
             ">;)V"
         }
     .end annotation
@@ -417,9 +417,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
+    check-cast v1, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
 
-    invoke-virtual {v1, p1}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->k(Ljava/lang/String;)V
+    invoke-virtual {v1, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->k(Ljava/lang/String;)V
 
     invoke-virtual {p0, v0}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
@@ -460,11 +460,11 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
 
-    invoke-virtual {v0, p2}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->k(Ljava/lang/String;)V
+    invoke-virtual {v0, p2}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->k(Ljava/lang/String;)V
 
-    invoke-virtual {v0, p3}, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->l(Z)V
+    invoke-virtual {v0, p3}, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;->l(Z)V
 
     invoke-virtual {p0, p1}, Landroidx/recyclerview/widget/RecyclerView$Adapter;->notifyItemChanged(I)V
 
@@ -496,7 +496,7 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
+    check-cast p2, Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;
 
     instance-of v0, p1, LN4/c$d;
 
@@ -504,7 +504,7 @@
 
     check-cast p1, LN4/c$d;
 
-    invoke-static {p1, p2}, LN4/c$d;->a(LN4/c$d;Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
+    invoke-static {p1, p2}, LN4/c$d;->a(LN4/c$d;Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
 
     return-void
 
@@ -515,7 +515,7 @@
 
     check-cast p1, LN4/c$c;
 
-    invoke-static {p1, p2}, LN4/c$c;->a(LN4/c$c;Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
+    invoke-static {p1, p2}, LN4/c$c;->a(LN4/c$c;Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
 
     return-void
 
@@ -526,7 +526,7 @@
 
     check-cast p1, LN4/c$b;
 
-    invoke-static {p1, p2}, LN4/c$b;->a(LN4/c$b;Lcom/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
+    invoke-static {p1, p2}, LN4/c$b;->a(LN4/c$b;Lcom/itsmagic/engine/Activities/Editor/Panels/AIAgent/AIAgentChatMessage;)V
 
     :cond_2
     return-void

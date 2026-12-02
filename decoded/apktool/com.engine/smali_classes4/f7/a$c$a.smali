@@ -60,11 +60,11 @@
 
     iget-object v3, v3, Lf7/a$c;->b:Lf7/a;
 
-    invoke-static {v3}, Lf7/a;->n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v3}, Lf7/a;->n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v3
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalWidth:I
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -74,11 +74,11 @@
 
     iget-object v3, v3, Lf7/a$c;->b:Lf7/a;
 
-    invoke-static {v3}, Lf7/a;->n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v3}, Lf7/a;->n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v3
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->originalHeight:I
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -94,11 +94,11 @@
 
     iget-object v4, v4, Lf7/a$c;->b:Lf7/a;
 
-    invoke-static {v4}, Lf7/a;->n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v4}, Lf7/a;->n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->width:I
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -108,11 +108,11 @@
 
     iget-object v0, v0, Lf7/a$c;->b:Lf7/a;
 
-    invoke-static {v0}, Lf7/a;->n1(Lf7/a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-static {v0}, Lf7/a;->n1(Lf7/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     move-result-object v0
 
-    iget v0, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
+    iget v0, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->height:I
 
     invoke-virtual {v3, v0}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 

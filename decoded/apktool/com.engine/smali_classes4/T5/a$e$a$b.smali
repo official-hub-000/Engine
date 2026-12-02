@@ -83,7 +83,7 @@
 
     invoke-direct {p2, p1}, LT5/f;-><init>(LT5/a;)V
 
-    invoke-virtual {p1, p2}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->S0(Ljava/lang/Runnable;)V
+    invoke-virtual {p1, p2}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->S0(Ljava/lang/Runnable;)V
 
     const/4 p1, 0x1
 

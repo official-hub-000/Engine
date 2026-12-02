@@ -17,11 +17,11 @@
 # instance fields
 .field public final a:Lqa/c;
 
-.field public final b:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final c:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final d:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public final e:Lorg/ITsMagic/Atlas/BounceGIRasterizer$c;
 
@@ -36,42 +36,42 @@
     .line 2
     new-instance v0, Lqa/c;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/4 v3, 0x0
 
     const/high16 v4, 0x3f800000    # 1.0f
 
-    invoke-direct {v2, v3, v3, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v3, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v0, v1, v2, v4}, Lqa/c;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-direct {v0, v1, v2, v4}, Lqa/c;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
     iput-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->a:Lqa/c;
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->c:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->d:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$l;->d:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 6
     new-instance v0, Lorg/ITsMagic/Atlas/BounceGIRasterizer$c;

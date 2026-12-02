@@ -51,13 +51,13 @@
 .method public run()V
     .locals 2
 
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
     iget-object v1, p0, LN4/b$b;->b:LN4/b;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->v0(Lcom/engine/Activities/Editor/Interface/Panel/Panel;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->v0(Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel;)V
 
     return-void
 .end method

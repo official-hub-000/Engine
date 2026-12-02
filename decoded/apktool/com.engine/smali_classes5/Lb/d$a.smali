@@ -60,7 +60,7 @@
 
 
 # virtual methods
-.method public a(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public a(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -73,7 +73,7 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     iget-object v1, p0, LLb/d$a;->a:[[LLb/d$d;
 
@@ -89,7 +89,7 @@
 
     iget p1, p1, LLb/d$d;->c:F
 
-    invoke-direct {v0, p2, v1, v2, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {v0, p2, v1, v2, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
     return-object v0
 .end method
@@ -412,7 +412,7 @@
     return-void
 .end method
 
-.method public k(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public k(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -441,7 +441,7 @@
 
     iget p1, p1, LLb/d$d;->c:F
 
-    invoke-virtual {p3, p2, v0, v1, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
+    invoke-virtual {p3, p2, v0, v1, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->e0(FFFF)V
 
     return-void
 .end method

@@ -43,7 +43,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Extensions/PackageManager/r$b;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/r$b;",
             ">;)V"
         }
     .end annotation

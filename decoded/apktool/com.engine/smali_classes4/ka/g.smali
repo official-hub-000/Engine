@@ -14,13 +14,13 @@
 # static fields
 .field public static final o:I = 0x400
 
-.field public static p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.field public static p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
 
 # instance fields
 .field public final a:Lka/g$a;
 
-.field public b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
 .field public c:LGb/p;
 
@@ -128,10 +128,10 @@
     return-void
 .end method
 
-.method public static synthetic a()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static synthetic a()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 1
 
-    sget-object v0, Lka/g;->p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lka/g;->p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     return-object v0
 .end method
@@ -481,7 +481,7 @@
 
     invoke-static {}, LD9/a;->l()V
 
-    sget-object v0, Lka/g;->p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sget-object v0, Lka/g;->p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     if-eqz v0, :cond_0
 
@@ -525,7 +525,7 @@
 
     invoke-virtual {v0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance v2, Lcom/google/android/filament/Material$b;
 
@@ -539,9 +539,9 @@
 
     move-result-object v0
 
-    invoke-direct {v1, v0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {v1, v0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
-    sput-object v1, Lka/g;->p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v1, Lka/g;->p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     return-void
 
@@ -753,7 +753,7 @@
 
     invoke-static {v1, v0}, Lnc/b;->l(ILjava/nio/ByteBuffer;)V
 
-    new-instance v0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance v1, Lcom/google/android/filament/Material$b;
 
@@ -767,9 +767,9 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
-    sput-object v0, Lka/g;->p:Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    sput-object v0, Lka/g;->p:Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -801,7 +801,7 @@
     return-void
 .end method
 
-.method public final B(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+.method public final B(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -814,7 +814,7 @@
 
     invoke-virtual {p0}, Lka/g;->k()V
 
-    invoke-virtual {p0, p1}, Lka/g;->g(Lcom/engine/Engines/Engine/Gradient/Gradient;)I
+    invoke-virtual {p0, p1}, Lka/g;->g(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)I
 
     move-result v0
 
@@ -829,16 +829,16 @@
 
     if-nez p1, :cond_1
 
-    new-instance p1, Lcom/engine/Engines/Engine/Gradient/Gradient;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;-><init>()V
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->A()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->A()V
 
     :cond_1
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     const/4 v1, 0x0
 
@@ -857,11 +857,11 @@
 
     div-float/2addr v3, v4
 
-    invoke-virtual {p1, v3, v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->y(FLcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p1, v3, v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->y(FLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object v3, p0, Lka/g;->f:LGb/n;
 
-    invoke-virtual {v3, v2, v1, v0}, LGb/n;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v3, v2, v1, v0}, LGb/n;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v2, v2, 0x1
 
@@ -880,7 +880,7 @@
 
     move-object/from16 v0, p0
 
-    iget-object v1, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v1, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     if-nez v1, :cond_0
 
@@ -889,7 +889,7 @@
     :cond_0
     iget-object v2, v0, Lka/g;->m:Lka/c;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W()F
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W()F
 
     move-result v1
 
@@ -899,9 +899,9 @@
 
     iget-object v2, v0, Lka/g;->m:Lka/c;
 
-    iget-object v3, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v3, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->t0()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->t0()F
 
     move-result v3
 
@@ -911,9 +911,9 @@
 
     iget-object v3, v0, Lka/g;->m:Lka/c;
 
-    iget-object v4, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v4, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b0()F
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b0()F
 
     move-result v4
 
@@ -923,9 +923,9 @@
 
     iget-object v4, v0, Lka/g;->m:Lka/c;
 
-    iget-object v5, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v5, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c0()F
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c0()F
 
     move-result v5
 
@@ -935,9 +935,9 @@
 
     iget-object v5, v0, Lka/g;->m:Lka/c;
 
-    iget-object v6, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v6, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->n0()F
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->n0()F
 
     move-result v6
 
@@ -947,9 +947,9 @@
 
     iget-object v6, v0, Lka/g;->m:Lka/c;
 
-    iget-object v7, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v7, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v7}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->o0()F
+    invoke-virtual {v7}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->o0()F
 
     move-result v7
 
@@ -959,9 +959,9 @@
 
     iget-object v7, v0, Lka/g;->m:Lka/c;
 
-    iget-object v8, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v8, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f0()F
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f0()F
 
     move-result v8
 
@@ -971,9 +971,9 @@
 
     iget-object v8, v0, Lka/g;->m:Lka/c;
 
-    iget-object v9, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v9, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v9}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->g0()F
+    invoke-virtual {v9}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->g0()F
 
     move-result v9
 
@@ -983,9 +983,9 @@
 
     iget-object v9, v0, Lka/g;->m:Lka/c;
 
-    iget-object v10, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v10, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v10}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->r0()F
+    invoke-virtual {v10}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->r0()F
 
     move-result v10
 
@@ -995,9 +995,9 @@
 
     iget-object v10, v0, Lka/g;->m:Lka/c;
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->s0()F
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->s0()F
 
     move-result v11
 
@@ -1007,7 +1007,7 @@
 
     iget-object v11, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v11
 
@@ -1021,77 +1021,77 @@
 
     const-string v14, "size"
 
-    invoke-virtual {v11, v14, v12, v13}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->K(Ljava/lang/String;FF)V
+    invoke-virtual {v11, v14, v12, v13}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->K(Ljava/lang/String;FF)V
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v11
 
     const-string v12, "baseColor"
 
-    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->u0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->u0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v11
 
     const-string v12, "strokeColor"
 
-    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v11
 
     const-string v12, "innerGlowColor"
 
-    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->m0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->m0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v11
 
     const-string v12, "outerGlowColor"
 
-    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v11
 
     const-string v12, "innerShadowColor"
 
-    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->q0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->q0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v11
 
     const-string v12, "outerShadowColor"
 
-    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v12, v11}, Lka/g;->x(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object v11, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v11
 
-    iget-object v12, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v12, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Y()Lka/d;
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Y()Lka/d;
 
     move-result-object v12
 
@@ -1101,33 +1101,33 @@
 
     const-string v13, "gradientMode"
 
-    invoke-virtual {v11, v13, v12}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v11, v13, v12}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v11, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v11
 
-    iget-object v12, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v12, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X()F
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X()F
 
     move-result v12
 
     const-string v13, "gradientAngle"
 
-    invoke-virtual {v11, v13, v12}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v11, v13, v12}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v11, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v11
 
-    iget-object v12, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v12, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j0()Lka/e;
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j0()Lka/e;
 
     move-result-object v12
 
@@ -1137,53 +1137,53 @@
 
     const-string v13, "maskMode"
 
-    invoke-virtual {v11, v13, v12}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v11, v13, v12}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v11, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v11
 
-    iget-object v12, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v12, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k0()F
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k0()F
 
     move-result v12
 
     const-string v13, "maskValue"
 
-    invoke-virtual {v11, v13, v12}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v11, v13, v12}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v11, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v11
 
-    iget-object v12, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v12, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v12}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i0()F
+    invoke-virtual {v12}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i0()F
 
     move-result v12
 
     const-string v13, "maskAngle"
 
-    invoke-virtual {v11, v13, v12}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v11, v13, v12}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v11, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v12
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->v0()Lka/b;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->v0()Lka/b;
 
     move-result-object v11
 
-    invoke-static {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
+    invoke-static {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
 
     move-result-object v11
 
@@ -1193,13 +1193,13 @@
 
     int-to-float v14, v11
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->w0()Lka/b;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->w0()Lka/b;
 
     move-result-object v11
 
-    invoke-static {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
+    invoke-static {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
 
     move-result-object v11
 
@@ -1209,13 +1209,13 @@
 
     int-to-float v15, v11
 
-    iget-object v11, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v11, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T()Lka/b;
+    invoke-virtual {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T()Lka/b;
 
     move-result-object v11
 
-    invoke-static {v11}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
+    invoke-static {v11}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
 
     move-result-object v11
 
@@ -1225,13 +1225,13 @@
 
     int-to-float v11, v11
 
-    iget-object v13, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v13, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v13}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S()Lka/b;
+    invoke-virtual {v13}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S()Lka/b;
 
     move-result-object v13
 
-    invoke-static {v13}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
+    invoke-static {v13}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
 
     move-result-object v13
 
@@ -1249,155 +1249,155 @@
 
     move/from16 v16, v11
 
-    invoke-virtual/range {v12 .. v17}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
+    invoke-virtual/range {v12 .. v17}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
 
     iget-object v11, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v11}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v11
 
     const-string v12, "cornerPx"
 
-    invoke-virtual {v11, v12, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v11, v12, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v11, "strokePx"
 
-    invoke-virtual {v1, v11, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v11, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
-    iget-object v2, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v2, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z()F
 
     move-result v2
 
     const-string v11, "hole"
 
-    invoke-virtual {v1, v11, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v11, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v2, "innerGlowSizePx"
 
-    invoke-virtual {v1, v2, v3}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v2, v3}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v2, "innerGlowSmoothPx"
 
-    invoke-virtual {v1, v2, v4}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v2, v4}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v2, "outerGlowSizePx"
 
-    invoke-virtual {v1, v2, v5}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v2, v5}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v2, "outerGlowSmoothPx"
 
-    invoke-virtual {v1, v2, v6}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v2, v6}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v2, "innerShadowSizePx"
 
-    invoke-virtual {v1, v2, v7}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v2, v7}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v2, "innerShadowSmoothPx"
 
-    invoke-virtual {v1, v2, v8}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v2, v8}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
-    iget-object v2, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v2, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d0()F
 
     move-result v2
 
     const-string v3, "innerShadowAngle"
 
-    invoke-virtual {v1, v3, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v3, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v2, "outerShadowSizePx"
 
-    invoke-virtual {v1, v2, v9}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v2, v9}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     const-string v2, "outerShadowSmoothPx"
 
-    invoke-virtual {v1, v2, v10}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v2, v10}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v1}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
-    iget-object v2, v0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v2, v0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->p0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->p0()F
 
     move-result v2
 
     const-string v3, "outerShadowAngle"
 
-    invoke-virtual {v1, v3, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
+    invoke-virtual {v1, v3, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->I(Ljava/lang/String;F)V
 
     iget-object v1, v0, Lka/g;->f:LGb/n;
 
@@ -1413,13 +1413,13 @@
 
     iget-object v2, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v2}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v2}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v2
 
     const-string v3, "gradientTex"
 
-    invoke-virtual {v1, v2, v3}, LGb/n;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v1, v2, v3}, LGb/n;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
 
     :cond_1
     iget-object v1, v0, Lka/g;->c:LGb/p;
@@ -1440,13 +1440,13 @@
 
     iget-object v2, v0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v2}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v2}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v2
 
     const-string v3, "albedo"
 
-    invoke-virtual {v1, v2, v3}, LGb/p;->t(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
+    invoke-virtual {v1, v2, v3}, LGb/p;->t(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;Ljava/lang/String;)V
 
     return-void
 
@@ -1460,7 +1460,7 @@
     throw v1
 .end method
 
-.method public final f(Lcom/engine/Engines/Engine/Color/ColorINT;)I
+.method public final f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)I
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1473,7 +1473,7 @@
 
     if-eqz p1, :cond_0
 
-    iget p1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     goto :goto_0
 
@@ -1484,7 +1484,7 @@
     return p1
 .end method
 
-.method public final g(Lcom/engine/Engines/Engine/Gradient/Gradient;)I
+.method public final g(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)I
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1502,7 +1502,7 @@
     return v0
 
     :cond_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->w()I
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->w()I
 
     move-result v1
 
@@ -1515,13 +1515,13 @@
     :goto_0
     if-ge v3, v1, :cond_2
 
-    invoke-virtual {p1, v3}, Lcom/engine/Engines/Engine/Gradient/Gradient;->v(I)Lcom/engine/Engines/Engine/Gradient/Entry;
+    invoke-virtual {p1, v3}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->v(I)Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
     move-result-object v4
 
     mul-int/lit8 v2, v2, 0x1f
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Gradient/Entry;->d()F
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->d()F
 
     move-result v5
 
@@ -1531,7 +1531,7 @@
 
     add-int/2addr v2, v5
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/Gradient/Entry;->c()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->c()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v4
 
@@ -1539,7 +1539,7 @@
 
     if-eqz v4, :cond_1
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     goto :goto_1
 
@@ -1557,7 +1557,7 @@
     return v2
 .end method
 
-.method public final h(Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;)I
+.method public final h(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;)I
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1568,7 +1568,7 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W()F
 
     move-result v0
 
@@ -1582,7 +1582,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->t0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->t0()F
 
     move-result v0
 
@@ -1594,11 +1594,11 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/engine/Engines/Engine/Color/ColorINT;)I
+    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)I
 
     move-result v0
 
@@ -1606,11 +1606,11 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->u0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->u0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/engine/Engines/Engine/Color/ColorINT;)I
+    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)I
 
     move-result v0
 
@@ -1618,7 +1618,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Y()Lka/d;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Y()Lka/d;
 
     move-result-object v0
 
@@ -1626,7 +1626,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Y()Lka/d;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Y()Lka/d;
 
     move-result-object v0
 
@@ -1644,7 +1644,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X()F
 
     move-result v0
 
@@ -1656,13 +1656,13 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->v0()Lka/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->v0()Lka/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->v0()Lka/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->v0()Lka/b;
 
     move-result-object v0
 
@@ -1680,13 +1680,13 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->w0()Lka/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->w0()Lka/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->w0()Lka/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->w0()Lka/b;
 
     move-result-object v0
 
@@ -1704,13 +1704,13 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T()Lka/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T()Lka/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_3
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T()Lka/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T()Lka/b;
 
     move-result-object v0
 
@@ -1728,13 +1728,13 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S()Lka/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S()Lka/b;
 
     move-result-object v0
 
     if-eqz v0, :cond_4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S()Lka/b;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S()Lka/b;
 
     move-result-object v0
 
@@ -1752,7 +1752,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z()F
 
     move-result v0
 
@@ -1764,7 +1764,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b0()F
 
     move-result v0
 
@@ -1776,7 +1776,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c0()F
 
     move-result v0
 
@@ -1788,11 +1788,11 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/engine/Engines/Engine/Color/ColorINT;)I
+    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)I
 
     move-result v0
 
@@ -1800,7 +1800,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->n0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->n0()F
 
     move-result v0
 
@@ -1812,7 +1812,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->o0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->o0()F
 
     move-result v0
 
@@ -1824,11 +1824,11 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->m0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->m0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/engine/Engines/Engine/Color/ColorINT;)I
+    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)I
 
     move-result v0
 
@@ -1836,7 +1836,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f0()F
 
     move-result v0
 
@@ -1848,7 +1848,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->g0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->g0()F
 
     move-result v0
 
@@ -1860,7 +1860,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d0()F
 
     move-result v0
 
@@ -1872,11 +1872,11 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/engine/Engines/Engine/Color/ColorINT;)I
+    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)I
 
     move-result v0
 
@@ -1884,7 +1884,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->r0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->r0()F
 
     move-result v0
 
@@ -1896,7 +1896,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->s0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->s0()F
 
     move-result v0
 
@@ -1908,7 +1908,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->p0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->p0()F
 
     move-result v0
 
@@ -1920,11 +1920,11 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->q0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->q0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/engine/Engines/Engine/Color/ColorINT;)I
+    invoke-virtual {p0, v0}, Lka/g;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)I
 
     move-result v0
 
@@ -1932,13 +1932,13 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j0()Lka/e;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j0()Lka/e;
 
     move-result-object v0
 
     if-eqz v0, :cond_5
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j0()Lka/e;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j0()Lka/e;
 
     move-result-object v0
 
@@ -1951,7 +1951,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k0()F
 
     move-result v0
 
@@ -1963,7 +1963,7 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i0()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i0()F
 
     move-result v0
 
@@ -1975,11 +1975,11 @@
 
     mul-int/lit8 v1, v1, 0x1f
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V()Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V()Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1}, Lka/g;->g(Lcom/engine/Engines/Engine/Gradient/Gradient;)I
+    invoke-virtual {p0, p1}, Lka/g;->g(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)I
 
     move-result p1
 
@@ -2046,7 +2046,7 @@
 
     if-eqz v0, :cond_2
 
-    iget-object v0, p0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     if-eqz v0, :cond_2
 
@@ -2081,9 +2081,9 @@
     :cond_0
     invoke-virtual {p0}, Lka/g;->l()V
 
-    iget-object v0, p0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {p0, v0}, Lka/g;->h(Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;)I
+    invoke-virtual {p0, v0}, Lka/g;->h(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;)I
 
     move-result v0
 
@@ -2098,13 +2098,13 @@
     iput-boolean v2, p0, Lka/g;->k:Z
 
     :cond_1
-    iget-object v0, p0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V()Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V()Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lka/g;->B(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+    invoke-virtual {p0, v0}, Lka/g;->B(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)V
 
     invoke-virtual {p0}, Lka/g;->b()V
 
@@ -2124,31 +2124,31 @@
     return-void
 
     :cond_0
-    new-instance v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     const/4 v1, 0x0
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Clamp:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;->Clamp:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
-    iput-object v2, v0, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->wrap:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
+    iput-object v2, v0, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->wrap:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$e;
 
-    sget-object v2, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Linear:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v2, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Linear:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
-    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    invoke-virtual {v0, v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->g0(Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     new-instance v2, LGb/n;
 
     const/16 v3, 0x400
 
-    invoke-direct {v2, v3, v1, v0, v1}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
+    invoke-direct {v2, v3, v1, v0, v1}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
 
     iput-object v2, p0, Lka/g;->f:LGb/n;
 
@@ -2233,7 +2233,7 @@
 
     iget-object v0, p0, Lka/g;->d:Ldc/a;
 
-    invoke-virtual {v0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
@@ -2249,10 +2249,10 @@
     throw v0
 .end method
 
-.method public o()Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+.method public o()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
     .locals 1
 
-    iget-object v0, p0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     return-object v0
 .end method
@@ -2264,7 +2264,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
@@ -2272,11 +2272,11 @@
 
     iget-object v0, p0, Lka/g;->d:Ldc/a;
 
-    invoke-virtual {v0}, Ldc/a;->l()Lcom/engine/Engines/Engine/Texture/ColorTexture;
+    invoke-virtual {v0}, Ldc/a;->l()Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/ColorTexture;->W()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Texture/ColorTexture;->W()Z
 
     move-result v0
 
@@ -2314,7 +2314,7 @@
 
     if-eqz v0, :cond_0
 
-    iget-object v0, p0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     if-eqz v0, :cond_0
 
@@ -2443,7 +2443,7 @@
     return-void
 .end method
 
-.method public final x(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public final x(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2460,7 +2460,7 @@
 
     iget-object p2, p0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {p2}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {p2}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -2474,36 +2474,36 @@
 
     move-object v1, p1
 
-    invoke-virtual/range {v0 .. v5}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
+    invoke-virtual/range {v0 .. v5}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
 
     return-void
 
     :cond_0
     iget-object v0, p0, Lka/g;->a:Lka/g$a;
 
-    invoke-static {v0}, Lka/g$a;->a(Lka/g$a;)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-static {v0}, Lka/g$a;->a(Lka/g$a;)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->I()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->I()F
 
     move-result v3
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->G()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->G()F
 
     move-result v4
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->F()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->F()F
 
     move-result v5
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result v6
 
     move-object v2, p1
 
-    invoke-virtual/range {v1 .. v6}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
+    invoke-virtual/range {v1 .. v6}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->Q(Ljava/lang/String;FFFF)V
 
     return-void
 .end method
@@ -2565,7 +2565,7 @@
     return v0
 .end method
 
-.method public z(Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;)V
+.method public z(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -2576,14 +2576,14 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iget-object v0, p0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     if-ne v0, p1, :cond_0
 
     return-void
 
     :cond_0
-    iput-object p1, p0, Lka/g;->b:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    iput-object p1, p0, Lka/g;->b:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     const/high16 p1, -0x80000000
 

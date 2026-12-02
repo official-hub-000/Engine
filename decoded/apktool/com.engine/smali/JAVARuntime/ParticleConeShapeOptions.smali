@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 7
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/ParticleConeShapeOptions;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;)V
+    invoke-direct {p0, v0}, LJAVARuntime/ParticleConeShapeOptions;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;)V
 
     return-void
 .end method
@@ -50,12 +50,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -73,13 +73,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    iput-object p1, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->h(LJAVARuntime/ParticleConeShapeOptions;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->h(LJAVARuntime/ParticleConeShapeOptions;)V
 
     return-void
 .end method
@@ -93,9 +93,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->b()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->b()F
 
     move-result v0
 
@@ -109,9 +109,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->c()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->c()F
 
     move-result v0
 
@@ -125,9 +125,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->d()F
 
     move-result v0
 
@@ -156,9 +156,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->e(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->e(F)V
 
     return-void
 .end method
@@ -185,9 +185,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->f(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->f(F)V
 
     return-void
 .end method
@@ -214,9 +214,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    iget-object v0, p0, LJAVARuntime/ParticleConeShapeOptions;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->g(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->g(F)V
 
     return-void
 .end method

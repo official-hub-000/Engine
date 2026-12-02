@@ -62,7 +62,7 @@
     :try_start_0
     iget-object v1, p0, Lf5/a$m;->c:Lf5/a;
 
-    invoke-static {v1}, Lf5/a;->o1(Lf5/a;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {v1}, Lf5/a;->o1(Lf5/a;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object v1
 
@@ -72,7 +72,7 @@
 
     move-result-object v2
 
-    invoke-static {v1, v2}, Lcom/engine/Engines/Engine/Texture/Cubemap/a;->b(Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;Ljava/lang/String;)V
+    invoke-static {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/a;->b(Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;Ljava/lang/String;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0

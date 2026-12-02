@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -23,11 +23,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/CustomPostProcessing;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;)V
+    invoke-direct {p0, v0}, LJAVARuntime/CustomPostProcessing;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;)V
 
     return-void
 .end method
@@ -52,7 +52,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -67,13 +67,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iput-object p1, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -87,9 +87,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->getShaderFile()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->getShaderFile()Ljava/lang/String;
 
     move-result-object v0
 
@@ -103,9 +103,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->getTime()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->getTime()F
 
     move-result v0
 
@@ -145,9 +145,9 @@
     if-nez v0, :cond_0
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;F)V
 
     return-void
 
@@ -197,11 +197,11 @@
     if-eqz p2, :cond_0
 
     .line 7
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p2, p2, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -261,21 +261,21 @@
     if-eqz p2, :cond_0
 
     .line 12
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
     iget-object p2, p2, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;LGb/p;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;LGb/p;)V
 
     goto :goto_0
 
     .line 13
     :cond_0
-    iget-object p2, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object p2, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p2, p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;LGb/p;)V
+    invoke-virtual {p2, p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;LGb/p;)V
 
     :goto_0
     return-void
@@ -326,9 +326,9 @@
     if-eqz p2, :cond_0
 
     .line 17
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;Ljava/lang/Object;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;Ljava/lang/Object;)V
 
     return-void
 
@@ -388,9 +388,9 @@
     if-eqz p2, :cond_0
 
     .line 22
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;[F)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setParam(Ljava/lang/String;[F)V
 
     return-void
 
@@ -445,9 +445,9 @@
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setShaderFile(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setShaderFile(Ljava/lang/String;)V
 
     return-void
 
@@ -483,9 +483,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
+    iget-object v0, p0, LJAVARuntime/CustomPostProcessing;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setTime(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PostProcessing/Camera/CustomPostProcessing;->setTime(F)V
 
     return-void
 .end method

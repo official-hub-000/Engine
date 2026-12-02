@@ -100,7 +100,7 @@
     return-void
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -121,7 +121,7 @@
 
     new-instance v0, LC5/a$a$d;
 
-    invoke-direct {v0, p0, p1, p2}, LC5/a$a$d;-><init>(LC5/a$a;Lcom/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
+    invoke-direct {v0, p0, p1, p2}, LC5/a$a$d;-><init>(LC5/a$a;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LGb/n;)V
 
     invoke-static {v0}, Lb9/a;->H(Ljava/lang/Runnable;)V
 

@@ -15,14 +15,14 @@
 
 
 # static fields
-.field static final synthetic $SwitchMap$com$engine$Engines$Engine$ObjectOriented$Transform$Transform$State:[I
+.field static final synthetic $SwitchMap$com$itsmagic$engine$Engines$Engine$ObjectOriented$Transform$Transform$State:[I
 
 
 # direct methods
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->values()[Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->values()[Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
     move-result-object v0
 
@@ -30,10 +30,10 @@
 
     new-array v0, v0, [I
 
-    sput-object v0, LJAVARuntime/Transform$1;->$SwitchMap$com$engine$Engines$Engine$ObjectOriented$Transform$Transform$State:[I
+    sput-object v0, LJAVARuntime/Transform$1;->$SwitchMap$com$itsmagic$engine$Engines$Engine$ObjectOriented$Transform$Transform$State:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->DYNAMIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -47,9 +47,9 @@
 
     :catch_0
     :try_start_1
-    sget-object v0, LJAVARuntime/Transform$1;->$SwitchMap$com$engine$Engines$Engine$ObjectOriented$Transform$Transform$State:[I
+    sget-object v0, LJAVARuntime/Transform$1;->$SwitchMap$com$itsmagic$engine$Engines$Engine$ObjectOriented$Transform$Transform$State:[I
 
-    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->STATIC:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;->STATIC:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform$G;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

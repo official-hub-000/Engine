@@ -67,11 +67,11 @@
 
     iget-object v0, v0, LO6/b$f;->c:LP6/c;
 
-    iget-object v0, v0, LP6/c;->c:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, v0, LP6/c;->c:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     if-eqz v0, :cond_0
 
-    iget-object v0, v0, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionName:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionName:Ljava/lang/String;
 
     if-eqz v0, :cond_0
 
@@ -97,11 +97,11 @@
 
     iget-object v1, v1, LO6/b$f;->c:LP6/c;
 
-    iget-object v1, v1, LP6/c;->c:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v1, v1, LP6/c;->c:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    iget-object v1, v1, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Utils/d;->a(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/d;->a(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -127,9 +127,9 @@
 
     iget-object v2, v2, LO6/b$f;->c:LP6/c;
 
-    iget-object v2, v2, LP6/c;->c:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v2, v2, LP6/c;->c:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    iget-object v2, v2, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionName:Ljava/lang/String;
+    iget-object v2, v2, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionName:Ljava/lang/String;
 
     invoke-virtual {v1, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

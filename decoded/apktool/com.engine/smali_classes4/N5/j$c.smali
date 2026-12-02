@@ -34,13 +34,13 @@
 
 .field public final synthetic i:I
 
-.field public final synthetic j:Lcom/engine/Engines/Engine/Gradient/Entry;
+.field public final synthetic j:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
 .field public final synthetic k:LN5/j;
 
 
 # direct methods
-.method public constructor <init>(LN5/j;Landroid/widget/ImageView;IILcom/engine/Engines/Engine/Gradient/Entry;)V
+.method public constructor <init>(LN5/j;Landroid/widget/ImageView;IILcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -73,7 +73,7 @@
 
     iput p4, p0, LN5/j$c;->i:I
 
-    iput-object p5, p0, LN5/j$c;->j:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iput-object p5, p0, LN5/j$c;->j:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -215,9 +215,9 @@
 
     invoke-virtual {p2, v0}, Landroid/view/View;->setLayoutParams(Landroid/view/ViewGroup$LayoutParams;)V
 
-    iget-object p2, p0, LN5/j$c;->j:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object p2, p0, LN5/j$c;->j:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Gradient/Entry;->f(F)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->f(F)V
 
     iget-object p1, p0, LN5/j$c;->k:LN5/j;
 
@@ -229,9 +229,9 @@
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v0, p0, LN5/j$c;->j:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object v0, p0, LN5/j$c;->j:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Entry;->d()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;->d()F
 
     move-result v0
 
@@ -249,11 +249,11 @@
 
     iget-object p1, p0, LN5/j$c;->k:LN5/j;
 
-    invoke-static {p1}, LN5/j;->s1(LN5/j;)Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-static {p1}, LN5/j;->s1(LN5/j;)Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->B()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->B()V
 
     iget-object p1, p0, LN5/j$c;->k:LN5/j;
 
@@ -264,9 +264,9 @@
     :cond_3
     iget-object p1, p0, LN5/j$c;->k:LN5/j;
 
-    iget-object p2, p0, LN5/j$c;->j:Lcom/engine/Engines/Engine/Gradient/Entry;
+    iget-object p2, p0, LN5/j$c;->j:Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;
 
-    invoke-static {p1, p2}, LN5/j;->u1(LN5/j;Lcom/engine/Engines/Engine/Gradient/Entry;)V
+    invoke-static {p1, p2}, LN5/j;->u1(LN5/j;Lcom/itsmagic/engine/Engines/Engine/Gradient/Entry;)V
 
     new-instance p1, LN5/j$c$a;
 

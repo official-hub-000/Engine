@@ -116,13 +116,13 @@
     return-void
 
     :cond_2
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v1
 
     iget p1, p1, Lyc/a;->a:I
 
-    invoke-virtual {v1, v0, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->T(Ljava/lang/String;I)V
+    invoke-virtual {v1, v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->T(Ljava/lang/String;I)V
 
     goto/16 :goto_0
 
@@ -171,7 +171,7 @@
     return-void
 
     :cond_5
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -211,7 +211,7 @@
 
     move-result p1
 
-    invoke-virtual {v0, v2, v3, p1, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->J(Ljava/lang/String;[FII)V
+    invoke-virtual {v0, v2, v3, p1, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->J(Ljava/lang/String;[FII)V
 
     goto/16 :goto_0
 
@@ -258,7 +258,7 @@
     return-void
 
     :cond_8
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -298,7 +298,7 @@
 
     move-result p1
 
-    invoke-virtual {v0, v2, v3, p1, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->M(Ljava/lang/String;[FII)V
+    invoke-virtual {v0, v2, v3, p1, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->M(Ljava/lang/String;[FII)V
 
     goto/16 :goto_0
 
@@ -345,7 +345,7 @@
     return-void
 
     :cond_b
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -385,7 +385,7 @@
 
     move-result p1
 
-    invoke-virtual {v0, v2, v3, p1, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->P(Ljava/lang/String;[FII)V
+    invoke-virtual {v0, v2, v3, p1, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->P(Ljava/lang/String;[FII)V
 
     goto :goto_0
 
@@ -432,7 +432,7 @@
     return-void
 
     :cond_e
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -472,14 +472,14 @@
 
     move-result p1
 
-    invoke-virtual {v0, v2, v3, p1, v1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->R(Ljava/lang/String;[FII)V
+    invoke-virtual {v0, v2, v3, p1, v1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->R(Ljava/lang/String;[FII)V
 
     :cond_f
     :goto_0
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+.method public d(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -490,7 +490,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, Lwc/a;->d(Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
+    invoke-super {p0, p1}, Lwc/a;->d(Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;)V
 
     invoke-virtual {p0}, Lwc/b;->f()V
 
@@ -509,7 +509,7 @@
     return-void
 
     :cond_0
-    const-class v0, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;
 
     invoke-static {v0}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -536,15 +536,15 @@
 
     move-result-object v4
 
-    check-cast v4, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;
+    check-cast v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v5
 
     if-eqz v5, :cond_e
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v5
 
@@ -561,7 +561,7 @@
     goto/16 :goto_9
 
     :cond_1
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->shaderHash()J
 
     move-result-wide v5
 
@@ -571,7 +571,7 @@
 
     invoke-interface {v1, v5}, Ljava/util/Set;->add(Ljava/lang/Object;)Z
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->getUID()Ljava/lang/String;
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;->getUID()Ljava/lang/String;
 
     move-result-object v5
 
@@ -588,17 +588,17 @@
     goto/16 :goto_9
 
     :cond_2
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v6
 
-    invoke-static {v4}, Lxc/a;->d(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)I
+    invoke-static {v4}, Lxc/a;->d(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)I
 
     move-result v7
 
-    invoke-virtual {v6, v5, v7}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->T(Ljava/lang/String;I)V
+    invoke-virtual {v6, v5, v7}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->T(Ljava/lang/String;I)V
 
-    invoke-static {v4}, Lxc/a;->f(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
+    invoke-static {v4}, Lxc/a;->f(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
 
     move-result-object v5
 
@@ -642,7 +642,7 @@
     goto :goto_2
 
     :cond_3
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v8
 
@@ -674,7 +674,7 @@
 
     move-result v7
 
-    invoke-virtual {v8, v9, v10, v7, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->J(Ljava/lang/String;[FII)V
+    invoke-virtual {v8, v9, v10, v7, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->J(Ljava/lang/String;[FII)V
 
     :cond_4
     :goto_2
@@ -683,7 +683,7 @@
     goto :goto_1
 
     :cond_5
-    invoke-static {v4}, Lxc/a;->g(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
+    invoke-static {v4}, Lxc/a;->g(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
 
     move-result-object v5
 
@@ -727,7 +727,7 @@
     goto :goto_4
 
     :cond_6
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v8
 
@@ -759,7 +759,7 @@
 
     move-result v7
 
-    invoke-virtual {v8, v9, v10, v7, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->M(Ljava/lang/String;[FII)V
+    invoke-virtual {v8, v9, v10, v7, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->M(Ljava/lang/String;[FII)V
 
     :cond_7
     :goto_4
@@ -768,7 +768,7 @@
     goto :goto_3
 
     :cond_8
-    invoke-static {v4}, Lxc/a;->h(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
+    invoke-static {v4}, Lxc/a;->h(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
 
     move-result-object v5
 
@@ -812,7 +812,7 @@
     goto :goto_6
 
     :cond_9
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v8
 
@@ -844,7 +844,7 @@
 
     move-result v7
 
-    invoke-virtual {v8, v9, v10, v7, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->P(Ljava/lang/String;[FII)V
+    invoke-virtual {v8, v9, v10, v7, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->P(Ljava/lang/String;[FII)V
 
     :cond_a
     :goto_6
@@ -853,7 +853,7 @@
     goto :goto_5
 
     :cond_b
-    invoke-static {v4}, Lxc/a;->i(Lcom/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
+    invoke-static {v4}, Lxc/a;->i(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/VFXEffects/BaseVFXEffect;)Ljava/util/List;
 
     move-result-object v4
 
@@ -897,7 +897,7 @@
     goto :goto_8
 
     :cond_c
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v7
 
@@ -929,7 +929,7 @@
 
     move-result v6
 
-    invoke-virtual {v7, v8, v9, v6, v2}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->R(Ljava/lang/String;[FII)V
+    invoke-virtual {v7, v8, v9, v6, v2}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->R(Ljava/lang/String;[FII)V
 
     :cond_d
     :goto_8
@@ -983,7 +983,7 @@
         }
     .end annotation
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
@@ -1003,11 +1003,11 @@
 
     :cond_0
     :try_start_0
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->z(Ljava/lang/String;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;->z(Ljava/lang/String;)Z
 
     move-result p1
     :try_end_0
@@ -1024,7 +1024,7 @@
 .method public final i()Z
     .locals 8
 
-    invoke-virtual {p0}, Lwc/a;->c()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
+    invoke-virtual {p0}, Lwc/a;->c()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterial;
 
     move-result-object v0
 

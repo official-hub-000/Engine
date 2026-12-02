@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public c:Lw9/a;
 
@@ -39,13 +39,13 @@
     .end annotation
 .end field
 
-.field public g:Lcom/engine/Engines/Engine/ComponentsV2/Collider/Collider;
+.field public g:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Collider/Collider;
 
-.field public i:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public i:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-.field public j:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+.field public j:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
-.field public k:Lcom/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
+.field public k:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/Core/PooledObject;
 
 .field public l:LJAVARuntime/Collision;
 
@@ -164,11 +164,11 @@
     .annotation build Landroidx/annotation/NonNull;
     .end annotation
 
-    iget-object v0, p0, Ly9/a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p0, Ly9/a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
 
     move-result-object v0
 

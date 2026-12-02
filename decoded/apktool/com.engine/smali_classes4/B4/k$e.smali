@@ -57,17 +57,17 @@
 .method public run()V
     .locals 9
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v0
 
     if-eqz v0, :cond_2
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/engine/Engines/Engine/Settings/VCSSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->g()Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;
 
     move-result-object v0
 
-    iget-boolean v0, v0, Lcom/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
+    iget-boolean v0, v0, Lcom/itsmagic/engine/Engines/Engine/Settings/VCSSettings;->enableVCS:Z
 
     if-eqz v0, :cond_2
 
@@ -108,7 +108,7 @@
 
     iget-object v0, p0, LB4/k$e;->b:Ljava/lang/String;
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -145,7 +145,7 @@
 
     iget-object v5, p0, LB4/k$e;->b:Ljava/lang/String;
 
-    invoke-static {v5}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -185,11 +185,11 @@
 
     iget-object v0, p0, LB4/k$e;->c:LB4/k;
 
-    invoke-static {v0}, LB4/k;->f(LB4/k;)Lcom/engine/Engines/Engine/Modules/UpdateModule;
+    invoke-static {v0}, LB4/k;->f(LB4/k;)Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Modules/UpdateModule;->a()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Modules/UpdateModule;->a()V
 
     goto :goto_3
 

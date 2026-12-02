@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Sound/Imported/d$b;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
 .field public final synthetic c:LQc/c$f;
 
@@ -28,7 +28,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Sound/Imported/d$b;LQc/c$f;LQc/c$d;Ljava/lang/String;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;LQc/c$f;LQc/c$d;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,7 +51,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LQc/c$c;->b:Lcom/engine/Engines/Sound/Imported/d$b;
+    iput-object p1, p0, LQc/c$c;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
     iput-object p2, p0, LQc/c$c;->c:LQc/c$f;
 
@@ -70,9 +70,9 @@
     .locals 5
 
     :try_start_0
-    iget-object v0, p0, LQc/c$c;->b:Lcom/engine/Engines/Sound/Imported/d$b;
+    iget-object v0, p0, LQc/c$c;->b:Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;
 
-    invoke-static {v0}, Lcom/engine/Engines/Sound/Imported/f;->a(Lcom/engine/Engines/Sound/Imported/d$b;)Lcom/engine/Engines/Sound/Imported/f$a;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Sound/Imported/f;->a(Lcom/itsmagic/engine/Engines/Sound/Imported/d$b;)Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;
 
     move-result-object v0
 
@@ -93,7 +93,7 @@
 
     const/4 v4, 0x0
 
-    invoke-direct {v3, v0, v4}, LQc/c$e;-><init>(Lcom/engine/Engines/Sound/Imported/f$a;LQc/c$a;)V
+    invoke-direct {v3, v0, v4}, LQc/c$e;-><init>(Lcom/itsmagic/engine/Engines/Sound/Imported/f$a;LQc/c$a;)V
 
     invoke-static {v2, v3}, LQc/c$f;->c(LQc/c$f;LQc/c$e;)LQc/c$e;
 

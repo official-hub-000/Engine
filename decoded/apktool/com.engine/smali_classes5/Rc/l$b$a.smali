@@ -22,13 +22,13 @@
 
 .field public final synthetic c:LT/h;
 
-.field public final synthetic d:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+.field public final synthetic d:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
 .field public final synthetic e:LRc/l$b;
 
 
 # direct methods
-.method public constructor <init>(LRc/l$b;Ljava/lang/String;LT/h;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+.method public constructor <init>(LRc/l$b;Ljava/lang/String;LT/h;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,7 +57,7 @@
 
     iput-object p3, p0, LRc/l$b$a;->c:LT/h;
 
-    iput-object p4, p0, LRc/l$b$a;->d:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    iput-object p4, p0, LRc/l$b$a;->d:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

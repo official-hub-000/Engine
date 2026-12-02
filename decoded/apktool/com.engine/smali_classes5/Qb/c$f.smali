@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Engines/Engine/Vertex/Data/MeshSerializer$b;
+.implements Lcom/itsmagic/engine/Engines/Engine/Vertex/Data/MeshSerializer$b;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LQb/c;->s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    value = LQb/c;->s(Ljava/io/File;LQb/a;LQb/c$g;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

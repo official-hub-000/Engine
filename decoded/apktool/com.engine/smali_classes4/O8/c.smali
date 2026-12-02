@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+.field public a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
 .field public b:Ljava/lang/String;
 
@@ -18,7 +18,7 @@
     return-void
 .end method
 
-.method public static c(Ljava/lang/String;Landroid/content/Context;)Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+.method public static c(Ljava/lang/String;Landroid/content/Context;)Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -40,7 +40,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -60,13 +60,13 @@
 
     move-result-object p0
 
-    const-class p1, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    const-class p1, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     invoke-virtual {v0, p0, p1}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p0
 
-    check-cast p0, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    check-cast p0, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -78,7 +78,7 @@
     return-object p0
 .end method
 
-.method public static e(Ljava/lang/String;Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;Landroid/content/Context;)V
+.method public static e(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;Landroid/content/Context;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -110,9 +110,9 @@
     :cond_0
     if-nez p1, :cond_1
 
-    new-instance p1, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    new-instance p1, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    invoke-direct {p1}, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;-><init>()V
 
     :cond_1
     sget-object v0, Lm8/b;->f:LT8/a;
@@ -121,27 +121,27 @@
 
     move-result v1
 
-    iput v1, p1, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionCode:I
+    iput v1, p1, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionCode:I
 
     invoke-virtual {v0, p2}, LT8/a;->b(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object p2
 
-    iput-object p2, p1, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionName:Ljava/lang/String;
+    iput-object p2, p1, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionName:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
 
     move-result-object p2
 
-    iput-object p2, p1, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
+    iput-object p2, p1, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
 
-    invoke-virtual {p1}, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->c()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->c()Ljava/lang/String;
 
     new-instance p2, Ljava/lang/StringBuilder;
 
     invoke-direct {p2}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {p0}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {p0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object p0
 
@@ -174,21 +174,21 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+.method public a()Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
     .locals 1
 
-    iget-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    new-instance v0, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    invoke-direct {v0}, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;-><init>()V
 
-    iput-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iput-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     :cond_0
-    iget-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     return-object v0
 .end method
@@ -208,11 +208,11 @@
 
     iput-object p1, p0, LO8/c;->b:Ljava/lang/String;
 
-    invoke-static {p1, p2}, LO8/c;->c(Ljava/lang/String;Landroid/content/Context;)Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    invoke-static {p1, p2}, LO8/c;->c(Ljava/lang/String;Landroid/content/Context;)Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     move-result-object p1
 
-    iput-object p1, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iput-object p1, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     if-nez p1, :cond_0
 
@@ -238,18 +238,18 @@
         }
     .end annotation
 
-    iget-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    new-instance v0, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    invoke-direct {v0}, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;-><init>()V
 
-    iput-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iput-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     :cond_0
-    iget-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     sget-object v1, Lm8/b;->f:LT8/a;
 
@@ -257,33 +257,33 @@
 
     move-result v2
 
-    iput v2, v0, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionCode:I
+    iput v2, v0, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionCode:I
 
-    iget-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
     invoke-virtual {v1, p1}, LT8/a;->b(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
-    iput-object v1, v0, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionName:Ljava/lang/String;
+    iput-object v1, v0, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->appVersionName:Ljava/lang/String;
 
-    iget-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
 
     move-result-object v1
 
-    iput-object v1, v0, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
+    iput-object v1, v0, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->lastOpen:Ljava/lang/String;
 
-    iget-object v0, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v0, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    invoke-virtual {v0}, Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;->c()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;->c()Ljava/lang/String;
 
     iget-object v0, p0, LO8/c;->b:Ljava/lang/String;
 
-    iget-object v1, p0, LO8/c;->a:Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;
+    iget-object v1, p0, LO8/c;->a:Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;
 
-    invoke-static {v0, v1, p1}, LO8/c;->e(Ljava/lang/String;Lcom/engine/Core/Components/ProjectController/Utils/ProjectVersion;Landroid/content/Context;)V
+    invoke-static {v0, v1, p1}, LO8/c;->e(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/ProjectController/Utils/ProjectVersion;Landroid/content/Context;)V
 
     return-void
 .end method

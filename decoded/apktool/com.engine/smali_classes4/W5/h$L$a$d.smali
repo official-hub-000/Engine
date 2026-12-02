@@ -57,9 +57,9 @@
 
     iget-object p1, p1, LW5/h$L$a;->b:LW5/h$L;
 
-    iget-object p1, p1, LW5/h$L;->e:Lcom/engine/Engines/Utils/Variable;
+    iget-object p1, p1, LW5/h$L;->e:Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     if-eqz p1, :cond_0
 
@@ -69,7 +69,7 @@
 
     if-nez v0, :cond_0
 
-    invoke-static {p1}, Lf7/c;->Y1(Ljava/lang/String;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1}, Lf7/c;->Y1(Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     goto :goto_0
 

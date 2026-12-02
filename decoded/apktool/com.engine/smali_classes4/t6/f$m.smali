@@ -111,7 +111,7 @@
 
     move-result-object p1
 
-    invoke-static {v0, p1}, Lt6/f;->R1(Lt6/f;Ljava/lang/String;)Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    invoke-static {v0, p1}, Lt6/f;->R1(Lt6/f;Ljava/lang/String;)Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     move-result-object p1
 
@@ -119,7 +119,7 @@
 
     iget-object v0, p0, Lt6/f$m;->y:Lt6/f;
 
-    invoke-static {v0, p1, p2}, Lt6/f;->o1(Lt6/f;Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Landroid/view/View;)V
+    invoke-static {v0, p1, p2}, Lt6/f;->o1(Lt6/f;Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Landroid/view/View;)V
 
     :cond_1
     return-void

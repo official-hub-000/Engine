@@ -1,5 +1,5 @@
 .class public Lg7/a$a;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, Lg7/a$a;->b:Lg7/a;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -60,7 +60,7 @@
 
     iget-object p1, p0, Lg7/a$a;->b:Lg7/a;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     new-instance p1, Lka/f;
 
@@ -72,7 +72,7 @@
 
     invoke-direct {p1, v0}, Lka/f;-><init>(Ljava/lang/String;)V
 
-    invoke-static {p1}, Lcom/engine/Engines/Engine/World/a;->i(LWb/c;)V
+    invoke-static {p1}, Lcom/itsmagic/engine/Engines/Engine/World/a;->i(LWb/c;)V
 
     return-void
 .end method

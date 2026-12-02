@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
 .field public b:I
 
@@ -19,7 +19,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -34,12 +34,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 3
-    iput-object p1, p0, LH7/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iput-object p1, p0, LH7/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;I)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;I)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -56,7 +56,7 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    iput-object p1, p0, LH7/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iput-object p1, p0, LH7/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     .line 6
     iput p2, p0, LH7/a;->b:I
@@ -66,10 +66,10 @@
 
 
 # virtual methods
-.method public a()Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+.method public a()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
     .locals 1
 
-    iget-object v0, p0, LH7/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iget-object v0, p0, LH7/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     return-object v0
 .end method
@@ -82,7 +82,7 @@
     return v0
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -93,7 +93,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LH7/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;
+    iput-object p1, p0, LH7/a;->a:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;
 
     return-void
 .end method

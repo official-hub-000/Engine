@@ -19,7 +19,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -30,11 +30,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIAspectRatio;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIAspectRatio;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;)V
 
     return-void
 .end method
@@ -59,7 +59,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -74,18 +74,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
+    iput-object p1, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;)LJAVARuntime/UIAspectRatio$Mode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;)LJAVARuntime/UIAspectRatio$Mode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -108,7 +108,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/UIAspectRatio$Mode;)Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;
+.method private static ENUMCONVERT(LJAVARuntime/UIAspectRatio$Mode;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -124,7 +124,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;
 
     move-result-object p0
 
@@ -140,13 +140,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
+    iget-object v0, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->getMode()Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->getMode()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/UIAspectRatio;->ENUMCONVERT(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;)LJAVARuntime/UIAspectRatio$Mode;
+    invoke-static {v0}, LJAVARuntime/UIAspectRatio;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;)LJAVARuntime/UIAspectRatio$Mode;
 
     move-result-object v0
 
@@ -160,9 +160,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
+    iget-object v0, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->getProportion()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->getProportion()F
 
     move-result v0
 
@@ -191,13 +191,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
+    iget-object v0, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
 
-    invoke-static {p1}, LJAVARuntime/UIAspectRatio;->ENUMCONVERT(LJAVARuntime/UIAspectRatio$Mode;)Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;
+    invoke-static {p1}, LJAVARuntime/UIAspectRatio;->ENUMCONVERT(LJAVARuntime/UIAspectRatio$Mode;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->setMode(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->setMode(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio$d;)V
 
     return-void
 .end method
@@ -224,9 +224,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
+    iget-object v0, p0, LJAVARuntime/UIAspectRatio;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->setProportion(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIAspectRatio;->setProportion(F)V
 
     return-void
 .end method

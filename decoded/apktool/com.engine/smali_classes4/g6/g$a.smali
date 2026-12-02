@@ -72,7 +72,7 @@
 
     iget-object v0, v0, Lf6/b;->b:Ljava/lang/String;
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
 
     const/4 v0, 0x0
 
@@ -83,9 +83,9 @@
 
     invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COMPRESSING:LKc/b;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->COMPRESSING:LKc/b;
 
-    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v3}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v3
 
@@ -115,9 +115,9 @@
 
     iget-object v1, p0, Lg6/g$a;->b:Lg6/g;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->IMPORTING_TEXTURES:LKc/b;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->IMPORTING_TEXTURES:LKc/b;
 
-    invoke-static {v2}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -195,7 +195,7 @@
     goto :goto_4
 
     :cond_2
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->N(Ljava/io/File;)Ljava/lang/String;
 
     move-result-object v2
 
@@ -212,8 +212,8 @@
 
     invoke-static {v4, v2, v3}, LLb/b;->k(Landroid/content/Context;Ljava/lang/String;LLb/b$a;)Z
     :try_end_1
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureNeedsImport; {:try_start_1 .. :try_end_1} :catch_1
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException; {:try_start_1 .. :try_end_1} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureNeedsImport; {:try_start_1 .. :try_end_1} :catch_1
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureFileNotFoundException; {:try_start_1 .. :try_end_1} :catch_0
     .catchall {:try_start_1 .. :try_end_1} :catchall_0
 
     goto :goto_1
@@ -287,7 +287,7 @@
     goto/16 :goto_0
 
     :cond_4
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
 
     iget-object v0, p0, Lg6/g$a;->b:Lg6/g;
 
@@ -305,7 +305,7 @@
     return-void
 
     :goto_4
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->j0(Ljava/lang/String;)V
 
     iget-object v0, p0, Lg6/g$a;->b:Lg6/g;
 

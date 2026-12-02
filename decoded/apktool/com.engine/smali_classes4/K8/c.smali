@@ -35,23 +35,23 @@
 
     sget-object v0, LK8/c;->a:Ljava/util/List;
 
-    const-string v1, "com.engine.Core"
+    const-string v1, "com.itsmagic.engine.Core"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "com.engine.AttachFragments"
+    const-string v1, "com.itsmagic.engine.AttachFragments"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "com.engine.Activities"
+    const-string v1, "com.itsmagic.engine.Activities"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "com.engine.Engines.Native"
+    const-string v1, "com.itsmagic.engine.Engines.Native"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    const-string v1, "com.engine.Engines.Sound.Native"
+    const-string v1, "com.itsmagic.engine.Engines.Sound.Native"
 
     invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 

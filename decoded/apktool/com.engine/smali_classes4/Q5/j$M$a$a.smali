@@ -70,7 +70,7 @@
         }
     .end annotation
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/x;->c()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->c()V
 
     iget-object p1, p0, LQ5/j$M$a$a;->a:LQ5/j$M$a;
 

@@ -58,10 +58,10 @@
     return-object v0
 .end method
 
-.method public bridge synthetic K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+.method public bridge synthetic K()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
     .locals 1
 
-    invoke-super {p0}, LDa/a;->K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    invoke-super {p0}, LDa/a;->K()[Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeSlot;
 
     move-result-object v0
 
@@ -78,7 +78,7 @@
     return-object v0
 .end method
 
-.method public bridge synthetic O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public bridge synthetic O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -89,7 +89,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, LDa/a;->O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+    invoke-super {p0, p1}, LDa/a;->O(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
 
     move-result-object p1
 
@@ -114,7 +114,7 @@
     return v0
 .end method
 
-.method public y(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+.method public y(Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -125,9 +125,9 @@
         }
     .end annotation
 
-    sget-object p1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_GET_TWILIGHT_FACTOR:LKc/b;
+    sget-object p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_GET_TWILIGHT_FACTOR:LKc/b;
 
-    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+    invoke-static {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
 
     move-result-object p1
 

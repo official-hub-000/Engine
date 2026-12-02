@@ -47,7 +47,7 @@
 
     iget-object v0, p0, Le7/H$a;->b:Le7/H;
 
-    invoke-static {v0}, Le7/H;->k(Le7/H;)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    invoke-static {v0}, Le7/H;->k(Le7/H;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     move-result-object v0
 
@@ -55,13 +55,13 @@
 
     iget-object v0, p0, Le7/H$a;->b:Le7/H;
 
-    invoke-static {v0}, Le7/H;->k(Le7/H;)Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
+    invoke-static {v0}, Le7/H;->k(Le7/H;)Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;
 
     move-result-object v0
 
     const/4 v1, 0x1
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->b:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/ShaderGraphData;->b:Z
 
     :cond_0
     iget-object v0, p0, Le7/H$a;->b:Le7/H;

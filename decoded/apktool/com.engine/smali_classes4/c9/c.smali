@@ -12,7 +12,7 @@
 
 .field public d:Ljava/lang/String;
 
-.field public e:Lcom/engine/Engines/Engine/Animation/c;
+.field public e:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
 .field public f:F
 
@@ -22,15 +22,15 @@
 
 .field public i:I
 
-.field public j:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public k:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public k:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public l:Lcom/engine/Engines/Engine/Vector/Vector2;
+.field public l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-.field public m:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.field public m:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-.field public n:Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+.field public n:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
 .field public o:Ljava/lang/String;
 
@@ -40,7 +40,7 @@
 
 .field public r:Z
 
-.field public s:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public s:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 
 # direct methods
@@ -56,7 +56,7 @@
     return-void
 .end method
 
-.method public static T(Lc9/c;)Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+.method public static T(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -74,12 +74,12 @@
     return-object p0
 
     :cond_0
-    iget-object p0, p0, Lc9/c;->n:Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    iget-object p0, p0, Lc9/c;->n:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     return-object p0
 .end method
 
-.method public static U(Lc9/c;)Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public static U(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -97,12 +97,12 @@
     return-object p0
 
     :cond_0
-    iget-object p0, p0, Lc9/c;->l:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object p0, p0, Lc9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-object p0
 .end method
 
-.method public static V(Lc9/c;)Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public static V(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -120,12 +120,12 @@
     return-object p0
 
     :cond_0
-    iget-object p0, p0, Lc9/c;->k:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p0, p0, Lc9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object p0
 .end method
 
-.method public static a(Lc9/c;)Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public static a(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -143,7 +143,7 @@
     return-object p0
 
     :cond_0
-    iget-object p0, p0, Lc9/c;->j:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p0, p0, Lc9/c;->j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object p0
 .end method
@@ -217,7 +217,7 @@
     return p0
 .end method
 
-.method public static w(Lc9/c;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public static w(Lc9/c;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -235,12 +235,12 @@
     return-object p0
 
     :cond_0
-    iget-object p0, p0, Lc9/c;->m:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object p0, p0, Lc9/c;->m:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     return-object p0
 .end method
 
-.method public static z(Ljava/lang/Object;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+.method public static z(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -255,12 +255,12 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/JavaPool/MiniJP;->release(Ljava/lang/Object;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;->release(Ljava/lang/Object;)V
 
     goto :goto_0
 
     :cond_0
-    invoke-static {p0}, Lcom/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/JavaPool/JP;->release(Ljava/lang/Object;)V
 
     :goto_0
     return-void
@@ -281,7 +281,7 @@
 
     iput-object v0, p0, Lc9/c;->d:Ljava/lang/String;
 
-    iput-object v0, p0, Lc9/c;->e:Lcom/engine/Engines/Engine/Animation/c;
+    iput-object v0, p0, Lc9/c;->e:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     const/high16 v1, 0x3f800000    # 1.0f
 
@@ -303,19 +303,19 @@
 
     iput v1, p0, Lc9/c;->i:I
 
-    iput-object v0, p0, Lc9/c;->j:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lc9/c;->j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    iput-object v0, p0, Lc9/c;->k:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, Lc9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iput-object v0, p0, Lc9/c;->l:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object v0, p0, Lc9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iput-object v0, p0, Lc9/c;->m:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iput-object v0, p0, Lc9/c;->m:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    iput-object v0, p0, Lc9/c;->n:Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    iput-object v0, p0, Lc9/c;->n:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     iput-object v0, p0, Lc9/c;->o:Ljava/lang/String;
 
-    iput-object v0, p0, Lc9/c;->s:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object v0, p0, Lc9/c;->s:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     return-void
 .end method
@@ -336,7 +336,7 @@
     return-void
 .end method
 
-.method public C(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public C(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -347,7 +347,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lc9/c;->j:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, Lc9/c;->j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
@@ -512,7 +512,7 @@
     return-void
 .end method
 
-.method public N(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+.method public N(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -523,12 +523,12 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lc9/c;->m:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iput-object p1, p0, Lc9/c;->m:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     return-void
 .end method
 
-.method public O(Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
+.method public O(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -539,12 +539,12 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lc9/c;->n:Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    iput-object p1, p0, Lc9/c;->n:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     return-void
 .end method
 
-.method public P(Lcom/engine/Engines/Engine/Animation/c;)V
+.method public P(Lcom/itsmagic/engine/Engines/Engine/Animation/c;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -555,12 +555,12 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lc9/c;->e:Lcom/engine/Engines/Engine/Animation/c;
+    iput-object p1, p0, Lc9/c;->e:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     return-void
 .end method
 
-.method public Q(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+.method public Q(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -571,12 +571,12 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lc9/c;->l:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iput-object p1, p0, Lc9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-void
 .end method
 
-.method public R(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public R(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -587,7 +587,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lc9/c;->k:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p1, p0, Lc9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
@@ -616,10 +616,10 @@
     return v0
 .end method
 
-.method public d()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public d()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
-    iget-object v0, p0, Lc9/c;->j:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lc9/c;->j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-object v0
 .end method
@@ -696,42 +696,42 @@
     return v0
 .end method
 
-.method public n()Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+.method public n()Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
     .locals 1
 
-    iget-object v0, p0, Lc9/c;->m:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v0, p0, Lc9/c;->m:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     return-object v0
 .end method
 
-.method public o()Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+.method public o()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
     .locals 1
 
-    iget-object v0, p0, Lc9/c;->n:Lcom/engine/Engines/Engine/ImGUI/Vectors/Square5I;
+    iget-object v0, p0, Lc9/c;->n:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Vectors/Square5I;
 
     return-object v0
 .end method
 
-.method public p()Lcom/engine/Engines/Engine/Animation/c;
+.method public p()Lcom/itsmagic/engine/Engines/Engine/Animation/c;
     .locals 1
 
-    iget-object v0, p0, Lc9/c;->e:Lcom/engine/Engines/Engine/Animation/c;
+    iget-object v0, p0, Lc9/c;->e:Lcom/itsmagic/engine/Engines/Engine/Animation/c;
 
     return-object v0
 .end method
 
-.method public q()Lcom/engine/Engines/Engine/Vector/Vector2;
+.method public q()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
     .locals 1
 
-    iget-object v0, p0, Lc9/c;->l:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, Lc9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     return-object v0
 .end method
 
-.method public r()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public r()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
 
-    iget-object v0, p0, Lc9/c;->k:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lc9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-object v0
 .end method
@@ -757,12 +757,12 @@
 
     const/4 v0, 0x0
 
-    invoke-virtual {p0, v0}, Lc9/c;->y(Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-virtual {p0, v0}, Lc9/c;->y(Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     return-void
 .end method
 
-.method public y(Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+.method public y(Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -773,37 +773,37 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lc9/c;->j:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lc9/c;->j:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz v0, :cond_0
 
-    invoke-static {v0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-static {v0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     :cond_0
-    iget-object v0, p0, Lc9/c;->k:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lc9/c;->k:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     if-eqz v0, :cond_1
 
-    invoke-static {v0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-static {v0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     :cond_1
-    iget-object v0, p0, Lc9/c;->l:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v0, p0, Lc9/c;->l:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     if-eqz v0, :cond_2
 
-    invoke-static {v0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-static {v0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     :cond_2
-    iget-object v0, p0, Lc9/c;->m:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    iget-object v0, p0, Lc9/c;->m:Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     if-eqz v0, :cond_3
 
-    invoke-static {v0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-static {v0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     :cond_3
     invoke-virtual {p0}, Lc9/c;->A()V
 
-    invoke-static {p0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/engine/Engines/Engine/JavaPool/MiniJP;)V
+    invoke-static {p0, p1}, Lc9/c;->z(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/JavaPool/MiniJP;)V
 
     return-void
 .end method

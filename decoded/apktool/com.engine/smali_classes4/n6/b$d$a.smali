@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Extensions/PackageManager/a$o;
+.implements Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$o;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Ln6/b$d;->c(Lcom/engine/Activities/Editor/Extensions/PackageManager/a$l;)V
+    value = Ln6/b$d;->c(Lcom/itsmagic/engine/Activities/Editor/Extensions/PackageManager/a$l;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

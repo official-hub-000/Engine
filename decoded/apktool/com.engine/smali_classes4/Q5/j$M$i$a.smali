@@ -18,7 +18,7 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
 .field public final synthetic b:Ljava/lang/String;
 
@@ -26,7 +26,7 @@
 
 
 # direct methods
-.method public constructor <init>(LQ5/j$M$i;Lcom/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;)V
+.method public constructor <init>(LQ5/j$M$i;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -49,7 +49,7 @@
 
     iput-object p1, p0, LQ5/j$M$i$a;->c:LQ5/j$M$i;
 
-    iput-object p2, p0, LQ5/j$M$i$a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    iput-object p2, p0, LQ5/j$M$i$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     iput-object p3, p0, LQ5/j$M$i$a;->b:Ljava/lang/String;
 
@@ -79,7 +79,7 @@
 
     iget-object p1, p1, LQ5/j$M;->c:Ljava/lang/String;
 
-    iget-object v1, p0, LQ5/j$M$i$a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex$v;
+    iget-object v1, p0, LQ5/j$M$i$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;
 
     iget-object v2, p0, LQ5/j$M$i$a;->b:Ljava/lang/String;
 
@@ -87,7 +87,7 @@
 
     invoke-direct {v3, p0}, LQ5/j$M$i$a$a;-><init>(LQ5/j$M$i$a;)V
 
-    invoke-static {v0, p1, v1, v2, v3}, LQ5/c;->H(Landroid/content/Context;Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;LQ5/l;)V
+    invoke-static {v0, p1, v1, v2, v3}, LQ5/c;->H(Landroid/content/Context;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;LQ5/l;)V
 
     return-void
 .end method

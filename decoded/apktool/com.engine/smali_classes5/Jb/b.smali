@@ -107,11 +107,11 @@
 
     if-ge v4, v6, :cond_0
 
-    new-instance v6, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v6, v5, v5, v5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v6, v5, v5, v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    invoke-virtual {v0, v3, v4, v6}, LGb/n;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v3, v4, v6}, LGb/n;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v4, v4, 0x1
 
@@ -149,11 +149,11 @@
 
     if-ge v4, v6, :cond_2
 
-    new-instance v6, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v6, v2, v2, v2, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
+    invoke-direct {v6, v2, v2, v2, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
 
-    invoke-virtual {v0, v3, v4, v6}, LGb/n;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v3, v4, v6}, LGb/n;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v4, v4, 0x1
 
@@ -191,11 +191,11 @@
 
     if-ge v4, v6, :cond_4
 
-    new-instance v6, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v6, v2, v2, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v6, v2, v2, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    invoke-virtual {v0, v3, v4, v6}, LGb/n;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v3, v4, v6}, LGb/n;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v4, v4, 0x1
 
@@ -233,11 +233,11 @@
 
     if-ge v4, v6, :cond_6
 
-    new-instance v6, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v6, v5, v2, v5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v6, v5, v2, v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    invoke-virtual {v0, v3, v4, v6}, LGb/n;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v3, v4, v6}, LGb/n;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v4, v4, 0x1
 
@@ -275,13 +275,13 @@
 
     if-ge v3, v4, :cond_8
 
-    new-instance v4, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v6, 0x80
 
-    invoke-direct {v4, v6, v6, v5}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v4, v6, v6, v5}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
-    invoke-virtual {v0, v1, v3, v4}, LGb/n;->k0(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, v1, v3, v4}, LGb/n;->k0(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     add-int/lit8 v3, v3, 0x1
 
@@ -322,7 +322,7 @@
 
     new-instance v2, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v3
 
@@ -409,7 +409,7 @@
 
     iget-object v4, v3, LJb/c;->b:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v5
 
@@ -525,7 +525,7 @@
 
     iget-object v4, v3, LJb/c;->b:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v5
 
@@ -670,7 +670,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -789,7 +789,7 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v2
 
@@ -911,7 +911,7 @@
 
     new-instance v0, LGb/e;
 
-    invoke-direct {v0, p0, v2}, LGb/e;-><init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {v0, p0, v2}, LGb/e;-><init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     sget-object v3, LJb/b;->f:Ljava/lang/Object;
 
@@ -922,7 +922,7 @@
 
     new-instance v2, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v4
 
@@ -959,7 +959,7 @@
 
     new-instance v0, LGb/r;
 
-    invoke-direct {v0, p0, v2}, LGb/r;-><init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {v0, p0, v2}, LGb/r;-><init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     sget-object v3, LJb/b;->f:Ljava/lang/Object;
 
@@ -970,7 +970,7 @@
 
     new-instance v2, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v4
 
@@ -1005,7 +1005,7 @@
 
     new-instance v0, LGb/g;
 
-    invoke-direct {v0, p0, v2}, LGb/g;-><init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {v0, p0, v2}, LGb/g;-><init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     sget-object p0, LJb/b;->f:Ljava/lang/Object;
 
@@ -1016,7 +1016,7 @@
 
     new-instance v3, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v4
 
@@ -1074,14 +1074,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LJb/b;->j(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
+    invoke-static {p0, v0}, LJb/b;->j(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static j(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
+.method public static j(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1096,14 +1096,14 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, p1, v0}, LJb/b;->k(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
+    invoke-static {p0, p1, v0}, LJb/b;->k(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static k(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
+.method public static k(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1151,7 +1151,7 @@
 
     new-instance v0, LGb/e;
 
-    invoke-direct {v0, p0, p1, p2}, LGb/e;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
+    invoke-direct {v0, p0, p1, p2}, LGb/e;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
 
     sget-object v2, LJb/b;->f:Ljava/lang/Object;
 
@@ -1162,7 +1162,7 @@
 
     new-instance p1, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object p2
 
@@ -1199,7 +1199,7 @@
 
     new-instance v0, LGb/r;
 
-    invoke-direct {v0, p0, p1, p2}, LGb/r;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
+    invoke-direct {v0, p0, p1, p2}, LGb/r;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
 
     sget-object v2, LJb/b;->f:Ljava/lang/Object;
 
@@ -1210,7 +1210,7 @@
 
     new-instance p1, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object p2
 
@@ -1241,7 +1241,7 @@
 
     new-instance v0, LGb/g;
 
-    invoke-direct {v0, p0, p1, p2}, LGb/g;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
+    invoke-direct {v0, p0, p1, p2}, LGb/g;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)V
 
     sget-object p0, LJb/b;->f:Ljava/lang/Object;
 
@@ -1252,7 +1252,7 @@
 
     new-instance p2, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v2
 
@@ -1336,7 +1336,7 @@
 
     new-instance v0, LGb/e;
 
-    invoke-direct {v0, p0, v2, v3, v3}, LGb/e;-><init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+    invoke-direct {v0, p0, v2, v3, v3}, LGb/e;-><init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
 
     sget-object v4, LJb/b;->f:Ljava/lang/Object;
 
@@ -1347,7 +1347,7 @@
 
     new-instance v2, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v3
 
@@ -1384,7 +1384,7 @@
 
     new-instance v0, LGb/r;
 
-    invoke-direct {v0, p0, v2, v3, v3}, LGb/r;-><init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+    invoke-direct {v0, p0, v2, v3, v3}, LGb/r;-><init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
 
     sget-object v4, LJb/b;->f:Ljava/lang/Object;
 
@@ -1395,7 +1395,7 @@
 
     new-instance v2, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v3
 
@@ -1430,7 +1430,7 @@
 
     new-instance v0, LGb/g;
 
-    invoke-direct {v0, p0, v2, v3, v3}, LGb/g;-><init>(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+    invoke-direct {v0, p0, v2, v3, v3}, LGb/g;-><init>(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
 
     sget-object p0, LJb/b;->f:Ljava/lang/Object;
 
@@ -1441,7 +1441,7 @@
 
     new-instance v3, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v4
 
@@ -1499,14 +1499,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, v0}, LJb/b;->n(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
+    invoke-static {p0, v0}, LJb/b;->n(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static n(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
+.method public static n(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1521,14 +1521,14 @@
 
     const/4 v0, 0x1
 
-    invoke-static {p0, p1, v0}, LJb/b;->o(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
+    invoke-static {p0, p1, v0}, LJb/b;->o(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static o(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
+.method public static o(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1578,7 +1578,7 @@
 
     new-instance v0, LGb/e;
 
-    invoke-direct {v0, p0, p1, p2, v2}, LGb/e;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+    invoke-direct {v0, p0, p1, p2, v2}, LGb/e;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
 
     sget-object v3, LJb/b;->f:Ljava/lang/Object;
 
@@ -1589,7 +1589,7 @@
 
     new-instance p1, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object p2
 
@@ -1626,7 +1626,7 @@
 
     new-instance v0, LGb/r;
 
-    invoke-direct {v0, p0, p1, p2, v2}, LGb/r;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+    invoke-direct {v0, p0, p1, p2, v2}, LGb/r;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
 
     sget-object v3, LJb/b;->f:Ljava/lang/Object;
 
@@ -1637,7 +1637,7 @@
 
     new-instance p1, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object p2
 
@@ -1668,7 +1668,7 @@
 
     new-instance v0, LGb/g;
 
-    invoke-direct {v0, p0, p1, p2, v2}, LGb/g;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
+    invoke-direct {v0, p0, p1, p2, v2}, LGb/g;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;ZZ)V
 
     sget-object p0, LJb/b;->f:Ljava/lang/Object;
 
@@ -1679,7 +1679,7 @@
 
     new-instance p2, LJb/c;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v2
 
@@ -1810,7 +1810,7 @@
 
     iget-object v3, v2, LJb/c;->b:Ljava/lang/String;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v4
 
@@ -1900,7 +1900,7 @@
 
     move-result-object p0
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
@@ -1926,7 +1926,7 @@
 
     move-result-object p0
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
@@ -1965,7 +1965,7 @@
 
     move-result-object p0
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
@@ -1975,7 +1975,7 @@
     return-object v0
 .end method
 
-.method public static v(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
+.method public static v(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1989,11 +1989,11 @@
     .end annotation
 
     :try_start_0
-    invoke-static {p0, p1}, LJb/b;->j(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
+    invoke-static {p0, p1}, LJb/b;->j(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)LGb/g;
 
     move-result-object p0
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
@@ -2032,7 +2032,7 @@
 
     move-result-object p0
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
@@ -2071,7 +2071,7 @@
 
     move-result-object p0
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 
@@ -2108,11 +2108,11 @@
     const/4 v1, 0x0
 
     :try_start_0
-    invoke-static {p0, v0, v1}, LJb/b;->k(Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
+    invoke-static {p0, v0, v1}, LJb/b;->k(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;Z)LGb/g;
 
     move-result-object p0
     :try_end_0
-    .catch Lcom/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
+    .catch Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/Exceptions/TextureException; {:try_start_0 .. :try_end_0} :catch_0
 
     return-object p0
 

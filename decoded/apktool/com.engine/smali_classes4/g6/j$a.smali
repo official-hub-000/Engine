@@ -53,7 +53,7 @@
 
     iget-object v1, v1, Lf6/b;->b:Ljava/lang/String;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -71,7 +71,7 @@
 
     iget-object v2, v2, Lf6/b;->c:Lc6/a;
 
-    iget-object v2, v2, Lc6/a;->c:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
+    iget-object v2, v2, Lc6/a;->c:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;
 
     new-instance v3, Ljava/io/File;
 
@@ -83,7 +83,7 @@
 
     iget-object v5, v5, Lf6/b;->b:Ljava/lang/String;
 
-    invoke-static {v5}, Lcom/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->W(Ljava/lang/String;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -103,7 +103,7 @@
 
     const/4 v4, 0x0
 
-    invoke-static {v0, v2, v3, v4, v1}, Lj4/e;->f(Ljava/lang/String;Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;ZLj4/e$e;)V
+    invoke-static {v0, v2, v3, v4, v1}, Lj4/e;->f(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;Ljava/io/File;ZLj4/e$e;)V
 
     iget-object v0, p0, Lg6/j$a;->b:Lg6/j;
 

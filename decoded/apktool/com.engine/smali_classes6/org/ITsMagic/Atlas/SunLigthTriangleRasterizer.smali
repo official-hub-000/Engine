@@ -14,7 +14,7 @@
 .annotation system Ldalvik/annotation/Signature;
     value = {
         "Lorg/ITsMagic/Atlas/a<",
-        "Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;",
+        "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;",
         ">;"
     }
 .end annotation
@@ -27,7 +27,7 @@
 
 
 # instance fields
-.field public final q:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final q:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 
 # direct methods
@@ -58,7 +58,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/Vertex/BVHMesh;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vertex/BVHMesh;",
             ">;",
             "LLb/d;",
             ")V"
@@ -67,11 +67,11 @@
 
     invoke-direct {p0, p1, p2}, Lorg/ITsMagic/Atlas/a;-><init>(Ljava/util/List;LLb/d;)V
 
-    new-instance p1, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object p1, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p1, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
@@ -208,7 +208,7 @@
 
 
 # virtual methods
-.method public L(Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;[F)V
+.method public L(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;[F)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -229,22 +229,22 @@
 
     if-eqz p1, :cond_5
 
-    iget-object v0, p1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-nez v0, :cond_0
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    iget-object v1, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v1, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->O(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->O(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->f1()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->f1()F
 
     move-result v0
 
@@ -257,13 +257,13 @@
     return-void
 
     :cond_1
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->E1()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object v0, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p4, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->x0(Lcom/engine/Engines/Engine/Vector/Vector3;)F
+    invoke-virtual {p4, v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->x0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)F
 
     move-result p4
 
@@ -280,7 +280,7 @@
     return-void
 
     :cond_2
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getLux()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getLux()F
 
     move-result v1
 
@@ -290,11 +290,11 @@
 
     mul-float/2addr v1, p4
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p4
 
-    invoke-virtual {p4}, Lcom/engine/Engines/Engine/Color/ColorINT;->E()F
+    invoke-virtual {p4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->E()F
 
     move-result p4
 
@@ -307,17 +307,17 @@
     return-void
 
     :cond_3
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->isAllowShadow()Z
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->isAllowShadow()Z
 
     move-result p4
 
     if-eqz p4, :cond_4
 
-    iget-object p4, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p4, p0, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->q:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const v0, 0x459c4000    # 5000.0f
 
-    invoke-virtual {p0, p2, p3, p4, v0}, Lorg/ITsMagic/Atlas/a;->y(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;F)Z
+    invoke-virtual {p0, p2, p3, p4, v0}, Lorg/ITsMagic/Atlas/a;->y(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)Z
 
     move-result p2
 
@@ -326,18 +326,18 @@
     return-void
 
     :cond_4
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    invoke-virtual {p0, p1, v1, p5}, Lorg/ITsMagic/Atlas/a;->f(Lcom/engine/Engines/Engine/Color/ColorINT;F[F)V
+    invoke-virtual {p0, p1, v1, p5}, Lorg/ITsMagic/Atlas/a;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F[F)V
 
     :cond_5
     :goto_0
     return-void
 .end method
 
-.method public bridge synthetic d(Ljava/lang/Object;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;[F)V
+.method public bridge synthetic d(Ljava/lang/Object;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;[F)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -356,9 +356,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;
 
-    invoke-virtual/range {p0 .. p5}, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->L(Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;[F)V
+    invoke-virtual/range {p0 .. p5}, Lorg/ITsMagic/Atlas/SunLigthTriangleRasterizer;->L(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;[F)V
 
     return-void
 .end method
@@ -369,7 +369,7 @@
         value = {
             "()",
             "Lorg/ITsMagic/Atlas/a<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;",
             ">;"
         }
     .end annotation
@@ -395,7 +395,7 @@
         value = {
             "()",
             "Lorg/ITsMagic/Atlas/d$c<",
-            "Lcom/engine/Engines/Engine/ComponentsV2/Light/SunLight;",
+            "Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Light/SunLight;",
             ">;"
         }
     .end annotation

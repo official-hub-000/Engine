@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,16 +24,16 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/Route;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;)V
+    invoke-direct {p0, v0}, LJAVARuntime/Route;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -48,16 +48,16 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/Route;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;
+    iput-object p1, p0, LJAVARuntime/Route;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -89,12 +89,12 @@
     return p1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/Route;->instance:Lcom/engine/Engines/Engine/ComponentsV2/Route/Route;
+    iget-object v0, p0, LJAVARuntime/Route;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Route/Route;
 
     return-object v0
 .end method

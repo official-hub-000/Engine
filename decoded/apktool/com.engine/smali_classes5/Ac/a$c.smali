@@ -49,7 +49,7 @@
 
     check-cast v0, Landroid/view/inputmethod/InputMethodManager;
 
-    invoke-static {}, Ld8/c;->F()Lcom/engine/Engines/Engine/Renders/OGLSurfaceView;
+    invoke-static {}, Ld8/c;->F()Lcom/itsmagic/engine/Engines/Engine/Renders/OGLSurfaceView;
 
     move-result-object v1
 

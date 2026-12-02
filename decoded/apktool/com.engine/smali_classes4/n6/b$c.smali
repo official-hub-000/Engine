@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Ln6/b;->V(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ln6/b$l;)V
+    value = Ln6/b;->V(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ln6/b$l;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
 .field public final synthetic c:Ln6/b$l;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ln6/b$l;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ln6/b$l;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -43,7 +43,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Ln6/b$c;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iput-object p1, p0, Ln6/b$c;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     iput-object p2, p0, Ln6/b$c;->c:Ln6/b$l;
 
@@ -57,11 +57,11 @@
 .method public run()V
     .locals 2
 
-    iget-object v0, p0, Ln6/b$c;->b:Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
+    iget-object v0, p0, Ln6/b$c;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;
 
     iget-object v1, p0, Ln6/b$c;->c:Ln6/b$l;
 
-    invoke-static {v0, v1}, Ln6/b;->h(Lcom/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ln6/b$l;)V
+    invoke-static {v0, v1}, Ln6/b;->h(Lcom/itsmagic/engine/Activities/Editor/Panels/Marketplace/BackendAPI/v2/Package;Ln6/b$l;)V
 
     return-void
 .end method

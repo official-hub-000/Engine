@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lorg/ITsMagic/Atlas/c;->e(LGb/p;Lcom/engine/Engines/Engine/Vertex/Vertex;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLorg/ITsMagic/Atlas/c$b;)V
+    value = Lorg/ITsMagic/Atlas/c;->e(LGb/p;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;Ljava/util/List;ILjava/lang/String;Ljava/lang/String;Ljava/lang/String;ZLorg/ITsMagic/Atlas/c$b;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -112,17 +112,17 @@
 
     move-result-object v4
 
-    invoke-virtual {v3}, Lch/h;->b()Lcom/engine/Engines/Engine/Material/Material;
+    invoke-virtual {v3}, Lch/h;->b()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     move-result-object v3
 
     iget-object v5, p0, Lorg/ITsMagic/Atlas/c$a;->b:Lch/n;
 
-    invoke-static {}, Lcom/engine/Engines/Engine/Color/ColorINT;->u0()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->u0()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v6
 
-    invoke-virtual {v5, v4, v6, v3}, Lch/n;->f(Lch/g;Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Material/Material;)V
+    invoke-virtual {v5, v4, v6, v3}, Lch/n;->f(Lch/g;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Material/Material;)V
 
     iget-object v3, p0, Lorg/ITsMagic/Atlas/c$a;->e:Lorg/ITsMagic/Atlas/c$b;
 

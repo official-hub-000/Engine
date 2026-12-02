@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lx6/a;->x1(Lcom/engine/Engines/Engine/World/World;)V
+    value = Lx6/a;->x1(Lcom/itsmagic/engine/Engines/Engine/World/World;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Engine/World/World;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
 .field public final synthetic c:Lx6/a;
 
 
 # direct methods
-.method public constructor <init>(Lx6/a;Lcom/engine/Engines/Engine/World/World;)V
+.method public constructor <init>(Lx6/a;Lcom/itsmagic/engine/Engines/Engine/World/World;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Lx6/a$e;->c:Lx6/a;
 
-    iput-object p2, p0, Lx6/a$e;->b:Lcom/engine/Engines/Engine/World/World;
+    iput-object p2, p0, Lx6/a$e;->b:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -58,11 +58,11 @@
     .locals 4
 
     :try_start_0
-    iget-object v0, p0, Lx6/a$e;->b:Lcom/engine/Engines/Engine/World/World;
+    iget-object v0, p0, Lx6/a$e;->b:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    iget-object v1, v0, Lcom/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
+    iget-object v1, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->folder:Ljava/lang/String;
 
-    iget-object v0, v0, Lcom/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
+    iget-object v0, v0, Lcom/itsmagic/engine/Engines/Engine/World/World;->fileName:Ljava/lang/String;
 
     new-instance v2, Lx6/a$e$a;
 
@@ -70,7 +70,7 @@
 
     const/4 v3, 0x1
 
-    invoke-static {v1, v0, v3, v2}, Lcom/engine/Engines/Engine/World/a;->I(Ljava/lang/String;Ljava/lang/String;ZLcom/engine/Engines/Engine/World/a$k;)V
+    invoke-static {v1, v0, v3, v2}, Lcom/itsmagic/engine/Engines/Engine/World/a;->I(Ljava/lang/String;Ljava/lang/String;ZLcom/itsmagic/engine/Engines/Engine/World/a$k;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -83,9 +83,9 @@
 
     iget-object v0, p0, Lx6/a$e;->c:Lx6/a;
 
-    iget-object v1, p0, Lx6/a$e;->b:Lcom/engine/Engines/Engine/World/World;
+    iget-object v1, p0, Lx6/a$e;->b:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
-    invoke-static {v0, v1}, Lx6/a;->q1(Lx6/a;Lcom/engine/Engines/Engine/World/World;)V
+    invoke-static {v0, v1}, Lx6/a;->q1(Lx6/a;Lcom/itsmagic/engine/Engines/Engine/World/World;)V
 
     :goto_0
     return-void

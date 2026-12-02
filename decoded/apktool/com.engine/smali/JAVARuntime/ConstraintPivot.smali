@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/ConstraintPivot;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;)V
+    invoke-direct {p0, v0}, LJAVARuntime/ConstraintPivot;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/ConstraintPivot;->instance:Lcom/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;
+    iput-object p1, p0, LJAVARuntime/ConstraintPivot;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/PhysicsConstraint/ConstraintPivot;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method

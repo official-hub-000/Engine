@@ -75,7 +75,7 @@
     invoke-direct {p0, v0}, LJAVARuntime/OHIntDataBase;-><init>(I)V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
     iput p1, p0, LJAVARuntime/OH2LevelIntArray;->countX:I
@@ -126,7 +126,7 @@
     invoke-direct {p0, p1}, LJAVARuntime/OHIntDataBase;-><init>(Lb9/a;)V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method

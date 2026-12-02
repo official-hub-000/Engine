@@ -73,9 +73,9 @@
 
     iget-object v1, p0, LQ6/e$f;->a:Lt8/r;
 
-    iget-object v1, v1, Lt8/r;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v1, v1, Lt8/r;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v1, v1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v1, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

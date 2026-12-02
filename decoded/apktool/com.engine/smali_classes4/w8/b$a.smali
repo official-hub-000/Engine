@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lw8/b;->a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;ILI8/a;)Z
+    value = Lw8/b;->a(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;ILI8/a;)Z
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

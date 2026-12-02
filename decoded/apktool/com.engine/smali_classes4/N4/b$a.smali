@@ -1,5 +1,5 @@
 .class public LN4/b$a;
-.super Lcom/engine/Activities/Editor/Interface/Panel/Panel$h;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel$h;
 .source "SourceFile"
 
 
@@ -18,7 +18,7 @@
 .method public constructor <init>()V
     .locals 0
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Interface/Panel/Panel$h;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Panel/Panel$h;-><init>()V
 
     return-void
 .end method

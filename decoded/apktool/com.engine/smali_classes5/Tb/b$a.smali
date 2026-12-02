@@ -15,7 +15,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+.field public a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
 .field public b:LMb/f;
 
@@ -29,7 +29,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;LMb/f;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -44,7 +44,7 @@
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LTb/b$a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iput-object p1, p0, LTb/b$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iput-object p2, p0, LTb/b$a;->b:LMb/f;
 
@@ -99,10 +99,10 @@
     return p1
 .end method
 
-.method public static synthetic g(LTb/b$a;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public static synthetic g(LTb/b$a;)Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 0
 
-    iget-object p0, p0, LTb/b$a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object p0, p0, LTb/b$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object p0
 .end method
@@ -125,10 +125,10 @@
     return-object v0
 .end method
 
-.method public j()Lcom/engine/Engines/Engine/Vertex/Vertex;
+.method public j()Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
     .locals 1
 
-    iget-object v0, p0, LTb/b$a;->a:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v0, p0, LTb/b$a;->a:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     return-object v0
 .end method

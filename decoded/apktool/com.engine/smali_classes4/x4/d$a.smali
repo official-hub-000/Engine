@@ -47,7 +47,7 @@
 
     iget-object v0, p0, Lx4/d$a;->a:Lx4/d;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->A()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->A()V
 
     return-void
 .end method

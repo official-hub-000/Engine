@@ -8,7 +8,7 @@
             <Space android:layout_width="match_parent" android:layout_height="8.0dp" />
             <TextView android:textColor="@color/white" android:id="@id/warning_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Aviso" android:fontFamily="@font/base_bold" />
             <Space android:layout_width="match_parent" android:layout_height="16.0dp" />
-            <TextView android:textColor="@color/white" android:id="@id/suspended_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Produto suspenso pela Engine" android:fontFamily="@font/base_bold" />
+            <TextView android:textColor="@color/white" android:id="@id/suspended_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Produto suspenso pela ItsMagic" android:fontFamily="@font/base_bold" />
         </LinearLayout>
     </androidx.constraintlayout.widget.ConstraintLayout>
     <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@color/theme_semi_card" android:layout_width="match_parent" android:layout_height="wrap_content">
@@ -104,7 +104,7 @@
                             <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="5.0dp" />
                             <TextView android:textColor="@color/theme_mid_text_color" android:id="@id/text_size" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Size:" />
                             <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="5.0dp" />
-                            <TextView android:textColor="@color/theme_mid_text_color" android:id="@id/text_version_app" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Engine version:" />
+                            <TextView android:textColor="@color/theme_mid_text_color" android:id="@id/text_version_app" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="ItsMagic version:" />
                             <androidx.legacy.widget.Space android:visibility="gone" android:layout_width="match_parent" android:layout_height="5.0dp" />
                             <TextView android:textColor="@color/theme_mid_text_color" android:id="@id/text_offered_by" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Powered by:" />
                         </LinearLayout>

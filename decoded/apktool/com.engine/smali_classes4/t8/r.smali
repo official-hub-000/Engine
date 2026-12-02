@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+.field public a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
 .field public b:Ljava/lang/String;
 
@@ -42,7 +42,7 @@
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/Class;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;Ljava/lang/String;Ljava/lang/Class;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,13 +63,13 @@
 
     iput-boolean v0, p0, Lt8/r;->d:Z
 
-    iput-object p1, p0, Lt8/r;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iput-object p1, p0, Lt8/r;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     iput-object p2, p0, Lt8/r;->b:Ljava/lang/String;
 
     iput-object p3, p0, Lt8/r;->c:Ljava/lang/Class;
 
-    invoke-virtual {p1, p3}, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a(Ljava/lang/Class;)V
+    invoke-virtual {p1, p3}, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->a(Ljava/lang/Class;)V
 
     const-class p1, LJAVARuntime/JsonSerializer;
 
@@ -847,9 +847,9 @@
 
     invoke-virtual {v2, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v4, p0, Lt8/r;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v4, p0, Lt8/r;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v4, v4, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v4, v4, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {v2, v4}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
@@ -867,9 +867,9 @@
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    iget-object v3, p0, Lt8/r;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object v3, p0, Lt8/r;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    iget-object v3, v3, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
+    iget-object v3, v3, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->e:Ljava/lang/String;
 
     invoke-virtual {v4, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 

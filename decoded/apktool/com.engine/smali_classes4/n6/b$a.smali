@@ -179,7 +179,7 @@
 
     invoke-direct {v6, p0, v0, v2}, Ln6/b$a$a;-><init>(Ln6/b$a;Ljava/lang/String;Ljava/io/File;)V
 
-    invoke-static {v4, v5, v3, v6}, Ln6/b;->f(Ljava/util/List;Ljava/io/File;Ljava/lang/String;Lcom/engine/Activities/Editor/Utils/g$d;)V
+    invoke-static {v4, v5, v3, v6}, Ln6/b;->f(Ljava/util/List;Ljava/io/File;Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/g$d;)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 

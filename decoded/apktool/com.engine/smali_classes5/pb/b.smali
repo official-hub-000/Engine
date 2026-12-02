@@ -33,10 +33,10 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;",
             "Lpb/h;",
             ")Z"
@@ -63,7 +63,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;",
+            "Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;",
             ">;)Z"
         }
     .end annotation
@@ -73,7 +73,7 @@
     return p1
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
+.method public c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

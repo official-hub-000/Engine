@@ -20,7 +20,7 @@
     value = {
         "Ljava/lang/Object;",
         "Ljava/util/function/Predicate<",
-        "Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;",
+        "Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;",
         ">;"
     }
 .end annotation
@@ -51,7 +51,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+.method public a(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -62,7 +62,7 @@
         }
     .end annotation
 
-    iget-object p1, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
 
     const-string v0, "_PROJECT"
 
@@ -93,9 +93,9 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    check-cast p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
-    invoke-virtual {p0, p1}, Lt8/j$p$a;->a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    invoke-virtual {p0, p1}, Lt8/j$p$a;->a(Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
 
     move-result p1
 

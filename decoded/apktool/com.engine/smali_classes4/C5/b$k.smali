@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LC5/b;->n0(Lcom/engine/Engines/Engine/Vector/Vector2;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LC5/b;->n0(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -83,11 +83,11 @@
 
     if-eqz v1, :cond_a
 
-    invoke-virtual {v1}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v2
 
-    iget v2, v2, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     iget-object v4, v0, LC5/b$k;->c:LC5/b;
 
@@ -105,11 +105,11 @@
 
     float-to-int v2, v2
 
-    invoke-virtual {v1}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     iget-object v5, v0, LC5/b$k;->c:LC5/b;
 
@@ -207,17 +207,17 @@
 
     if-eqz v3, :cond_0
 
-    invoke-virtual {v3}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v3}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v9
 
-    iget v9, v9, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v9, v9, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
-    invoke-virtual {v1}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v13
 
-    iget v13, v13, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v13, v13, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     sub-float/2addr v9, v13
 
@@ -225,17 +225,17 @@
 
     move-result v9
 
-    invoke-virtual {v3}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v3}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v3
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
-    invoke-virtual {v1}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v13
 
-    iget v13, v13, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v13, v13, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     sub-float/2addr v3, v13
 
@@ -263,17 +263,17 @@
 
     if-ne v3, v9, :cond_1
 
-    invoke-virtual {v1}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v3
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
-    invoke-virtual {v1}, Lqa/a;->C()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v1}, Lqa/a;->C()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
     iget-object v9, v0, LC5/b$k;->c:LC5/b;
 
@@ -362,17 +362,17 @@
 
     div-int/lit8 v3, v3, 0x2
 
-    new-instance v4, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v4, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v4}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v4}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    new-instance v9, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v9, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v9}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v9}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    new-instance v13, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v13, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v13}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v13}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
     sub-int v14, v2, v3
 
@@ -517,7 +517,7 @@
 
     move-result-object v11
 
-    invoke-virtual {v11, v4, v3, v13}, LLb/d;->m(FFLcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v11, v4, v3, v13}, LLb/d;->m(FFLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     goto :goto_4
 
@@ -545,7 +545,7 @@
 
     move-result-object v11
 
-    invoke-virtual {v11, v4, v3, v13}, LLb/d;->m(FFLcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v11, v4, v3, v13}, LLb/d;->m(FFLcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     goto :goto_4
 
@@ -559,25 +559,25 @@
 
     move-result-object v3
 
-    invoke-virtual {v3, v15, v2, v9}, LLb/d;->h(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v3, v15, v2, v9}, LLb/d;->h(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iget-object v3, v0, LC5/b$k;->c:LC5/b;
 
-    invoke-static {v3}, LC5/b;->I(LC5/b;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-static {v3}, LC5/b;->I(LC5/b;)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v3
 
     move-object/from16 v4, v17
 
-    invoke-virtual {v4, v3}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v4, v3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    invoke-virtual {v4, v13}, Lcom/engine/Engines/Engine/Color/ColorINT;->T(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v4, v13}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->T(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     const/high16 v3, 0x3f800000    # 1.0f
 
     sub-float v11, v3, v5
 
-    invoke-virtual {v4, v9, v11}, Lcom/engine/Engines/Engine/Color/ColorINT;->v(Lcom/engine/Engines/Engine/Color/ColorINT;F)V
+    invoke-virtual {v4, v9, v11}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->v(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)V
 
     iget-object v5, v0, LC5/b$k;->c:LC5/b;
 
@@ -585,7 +585,7 @@
 
     move-result-object v5
 
-    invoke-virtual {v5, v15, v2, v4}, LLb/d;->t(IILcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v5, v15, v2, v4}, LLb/d;->t(IILcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     goto :goto_5
 

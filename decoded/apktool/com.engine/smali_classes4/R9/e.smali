@@ -1,5 +1,5 @@
 .class public LR9/e;
-.super Lcom/engine/Engines/Engine/Texture/Data/a;
+.super Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;
 .source "SourceFile"
 
 
@@ -26,7 +26,7 @@
         }
     .end annotation
 
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Texture/Data/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Data/a;-><init>()V
 
     const/4 v0, 0x0
 
@@ -114,7 +114,7 @@
     return p1
 .end method
 
-.method public G()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+.method public G()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
     .locals 1
 
     const/4 v0, 0x0

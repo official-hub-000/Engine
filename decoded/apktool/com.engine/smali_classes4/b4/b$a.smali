@@ -3,12 +3,12 @@
 .source "SourceFile"
 
 # interfaces
-.implements Lcom/engine/Activities/Editor/Extensions/AIAgent/h;
+.implements Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/h;
 
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lb4/b;->e(Ljava/lang/String;JLcom/engine/Activities/Editor/Extensions/AIAgent/q;)Ljava/lang/String;
+    value = Lb4/b;->e(Ljava/lang/String;JLcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/q;)Ljava/lang/String;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -101,7 +101,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/r;->w(Ljava/lang/String;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/r;->w(Ljava/lang/String;)V
 
     iget-object v0, p0, Lb4/b$a;->a:Ljava/util/concurrent/atomic/AtomicReference;
 

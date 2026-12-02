@@ -17,7 +17,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+.method public a(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

@@ -498,7 +498,7 @@
     throw p0
 .end method
 
-.method public static f(Ljava/io/File;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+.method public static f(Ljava/io/File;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
     .locals 7
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -647,7 +647,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->b(Ljava/lang/String;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->b(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object p0
 
@@ -708,7 +708,7 @@
     throw p0
 .end method
 
-.method public static g(Ljava/io/InputStream;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+.method public static g(Ljava/io/InputStream;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -812,7 +812,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->b(Ljava/lang/String;)Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->b(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;
 
     move-result-object p0
     :try_end_0
@@ -1172,7 +1172,7 @@
     return-object p0
 .end method
 
-.method public static declared-synchronized l(Ljava/io/File;Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;)V
+.method public static declared-synchronized l(Ljava/io/File;Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;)V
     .locals 12
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -1385,7 +1385,7 @@
     :cond_6
     :goto_3
     :try_start_1
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->q()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Cubemap/CubemapConfig;->q()Ljava/lang/String;
 
     move-result-object p1
 

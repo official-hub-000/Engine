@@ -42,7 +42,7 @@
 
 
 # virtual methods
-.method public C0(Lcom/engine/Engines/Engine/Material/Material;)Ljava/lang/Object;
+.method public C0(Lcom/itsmagic/engine/Engines/Engine/Material/Material;)Ljava/lang/Object;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -57,7 +57,7 @@
 
     iget-object v1, p0, LGa/M;->m:[Ljava/lang/String;
 
-    invoke-static {p1, v0, v1}, LGa/J;->m(Lcom/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)LGb/p;
+    invoke-static {p1, v0, v1}, LGa/J;->m(Lcom/itsmagic/engine/Engines/Engine/Material/Material;[Ljava/lang/String;[Ljava/lang/String;)LGb/p;
 
     move-result-object p1
 

@@ -302,7 +302,7 @@
     throw p0
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LF8/b;)Z
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LF8/b;)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -355,7 +355,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->W0()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->W0()Ljava/lang/String;
 
     move-result-object p0
 
@@ -480,7 +480,7 @@
     throw p0
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LF8/d;)Z
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LF8/d;)Z
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -533,7 +533,7 @@
 
     if-eqz p0, :cond_0
 
-    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->W0()Ljava/lang/String;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->W0()Ljava/lang/String;
 
     move-result-object p0
 

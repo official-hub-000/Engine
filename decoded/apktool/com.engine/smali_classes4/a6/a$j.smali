@@ -48,7 +48,7 @@
     return-void
 .end method
 
-.method public c(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public c(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -86,7 +86,7 @@
     return-object v0
 .end method
 
-.method public h()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public h()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
     .locals 1
 
     const/4 v0, 0x0

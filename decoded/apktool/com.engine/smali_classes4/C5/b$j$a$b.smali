@@ -1,5 +1,5 @@
 .class public LC5/b$j$a$b;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -56,7 +56,7 @@
 
     iput-object p5, p0, LC5/b$j$a$b;->e:Landroid/widget/CheckBox;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -114,7 +114,7 @@
 
     iget-object v0, p0, LC5/b$j$a$b;->c:LN5/l;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->P0()V
 
     new-instance v0, LC5/b$j$a$b$a;
 

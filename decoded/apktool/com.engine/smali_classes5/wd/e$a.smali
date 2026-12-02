@@ -141,7 +141,7 @@
 
     iget-object v5, p0, Lwd/e$a;->c:Landroid/content/Context;
 
-    invoke-static {v5}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v5}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v5
 
@@ -237,7 +237,7 @@
 
     iget-object v6, p0, Lwd/e$a;->c:Landroid/content/Context;
 
-    invoke-static {v6}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v6}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v6
 
@@ -261,7 +261,7 @@
 
     iget-object v7, p0, Lwd/e$a;->c:Landroid/content/Context;
 
-    invoke-static {v7}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -304,7 +304,7 @@
 
     iget-object v7, p0, Lwd/e$a;->c:Landroid/content/Context;
 
-    invoke-static {v7}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v7}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v7
 
@@ -352,11 +352,11 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v4, Lm8/b;->b:Lcom/engine/Core/Components/ProjectController/a;
+    sget-object v4, Lm8/b;->b:Lcom/itsmagic/engine/Core/Components/ProjectController/a;
 
     iget-object v4, p0, Lwd/e$a;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -393,11 +393,11 @@
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    sget-object v4, Lm8/b;->b:Lcom/engine/Core/Components/ProjectController/a;
+    sget-object v4, Lm8/b;->b:Lcom/itsmagic/engine/Core/Components/ProjectController/a;
 
     iget-object v4, p0, Lwd/e$a;->c:Landroid/content/Context;
 
-    invoke-static {v4}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v4}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v4
 
@@ -437,7 +437,7 @@
 
     iget-object v2, p0, Lwd/e$a;->c:Landroid/content/Context;
 
-    invoke-static {v2}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v2}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v2
 

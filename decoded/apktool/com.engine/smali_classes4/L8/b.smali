@@ -206,7 +206,7 @@
 
     move-result-object v0
 
-    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v0
 
@@ -1026,19 +1026,19 @@
 
     sget-object v0, Lm8/b;->g:LL8/c;
 
-    iget-object v1, v0, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v1, v0, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->R()Ljava/lang/String;
 
     move-result-object v2
 
-    iput-object v2, v1, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->localProjectName:Ljava/lang/String;
+    iput-object v2, v1, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->localProjectName:Ljava/lang/String;
 
-    iget-object v0, v0, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v0, v0, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     iget-object v1, p0, LL8/b;->i:Ljava/lang/String;
 
-    iput-object v1, v0, Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->worldZero:Ljava/lang/String;
+    iput-object v1, v0, Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;->worldZero:Ljava/lang/String;
 
     iget-object v0, p0, LL8/b;->h:LL8/a;
 
@@ -1079,7 +1079,7 @@
 
     sget-object v1, Lm8/b;->g:LL8/c;
 
-    iget-object v2, v1, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v2, v1, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     if-eqz v2, :cond_1
 
@@ -1089,13 +1089,13 @@
 
     invoke-virtual {p0, v2, v3}, LL8/b;->c0(Ljava/lang/String;Ljava/lang/String;)V
 
-    iget-object v2, v1, LL8/c;->a:Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
+    iget-object v2, v1, LL8/c;->a:Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;
 
     new-instance v3, LL8/b$l;
 
     invoke-direct {v3, p0}, LL8/b$l;-><init>(LL8/b;)V
 
-    invoke-virtual {v1, v2, v3, v0}, LL8/c;->e(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
+    invoke-virtual {v1, v2, v3, v0}, LL8/c;->e(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
 
     goto :goto_0
 

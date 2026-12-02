@@ -1,5 +1,5 @@
 .class public LMb/h;
-.super Lcom/engine/Engines/Engine/Vector/Vector3;
+.super Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 .source "SourceFile"
 
 
@@ -12,13 +12,13 @@
 
 
 # instance fields
-.field public A:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public final u:LMb/h$b;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -30,7 +30,7 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     if-eqz p1, :cond_0
 
@@ -42,7 +42,7 @@
     iput-object v0, p0, LMb/h;->u:LMb/h$b;
 
     .line 3
-    iput-object p1, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p1, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 
@@ -57,7 +57,7 @@
     throw p1
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/Vector3;LMb/h$b;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;LMb/h$b;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -71,7 +71,7 @@
     .end annotation
 
     .line 5
-    invoke-direct {p0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
     if-eqz p1, :cond_1
 
@@ -81,7 +81,7 @@
     iput-object p2, p0, LMb/h;->u:LMb/h$b;
 
     .line 7
-    iput-object p1, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p1, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 
@@ -111,9 +111,9 @@
 .method public W0()F
     .locals 1
 
-    iget-object v0, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->W0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->W0()F
 
     move-result v0
 
@@ -123,9 +123,9 @@
 .method public X0()F
     .locals 1
 
-    iget-object v0, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v0
 
@@ -135,9 +135,9 @@
 .method public Y0()F
     .locals 1
 
-    iget-object v0, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->Y0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->Y0()F
 
     move-result v0
 
@@ -162,7 +162,7 @@
     return-void
 .end method
 
-.method public b3(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public b3(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -173,7 +173,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object p1, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     return-void
 .end method
@@ -189,9 +189,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->e2(F)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->e2(F)F
 
     invoke-virtual {p0}, LMb/h;->W0()F
 
@@ -225,9 +225,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->i2(F)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->i2(F)F
 
     invoke-virtual {p0}, LMb/h;->W0()F
 
@@ -261,9 +261,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LMb/h;->A:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object v0, p0, LMb/h;->A:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->j2(F)F
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->j2(F)F
 
     invoke-virtual {p0}, LMb/h;->W0()F
 

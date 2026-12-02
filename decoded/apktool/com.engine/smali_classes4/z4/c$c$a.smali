@@ -45,7 +45,7 @@
 .method public run()V
     .locals 0
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->u1()V
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->u1()V
 
     return-void
 .end method

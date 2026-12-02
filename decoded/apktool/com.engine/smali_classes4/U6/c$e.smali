@@ -121,11 +121,11 @@
 
     move-result-object p1
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object p2
 
-    iget-boolean p2, p2, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->recompileWhenFinishTyping:Z
+    iget-boolean p2, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->recompileWhenFinishTyping:Z
 
     const-string p3, "}"
 
@@ -208,11 +208,11 @@
 
     :cond_5
     :goto_0
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings;->a()Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;
 
     move-result-object p2
 
-    iget-boolean p2, p2, Lcom/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->allowAutomaticFormatter:Z
+    iget-boolean p2, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/EditorSettings$Settings;->allowAutomaticFormatter:Z
 
     if-eqz p2, :cond_6
 

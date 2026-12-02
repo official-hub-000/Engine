@@ -7,9 +7,9 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+.field public final synthetic b:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-.field public final synthetic c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
 .field public final synthetic d:[[F
 
@@ -17,14 +17,14 @@
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/engine/Engines/Native/Base/NativeIntBuffer;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;[[F[[F)V
+.method public synthetic constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;[[F[[F)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, LHi/w;->b:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iput-object p1, p0, LHi/w;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    iput-object p2, p0, LHi/w;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iput-object p2, p0, LHi/w;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     iput-object p3, p0, LHi/w;->d:[[F
 
@@ -38,9 +38,9 @@
 .method public final apply(Ljava/lang/Object;)Ljava/lang/Object;
     .locals 4
 
-    iget-object v0, p0, LHi/w;->b:Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+    iget-object v0, p0, LHi/w;->b:Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;
 
-    iget-object v1, p0, LHi/w;->c:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v1, p0, LHi/w;->c:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
     iget-object v2, p0, LHi/w;->d:[[F
 
@@ -48,7 +48,7 @@
 
     check-cast p1, [F
 
-    invoke-static {v0, v1, v2, v3, p1}, LHi/B;->b(Lcom/engine/Engines/Native/Base/NativeIntBuffer;Lcom/engine/Engines/Native/Base/NativeFloatBuffer;[[F[[F[F)[F
+    invoke-static {v0, v1, v2, v3, p1}, LHi/B;->b(Lcom/itsmagic/engine/Engines/Native/Base/NativeIntBuffer;Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;[[F[[F[F)[F
 
     move-result-object p1
 

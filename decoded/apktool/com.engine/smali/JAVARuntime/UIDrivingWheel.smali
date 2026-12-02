@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+.field public instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,11 +24,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/UIDrivingWheel;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;)V
+    invoke-direct {p0, v0}, LJAVARuntime/UIDrivingWheel;-><init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;)V
 
     return-void
 .end method
@@ -53,7 +53,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -68,13 +68,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iput-object p1, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -88,9 +88,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getAngle()F
 
     move-result v0
 
@@ -104,15 +104,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -131,9 +131,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getLerpSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getLerpSpeed()F
 
     move-result v0
 
@@ -147,9 +147,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getMaxAngle()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getMaxAngle()F
 
     move-result v0
 
@@ -163,9 +163,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getTexture()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getTexture()LGb/p;
 
     move-result-object v0
 
@@ -186,13 +186,13 @@
 .method public getValue()F
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getAxisValue()Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->getAxisValue()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object v0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->k0()F
 
     move-result v0
 
@@ -206,9 +206,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->isDown()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->isDown()Z
 
     move-result v0
 
@@ -222,9 +222,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->isPressed()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->isPressed()Z
 
     move-result v0
 
@@ -238,9 +238,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->isUp()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->isUp()Z
 
     move-result v0
 
@@ -271,11 +271,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -311,9 +311,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setLerpSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setLerpSpeed(F)V
 
     return-void
 .end method
@@ -340,9 +340,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setMaxAngle(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setMaxAngle(F)V
 
     return-void
 .end method
@@ -371,11 +371,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
+    iget-object v0, p0, LJAVARuntime/UIDrivingWheel;->instance:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setTexture(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UIDrivingWheel;->setTexture(LGb/p;)V
 
     return-void
 

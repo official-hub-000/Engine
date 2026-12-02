@@ -102,7 +102,7 @@
     return p1
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;II)Z
+.method public b(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;II)Z
     .locals 4
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -117,15 +117,15 @@
         }
     .end annotation
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getMinimalDistance()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getMinimalDistance()F
 
     move-result v0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderDistance()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getRenderDistance()F
 
     move-result v1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFov()F
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Camera/Camera;->getFov()F
 
     move-result p1
 

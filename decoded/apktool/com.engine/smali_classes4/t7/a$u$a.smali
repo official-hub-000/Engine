@@ -45,17 +45,17 @@
 .method public run()V
     .locals 1
 
-    const-class v0, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    const-class v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/World/a;->k(Ljava/lang/Class;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/World/a;->k(Ljava/lang/Class;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
+    check-cast v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->generateBake()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent;->generateBake()V
 
     :cond_0
     return-void

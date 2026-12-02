@@ -16,7 +16,7 @@
     .end annotation
 .end field
 
-.field public final c:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final c:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public d:F
 
@@ -38,11 +38,11 @@
     iput-object v0, p0, Lid/a;->b:Ljava/util/List;
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p0, Lid/a;->c:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lid/a;->c:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const v0, 0x3e99999a    # 0.3f
 
@@ -57,7 +57,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -79,11 +79,11 @@
     iput-object v0, p0, Lid/a;->b:Ljava/util/List;
 
     .line 8
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p0, Lid/a;->c:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lid/a;->c:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const v1, 0x3e99999a    # 0.3f
 
@@ -96,12 +96,12 @@
     iput v1, p0, Lid/a;->e:I
 
     .line 11
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Color/ColorINT;F)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;F)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -125,11 +125,11 @@
     iput-object v0, p0, Lid/a;->b:Ljava/util/List;
 
     .line 14
-    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>()V
 
-    iput-object v0, p0, Lid/a;->c:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object v0, p0, Lid/a;->c:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const v1, 0x3e99999a    # 0.3f
 
@@ -142,7 +142,7 @@
     iput v1, p0, Lid/a;->e:I
 
     .line 17
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     .line 18
     iput p2, p0, Lid/a;->d:F
@@ -207,7 +207,7 @@
     throw p1
 .end method
 
-.method public b(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public b(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -236,7 +236,7 @@
 
     check-cast v0, LJAVARuntime/GizmoObject;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->M2()LJAVARuntime/Vector3;
 
     move-result-object p1
 
@@ -272,7 +272,7 @@
     return-void
 .end method
 
-.method public d(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public d(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -283,19 +283,19 @@
         }
     .end annotation
 
-    iget-object v0, p0, Lid/a;->c:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lid/a;->c:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-static {v0, p1}, Lh9/a;->b(Lcom/engine/Engines/Engine/Color/ColorINT;Lcom/engine/Engines/Engine/Color/ColorINT;)Z
+    invoke-static {v0, p1}, Lh9/a;->b(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)Z
 
     move-result v0
 
     if-nez v0, :cond_0
 
-    iget-object v0, p0, Lid/a;->c:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v0, p0, Lid/a;->c:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->W(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->W(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
-    invoke-virtual {p0, p1}, Lid/a;->f(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {p0, p1}, Lid/a;->f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     :cond_0
     return-void
@@ -333,9 +333,9 @@
 
     invoke-direct {v0, v2}, LJAVARuntime/GizmoObject;-><init>(LJAVARuntime/Vertex;)V
 
-    iget-object v2, p0, Lid/a;->c:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v2, p0, Lid/a;->c:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v2
 
@@ -377,7 +377,7 @@
     return-void
 .end method
 
-.method public final f(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public final f(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -407,7 +407,7 @@
 
     check-cast v1, LJAVARuntime/GizmoObject;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v2
 

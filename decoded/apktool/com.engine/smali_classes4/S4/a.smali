@@ -247,37 +247,37 @@
     return-void
 
     :cond_0
-    iget-object v0, p1, LS4/a$c;->a:Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
+    iget-object v0, p1, LS4/a$c;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->TERMINAL_TEXT_COLOR:LKc/b;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->TERMINAL_TEXT_COLOR:LKc/b;
 
-    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;->setTextColor(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;->setTextColor(I)V
 
-    iget-object v0, p1, LS4/a$c;->a:Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
+    iget-object v0, p1, LS4/a$c;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
 
     const/4 v1, 0x1
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;->setAllowLinkClicks(Z)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;->setAllowLinkClicks(Z)V
 
-    iget-object v0, p1, LS4/a$c;->a:Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
+    iget-object v0, p1, LS4/a$c;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
 
     iget-object v1, p2, LS4/d;->a:Ljava/lang/String;
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    iget-object v0, p1, LS4/a$c;->a:Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
+    iget-object v0, p1, LS4/a$c;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
 
     new-instance v1, LS4/a$a;
 
     invoke-direct {v1, p0}, LS4/a$a;-><init>(LS4/a;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;->setTapListener(Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView$e;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;->setTapListener(Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView$e;)V
 
-    iget-object p1, p1, LS4/a$c;->a:Lcom/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
+    iget-object p1, p1, LS4/a$c;->a:Lcom/itsmagic/engine/Activities/Editor/Utils/AdvancedTextView/AdvancedTextView;
 
     new-instance v0, LS4/a$b;
 

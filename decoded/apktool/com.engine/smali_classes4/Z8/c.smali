@@ -28,7 +28,7 @@
 
     iget-object v0, p0, LZ8/c;->a:LP0/b;
 
-    invoke-static {v0, p1}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController$e;->b(LP0/b;LQ1/k;)V
+    invoke-static {v0, p1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController$e;->b(LP0/b;LQ1/k;)V
 
     return-void
 .end method

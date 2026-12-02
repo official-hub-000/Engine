@@ -51,7 +51,7 @@
 
     if-eqz v1, :cond_0
 
-    iget-object v0, v0, Lda/a$a$a;->b:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object v0, v0, Lda/a$a$a;->b:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     if-eqz v0, :cond_0
 
@@ -59,7 +59,7 @@
 
     const/16 v3, 0xa
 
-    invoke-virtual {v0, v2, v3}, Lcom/engine/Engines/Engine/Gradient/Gradient;->u(II)Landroid/graphics/Bitmap;
+    invoke-virtual {v0, v2, v3}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->u(II)Landroid/graphics/Bitmap;
 
     move-result-object v0
 

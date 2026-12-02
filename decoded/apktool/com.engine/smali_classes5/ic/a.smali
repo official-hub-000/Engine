@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;Lcom/google/android/filament/filamat/MaterialBuilder$m;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1Binder;)Llc/d;
+.method public static a(Ljava/lang/String;Lcom/google/android/filament/filamat/MaterialBuilder$m;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1Binder;)Llc/d;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -33,7 +33,7 @@
 
     new-instance v0, Llc/d;
 
-    invoke-direct {v0, p0, p4}, Llc/d;-><init>(Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
+    invoke-direct {v0, p0, p4}, Llc/d;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Generic/ShaderBinder;)V
 
     sget-object p0, Lcom/google/android/filament/filamat/MaterialBuilder$m;->LIT:Lcom/google/android/filament/filamat/MaterialBuilder$m;
 
@@ -151,9 +151,9 @@
 
     sget-object v0, Lcom/google/android/filament/filamat/MaterialBuilder$m;->LIT:Lcom/google/android/filament/filamat/MaterialBuilder$m;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1LitBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1LitBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1LitBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1LitBinder;-><init>()V
 
     const-string v2, "Lit/PS1"
 
@@ -161,7 +161,7 @@
 
     const-string v4, "easy_ps1_lit_vertex.glsl"
 
-    invoke-static {v2, v0, v3, v4, v1}, Lic/a;->a(Ljava/lang/String;Lcom/google/android/filament/filamat/MaterialBuilder$m;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1Binder;)Llc/d;
+    invoke-static {v2, v0, v3, v4, v1}, Lic/a;->a(Ljava/lang/String;Lcom/google/android/filament/filamat/MaterialBuilder$m;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1Binder;)Llc/d;
 
     move-result-object v0
 
@@ -173,9 +173,9 @@
 
     sget-object v0, Lcom/google/android/filament/filamat/MaterialBuilder$m;->UNLIT:Lcom/google/android/filament/filamat/MaterialBuilder$m;
 
-    new-instance v1, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1UnlitBinder;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1UnlitBinder;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1UnlitBinder;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1UnlitBinder;-><init>()V
 
     const-string v2, "Unlit/PS1"
 
@@ -183,7 +183,7 @@
 
     const-string v4, "easy_ps1_unlit_vertex.glsl"
 
-    invoke-static {v2, v0, v3, v4, v1}, Lic/a;->a(Ljava/lang/String;Lcom/google/android/filament/filamat/MaterialBuilder$m;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1Binder;)Llc/d;
+    invoke-static {v2, v0, v3, v4, v1}, Lic/a;->a(Ljava/lang/String;Lcom/google/android/filament/filamat/MaterialBuilder$m;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/DefaultShaders/PS1/PS1Binder;)Llc/d;
 
     move-result-object v0
 

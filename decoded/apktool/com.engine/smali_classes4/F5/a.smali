@@ -4,7 +4,7 @@
 
 
 # static fields
-.field public static a:Lcom/engine/Engines/Engine/Material/Material;
+.field public static a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
 .field public static b:Ljava/lang/String;
 
@@ -28,34 +28,34 @@
     return p0
 .end method
 
-.method public static b()Lcom/engine/Engines/Engine/Material/Material;
+.method public static b()Lcom/itsmagic/engine/Engines/Engine/Material/Material;
     .locals 2
 
-    sget-object v0, LF5/a;->a:Lcom/engine/Engines/Engine/Material/Material;
+    sget-object v0, LF5/a;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Engines/Engine/Material/Material;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Material/Material;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;-><init>()V
 
-    sput-object v0, LF5/a;->a:Lcom/engine/Engines/Engine/Material/Material;
+    sput-object v0, LF5/a;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     const/4 v1, 0x0
 
-    iput-boolean v1, v0, Lcom/engine/Engines/Engine/Material/Material;->e:Z
+    iput-boolean v1, v0, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->e:Z
 
     const-string v1, "Unlit/Matcap"
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Material/Material;->k0(Ljava/lang/String;)V
 
     :cond_0
-    sget-object v0, LF5/a;->a:Lcom/engine/Engines/Engine/Material/Material;
+    sget-object v0, LF5/a;->a:Lcom/itsmagic/engine/Engines/Engine/Material/Material;
 
     return-object v0
 .end method
 
-.method public static c(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public static c(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -77,7 +77,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -85,7 +85,7 @@
     return-void
 .end method
 
-.method public static d(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public static d(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -107,7 +107,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
@@ -272,7 +272,7 @@
     return-void
 .end method
 
-.method public static f(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public static f(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -294,19 +294,19 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation
 
     sget-object v0, Lc8/c$b;->Disconnected:Lc8/c$b;
 
-    invoke-static {p0, p1, p2, v0}, LF5/a;->g(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lc8/c$b;)V
+    invoke-static {p0, p1, p2, v0}, LF5/a;->g(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lc8/c$b;)V
 
     return-void
 .end method
 
-.method public static g(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lc8/c$b;)V
+.method public static g(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lc8/c$b;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -330,7 +330,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             "Lc8/c$b;",
             ")V"
         }
@@ -340,7 +340,7 @@
 
     new-instance v1, LF5/a$b;
 
-    invoke-direct {v1, p2}, LF5/a$b;-><init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    invoke-direct {v1, p2}, LF5/a$b;-><init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 
     const v2, 0x7f070176
 
@@ -390,7 +390,7 @@
 
     invoke-interface {p0, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
 
-    iget-boolean p0, p2, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->enableLight:Z
+    iget-boolean p0, p2, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->enableLight:Z
 
     const/4 p1, 0x0
 
@@ -399,7 +399,7 @@
     return-void
 .end method
 
-.method public static h(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+.method public static h(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -421,7 +421,7 @@
             "Lc8/g;",
             ">;",
             "Landroid/app/Activity;",
-            "Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
+            "Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;",
             ")V"
         }
     .end annotation

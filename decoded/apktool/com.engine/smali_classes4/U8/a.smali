@@ -69,11 +69,11 @@
 
     new-instance v7, LU8/b;
 
-    new-instance v6, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    sget-object v8, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+    sget-object v8, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
 
-    invoke-direct {v6, v0, v8}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>(ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+    invoke-direct {v6, v0, v8}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>(ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
 
     const-string v2, "Editor/Gizmos/AxisCube/axiscube_v2.obj"
 
@@ -85,7 +85,7 @@
 
     move-object v1, v7
 
-    invoke-direct/range {v1 .. v6}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct/range {v1 .. v6}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     iput-object v7, p0, LU8/a;->e:LU8/b;
 
@@ -115,9 +115,9 @@
 
     new-instance v1, LU8/b;
 
-    new-instance v14, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v14, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v14, v0, v8}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>(ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+    invoke-direct {v14, v0, v8}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>(ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
 
     const-string v10, "@@ASSET@@Editor/Gizmos/Route/point.obj"
 
@@ -129,21 +129,21 @@
 
     move-object v9, v1
 
-    invoke-direct/range {v9 .. v14}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct/range {v9 .. v14}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     iput-object v1, p0, LU8/a;->h:LU8/b;
 
     new-instance v1, LU8/b;
 
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v3, 0xff
 
-    invoke-direct {v2, v3, v0, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v2, v3, v0, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     const-string v6, "Editor/Gizmos/Laser/laser.obj"
 
-    invoke-direct {v1, v6, v4, v5, v2}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct {v1, v6, v4, v5, v2}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iput-object v1, p0, LU8/a;->i:LU8/b;
 
@@ -167,9 +167,9 @@
 
     new-instance v1, LU8/b;
 
-    new-instance v14, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v14, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v14, v0, v8}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>(ZLcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
+    invoke-direct {v14, v0, v8}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>(ZLcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig$a;)V
 
     const-string v10, "Editor/Gizmos/Colliders/VehicleWheel/model.obj"
 
@@ -179,7 +179,7 @@
 
     move-object v9, v1
 
-    invoke-direct/range {v9 .. v14}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct/range {v9 .. v14}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     iput-object v1, p0, LU8/a;->l:LU8/b;
 
@@ -217,39 +217,39 @@
 
     new-instance v1, LU8/b;
 
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v5, 0x8
 
     const/16 v6, 0x73
 
-    invoke-direct {v2, v5, v6, v3}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v2, v5, v6, v3}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     const-string v5, "Editor/Gizmos/Colliders/Sphere/sphere_lp.obj"
 
-    invoke-direct {v1, v5, v4, v7, v2}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct {v1, v5, v4, v7, v2}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iput-object v1, p0, LU8/a;->p:LU8/b;
 
     new-instance v1, LU8/b;
 
-    new-instance v2, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v5, 0xf2
 
-    invoke-direct {v2, v3, v5, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+    invoke-direct {v2, v3, v5, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
 
     const-string v0, "Editor/Gizmos/SkeletonBone/point.obj"
 
     const-string v5, "SelfIlumin/DIF"
 
-    invoke-direct {v1, v0, v4, v5, v2}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct {v1, v0, v4, v5, v2}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iput-object v1, p0, LU8/a;->q:LU8/b;
 
     new-instance v0, LU8/b;
 
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/16 v2, 0xfa
 
@@ -257,11 +257,11 @@
 
     const/16 v7, 0x64
 
-    invoke-direct {v1, v7, v3, v2, v6}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
+    invoke-direct {v1, v7, v3, v2, v6}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(IIII)V
 
     const-string v2, "Editor/Gizmos/SkeletonBone/bone.obj"
 
-    invoke-direct {v0, v2, v4, v5, v1}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct {v0, v2, v4, v5, v1}, LU8/b;-><init>(Ljava/lang/String;ZLjava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     iput-object v0, p0, LU8/a;->r:LU8/b;
 

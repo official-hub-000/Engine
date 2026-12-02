@@ -69,13 +69,13 @@
 
     iget-object v0, v0, Lw7/a$a$g;->a:Lw7/a$a;
 
-    iget-object v0, v0, Lw7/a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v0, v0, Lw7/a$a;->b:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
 
-    invoke-direct {v1, p1}, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;-><init>(Ljava/lang/String;)V
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     :cond_0
     return-void

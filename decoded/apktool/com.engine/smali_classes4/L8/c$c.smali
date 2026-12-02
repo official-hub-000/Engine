@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LL8/c;->f(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
+    value = LL8/c;->f(Lcom/itsmagic/engine/Core/Components/PackageBuilder/BuilderUtils/PendingCompilation;LL8/d;Landroid/content/Context;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

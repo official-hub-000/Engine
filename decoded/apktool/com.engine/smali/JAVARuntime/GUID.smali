@@ -4,7 +4,7 @@
 
 
 # instance fields
-.field public transient guid:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+.field public transient guid:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -18,19 +18,19 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 5
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 6
-    new-instance v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;-><init>()V
 
-    iput-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    iput-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -48,10 +48,10 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/GUID;->guid:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    iput-object p1, p0, LJAVARuntime/GUID;->guid:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
     return-void
 .end method
@@ -63,9 +63,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object v0
 
@@ -81,9 +81,9 @@
     .annotation runtime LJAVARuntime/HideGetSet;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->w()Ljava/lang/String;
 
     move-result-object v0
 
@@ -97,9 +97,9 @@
 .method public getUniqueGUID()Ljava/lang/String;
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->y()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->y()Ljava/lang/String;
 
     move-result-object v0
 
@@ -130,9 +130,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->A(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->A(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -157,9 +157,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
+    iget-object v0, p0, LJAVARuntime/GUID;->guid:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->A(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GUID;->A(Ljava/lang/String;)V
 
     return-void
 .end method

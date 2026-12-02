@@ -37,7 +37,7 @@
     invoke-direct {p0}, LJAVARuntime/GizmoTransform;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
     new-instance v0, LJAVARuntime/Color;
@@ -88,7 +88,7 @@
     invoke-direct {p0}, LJAVARuntime/GizmoTransform;-><init>()V
 
     .line 9
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 10
     new-instance v0, LJAVARuntime/Color;
@@ -145,7 +145,7 @@
     invoke-direct {p0, p2}, LJAVARuntime/GizmoTransform;-><init>(LJAVARuntime/Vector3;)V
 
     .line 17
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 18
     new-instance p2, LJAVARuntime/Color;
@@ -205,7 +205,7 @@
     invoke-direct {p0, p2, p3}, LJAVARuntime/GizmoTransform;-><init>(LJAVARuntime/Vector3;LJAVARuntime/Quaternion;)V
 
     .line 25
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 26
     new-instance p2, LJAVARuntime/Color;
@@ -268,7 +268,7 @@
     invoke-direct {p0, p2, p3, p4}, LJAVARuntime/GizmoTransform;-><init>(LJAVARuntime/Vector3;LJAVARuntime/Quaternion;LJAVARuntime/Vector3;)V
 
     .line 33
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 34
     new-instance p2, LJAVARuntime/Color;
@@ -337,7 +337,7 @@
     invoke-direct {p0, p2, p3, p4}, LJAVARuntime/GizmoTransform;-><init>(LJAVARuntime/Vector3;LJAVARuntime/Quaternion;LJAVARuntime/Vector3;)V
 
     .line 41
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 42
     new-instance p2, LJAVARuntime/Color;
@@ -420,7 +420,7 @@
     invoke-direct {p0, p2, p3, p4}, LJAVARuntime/GizmoTransform;-><init>(LJAVARuntime/Vector3;LJAVARuntime/Quaternion;LJAVARuntime/Vector3;)V
 
     .line 50
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 51
     new-instance p2, LJAVARuntime/Color;

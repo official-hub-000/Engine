@@ -28,7 +28,7 @@
     .end annotation
 .end field
 
-.field public e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+.field public e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
 .field public f:Ljava/lang/Object;
 
@@ -114,7 +114,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Utils/ProjectFile/PFileSettings;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -144,7 +144,7 @@
     iput-object p2, p0, Lsd/b;->b:Ljava/lang/String;
 
     .line 15
-    iput-object p3, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iput-object p3, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     .line 16
     invoke-virtual {p0}, Lsd/b;->p()V
@@ -152,7 +152,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Utils/ProjectFile/PFileSettings;Lsd/b$a;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;Lsd/b$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -184,7 +184,7 @@
     iput-object p2, p0, Lsd/b;->b:Ljava/lang/String;
 
     .line 26
-    iput-object p3, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iput-object p3, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     .line 27
     iput-object p4, p0, Lsd/b;->c:Lsd/b$a;
@@ -192,7 +192,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lcom/engine/Utils/ProjectFile/PFileSettings;Lsd/b$a;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;Lsd/b$a;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -219,7 +219,7 @@
             "Ljava/util/List<",
             "Lsd/b;",
             ">;",
-            "Lcom/engine/Utils/ProjectFile/PFileSettings;",
+            "Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;",
             "Lsd/b$a;",
             ")V"
         }
@@ -243,7 +243,7 @@
     iput-object p2, p0, Lsd/b;->b:Ljava/lang/String;
 
     .line 41
-    iput-object p4, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iput-object p4, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     .line 42
     iput-object p5, p0, Lsd/b;->c:Lsd/b$a;
@@ -251,7 +251,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lcom/engine/Utils/ProjectFile/PFileSettings;Z)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;Z)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -278,7 +278,7 @@
             "Ljava/util/List<",
             "Lsd/b;",
             ">;",
-            "Lcom/engine/Utils/ProjectFile/PFileSettings;",
+            "Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;",
             "Z)V"
         }
     .end annotation
@@ -301,7 +301,7 @@
     iput-object p2, p0, Lsd/b;->b:Ljava/lang/String;
 
     .line 33
-    iput-object p4, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iput-object p4, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     if-eqz p5, :cond_0
 
@@ -396,9 +396,9 @@
 
     move-result-object v3
 
-    iget-object v0, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iget-object v0, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
-    invoke-virtual {v0}, Lcom/engine/Utils/ProjectFile/PFileSettings;->a()Lcom/engine/Utils/ProjectFile/PFileSettings;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;->a()Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     move-result-object v4
 
@@ -406,7 +406,7 @@
 
     move-object v0, v6
 
-    invoke-direct/range {v0 .. v5}, Lsd/b;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lcom/engine/Utils/ProjectFile/PFileSettings;Lsd/b$a;)V
+    invoke-direct/range {v0 .. v5}, Lsd/b;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/util/List;Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;Lsd/b$a;)V
 
     return-object v6
 .end method
@@ -498,23 +498,23 @@
     return-object v0
 .end method
 
-.method public g()Lcom/engine/Utils/ProjectFile/PFileSettings;
+.method public g()Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
     .locals 2
 
-    iget-object v0, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iget-object v0, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Utils/ProjectFile/PFileSettings;
+    new-instance v0, Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1, v1}, Lcom/engine/Utils/ProjectFile/PFileSettings;-><init>(IZ)V
+    invoke-direct {v0, v1, v1}, Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;-><init>(IZ)V
 
-    iput-object v0, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iput-object v0, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     :cond_0
-    iget-object v0, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iget-object v0, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     return-object v0
 .end method
@@ -674,7 +674,7 @@
     return-void
 .end method
 
-.method public o(Lcom/engine/Utils/ProjectFile/PFileSettings;)V
+.method public o(Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -685,7 +685,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lsd/b;->e:Lcom/engine/Utils/ProjectFile/PFileSettings;
+    iput-object p1, p0, Lsd/b;->e:Lcom/itsmagic/engine/Utils/ProjectFile/PFileSettings;
 
     return-void
 .end method

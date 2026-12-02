@@ -103,9 +103,9 @@
 
     sget-object p2, Lm8/b;->f:LT8/a;
 
-    iget-object p2, p2, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object p2, p2, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
-    invoke-virtual {p2, p4}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->F(Landroid/content/Context;)Ljava/util/HashMap;
+    invoke-virtual {p2, p4}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->F(Landroid/content/Context;)Ljava/util/HashMap;
 
     move-result-object p2
 

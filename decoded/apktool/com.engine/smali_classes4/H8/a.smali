@@ -8,7 +8,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Core/Components/JCompiler/Libs/JLib;",
+            "Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;",
             ">;"
         }
     .end annotation
@@ -36,7 +36,7 @@
 
 
 # virtual methods
-.method public a(Lcom/engine/Core/Components/JCompiler/Libs/JLib;)V
+.method public a(Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;)V
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -131,17 +131,17 @@
 
     move-result-object v1
 
-    const-class v2, Lcom/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;
+    const-class v2, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;
 
     invoke-virtual {v1, p1, v2}, Lcom/google/gson/Gson;->fromJson(Ljava/lang/String;Ljava/lang/Class;)Ljava/lang/Object;
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;
+    check-cast p1, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, Lcom/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;->libs:Ljava/util/List;
+    iget-object p1, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;->libs:Ljava/util/List;
 
     if-eqz p1, :cond_0
 
@@ -179,7 +179,7 @@
     throw p1
 .end method
 
-.method public d(I)Lcom/engine/Core/Components/JCompiler/Libs/JLib;
+.method public d(I)Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -201,7 +201,7 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Core/Components/JCompiler/Libs/JLib;
+    check-cast p1, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/JLib;
 
     monitor-exit v0
 
@@ -253,9 +253,9 @@
     monitor-enter v0
 
     :try_start_0
-    new-instance v1, Lcom/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;
+    new-instance v1, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;
 
-    invoke-direct {v1}, Lcom/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;-><init>()V
 
     new-instance v2, Ljava/util/ArrayList;
 
@@ -263,7 +263,7 @@
 
     invoke-direct {v2, v3}, Ljava/util/ArrayList;-><init>(Ljava/util/Collection;)V
 
-    iput-object v2, v1, Lcom/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;->libs:Ljava/util/List;
+    iput-object v2, v1, Lcom/itsmagic/engine/Core/Components/JCompiler/Libs/SerializedLibsClass;->libs:Ljava/util/List;
 
     invoke-static {}, Ln8/a;->m()Lcom/google/gson/Gson;
 

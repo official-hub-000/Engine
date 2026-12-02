@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
 
 .field public final synthetic b:Le7/p;
 
 
 # direct methods
-.method public constructor <init>(Le7/p;Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;)V
+.method public constructor <init>(Le7/p;Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Le7/p$e;->b:Le7/p;
 
-    iput-object p2, p0, Le7/p$e;->a:Lcom/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
+    iput-object p2, p0, Le7/p$e;->a:Lcom/itsmagic/engine/Engines/Graphics/ShaderGraph/Nodes/PbrPresetNode;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 

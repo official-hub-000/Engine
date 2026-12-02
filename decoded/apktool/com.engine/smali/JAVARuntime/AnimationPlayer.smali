@@ -13,7 +13,7 @@
 
 
 # instance fields
-.field public transient component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+.field public transient component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -24,16 +24,16 @@
     .locals 1
 
     .line 4
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/AnimationPlayer;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;)V
+    invoke-direct {p0, v0}, LJAVARuntime/AnimationPlayer;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;)V
     .locals 0
     .annotation runtime LJAVARuntime/MethodArgs;
         value = {
@@ -54,13 +54,13 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iput-object p1, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
@@ -96,11 +96,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addAnimation(Lcom/engine/Engines/Engine/Animation/d;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addAnimation(Lcom/itsmagic/engine/Engines/Engine/Animation/d;)V
 
     return-void
 
@@ -151,15 +151,15 @@
     if-eqz p1, :cond_0
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/engine/Engines/Engine/Animation/d;F)Lcom/engine/Engines/Engine/Animation/e;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/itsmagic/engine/Engines/Engine/Animation/d;F)Lcom/itsmagic/engine/Engines/Engine/Animation/e;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/e;->h()LJAVARuntime/AnimationTransition;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/e;->h()LJAVARuntime/AnimationTransition;
 
     move-result-object p1
 
@@ -218,17 +218,17 @@
     if-eqz p3, :cond_0
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    iget-object p3, p3, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p3, p3, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/engine/Engines/Engine/Animation/d;FLcom/engine/Engines/Engine/Curve/Curve;)Lcom/engine/Engines/Engine/Animation/e;
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/itsmagic/engine/Engines/Engine/Animation/d;FLcom/itsmagic/engine/Engines/Engine/Curve/Curve;)Lcom/itsmagic/engine/Engines/Engine/Animation/e;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/e;->h()LJAVARuntime/AnimationTransition;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/e;->h()LJAVARuntime/AnimationTransition;
 
     move-result-object p1
 
@@ -297,17 +297,17 @@
     if-eqz p2, :cond_0
 
     .line 9
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    iget-object p2, p2, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p2, p2, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {v0, p1, p2, p3}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/engine/Engines/Engine/Animation/d;Lcom/engine/Engines/Engine/Animation/d;F)Lcom/engine/Engines/Engine/Animation/e;
+    invoke-virtual {v0, p1, p2, p3}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/itsmagic/engine/Engines/Engine/Animation/d;Lcom/itsmagic/engine/Engines/Engine/Animation/d;F)Lcom/itsmagic/engine/Engines/Engine/Animation/e;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/e;->h()LJAVARuntime/AnimationTransition;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/e;->h()LJAVARuntime/AnimationTransition;
 
     move-result-object p1
 
@@ -381,19 +381,19 @@
     if-eqz p4, :cond_0
 
     .line 13
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p1, p1, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    iget-object p2, p2, LJAVARuntime/Animation;->instance:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object p2, p2, LJAVARuntime/Animation;->instance:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    iget-object p4, p4, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p4, p4, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/engine/Engines/Engine/Animation/d;Lcom/engine/Engines/Engine/Animation/d;FLcom/engine/Engines/Engine/Curve/Curve;)Lcom/engine/Engines/Engine/Animation/e;
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/itsmagic/engine/Engines/Engine/Animation/d;Lcom/itsmagic/engine/Engines/Engine/Animation/d;FLcom/itsmagic/engine/Engines/Engine/Curve/Curve;)Lcom/itsmagic/engine/Engines/Engine/Animation/e;
 
     move-result-object p1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/e;->h()LJAVARuntime/AnimationTransition;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/e;->h()LJAVARuntime/AnimationTransition;
 
     move-result-object p1
 
@@ -491,9 +491,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 6
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->findAnimation(I)Lcom/engine/Engines/Engine/Animation/d;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->findAnimation(I)Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
     move-result-object p1
 
@@ -501,7 +501,7 @@
 
     .line 7
     :try_start_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/d;->C()LJAVARuntime/Animation;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->C()LJAVARuntime/Animation;
 
     move-result-object p1
     :try_end_0
@@ -550,9 +550,9 @@
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->findAnimation(Ljava/lang/String;)Lcom/engine/Engines/Engine/Animation/d;
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->findAnimation(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
     move-result-object p1
 
@@ -560,7 +560,7 @@
 
     .line 3
     :try_start_0
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Animation/d;->C()LJAVARuntime/Animation;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->C()LJAVARuntime/Animation;
 
     move-result-object p1
     :try_end_0
@@ -601,9 +601,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->getEntriesList()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->getEntriesList()Ljava/util/List;
 
     move-result-object v0
 
@@ -626,12 +626,12 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationEntry;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationEntry;
 
     :try_start_0
-    iget-object v2, v2, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationEntry;->c:Lcom/engine/Engines/Engine/Animation/d;
+    iget-object v2, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationEntry;->c:Lcom/itsmagic/engine/Engines/Engine/Animation/d;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Animation/d;->C()LJAVARuntime/Animation;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Animation/d;->C()LJAVARuntime/Animation;
 
     move-result-object v2
 
@@ -652,12 +652,12 @@
     return-object v1
 .end method
 
-.method public getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 1
     .annotation runtime LZ6/g;
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
     return-object v0
 .end method
@@ -692,9 +692,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+    iget-object v0, p0, LJAVARuntime/AnimationPlayer;->component:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->setAnimation(ILJAVARuntime/Animation;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->setAnimation(ILJAVARuntime/Animation;)V
 
     return-void
 .end method

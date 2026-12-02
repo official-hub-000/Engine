@@ -15,7 +15,7 @@
 
 
 # virtual methods
-.method public abstract a(Ljava/lang/String;Lcom/engine/Core/Components/GIAP/b$b;Lcom/engine/Core/Components/GIAP/b;Lcom/engine/Core/Components/GIAP/b$a;)V
+.method public abstract a(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/GIAP/b$b;Lcom/itsmagic/engine/Core/Components/GIAP/b;Lcom/itsmagic/engine/Core/Components/GIAP/b$a;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

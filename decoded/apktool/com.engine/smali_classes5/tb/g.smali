@@ -28,7 +28,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ThreadLocal<",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             ">;"
         }
     .end annotation
@@ -38,7 +38,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ThreadLocal<",
-            "Lcom/engine/Engines/Engine/Quaternion/Quaternion;",
+            "Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;",
             ">;"
         }
     .end annotation
@@ -48,7 +48,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/lang/ThreadLocal<",
-            "Lcom/engine/Engines/Engine/Vector/Vector3;",
+            "Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;",
             ">;"
         }
     .end annotation
@@ -100,7 +100,7 @@
     return-void
 .end method
 
-.method public static a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)LMb/f;
+.method public static a(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)LMb/f;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -115,14 +115,14 @@
 
     invoke-direct {v0}, LMb/f;-><init>()V
 
-    invoke-static {p0, v0}, Ltb/g;->b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LMb/f;)LMb/f;
+    invoke-static {p0, v0}, Ltb/g;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LMb/f;)LMb/f;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LMb/f;)LMb/f;
+.method public static b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LMb/f;)LMb/f;
     .locals 2
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -139,22 +139,22 @@
 
     if-eqz p0, :cond_2
 
-    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-nez v0, :cond_0
 
     goto :goto_1
 
     :cond_0
-    iget-object v1, p0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v1, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->j:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->e2()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->e2()Z
 
     move-result v0
 
     if-nez v0, :cond_1
 
-    invoke-static {p0}, Lrb/e;->H(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    invoke-static {p0}, Lrb/e;->H(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
 
     move-result v0
 
@@ -162,11 +162,11 @@
 
     if-eqz v1, :cond_1
 
-    iget-object v0, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v0, v1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
     if-eqz v0, :cond_1
 
-    invoke-static {v1, p1}, Ltb/g;->b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LMb/f;)LMb/f;
+    invoke-static {v1, p1}, Ltb/g;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LMb/f;)LMb/f;
 
     goto :goto_0
 
@@ -182,9 +182,9 @@
 
     check-cast v0, LMb/f;
 
-    iget-object p0, p0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object p0, p0, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-static {p0, v0}, Ltb/g;->d(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;LMb/f;)V
+    invoke-static {p0, v0}, Ltb/g;->d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;LMb/f;)V
 
     invoke-virtual {p1, v0, p1}, LMb/f;->X(LMb/f;LMb/f;)LMb/f;
 
@@ -206,7 +206,7 @@
     throw p0
 .end method
 
-.method public static c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;[F)[F
+.method public static c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;[F)[F
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -234,14 +234,14 @@
 
     check-cast v0, LMb/f;
 
-    invoke-static {p0, v0}, Ltb/g;->b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LMb/f;)LMb/f;
+    invoke-static {p0, v0}, Ltb/g;->b(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LMb/f;)LMb/f;
 
     invoke-virtual {v0, p1}, LMb/f;->B([F)[F
 
     return-object p1
 .end method
 
-.method public static d(Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;LMb/f;)V
+.method public static d(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;LMb/f;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -260,7 +260,7 @@
 
     move-result-object v0
 
-    check-cast v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     sget-object v1, Ltb/g;->d:Ljava/lang/ThreadLocal;
 
@@ -268,7 +268,7 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
     sget-object v2, Ltb/g;->e:Ljava/lang/ThreadLocal;
 
@@ -276,15 +276,15 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->l1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->l1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->t1(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+    invoke-virtual {p0, v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->t1(Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;)Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;
 
-    invoke-virtual {p0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->B1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {p0, v2}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->B1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {p1, v0, v1, v2}, LMb/f;->j1(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {p1, v0, v1, v2}, LMb/f;->j1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Quaternion/Quaternion;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method

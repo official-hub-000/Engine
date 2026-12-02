@@ -311,11 +311,11 @@
     goto :goto_1
 
     :cond_0
-    new-instance v1, Lcom/engine/Engines/Engine/StreamSerializer/IncorrectFileTypeException;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/IncorrectFileTypeException;
 
     const-string v2, "File corrupted or is not a stream file!"
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/StreamSerializer/IncorrectFileTypeException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/IncorrectFileTypeException;-><init>(Ljava/lang/String;)V
 
     throw v1
 
@@ -459,7 +459,7 @@
     goto/16 :goto_2
 
     :cond_7
-    new-instance v1, Lcom/engine/Engines/Engine/StreamSerializer/CorruptedFileException;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/CorruptedFileException;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -473,7 +473,7 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/StreamSerializer/CorruptedFileException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/CorruptedFileException;-><init>(Ljava/lang/String;)V
 
     throw v1
 
@@ -515,7 +515,7 @@
     goto :goto_2
 
     :cond_9
-    new-instance v1, Lcom/engine/Engines/Engine/StreamSerializer/CorruptedFileException;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/CorruptedFileException;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -529,7 +529,7 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/StreamSerializer/CorruptedFileException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/CorruptedFileException;-><init>(Ljava/lang/String;)V
 
     throw v1
 
@@ -551,16 +551,16 @@
     goto :goto_2
 
     :cond_b
-    new-instance v1, Lcom/engine/Engines/Engine/StreamSerializer/CorruptedFileException;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/CorruptedFileException;
 
     const-string v2, "cannot begin a buffer without type and capacity"
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/StreamSerializer/CorruptedFileException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/CorruptedFileException;-><init>(Ljava/lang/String;)V
 
     throw v1
 
     :cond_c
-    new-instance v1, Lcom/engine/Engines/Engine/StreamSerializer/UnknowStepException;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/UnknowStepException;
 
     new-instance v2, Ljava/lang/StringBuilder;
 
@@ -576,7 +576,7 @@
 
     move-result-object v2
 
-    invoke-direct {v1, v2}, Lcom/engine/Engines/Engine/StreamSerializer/UnknowStepException;-><init>(Ljava/lang/String;)V
+    invoke-direct {v1, v2}, Lcom/itsmagic/engine/Engines/Engine/StreamSerializer/UnknowStepException;-><init>(Ljava/lang/String;)V
 
     throw v1
 

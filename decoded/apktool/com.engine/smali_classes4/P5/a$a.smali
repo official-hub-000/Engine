@@ -1,5 +1,5 @@
 .class public LP5/a$a;
-.super Lcom/engine/Activities/Editor/Panels/Files/a$a;
+.super Lcom/itsmagic/engine/Activities/Editor/Panels/Files/a$a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, LP5/a$a;->b:LP5/a;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Panels/Files/a$a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/a$a;-><init>()V
 
     return-void
 .end method
@@ -50,7 +50,7 @@
         }
     .end annotation
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Panels/Files/a$a;->a(Ljava/io/File;)Z
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Files/a$a;->a(Ljava/io/File;)Z
 
     move-result v0
 

@@ -12,7 +12,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LB4/b<",
-            "Lcom/engine/Activities/Editor/Extensions/VCS/HashData;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;",
             ">;"
         }
     .end annotation
@@ -31,7 +31,7 @@
         value = {
             "Ljava/util/function/Function<",
             "Ljava/lang/String;",
-            "Lcom/engine/Activities/Editor/Extensions/VCS/HashData;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;",
             ">;"
         }
     .end annotation
@@ -76,7 +76,7 @@
 
     new-instance v0, LB4/b;
 
-    const-class v1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    const-class v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
     invoke-direct {v0, p2, v1}, LB4/b;-><init>(Ljava/io/File;Ljava/lang/Class;)V
 
@@ -273,9 +273,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    check-cast v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
-    iput-wide v4, v1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iput-wide v4, v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     iget-object v4, p0, LB4/f;->c:LB4/b;
 
@@ -298,11 +298,11 @@
 
     move-result-object v7
 
-    check-cast v7, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    check-cast v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
     if-eqz v7, :cond_c
 
-    iget-wide v8, v7, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iget-wide v8, v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     cmp-long v8, v4, v8
 
@@ -310,7 +310,7 @@
 
     iget-object v8, p0, LB4/f;->d:LB4/m;
 
-    invoke-interface {v8, p1, v7}, LB4/m;->c(Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
+    invoke-interface {v8, p1, v7}, LB4/m;->c(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
 
     move-result-object v8
 
@@ -329,7 +329,7 @@
     goto/16 :goto_4
 
     :cond_5
-    iput-wide v4, v7, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iput-wide v4, v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     iget-object v1, p0, LB4/f;->c:LB4/b;
 
@@ -344,7 +344,7 @@
     goto/16 :goto_4
 
     :cond_6
-    iput-wide v4, v7, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iput-wide v4, v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     iget-object p1, p0, LB4/f;->c:LB4/b;
 
@@ -380,9 +380,9 @@
 
     move-result-object v7
 
-    check-cast v7, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    check-cast v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
-    iget-wide v7, v7, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iget-wide v7, v7, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     cmp-long v7, v4, v7
 
@@ -415,9 +415,9 @@
 
     move-result-object p1
 
-    check-cast p1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    check-cast p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
-    iput-wide v4, p1, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iput-wide v4, p1, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     iget-object v1, p0, LB4/f;->c:LB4/b;
 
@@ -440,9 +440,9 @@
 
     move-result-object v8
 
-    check-cast v8, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    check-cast v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
-    iget-wide v9, v8, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iget-wide v9, v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     cmp-long v9, v4, v9
 
@@ -466,11 +466,11 @@
 
     move-result-object v9
 
-    check-cast v9, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    check-cast v9, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
     iget-object v10, p0, LB4/f;->d:LB4/m;
 
-    invoke-interface {v10, p1, v9}, LB4/m;->c(Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
+    invoke-interface {v10, p1, v9}, LB4/m;->c(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
 
     move-result-object v10
 
@@ -503,7 +503,7 @@
 
     invoke-virtual {v1, p1, v9}, LB4/b;->g(Ljava/lang/String;Ljava/lang/Object;)V
 
-    iput-wide v4, v8, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iput-wide v4, v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     iget-object p1, p0, LB4/f;->c:LB4/b;
 
@@ -532,7 +532,7 @@
 
     invoke-virtual {v1, p1, v9}, LB4/b;->g(Ljava/lang/String;Ljava/lang/Object;)V
 
-    iput-wide v4, v8, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
+    iput-wide v4, v8, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->dateModified:J
 
     iget-object p1, p0, LB4/f;->c:LB4/b;
 
@@ -551,7 +551,7 @@
 .method public c()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Utils/d;->m()Ljava/lang/String;
 
     move-result-object v0
 
@@ -645,13 +645,13 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;
+    check-cast v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;
 
     if-eqz v3, :cond_1
 
     iget-object v4, p0, LB4/f;->d:LB4/m;
 
-    invoke-interface {v4, v1, v3}, LB4/m;->c(Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
+    invoke-interface {v4, v1, v3}, LB4/m;->c(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
 
     iget-object v1, p0, LB4/f;->c:LB4/b;
 

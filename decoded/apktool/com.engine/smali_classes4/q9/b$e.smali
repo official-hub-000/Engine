@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Engines/Utils/Variable$a;->values()[Lcom/engine/Engines/Utils/Variable$a;
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->values()[Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, Lq9/b$e;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Engines/Utils/Variable$a;->Float:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Float:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, Lq9/b$e;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Utils/Variable$a;->String:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->String:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -65,7 +65,7 @@
     :try_start_2
     sget-object v0, Lq9/b$e;->a:[I
 
-    sget-object v1, Lcom/engine/Engines/Utils/Variable$a;->Boolean:Lcom/engine/Engines/Utils/Variable$a;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Utils/Variable$a;->Boolean:Lcom/itsmagic/engine/Engines/Utils/Variable$a;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

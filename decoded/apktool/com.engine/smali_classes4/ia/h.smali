@@ -12,7 +12,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;",
+            "Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;",
             ">;"
         }
     .end annotation
@@ -42,7 +42,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LVc/c<",
-            "Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;",
+            "Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;",
             ">;"
         }
     .end annotation
@@ -156,7 +156,7 @@
 
     if-ne v3, p1, :cond_1
 
-    iget-object v1, v2, Lia/a;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v1, v2, Lia/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     iget-object v3, v2, Lia/a;->d:Lia/a$a;
 
@@ -258,11 +258,11 @@
     if-eqz v0, :cond_1
 
     :cond_0
-    invoke-static {}, Ld8/c;->D()Lcom/engine/Activities/Editor/Interface/PanelsController;
+    invoke-static {}, Ld8/c;->D()Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;
 
     move-result-object v0
 
-    invoke-virtual {v0, p1}, Lcom/engine/Activities/Editor/Interface/PanelsController;->W(LCc/h;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/PanelsController;->W(LCc/h;)Z
 
     move-result p1
 
@@ -365,7 +365,7 @@
 
     if-ne v2, p1, :cond_0
 
-    iget-object v2, v1, Lia/a;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v2, v1, Lia/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     iget v3, v1, Lia/a;->b:I
 
@@ -429,17 +429,17 @@
 
     check-cast v4, Lia/a;
 
-    iget-object v5, v4, Lia/a;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v5, v4, Lia/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v5
 
     if-eqz v5, :cond_1
 
-    iget-object v5, v4, Lia/a;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v5, v4, Lia/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    iget-object v5, v5, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v5, v5, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     if-nez v5, :cond_0
 
@@ -488,7 +488,7 @@
 
     invoke-interface {p1}, Ljava/util/List;->clear()V
 
-    const-class p1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    const-class p1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     invoke-static {p1}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -507,26 +507,26 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    check-cast v1, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     :try_start_0
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isExclusiveMode()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isExclusiveMode()Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v2
 
     if-eqz v2, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getControllerRect()Lma/b;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getControllerRect()Lma/b;
 
     move-result-object v2
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getScreenRect()Lma/b;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getScreenRect()Lma/b;
 
     move-result-object v3
 
@@ -603,7 +603,7 @@
 
     invoke-virtual {v0}, LVc/c;->clear()V
 
-    const-class v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    const-class v0, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     invoke-static {v0}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
 
@@ -624,27 +624,27 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isExclusiveMode()Z
-
-    move-result v4
-
-    if-eqz v4, :cond_1
-
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isExclusiveMode()Z
 
     move-result v4
 
     if-eqz v4, :cond_1
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->isHierarchyActive()Z
 
     move-result v4
 
     if-eqz v4, :cond_1
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
+
+    move-result v4
+
+    if-eqz v4, :cond_1
+
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object v4
 
@@ -652,7 +652,7 @@
 
     iget-object v4, p0, Lia/h;->d:LVc/c;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object v3
 
@@ -681,18 +681,18 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move v3, v1
 
     :goto_2
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->virtualTouchsCount()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->virtualTouchsCount()I
 
     move-result v4
 
     if-ge v3, v4, :cond_9
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getVirtualToucheAt(I)LCc/h;
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->getVirtualToucheAt(I)LCc/h;
 
     move-result-object v4
 
@@ -727,17 +727,17 @@
 
     move-result-object v6
 
-    check-cast v6, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    check-cast v6, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     if-eqz v6, :cond_3
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
 
     move-result v7
 
     if-eqz v7, :cond_3
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object v7
 
@@ -745,7 +745,7 @@
 
     iget-object v7, p0, Lia/h;->e:Lia/c;
 
-    invoke-virtual {v6, v4, v0, v7}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onTouchEnter(LCc/h;ILia/c;)Z
+    invoke-virtual {v6, v4, v0, v7}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onTouchEnter(LCc/h;ILia/c;)Z
 
     move-result v7
 
@@ -753,7 +753,7 @@
 
     new-instance v5, Lia/a;
 
-    invoke-direct {v5, v4, v0, v6}, Lia/a;-><init>(LCc/h;ILcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
+    invoke-direct {v5, v4, v0, v6}, Lia/a;-><init>(LCc/h;ILcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
 
     invoke-virtual {p0, v5}, Lia/h;->b(Lia/a;)V
 
@@ -817,23 +817,23 @@
 
     move-result-object v6
 
-    check-cast v6, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    check-cast v6, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     if-eqz v6, :cond_7
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onlyDownInside()Z
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onlyDownInside()Z
 
     move-result v7
 
     if-nez v7, :cond_7
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
 
     move-result v7
 
     if-eqz v7, :cond_7
 
-    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-virtual {v6}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object v7
 
@@ -841,7 +841,7 @@
 
     iget-object v7, p0, Lia/h;->e:Lia/c;
 
-    invoke-virtual {v6, v4, v0, v7}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onTouchEnter(LCc/h;ILia/c;)Z
+    invoke-virtual {v6, v4, v0, v7}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onTouchEnter(LCc/h;ILia/c;)Z
 
     move-result v7
 
@@ -849,7 +849,7 @@
 
     new-instance v5, Lia/a;
 
-    invoke-direct {v5, v4, v0, v6}, Lia/a;-><init>(LCc/h;ILcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
+    invoke-direct {v5, v4, v0, v6}, Lia/a;-><init>(LCc/h;ILcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
 
     invoke-virtual {p0, v5}, Lia/h;->b(Lia/a;)V
 
@@ -920,21 +920,21 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     if-eqz v3, :cond_b
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
 
     move-result v4
 
     if-eqz v4, :cond_b
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isAllowScreenTouch()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isAllowScreenTouch()Z
 
     move-result v4
 
@@ -942,7 +942,7 @@
 
     iget-object v4, p0, Lia/h;->e:Lia/c;
 
-    invoke-virtual {v3, v0, v1, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onTouchEnter(LCc/h;ILia/c;)Z
+    invoke-virtual {v3, v0, v1, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onTouchEnter(LCc/h;ILia/c;)Z
 
     move-result v4
 
@@ -950,7 +950,7 @@
 
     new-instance v2, Lia/a;
 
-    invoke-direct {v2, v0, v1, v3}, Lia/a;-><init>(LCc/h;ILcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
+    invoke-direct {v2, v0, v1, v3}, Lia/a;-><init>(LCc/h;ILcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
 
     invoke-virtual {p0, v2}, Lia/h;->b(Lia/a;)V
 
@@ -1014,27 +1014,27 @@
 
     move-result-object v3
 
-    check-cast v3, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    check-cast v3, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     if-eqz v3, :cond_f
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onlyDownInside()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onlyDownInside()Z
 
     move-result v4
 
     if-nez v4, :cond_f
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->allowCaptureNewTouchs()Z
 
     move-result v4
 
     if-eqz v4, :cond_f
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getController()Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;
 
     move-result-object v4
 
-    invoke-virtual {v4}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->isAllowScreenTouch()Z
+    invoke-virtual {v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Controller/UIController;->isAllowScreenTouch()Z
 
     move-result v4
 
@@ -1042,7 +1042,7 @@
 
     iget-object v4, p0, Lia/h;->e:Lia/c;
 
-    invoke-virtual {v3, v0, v1, v4}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onTouchEnter(LCc/h;ILia/c;)Z
+    invoke-virtual {v3, v0, v1, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->onTouchEnter(LCc/h;ILia/c;)Z
 
     move-result v4
 
@@ -1050,7 +1050,7 @@
 
     new-instance v2, Lia/a;
 
-    invoke-direct {v2, v0, v1, v3}, Lia/a;-><init>(LCc/h;ILcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
+    invoke-direct {v2, v0, v1, v3}, Lia/a;-><init>(LCc/h;ILcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;)V
 
     invoke-virtual {p0, v2}, Lia/h;->b(Lia/a;)V
 
@@ -1114,11 +1114,11 @@
     if-eqz v2, :cond_1
 
     :cond_0
-    iget-object v2, v1, Lia/a;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+    iget-object v2, v1, Lia/a;->c:Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
 
     iget-object v3, v1, Lia/a;->a:LCc/h;
 
-    invoke-virtual {v2, v3}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isSelectedTouch(LCc/h;)Z
+    invoke-virtual {v2, v3}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isSelectedTouch(LCc/h;)Z
 
     move-result v2
 

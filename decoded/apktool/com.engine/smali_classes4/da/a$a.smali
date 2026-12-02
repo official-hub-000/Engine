@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lda/a;->b(Ljava/lang/String;Lcom/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
+    value = Lda/a;->b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -71,7 +71,7 @@
 
     iget-object p2, p3, LW5/b;->h:Ljava/lang/Object;
 
-    check-cast p2, Lcom/engine/Engines/Engine/Gradient/Gradient;
+    check-cast p2, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     const p3, 0x7f090253
 
@@ -85,7 +85,7 @@
 
     const/4 v1, 0x2
 
-    invoke-virtual {p2, v0, v1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->u(II)Landroid/graphics/Bitmap;
+    invoke-virtual {p2, v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->u(II)Landroid/graphics/Bitmap;
 
     move-result-object v0
 
@@ -114,7 +114,7 @@
     :cond_0
     new-instance p1, Lda/a$a$a;
 
-    invoke-direct {p1, p0, p2, p3}, Lda/a$a$a;-><init>(Lda/a$a;Lcom/engine/Engines/Engine/Gradient/Gradient;Landroid/widget/ImageView;)V
+    invoke-direct {p1, p0, p2, p3}, Lda/a$a$a;-><init>(Lda/a$a;Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Landroid/widget/ImageView;)V
 
     invoke-virtual {p3, p1}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 

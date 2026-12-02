@@ -57,7 +57,7 @@
 
     invoke-direct {v0}, LD9/c;-><init>()V
 
-    invoke-static {v0}, Lcom/engine/Engines/Engine/World/a;->i(LWb/c;)V
+    invoke-static {v0}, Lcom/itsmagic/engine/Engines/Engine/World/a;->i(LWb/c;)V
 
     return-void
 .end method

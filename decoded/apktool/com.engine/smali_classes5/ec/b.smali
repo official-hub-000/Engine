@@ -12,7 +12,7 @@
     return-void
 .end method
 
-.method public static a(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static a(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,14 +35,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static b(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static b(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -65,14 +65,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static c(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static c(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -95,14 +95,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static d(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static d(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -125,7 +125,7 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
@@ -171,7 +171,7 @@
     return-object p0
 .end method
 
-.method public static f(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static f(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -194,14 +194,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static g(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static g(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -224,14 +224,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static h(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static h(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -254,14 +254,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static i(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static i(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -284,14 +284,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static j(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static j(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -314,14 +314,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static k(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static k(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -344,14 +344,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static l(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static l(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -374,14 +374,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static m(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static m(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -404,14 +404,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static n(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static n(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -434,14 +434,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static o(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static o(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -464,14 +464,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static p(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static p(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -494,14 +494,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static q(Z)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static q(Z)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 6
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -524,14 +524,14 @@
 
     move v0, p0
 
-    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    invoke-static/range {v0 .. v5}, Lec/b;->r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+.method public static r(ZZLcom/google/android/filament/filamat/MaterialBuilder$a;ZZZ)Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -617,7 +617,7 @@
 
     invoke-virtual {p0}, Ljava/nio/ByteBuffer;->rewind()Ljava/nio/Buffer;
 
-    new-instance p1, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance p2, Lcom/google/android/filament/Material$b;
 
@@ -631,7 +631,7 @@
 
     move-result-object p0
 
-    invoke-direct {p1, p0}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {p1, p0}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
     return-object p1
 
@@ -762,7 +762,7 @@
 
     if-nez p0, :cond_6
 
-    new-instance p0, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
+    new-instance p0, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;
 
     new-instance p1, Lcom/google/android/filament/Material$b;
 
@@ -776,7 +776,7 @@
 
     move-result-object p1
 
-    invoke-direct {p0, p1}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
+    invoke-direct {p0, p1}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentMaterialTemplate;-><init>(Lcom/google/android/filament/Material$b;)V
 
     return-object p0
 

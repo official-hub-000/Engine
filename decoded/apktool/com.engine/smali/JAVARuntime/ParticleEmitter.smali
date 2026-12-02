@@ -24,7 +24,7 @@
 
 
 # instance fields
-.field public transient instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+.field public transient instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -35,11 +35,11 @@
     .locals 1
 
     .line 5
-    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;-><init>()V
 
-    invoke-direct {p0, v0}, LJAVARuntime/ParticleEmitter;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+    invoke-direct {p0, v0}, LJAVARuntime/ParticleEmitter;-><init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
 
     return-void
 .end method
@@ -64,7 +64,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -79,18 +79,18 @@
     .end annotation
 
     .line 1
-    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+    invoke-direct {p0, p1}, LJAVARuntime/Component;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
 
     .line 2
-    iput-object p1, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iput-object p1, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
     .line 3
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setRuntime(LJAVARuntime/Component;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setRuntime(LJAVARuntime/Component;)V
 
     return-void
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;)LJAVARuntime/ParticleEmitter$AlphaBased;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;)LJAVARuntime/ParticleEmitter$AlphaBased;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -113,7 +113,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;)LJAVARuntime/ParticleEmitter$ColorBased;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;)LJAVARuntime/ParticleEmitter$ColorBased;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -136,7 +136,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;)LJAVARuntime/ParticleEmitter$ColorMode;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;)LJAVARuntime/ParticleEmitter$ColorMode;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -159,7 +159,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;)LJAVARuntime/ParticleEmitter$EmissionShape;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;)LJAVARuntime/ParticleEmitter$EmissionShape;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -182,7 +182,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;)LJAVARuntime/ParticleEmitter$SizeBased;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;)LJAVARuntime/ParticleEmitter$SizeBased;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -205,7 +205,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;)LJAVARuntime/ParticleEmitter$TransparencyBased;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;)LJAVARuntime/ParticleEmitter$TransparencyBased;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -228,7 +228,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)LJAVARuntime/ParticleEmitter$WorldSpace;
+.method private static ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)LJAVARuntime/ParticleEmitter$WorldSpace;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -251,7 +251,7 @@
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$AlphaBased;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;
+.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$AlphaBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -267,14 +267,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$ColorBased;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;
+.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$ColorBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -290,14 +290,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$ColorMode;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;
+.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$ColorMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -313,14 +313,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$EmissionShape;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;
+.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$EmissionShape;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -336,14 +336,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$SizeBased;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;
+.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$SizeBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -359,14 +359,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$TransparencyBased;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;
+.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$TransparencyBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -382,14 +382,14 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$WorldSpace;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
+.method private static ENUMCONVERT(LJAVARuntime/ParticleEmitter$WorldSpace;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -405,7 +405,7 @@
 
     move-result-object p0
 
-    invoke-static {p0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;->valueOf(Ljava/lang/String;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
+    invoke-static {p0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;->valueOf(Ljava/lang/String;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
 
     move-result-object p0
 
@@ -440,19 +440,19 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p1, p1, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iget-object p2, p2, LJAVARuntime/Vector3;->instance:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->emit(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->emit(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;
 
     move-result-object p1
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->o()LJAVARuntime/Particle;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/a;->o()LJAVARuntime/Particle;
 
     move-result-object p1
 
@@ -489,13 +489,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getAlphaBased()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getAlphaBased()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;)LJAVARuntime/ParticleEmitter$AlphaBased;
+    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;)LJAVARuntime/ParticleEmitter$AlphaBased;
 
     move-result-object v0
 
@@ -509,15 +509,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getAlphaOverLifeTimeCurve()Lcom/engine/Engines/Engine/Curve/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getAlphaOverLifeTimeCurve()Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
 
     move-result-object v0
 
@@ -536,15 +536,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getColor()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->q0()LJAVARuntime/Color;
 
     move-result-object v0
 
@@ -563,13 +563,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getColorBased()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getColorBased()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;)LJAVARuntime/ParticleEmitter$ColorBased;
+    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;)LJAVARuntime/ParticleEmitter$ColorBased;
 
     move-result-object v0
 
@@ -583,15 +583,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getColorGradient()Lcom/engine/Engines/Engine/Gradient/Gradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getColorGradient()Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;->F()LJAVARuntime/ColorGradient;
 
     move-result-object v0
 
@@ -610,13 +610,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getColorMode()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getColorMode()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;)LJAVARuntime/ParticleEmitter$ColorMode;
+    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;)LJAVARuntime/ParticleEmitter$ColorMode;
 
     move-result-object v0
 
@@ -630,15 +630,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getConeShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->i()LJAVARuntime/ParticleConeShapeOptions;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleConeShapeOptions;->i()LJAVARuntime/ParticleConeShapeOptions;
 
     move-result-object v0
 
@@ -657,9 +657,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getEmissionPeriod()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getEmissionPeriod()F
 
     move-result v0
 
@@ -673,13 +673,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getEmissionShape()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getEmissionShape()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;)LJAVARuntime/ParticleEmitter$EmissionShape;
+    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;)LJAVARuntime/ParticleEmitter$EmissionShape;
 
     move-result-object v0
 
@@ -693,15 +693,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getEmissionsOverPeriod()Lcom/engine/Engines/Engine/Curve/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getEmissionsOverPeriod()Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
 
     move-result-object v0
 
@@ -720,9 +720,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getEmissionsPerSecond()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getEmissionsPerSecond()F
 
     move-result v0
 
@@ -736,9 +736,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getGravityMultiplier()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getGravityMultiplier()F
 
     move-result v0
 
@@ -752,9 +752,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getLayer()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getLayer()I
 
     move-result v0
 
@@ -768,9 +768,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getMaxLifeSeconds()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getMaxLifeSeconds()F
 
     move-result v0
 
@@ -784,9 +784,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getMaxSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getMaxSpeed()F
 
     move-result v0
 
@@ -800,15 +800,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getRectangleShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getRectangleShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;->m()LJAVARuntime/ParticleRectangleShapeOptions;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleRectangleShapeOptions;->m()LJAVARuntime/ParticleRectangleShapeOptions;
 
     move-result-object v0
 
@@ -827,13 +827,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getSizeBased()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getSizeBased()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;)LJAVARuntime/ParticleEmitter$SizeBased;
+    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;)LJAVARuntime/ParticleEmitter$SizeBased;
 
     move-result-object v0
 
@@ -847,15 +847,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getSizeOverLifeTimeCurve()Lcom/engine/Engines/Engine/Curve/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getSizeOverLifeTimeCurve()Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->V()LJAVARuntime/Curve;
 
     move-result-object v0
 
@@ -874,15 +874,15 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getSphereShapeOptions()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleSphereShapeOptions;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getSphereShapeOptions()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleSphereShapeOptions;
 
     move-result-object v0
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleSphereShapeOptions;->k()LJAVARuntime/ParticleSphereShapeOptions;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$ParticleSphereShapeOptions;->k()LJAVARuntime/ParticleSphereShapeOptions;
 
     move-result-object v0
 
@@ -901,9 +901,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getStartSize()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getStartSize()F
 
     move-result v0
 
@@ -917,9 +917,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getStartSpeed()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getStartSpeed()F
 
     move-result v0
 
@@ -933,9 +933,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getTextureFile()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getTextureFile()Ljava/lang/String;
 
     move-result-object v0
 
@@ -949,9 +949,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getTextureInstance()LGb/p;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getTextureInstance()LGb/p;
 
     move-result-object v0
 
@@ -976,13 +976,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getTransparencyBased()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getTransparencyBased()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;)LJAVARuntime/ParticleEmitter$TransparencyBased;
+    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;)LJAVARuntime/ParticleEmitter$TransparencyBased;
 
     move-result-object v0
 
@@ -996,13 +996,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getWorldSpace()Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getWorldSpace()Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
 
     move-result-object v0
 
-    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)LJAVARuntime/ParticleEmitter$WorldSpace;
+    invoke-static {v0}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)LJAVARuntime/ParticleEmitter$WorldSpace;
 
     move-result-object v0
 
@@ -1019,9 +1019,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isAllowEmission()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isAllowEmission()Z
 
     move-result v0
 
@@ -1035,9 +1035,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isCastShadows()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isCastShadows()Z
 
     move-result v0
 
@@ -1051,9 +1051,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isEnableEmission()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isEnableEmission()Z
 
     move-result v0
 
@@ -1067,9 +1067,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isFullWhite()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isFullWhite()Z
 
     move-result v0
 
@@ -1083,9 +1083,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isReceiveLight()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isReceiveLight()Z
 
     move-result v0
 
@@ -1099,9 +1099,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isReceiveShadows()Z
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->isReceiveShadows()Z
 
     move-result v0
 
@@ -1133,9 +1133,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setAllowEmission(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setAllowEmission(Z)V
 
     return-void
 .end method
@@ -1162,13 +1162,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$AlphaBased;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;
+    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$AlphaBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setAlphaBased(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setAlphaBased(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$o;)V
 
     return-void
 .end method
@@ -1197,11 +1197,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setAlphaOverLifeTimeCurve(Lcom/engine/Engines/Engine/Curve/Curve;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setAlphaOverLifeTimeCurve(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;)V
 
     return-void
 
@@ -1237,9 +1237,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setCastShadows(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setCastShadows(Z)V
 
     return-void
 .end method
@@ -1268,11 +1268,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, LJAVARuntime/Color;->instance:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setColor(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-void
 
@@ -1308,13 +1308,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$ColorBased;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;
+    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$ColorBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setColorBased(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setColorBased(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$p;)V
 
     return-void
 .end method
@@ -1343,11 +1343,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    iget-object p1, p1, LJAVARuntime/ColorGradient;->instance:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    iget-object p1, p1, LJAVARuntime/ColorGradient;->instance:Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setColorGradient(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setColorGradient(Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;)V
 
     return-void
 
@@ -1383,13 +1383,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$ColorMode;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;
+    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$ColorMode;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setColorMode(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setColorMode(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$q;)V
 
     return-void
 .end method
@@ -1416,9 +1416,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEmissionPeriod(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEmissionPeriod(F)V
 
     return-void
 .end method
@@ -1445,13 +1445,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$EmissionShape;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;
+    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$EmissionShape;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEmissionShape(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEmissionShape(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$r;)V
 
     return-void
 .end method
@@ -1480,11 +1480,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEmissionsOverPeriod(Lcom/engine/Engines/Engine/Curve/Curve;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEmissionsOverPeriod(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;)V
 
     return-void
 
@@ -1520,9 +1520,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEmissionsPerSecond(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEmissionsPerSecond(F)V
 
     return-void
 .end method
@@ -1549,9 +1549,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEnableEmission(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setEnableEmission(Z)V
 
     return-void
 .end method
@@ -1578,9 +1578,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setFullWhite(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setFullWhite(Z)V
 
     return-void
 .end method
@@ -1607,9 +1607,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setGravityMultiplier(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setGravityMultiplier(F)V
 
     return-void
 .end method
@@ -1636,9 +1636,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setLayer(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setLayer(I)V
 
     return-void
 .end method
@@ -1665,9 +1665,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setMaxLifeSeconds(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setMaxLifeSeconds(F)V
 
     return-void
 .end method
@@ -1694,9 +1694,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setMaxSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setMaxSpeed(F)V
 
     return-void
 .end method
@@ -1723,9 +1723,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setReceiveLight(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setReceiveLight(Z)V
 
     return-void
 .end method
@@ -1752,9 +1752,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setReceiveShadows(Z)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setReceiveShadows(Z)V
 
     return-void
 .end method
@@ -1781,13 +1781,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$SizeBased;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;
+    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$SizeBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setSizeBased(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setSizeBased(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$s;)V
 
     return-void
 .end method
@@ -1816,11 +1816,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p1, p1, LJAVARuntime/Curve;->instance:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setSizeOverLifeTimeCurve(Lcom/engine/Engines/Engine/Curve/Curve;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setSizeOverLifeTimeCurve(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;)V
 
     return-void
 
@@ -1856,9 +1856,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setStartSize(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setStartSize(F)V
 
     return-void
 .end method
@@ -1885,9 +1885,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setStartSpeed(F)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setStartSpeed(F)V
 
     return-void
 .end method
@@ -1914,9 +1914,9 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setTextureFile(Ljava/lang/String;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setTextureFile(Ljava/lang/String;)V
 
     return-void
 .end method
@@ -1945,20 +1945,20 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
     iget-object p1, p1, LJAVARuntime/Texture;->instance:LGb/p;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setTextureInstance(LGb/p;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setTextureInstance(LGb/p;)V
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object p1, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
     const/4 v0, 0x0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setTextureInstance(LGb/p;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setTextureInstance(LGb/p;)V
 
     :goto_0
     return-void
@@ -1986,13 +1986,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$TransparencyBased;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;
+    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$TransparencyBased;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setTransparencyBased(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setTransparencyBased(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$u;)V
 
     return-void
 .end method
@@ -2019,13 +2019,13 @@
 
     invoke-static {}, LJAVARuntime/Thread;->requestEngineThread()V
 
-    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+    iget-object v0, p0, LJAVARuntime/ParticleEmitter;->instance:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
 
-    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$WorldSpace;)Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
+    invoke-static {p1}, LJAVARuntime/ParticleEmitter;->ENUMCONVERT(LJAVARuntime/ParticleEmitter$WorldSpace;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
 
     move-result-object p1
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setWorldSpace(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->setWorldSpace(Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)V
 
     return-void
 .end method

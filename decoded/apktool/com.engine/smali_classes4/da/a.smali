@@ -20,7 +20,7 @@
     return-void
 .end method
 
-.method public static a(Ljava/lang/String;Lcom/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;)LW5/b;
+.method public static a(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -37,14 +37,14 @@
 
     const/4 v0, 0x0
 
-    invoke-static {p0, p1, p2, v0}, Lda/a;->b(Ljava/lang/String;Lcom/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
+    invoke-static {p0, p1, p2, v0}, Lda/a;->b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
 
     move-result-object p0
 
     return-object p0
 .end method
 
-.method public static b(Ljava/lang/String;Lcom/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
+.method public static b(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Gradient/Gradient;Landroid/content/Context;Lda/a$b;)LW5/b;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {

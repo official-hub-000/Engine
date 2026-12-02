@@ -4,7 +4,7 @@
 
 
 # direct methods
-.method public static bridge synthetic a(Lcom/engine/Activities/Share/ShareImportActivity;)Landroid/window/OnBackInvokedDispatcher;
+.method public static bridge synthetic a(Lcom/itsmagic/engine/Activities/Share/ShareImportActivity;)Landroid/window/OnBackInvokedDispatcher;
     .locals 0
 
     invoke-virtual {p0}, Landroid/app/Activity;->getOnBackInvokedDispatcher()Landroid/window/OnBackInvokedDispatcher;

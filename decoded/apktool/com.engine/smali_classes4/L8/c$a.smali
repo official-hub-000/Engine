@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LL8/c;->c(Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;)V
+    value = LL8/c;->c(Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -20,13 +20,13 @@
 # instance fields
 .field public final synthetic a:Landroid/app/Activity;
 
-.field public final synthetic b:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
 .field public final synthetic c:LL8/c;
 
 
 # direct methods
-.method public constructor <init>(LL8/c;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;)V
+.method public constructor <init>(LL8/c;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -51,7 +51,7 @@
 
     iput-object p2, p0, LL8/c$a;->a:Landroid/app/Activity;
 
-    iput-object p3, p0, LL8/c$a;->b:Lcom/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
+    iput-object p3, p0, LL8/c$a;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/ExportProject/Utils/BuildConfigs;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -60,7 +60,7 @@
 
 
 # virtual methods
-.method public a(Lp7/g;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+.method public a(Lp7/g;Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -75,7 +75,7 @@
 
     iget-object p2, p0, LL8/c$a;->a:Landroid/app/Activity;
 
-    invoke-static {p2}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->Y(Landroid/content/Context;)Z
+    invoke-static {p2}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->Y(Landroid/content/Context;)Z
 
     move-result p2
 
@@ -97,7 +97,7 @@
 
     iget-object v1, p0, LL8/c$a;->a:Landroid/app/Activity;
 
-    invoke-static {v1}, Lcom/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
+    invoke-static {v1}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->Q(Landroid/content/Context;)Ljava/lang/String;
 
     move-result-object v1
 
@@ -135,11 +135,11 @@
 
     sget-object p1, Lm8/b;->f:LT8/a;
 
-    iget-object p1, p1, LT8/a;->d:Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;
+    iget-object p1, p1, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
 
     iget-object v1, p0, LL8/c$a;->a:Landroid/app/Activity;
 
-    invoke-virtual {p1, v1}, Lcom/engine/Core/Components/Settings/Server/UserSystem/UserController;->F(Landroid/content/Context;)Ljava/util/HashMap;
+    invoke-virtual {p1, v1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->F(Landroid/content/Context;)Ljava/util/HashMap;
 
     move-result-object p1
 

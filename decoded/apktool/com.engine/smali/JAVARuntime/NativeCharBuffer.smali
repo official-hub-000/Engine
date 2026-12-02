@@ -12,7 +12,7 @@
 
 
 # instance fields
-.field public transient buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+.field public transient buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
     .annotation runtime LZ6/g;
     .end annotation
 .end field
@@ -40,14 +40,14 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 8
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 9
-    new-instance v0, Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-direct {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
+    invoke-direct {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;-><init>(I)V
 
-    iput-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     return-void
 .end method
@@ -70,12 +70,12 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 6
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
     .locals 0
     .annotation runtime LZ6/g;
     .end annotation
@@ -93,13 +93,13 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    invoke-static {p0}, Lcom/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
+    invoke-static {p0}, Lcom/itsmagic/engine/Activities/Editor/Panels/Profiler/MemoryProfiler/AllocatorWatcher;->notify(Ljava/lang/Object;)V
 
     .line 3
-    iput-object p1, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iput-object p1, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     .line 4
-    invoke-virtual {p1, p0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->d0(LJAVARuntime/NativeCharBuffer;)V
+    invoke-virtual {p1, p0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->d0(LJAVARuntime/NativeCharBuffer;)V
 
     return-void
 .end method
@@ -123,11 +123,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     mul-int/lit8 p1, p1, 0x3
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->T(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->T(I)V
 
     return-void
 .end method
@@ -135,9 +135,9 @@
 .method public array()[C
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->B()[C
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->B()[C
 
     move-result-object v0
 
@@ -147,9 +147,9 @@
 .method public capacity()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->i()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->i()I
 
     move-result v0
 
@@ -159,9 +159,9 @@
 .method public destroy()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroy()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroy()V
 
     return-void
 .end method
@@ -169,9 +169,9 @@
 .method public destroyImmediate()V
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->destroyImmediate()V
 
     return-void
 .end method
@@ -193,11 +193,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     goto :goto_0
 
@@ -205,7 +205,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->N(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->N(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 
@@ -229,11 +229,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     goto :goto_0
 
@@ -241,7 +241,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->O(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->O(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 
@@ -265,9 +265,9 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->P(I)C
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->P(I)C
 
     move-result p1
 
@@ -277,9 +277,9 @@
 .method public getCapacity()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Q()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Q()I
 
     move-result v0
 
@@ -289,9 +289,9 @@
 .method public getPosition()I
     .locals 1
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->R()I
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->R()I
 
     move-result v0
 
@@ -315,11 +315,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     goto :goto_0
 
@@ -327,7 +327,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->S(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)I
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->S(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)I
 
     move-result p1
 
@@ -351,11 +351,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     mul-int/lit8 v1, p1, 0x3
 
-    invoke-virtual {v0, v1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->T(I)V
+    invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->T(I)V
 
     return p1
 .end method
@@ -378,9 +378,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->U(C)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->U(C)V
 
     return-void
 .end method
@@ -403,11 +403,11 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->V(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->V(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
     return-void
 .end method
@@ -430,9 +430,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->W([C)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->W([C)V
 
     return-void
 .end method
@@ -458,9 +458,9 @@
     .end annotation
 
     .line 1
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->X(IC)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->X(IC)V
 
     return-void
 .end method
@@ -486,11 +486,11 @@
     .end annotation
 
     .line 4
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    iget-object p2, p2, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p2, p2, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/engine/Engines/Native/Base/NativeCharBuffer;)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Y(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)V
 
     return-void
 .end method
@@ -522,11 +522,11 @@
     .end annotation
 
     .line 5
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    iget-object p2, p2, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p2, p2, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/engine/Engines/Native/Base/NativeCharBuffer;II)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->Z(ILcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;II)V
 
     return-void
 .end method
@@ -552,9 +552,9 @@
     .end annotation
 
     .line 2
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
+    invoke-virtual {v0, p1, p2}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->a0(I[C)V
 
     return-void
 .end method
@@ -586,9 +586,9 @@
     .end annotation
 
     .line 3
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
-    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->b0(I[CII)V
+    invoke-virtual {v0, p1, p2, p3, p4}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->b0(I[CII)V
 
     return-void
 .end method
@@ -610,11 +610,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     mul-int/lit8 p1, p1, 0x3
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->T(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->T(I)V
 
     return-void
 .end method
@@ -636,11 +636,11 @@
         }
     .end annotation
 
-    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object v0, p0, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeCharBuffer;
+    iget-object p1, p1, LJAVARuntime/NativeCharBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;
 
     goto :goto_0
 
@@ -648,7 +648,7 @@
     const/4 p1, 0x0
 
     :goto_0
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Native/Base/NativeCharBuffer;->e0(Lcom/engine/Engines/Native/Base/NativeCharBuffer;)Z
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;->e0(Lcom/itsmagic/engine/Engines/Native/Base/NativeCharBuffer;)Z
 
     move-result p1
 

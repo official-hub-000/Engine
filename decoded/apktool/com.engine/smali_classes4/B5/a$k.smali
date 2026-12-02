@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LB5/a;->o(Ljava/util/List;Landroid/app/Activity;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
+    value = LB5/a;->o(Ljava/util/List;Landroid/app/Activity;Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -65,13 +65,13 @@
 
     iget-object p1, p0, LB5/a$k;->a:LB5/a;
 
-    invoke-static {p1}, LB5/a;->H(LB5/a;)Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
+    invoke-static {p1}, LB5/a;->H(LB5/a;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;
 
     move-result-object p1
 
-    sget-object p2, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Remove:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    sget-object p2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;->Remove:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
-    iput-object p2, p1, Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
+    iput-object p2, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool;->b1:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Pool/BasePool$C;
 
     iget-object p1, p0, LB5/a$k;->a:LB5/a;
 

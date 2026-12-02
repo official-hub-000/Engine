@@ -64,43 +64,43 @@
 
     new-instance v4, Lqa/d;
 
-    new-instance v5, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object v6, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v6, v6, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v6}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v6}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v6
 
-    iget-object v6, v6, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v6, v6, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v6, v6, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v6, v6, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     iget-object v7, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v7, v7, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v7}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v7}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v7
 
-    iget v7, v7, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
+    iget v7, v7, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->maxHeight:F
 
     iget-object v8, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v8, v8, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v8}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v8}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v8
 
-    iget-object v8, v8, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v8, v8, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object v8, v8, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+    iget-object v8, v8, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;
 
-    invoke-virtual {v8}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->L0()F
+    invoke-virtual {v8}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Transform/Transform;->L0()F
 
     move-result v8
 
@@ -110,23 +110,23 @@
 
     iget-object v8, v8, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v8}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v8}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v8
 
-    iget-object v8, v8, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v8, v8, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v8, v8, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v8, v8, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
-    invoke-direct {v5, v6, v7, v8}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v5, v6, v7, v8}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    new-instance v6, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v6, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v7, -0x40800000    # -1.0f
 
-    invoke-direct {v6, v1, v7, v1}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v6, v1, v7, v1}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
-    invoke-direct {v4, v5, v6}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v4, v5, v6}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     invoke-direct {v3, v4}, Lqa/c;-><init>(Lqa/d;)V
 
@@ -136,25 +136,25 @@
 
     if-eqz v2, :cond_0
 
-    new-instance v3, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object v4, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v4, v4, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v4}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v4}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
-    invoke-virtual {v2}, Lqa/a;->v()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v2}, Lqa/a;->v()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v2
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Vector/Vector3;->X0()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;->X0()F
 
     move-result v2
 
@@ -162,29 +162,29 @@
 
     iget-object v5, v5, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v5}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v5}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v5
 
-    iget-object v5, v5, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v5, v5, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v5, v5, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v5, v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
-    invoke-direct {v3, v4, v2, v5}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v3, v4, v2, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     iget-object v2, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v2, v2, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v2}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v2}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v2
 
-    iget v2, v2, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushSize:F
+    iget v2, v2, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushSize:F
 
     mul-float/2addr v2, v0
 
-    invoke-static {v3, v2}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->v1(Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-static {v3, v2}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->v1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
 
     goto/16 :goto_1
 
@@ -194,25 +194,25 @@
     goto :goto_0
 
     :cond_0
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object v3, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v3, v3, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v3}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v3}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v3
 
-    iget-object v3, v3, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v3, v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     iget-object v4, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v4, v4, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v4}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v4}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v4
 
@@ -220,27 +220,27 @@
 
     iget-object v5, v5, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v5}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v5}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v5
 
-    iget-object v5, v5, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v5, v5, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v5, v5, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v5, v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     iget-object v6, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v6, v6, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v6}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v6}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v6
 
-    iget-object v6, v6, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v6, v6, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v6, v6, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v6, v6, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
-    invoke-virtual {v4, v5, v6}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getWorldY(FF)F
+    invoke-virtual {v4, v5, v6}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getWorldY(FF)F
 
     move-result v4
 
@@ -248,29 +248,29 @@
 
     iget-object v5, v5, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v5}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v5}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v5
 
-    iget-object v5, v5, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v5, v5, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v5, v5, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v5, v5, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
-    invoke-direct {v2, v3, v4, v5}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v3, v4, v5}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     iget-object v3, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v3, v3, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v3}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v3}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v3
 
-    iget v3, v3, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushSize:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushSize:F
 
     mul-float/2addr v3, v0
 
-    invoke-static {v2, v3}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->v1(Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-static {v2, v3}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->v1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
     :try_end_0
     .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
 
@@ -280,47 +280,47 @@
     invoke-virtual {v2}, Ljava/lang/Throwable;->printStackTrace()V
 
     :try_start_1
-    new-instance v2, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     iget-object v3, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v3, v3, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v3}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v3}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v3
 
-    iget-object v3, v3, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v3, v3, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v3, v3, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v3, v3, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
     iget-object v4, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v4, v4, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v4}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v4}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v4
 
-    iget-object v4, v4, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/engine/Engines/Engine/Vector/Vector2;
+    iget-object v4, v4, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->F:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
-    invoke-direct {v2, v3, v1, v4}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
+    invoke-direct {v2, v3, v1, v4}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>(FFF)V
 
     iget-object v1, p0, LD5/d$h$a;->b:LD5/d$h;
 
     iget-object v1, v1, LD5/d$h;->a:LD5/d;
 
-    invoke-static {v1}, LD5/d;->H(LD5/d;)Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+    invoke-static {v1}, LD5/d;->H(LD5/d;)Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushSize:F
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->brushSize:F
 
     mul-float/2addr v1, v0
 
-    invoke-static {v2, v1}, Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->v1(Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+    invoke-static {v2, v1}, Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;->v1(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_1
 

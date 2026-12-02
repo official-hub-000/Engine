@@ -49,7 +49,7 @@
 
     iget-object v1, v0, LJAVARuntime/Vertex$16;->this$0:LJAVARuntime/Vertex;
 
-    iget-object v1, v1, LJAVARuntime/Vertex;->vertex:Lcom/engine/Engines/Engine/Vertex/Vertex;
+    iget-object v1, v1, LJAVARuntime/Vertex;->vertex:Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;
 
     iget-object v0, v0, LJAVARuntime/Vertex$16;->val$buffer:LJAVARuntime/Vector2Buffer;
 
@@ -57,9 +57,9 @@
 
     move-result-object v0
 
-    iget-object v0, v0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+    iget-object v0, v0, LJAVARuntime/NativeFloatBuffer;->buffer:Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->s2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex;->s2(Lcom/itsmagic/engine/Engines/Native/Base/NativeFloatBuffer;)V
 
     iget-object v0, p0, LJAVARuntime/Vertex$16$1;->this$1:LJAVARuntime/Vertex$16;
 

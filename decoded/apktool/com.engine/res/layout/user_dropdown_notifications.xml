@@ -4,7 +4,7 @@
     <LinearLayout android:orientation="horizontal" android:paddingLeft="8.0dp" android:paddingTop="8.0dp" android:paddingRight="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content">
         <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
             <TextView android:textSize="11.0sp" android:textColor="@color/white" android:id="@id/tittle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Parabens você ganhou 4 moedas!" android:fontFamily="@font/base_bold" />
-            <TextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Voce usou a Engine por 1 hora" android:fontFamily="@font/base_bold" />
+            <TextView android:textSize="10.0sp" android:textColor="@color/white" android:id="@id/desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Voce usou a ItsMagic por 1 hora" android:fontFamily="@font/base_bold" />
         </LinearLayout>
         <androidx.legacy.widget.Space android:layout_width="8.0dp" android:layout_height="match_parent" />
     </LinearLayout>

@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
 .field public final synthetic b:Ly4/b;
 
 
 # direct methods
-.method public constructor <init>(Ly4/b;Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;)V
+.method public constructor <init>(Ly4/b;Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Ly4/b$a;->b:Ly4/b;
 
-    iput-object p2, p0, Ly4/b$a;->a:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    iput-object p2, p0, Ly4/b$a;->a:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -54,18 +54,18 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
     invoke-direct {v1}, Ljava/lang/StringBuilder;-><init>()V
 
-    iget-object v2, p0, Ly4/b$a;->a:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    iget-object v2, p0, Ly4/b$a;->a:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;->c()I
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;->c()I
 
     move-result v2
 
@@ -79,12 +79,12 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -97,11 +97,11 @@
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, Ly4/b$a;->a:Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;
+    iget-object v0, p0, Ly4/b$a;->a:Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;
 
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
-    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/World/Settings/PhysicsSettings;->f(I)V
+    invoke-virtual {v0, p1}, Lcom/itsmagic/engine/Engines/Engine/World/Settings/PhysicsSettings;->f(I)V
 
     :cond_0
     return-void

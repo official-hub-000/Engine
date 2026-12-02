@@ -14,9 +14,9 @@
 
 .field public e:I
 
-.field public f:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-.field public g:Lcom/engine/Activities/Editor/Utils/Editor;
+.field public g:Lcom/itsmagic/engine/Activities/Editor/Utils/Editor;
 
 .field public h:LJAVARuntime/Log;
 
@@ -276,7 +276,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -324,30 +324,30 @@
     iput-object p4, p0, Ld5/b;->d:Ljava/lang/String;
 
     .line 39
-    iput-object p5, p0, Ld5/b;->f:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p5, p0, Ld5/b;->f:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     return-void
 .end method
 
 
 # virtual methods
-.method public a()Lcom/engine/Activities/Editor/Utils/Editor;
+.method public a()Lcom/itsmagic/engine/Activities/Editor/Utils/Editor;
     .locals 2
 
-    iget-object v0, p0, Ld5/b;->g:Lcom/engine/Activities/Editor/Utils/Editor;
+    iget-object v0, p0, Ld5/b;->g:Lcom/itsmagic/engine/Activities/Editor/Utils/Editor;
 
     if-nez v0, :cond_0
 
-    new-instance v0, Lcom/engine/Activities/Editor/Utils/Editor;
+    new-instance v0, Lcom/itsmagic/engine/Activities/Editor/Utils/Editor;
 
     const/4 v1, 0x0
 
-    invoke-direct {v0, v1}, Lcom/engine/Activities/Editor/Utils/Editor;-><init>(Z)V
+    invoke-direct {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/Editor;-><init>(Z)V
 
-    iput-object v0, p0, Ld5/b;->g:Lcom/engine/Activities/Editor/Utils/Editor;
+    iput-object v0, p0, Ld5/b;->g:Lcom/itsmagic/engine/Activities/Editor/Utils/Editor;
 
     :cond_0
-    iget-object v0, p0, Ld5/b;->g:Lcom/engine/Activities/Editor/Utils/Editor;
+    iget-object v0, p0, Ld5/b;->g:Lcom/itsmagic/engine/Activities/Editor/Utils/Editor;
 
     return-object v0
 .end method

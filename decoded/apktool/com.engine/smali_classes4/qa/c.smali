@@ -8,7 +8,7 @@
 
 .field public c:F
 
-.field public d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+.field public d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
 .field public e:LJAVARuntime/Ray;
 
@@ -23,7 +23,7 @@
     const/4 v0, 0x0
 
     .line 2
-    iput-object v0, p0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object v0, p0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 3
     new-instance v0, Lqa/d;
@@ -35,7 +35,7 @@
     return-void
 .end method
 
-.method public constructor <init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;F)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;F)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -56,12 +56,12 @@
     const/4 v0, 0x0
 
     .line 13
-    iput-object v0, p0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object v0, p0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 14
     new-instance v0, Lqa/d;
 
-    invoke-direct {v0, p1, p2}, Lqa/d;-><init>(Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-direct {v0, p1, p2}, Lqa/d;-><init>(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     iput-object v0, p0, Lqa/c;->b:Lqa/d;
 
@@ -88,7 +88,7 @@
     const/4 v0, 0x0
 
     .line 9
-    iput-object v0, p0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object v0, p0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 10
     iput-object p1, p0, Lqa/c;->b:Lqa/d;
@@ -120,7 +120,7 @@
     const/4 v0, 0x0
 
     .line 5
-    iput-object v0, p0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object v0, p0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     .line 6
     iput-object p1, p0, Lqa/c;->b:Lqa/d;
@@ -191,12 +191,12 @@
     return-object v0
 .end method
 
-.method public s()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public s()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
 
     iget-object v0, p0, Lqa/c;->b:Lqa/d;
 
-    invoke-virtual {v0}, Lqa/d;->s()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lqa/d;->s()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
@@ -219,10 +219,10 @@
     return-void
 .end method
 
-.method public t()Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+.method public t()Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
     .locals 1
 
-    iget-object v0, p0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iget-object v0, p0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     return-object v0
 .end method
@@ -263,12 +263,12 @@
     return-object v0
 .end method
 
-.method public u()Lcom/engine/Engines/Engine/Vector/Vector3;
+.method public u()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
     .locals 1
 
     iget-object v0, p0, Lqa/c;->b:Lqa/d;
 
-    invoke-virtual {v0}, Lqa/d;->t()Lcom/engine/Engines/Engine/Vector/Vector3;
+    invoke-virtual {v0}, Lqa/d;->t()Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     move-result-object v0
 
@@ -283,7 +283,7 @@
     return-object v0
 .end method
 
-.method public w(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public w(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -296,12 +296,12 @@
 
     iget-object v0, p0, Lqa/c;->b:Lqa/d;
 
-    invoke-virtual {v0, p1}, Lqa/d;->u(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lqa/d;->u(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method
 
-.method public x(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+.method public x(Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -312,12 +312,12 @@
         }
     .end annotation
 
-    iput-object p1, p0, Lqa/c;->d:Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+    iput-object p1, p0, Lqa/c;->d:Lcom/itsmagic/engine/Engines/Engine/Settings/Physics/Layer;
 
     return-void
 .end method
 
-.method public y(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+.method public y(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -330,7 +330,7 @@
 
     iget-object v0, p0, Lqa/c;->b:Lqa/d;
 
-    invoke-virtual {v0, p1}, Lqa/d;->v(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+    invoke-virtual {v0, p1}, Lqa/d;->v(Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;)V
 
     return-void
 .end method

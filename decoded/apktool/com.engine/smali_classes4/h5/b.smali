@@ -7,16 +7,16 @@
 
 
 # instance fields
-.field public final synthetic b:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Editor3DPanel;
+.field public final synthetic b:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Editor3DPanel;
 
 
 # direct methods
-.method public synthetic constructor <init>(Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Editor3DPanel;)V
+.method public synthetic constructor <init>(Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Editor3DPanel;)V
     .locals 0
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
-    iput-object p1, p0, Lh5/b;->b:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Editor3DPanel;
+    iput-object p1, p0, Lh5/b;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Editor3DPanel;
 
     return-void
 .end method
@@ -26,9 +26,9 @@
 .method public final run()V
     .locals 1
 
-    iget-object v0, p0, Lh5/b;->b:Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Editor3DPanel;
+    iget-object v0, p0, Lh5/b;->b:Lcom/itsmagic/engine/Activities/Editor/Panels/Editor3DViewer/Editor3DPanel;
 
-    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
 
     return-void
 .end method

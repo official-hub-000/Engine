@@ -1,5 +1,5 @@
 .class public LO6/b$b;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, LO6/b$b;->b:LO6/b;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -54,15 +54,15 @@
 
     invoke-direct {p1, p0}, LO6/b$b$a;-><init>(LO6/b$b;)V
 
-    invoke-static {p1}, Lx6/b;->d2(LI4/a;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1}, Lx6/b;->d2(LI4/a;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     move-result-object p1
 
     iget-object v0, p0, LO6/b$b;->b:LO6/b;
 
-    iget-object v0, v0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->x:LC4/e;
+    iget-object v0, v0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->x:LC4/e;
 
-    invoke-interface {v0, p1}, LC4/e;->o(Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+    invoke-interface {v0, p1}, LC4/e;->o(Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
 
     return-void
 .end method

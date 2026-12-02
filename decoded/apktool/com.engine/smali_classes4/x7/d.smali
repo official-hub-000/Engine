@@ -10,7 +10,7 @@
 
 .field public c:Lx7/f;
 
-.field public final d:Lcom/engine/Engines/Engine/Color/ColorINT;
+.field public final d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
 .field public final e:Landroid/content/Context;
 
@@ -135,17 +135,17 @@
 
     iput p1, p0, Lx7/d;->b:I
 
-    new-instance p1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance p1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY:LKc/b;
 
-    invoke-static {v0}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+    invoke-static {v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
 
     move-result v0
 
-    invoke-direct {p1, v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
+    invoke-direct {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(I)V
 
-    iput-object p1, p0, Lx7/d;->d:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, p0, Lx7/d;->d:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     iput-object p2, p0, Lx7/d;->h:LD7/e;
 
@@ -1191,7 +1191,7 @@
 
     invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
 
-    invoke-static {}, Lcom/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
+    invoke-static {}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->P()Ljava/lang/String;
 
     move-result-object v1
 

@@ -80,7 +80,7 @@
     return v0
 .end method
 
-.method public get()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
     .locals 2
 
     iget-object v0, p0, LJAVARuntime/Component$1$3;->val$list:Lt8/h;
@@ -95,7 +95,7 @@
 
     if-eqz v0, :cond_0
 
-    invoke-virtual {v0}, LJAVARuntime/Component;->getEngineComponent()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    invoke-virtual {v0}, LJAVARuntime/Component;->getEngineComponent()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     move-result-object v0
 
@@ -107,7 +107,7 @@
     return-object v0
 .end method
 
-.method public getAllowObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public getAllowObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
     .locals 1
 
     const/4 v0, 0x0
@@ -130,22 +130,22 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v1, v0, LJAVARuntime/Component;->javaComponent:Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+    iget-object v1, v0, LJAVARuntime/Component;->javaComponent:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;->getTitle()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;->getTitle()Ljava/lang/String;
 
     move-result-object v0
 
     return-object v0
 
     :cond_0
-    iget-object v0, v0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, v0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getTitle()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getTitle()Ljava/lang/String;
 
     move-result-object v0
 
@@ -209,22 +209,22 @@
 
     if-eqz v0, :cond_1
 
-    iget-object v1, v0, LJAVARuntime/Component;->javaComponent:Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+    iget-object v1, v0, LJAVARuntime/Component;->javaComponent:Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;->getTitle()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;->getTitle()Ljava/lang/String;
 
     move-result-object v0
 
     return-object v0
 
     :cond_0
-    iget-object v0, v0, LJAVARuntime/Component;->component:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    iget-object v0, v0, LJAVARuntime/Component;->component:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->getTitle()Ljava/lang/String;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->getTitle()Ljava/lang/String;
 
     move-result-object v0
 
@@ -255,7 +255,7 @@
     return-object v1
 .end method
 
-.method public match(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
+.method public match(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -280,7 +280,7 @@
 
     if-eqz p1, :cond_0
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object p1
 
@@ -295,7 +295,7 @@
 
     if-eqz p1, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v1
 
@@ -305,7 +305,7 @@
 
     iget-object v1, v1, Lg9/q;->b:Ljava/lang/Class;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v2
 
@@ -325,9 +325,9 @@
     if-eqz p1, :cond_2
 
     :try_start_0
-    check-cast p1, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
 
-    iget-object p1, p1, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;->E:Ljava/lang/Class;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;->E:Ljava/lang/Class;
 
     if-eqz p1, :cond_2
 
@@ -358,7 +358,7 @@
     return p1
 .end method
 
-.method public set(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public set(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -375,7 +375,7 @@
 
     iget v1, p0, LJAVARuntime/Component$1$3;->val$position:I
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object v2
 
@@ -385,7 +385,7 @@
 
     if-eqz v0, :cond_1
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;->toJAVARuntime()LJAVARuntime/Component;
 
     move-result-object p1
 

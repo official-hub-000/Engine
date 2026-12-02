@@ -7,10 +7,10 @@
 .method public abstract allowSelect()Z
 .end method
 
-.method public abstract get()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.method public abstract get()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;
 .end method
 
-.method public abstract getAllowObject()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.method public abstract getAllowObject()Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 .end method
 
 .method public abstract getExtraTittle()Ljava/lang/String;
@@ -19,7 +19,7 @@
 .method public abstract getTittle()Ljava/lang/String;
 .end method
 
-.method public abstract match(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
+.method public abstract match(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)Z
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -30,7 +30,7 @@
     .end annotation
 .end method
 
-.method public abstract set(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+.method public abstract set(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0

@@ -22,7 +22,7 @@
 
 
 # virtual methods
-.method public a(Ljava/io/File;Lcom/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
+.method public a(Ljava/io/File;Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;)LB4/a;
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -35,7 +35,7 @@
         }
     .end annotation
 
-    iget-object v0, p2, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
+    iget-object v0, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
 
     invoke-static {p1}, Ln8/a;->x(Ljava/io/File;)Ljava/lang/String;
 
@@ -45,7 +45,7 @@
 
     if-nez p1, :cond_0
 
-    iput-object p1, p2, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
+    iput-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
 
     sget-object p1, LB4/a;->DONT_SAVE_DONT_NOTIFY:LB4/a;
 
@@ -56,7 +56,7 @@
 
     if-eqz p1, :cond_1
 
-    iput-object p1, p2, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
+    iput-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
 
     sget-object p1, LB4/a;->SAVE_NOTIFY:LB4/a;
 
@@ -67,7 +67,7 @@
 
     if-nez p1, :cond_2
 
-    iput-object p1, p2, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
+    iput-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
 
     sget-object p1, LB4/a;->SAVE_NOTIFY:LB4/a;
 
@@ -80,7 +80,7 @@
 
     if-nez v0, :cond_3
 
-    iput-object p1, p2, Lcom/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
+    iput-object p1, p2, Lcom/itsmagic/engine/Activities/Editor/Extensions/VCS/HashData;->fileData:Ljava/lang/String;
 
     sget-object p1, LB4/a;->SAVE_NOTIFY:LB4/a;
 

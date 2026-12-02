@@ -86,7 +86,7 @@
 
     iget-object v1, p0, LHb/h$c;->d:LHb/h;
 
-    invoke-virtual {v1}, LHb/b;->a()Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
+    invoke-virtual {v1}, LHb/b;->a()Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;
 
     move-result-object v1
 
@@ -104,7 +104,7 @@
 
     move v6, v7
 
-    invoke-virtual/range {v1 .. v9}, Lcom/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;->D(IIIIIIILcom/google/android/filament/Texture$g;)V
+    invoke-virtual/range {v1 .. v9}, Lcom/itsmagic/engine/Engines/Graphics/Filament/NativeObjects/FilamentTexture;->D(IIIIIIILcom/google/android/filament/Texture$g;)V
     :try_end_0
     .catchall {:try_start_0 .. :try_end_0} :catchall_0
 

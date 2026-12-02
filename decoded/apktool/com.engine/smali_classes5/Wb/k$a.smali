@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LWb/k;->f(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    value = LWb/k;->f(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,11 +18,11 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
 
 # direct methods
-.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)V
+.method public constructor <init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -39,7 +39,7 @@
         }
     .end annotation
 
-    iput-object p1, p0, LWb/k$a;->a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    iput-object p1, p0, LWb/k$a;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -77,11 +77,11 @@
         }
     .end annotation
 
-    check-cast p1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast p1, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    iget-object p2, p0, LWb/k$a;->a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    iget-object p2, p0, LWb/k$a;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-static {p1, p2}, Lrb/e;->C(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Z
+    invoke-static {p1, p2}, Lrb/e;->C(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Z
 
     move-result p2
 
@@ -90,9 +90,9 @@
     return-object p1
 
     :cond_0
-    iget-object p2, p0, LWb/k$a;->a:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    iget-object p2, p0, LWb/k$a;->a:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;
 
-    invoke-static {p2, p1}, LWb/k;->g(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {p2, p1}, LWb/k;->g(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/Components/Component$e;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object p1
 

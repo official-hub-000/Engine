@@ -306,7 +306,7 @@
     .end packed-switch
 .end method
 
-.method public static e(Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/lang/String;)V
+.method public static e(Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Ljava/lang/String;)V
     .locals 5
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -328,7 +328,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "(",
-            "Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
+            "Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;",
             "Ljava/util/Map<",
             "Ljava/lang/String;",
             "Lfc/c;",
@@ -390,11 +390,11 @@
 
     invoke-static {p1, v2}, Lfc/d;->b(Ljava/util/Map;Ljava/util/List;)V
 
-    iget-object v2, p0, Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->params:Ljava/util/Map;
+    iget-object v2, p0, Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;->params:Ljava/util/Map;
 
     new-instance v3, Lfc/d$a;
 
-    invoke-direct {v3, p1, p2, p3, p0}, Lfc/d$a;-><init>(Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Lcom/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;)V
+    invoke-direct {v3, p1, p2, p3, p0}, Lfc/d$a;-><init>(Ljava/util/Map;Ljava/util/Map;Ljava/util/List;Lcom/itsmagic/engine/Engines/Graphics/MaterialShader/Custom/MaterialConfig;)V
 
     invoke-interface {v2, v3}, Ljava/util/Map;->forEach(Ljava/util/function/BiConsumer;)V
 

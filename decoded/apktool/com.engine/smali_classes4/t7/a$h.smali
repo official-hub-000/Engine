@@ -59,7 +59,7 @@
 
     sget-object p2, LL4/a$e;->Below:LL4/a$e;
 
-    invoke-static {p1, p2}, Le4/a;->n1(Landroid/view/View;LL4/a$e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1, p2}, Le4/a;->n1(Landroid/view/View;LL4/a$e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

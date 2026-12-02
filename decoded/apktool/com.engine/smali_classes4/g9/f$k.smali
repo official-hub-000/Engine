@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = Lg9/f;->A(Ljava/lang/Class;Ljava/lang/Object;Landroid/content/Context;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZLg9/p;)Ljava/util/List;
+    value = Lg9/f;->A(Ljava/lang/Class;Ljava/lang/Object;Landroid/content/Context;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZLg9/p;)Ljava/util/List;
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -22,7 +22,7 @@
 
 .field public final synthetic b:Ljava/lang/reflect/Field;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
 .field public final synthetic d:Ljava/lang/Object;
 
@@ -32,7 +32,7 @@
 
 
 # direct methods
-.method public constructor <init>([Ljava/lang/Object;Ljava/lang/reflect/Field;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/Object;Lg9/p;Ljava/lang/Class;)V
+.method public constructor <init>([Ljava/lang/Object;Ljava/lang/reflect/Field;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Ljava/lang/Object;Lg9/p;Ljava/lang/Class;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -63,7 +63,7 @@
 
     iput-object p2, p0, Lg9/f$k;->b:Ljava/lang/reflect/Field;
 
-    iput-object p3, p0, Lg9/f$k;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iput-object p3, p0, Lg9/f$k;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     iput-object p4, p0, Lg9/f$k;->d:Ljava/lang/Object;
 
@@ -78,10 +78,10 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     new-instance v1, Ljava/lang/StringBuilder;
 
@@ -101,12 +101,12 @@
 
     move-result-object v1
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 12
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -119,7 +119,7 @@
 
     if-eqz p1, :cond_7
 
-    iget v0, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget v0, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     iget-object v1, p0, Lg9/f$k;->a:[Ljava/lang/Object;
 
@@ -161,7 +161,7 @@
     const-string v0, ""
 
     :goto_1
-    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+    iget p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->int_value:I
 
     new-array v1, p1, [Ljava/lang/Object;
 
@@ -204,9 +204,9 @@
     :try_start_1
     new-instance v5, Lg9/q;
 
-    iget-object v6, p0, Lg9/f$k;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    iget-object v6, p0, Lg9/f$k;->c:Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-direct {v5, v6}, Lg9/q;-><init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-direct {v5, v6}, Lg9/q;-><init>(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     invoke-static {}, Lg9/g;->a()[Lg9/h;
 

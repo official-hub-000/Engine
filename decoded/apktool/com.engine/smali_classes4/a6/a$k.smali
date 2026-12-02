@@ -29,7 +29,7 @@
     .end annotation
 .end method
 
-.method public abstract c(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+.method public abstract c(Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0
@@ -105,7 +105,7 @@
 .method public abstract getInstance()LJAVARuntime/Texture;
 .end method
 
-.method public abstract h()Lcom/engine/Engines/Engine/Color/ColorINT;
+.method public abstract h()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 .end method
 
 .method public abstract i(Ljava/lang/String;)Lgc/Y0;

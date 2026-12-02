@@ -51,7 +51,7 @@
 .method public run()Ljava/lang/String;
     .locals 2
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-nez v0, :cond_0
 
@@ -66,7 +66,7 @@
 
     move-result-object v1
 
-    invoke-static {v1, v0}, LWb/k;->h(Ljava/lang/String;Lcom/engine/Engines/Engine/World/World;)Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    invoke-static {v1, v0}, LWb/k;->h(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/World/World;)Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
     move-result-object v0
 
@@ -77,7 +77,7 @@
     return-object v0
 
     :cond_1
-    invoke-static {v0}, Lc4/b;->c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
+    invoke-static {v0}, Lc4/b;->c(Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Ljava/lang/String;
 
     move-result-object v0
 

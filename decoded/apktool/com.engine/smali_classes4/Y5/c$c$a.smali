@@ -93,11 +93,11 @@
 
     iget-object v1, v1, LW5/b;->b:LX5/h;
 
-    new-instance v2, Lcom/engine/Engines/Utils/Variable;
+    new-instance v2, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-direct {v2, v3, v0}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v2, v3, v0}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
-    invoke-interface {v1, v2}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v1, v2}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     invoke-static {v0}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
@@ -107,7 +107,7 @@
 
     iget-object v1, v1, LY5/c$c;->e:Landroid/view/View;
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
 
     goto :goto_1
 
@@ -123,11 +123,11 @@
 
     iget-object v0, v0, LW5/b;->b:LX5/h;
 
-    new-instance v1, Lcom/engine/Engines/Utils/Variable;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    invoke-direct {v1, v3, v4}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
+    invoke-direct {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;I)V
 
-    invoke-interface {v0, v1}, LX5/h;->set(Lcom/engine/Engines/Utils/Variable;)V
+    invoke-interface {v0, v1}, LX5/h;->set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
 
     invoke-static {v4}, Ljava/lang/String;->valueOf(C)Ljava/lang/String;
 
@@ -137,7 +137,7 @@
 
     iget-object v1, v1, LY5/c$c;->e:Landroid/view/View;
 
-    invoke-static {v0, v1}, Lcom/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
+    invoke-static {v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/E;->d(Ljava/lang/String;Landroid/view/View;)V
     :try_end_1
     .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
 

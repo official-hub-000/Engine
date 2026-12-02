@@ -1,5 +1,5 @@
 .class public Lm4/a;
-.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.super Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;
 .source "SourceFile"
 
 
@@ -8,7 +8,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
             ">;"
         }
     .end annotation
@@ -20,7 +20,7 @@
     .annotation system Ldalvik/annotation/Signature;
         value = {
             "LV7/l<",
-            "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
             ">;"
         }
     .end annotation
@@ -45,11 +45,11 @@
 
     const/4 v0, 0x0
 
-    invoke-direct {p0, v0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+    invoke-direct {p0, v0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;)V
 
     const/4 p1, 0x0
 
-    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
+    invoke-super {p0, p1}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->b1(Z)V
 
     return-void
 .end method
@@ -62,10 +62,10 @@
     return-object p0
 .end method
 
-.method public static synthetic n1(Lm4/a;Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)V
+.method public static synthetic n1(Lm4/a;Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)V
     .locals 0
 
-    invoke-virtual {p0, p1}, Lm4/a;->q1(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)V
+    invoke-virtual {p0, p1}, Lm4/a;->q1(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)V
 
     return-void
 .end method
@@ -83,7 +83,7 @@
 .method public A0()Landroid/view/View;
     .locals 4
 
-    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v0, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const v1, 0x7f0c0086
 
@@ -143,7 +143,7 @@
 .method public k1()V
     .locals 4
 
-    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
+    invoke-super {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
 
     iget-object v0, p0, Lm4/a;->a0:Ljava/lang/String;
 
@@ -170,9 +170,9 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    check-cast v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
-    invoke-virtual {v1}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->g()Ljava/lang/String;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->g()Ljava/lang/String;
 
     move-result-object v2
 
@@ -221,7 +221,7 @@
     return-void
 .end method
 
-.method public final q1(Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)V
+.method public final q1(Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)V
     .locals 3
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -234,17 +234,17 @@
 
     iget-object v0, p0, Lm4/a;->Z:Landroid/widget/TextView;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->g()Ljava/lang/String;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->g()Ljava/lang/String;
 
     move-result-object v1
 
     invoke-virtual {v0, v1}, Landroid/widget/TextView;->setText(Ljava/lang/CharSequence;)V
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v0
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->y(Landroid/content/Context;)Ljava/util/List;
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->y(Landroid/content/Context;)Ljava/util/List;
 
     move-result-object v0
 
@@ -259,7 +259,7 @@
 
     invoke-virtual {v0}, Landroid/view/ViewGroup;->removeAllViews()V
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
 
     move-result-object v0
 
@@ -271,7 +271,7 @@
 
     iget-object v0, p0, Lm4/a;->Y:LV7/l;
 
-    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
 
     move-result-object v1
 
@@ -281,7 +281,7 @@
 
     move-result-object v1
 
-    check-cast v1, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    check-cast v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
     invoke-virtual {v0, v1}, LV7/l;->D(LV7/i;)V
 
@@ -302,9 +302,9 @@
     :cond_2
     new-instance v0, Lm4/a$c;
 
-    invoke-direct {v0, p0, p1}, Lm4/a$c;-><init>(Lm4/a;Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;)V
+    invoke-direct {v0, p0, p1}, Lm4/a$c;-><init>(Lm4/a;Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;)V
 
-    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->C(Lm4/b;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->C(Lm4/b;)V
 
     return-void
 .end method
@@ -324,7 +324,7 @@
         value = {
             "(",
             "Ljava/util/List<",
-            "Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;",
+            "Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;",
             ">;)V"
         }
     .end annotation
@@ -346,9 +346,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;
+    check-cast v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;
 
-    invoke-virtual {v2}, Lcom/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Settings/Base/a;->x()Ljava/util/List;
 
     move-result-object v3
 
@@ -429,9 +429,9 @@
 
     iget-object v2, p0, Lm4/a;->X:Landroid/widget/LinearLayout;
 
-    iget-object v3, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v3, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v4
 
@@ -446,9 +446,9 @@
 
     iget-object v3, p0, Lm4/a;->X:Landroid/widget/LinearLayout;
 
-    iget-object v4, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v4, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v7
 
@@ -465,11 +465,11 @@
     :cond_1
     iget-object v3, p0, Lm4/a;->X:Landroid/widget/LinearLayout;
 
-    iget-object v4, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+    iget-object v4, p0, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
 
     const/4 v7, 0x1
 
-    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+    invoke-virtual {p0}, Lcom/itsmagic/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
 
     move-result-object v8
 

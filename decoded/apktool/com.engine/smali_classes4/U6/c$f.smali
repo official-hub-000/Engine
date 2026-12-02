@@ -44,7 +44,7 @@
 
     iget-object v0, p0, LU6/c$f;->b:LU6/c;
 
-    iget-object v1, v0, Lcom/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->context:Landroid/content/Context;
+    iget-object v1, v0, Lcom/itsmagic/engine/Activities/Editor/Panels/Scripting/Interfaces/SuperClasses/TextInterface;->context:Landroid/content/Context;
 
     invoke-virtual {v0, v1}, LU6/c;->saveScript(Landroid/content/Context;)Z
 

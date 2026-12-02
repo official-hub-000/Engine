@@ -31,7 +31,7 @@
 .method public run()Ljava/lang/String;
     .locals 3
 
-    sget-object v0, Lcom/engine/Engines/Engine/World/a;->c:Lcom/engine/Engines/Engine/World/World;
+    sget-object v0, Lcom/itsmagic/engine/Engines/Engine/World/a;->c:Lcom/itsmagic/engine/Engines/Engine/World/World;
 
     if-nez v0, :cond_0
 
@@ -44,7 +44,7 @@
 
     invoke-direct {v1}, Lcom/google/gson/JsonArray;-><init>()V
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/World/World;->q()Ljava/util/List;
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/World/World;->q()Ljava/util/List;
 
     move-result-object v0
 
@@ -63,9 +63,9 @@
 
     move-result-object v2
 
-    check-cast v2, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    check-cast v2, Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
 
-    invoke-static {v1, v2}, Lc4/b;->b(Lcom/google/gson/JsonArray;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    invoke-static {v1, v2}, Lc4/b;->b(Lcom/google/gson/JsonArray;Lcom/itsmagic/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
 
     goto :goto_0
 

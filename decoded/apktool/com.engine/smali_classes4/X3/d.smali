@@ -1,5 +1,5 @@
 .class public LX3/d;
-.super Lcom/engine/Activities/Editor/Extensions/AIAgent/v;
+.super Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;
 .source "SourceFile"
 
 
@@ -39,7 +39,7 @@
 
     const-string v2, "Searches files by name inside the loaded project and returns their full paths. Supports wildcard patterns in name, like *.java."
 
-    invoke-direct {p0, v1, v2, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/engine/Activities/Editor/Extensions/AIAgent/u;)V
+    invoke-direct {p0, v1, v2, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;-><init>(Ljava/lang/String;Ljava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/u;)V
 
     const-string v0, "File name to search for. Supports wildcard patterns like *.java and extension-only searches like .java."
 
@@ -47,7 +47,7 @@
 
     const-string v2, "name"
 
-    invoke-virtual {p0, v2, v0, v1}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->b(Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-virtual {p0, v2, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->b(Ljava/lang/String;Ljava/lang/String;Z)V
 
     const-string v0, "matchMode"
 
@@ -55,29 +55,29 @@
 
     const/4 v2, 0x0
 
-    invoke-virtual {p0, v0, v1, v2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->b(Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-virtual {p0, v0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->b(Ljava/lang/String;Ljava/lang/String;Z)V
 
     const-string v0, "caseInsensitive"
 
     const-string v1, "true or false. Defaults to true."
 
-    invoke-virtual {p0, v0, v1, v2}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->b(Ljava/lang/String;Ljava/lang/String;Z)V
+    invoke-virtual {p0, v0, v1, v2}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->b(Ljava/lang/String;Ljava/lang/String;Z)V
 
-    sget-object v0, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->JAVA_CODING:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v0, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->JAVA_CODING:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->LUA_CODING:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->LUA_CODING:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    sget-object v2, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->LEVEL_EDITION:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v2, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->LEVEL_EDITION:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    sget-object v3, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->EXPLAIN:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v3, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->EXPLAIN:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    sget-object v4, Lcom/engine/Activities/Editor/Extensions/AIAgent/g;->THINK:Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    sget-object v4, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;->THINK:Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
-    filled-new-array {v0, v1, v2, v3, v4}, [Lcom/engine/Activities/Editor/Extensions/AIAgent/g;
+    filled-new-array {v0, v1, v2, v3, v4}, [Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;
 
     move-result-object v0
 
-    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Extensions/AIAgent/v;->A([Lcom/engine/Activities/Editor/Extensions/AIAgent/g;)V
+    invoke-virtual {p0, v0}, Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/v;->A([Lcom/itsmagic/engine/Activities/Editor/Extensions/AIAgent/g;)V
 
     return-void
 .end method

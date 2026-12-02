@@ -153,7 +153,7 @@
 
     invoke-direct {v1, p0, p2}, LR5/a$b;-><init>(LR5/a;LR5/d$a;)V
 
-    invoke-static {p1, v0, v1}, Lcom/engine/Activities/Editor/Utils/x;->i(ZLjava/lang/String;Lcom/engine/Activities/Editor/Utils/x$j;)V
+    invoke-static {p1, v0, v1}, Lcom/itsmagic/engine/Activities/Editor/Utils/x;->i(ZLjava/lang/String;Lcom/itsmagic/engine/Activities/Editor/Utils/x$j;)V
 
     return-void
 .end method

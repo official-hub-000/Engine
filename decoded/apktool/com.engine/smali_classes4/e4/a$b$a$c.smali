@@ -57,11 +57,11 @@
 
     iget-object p1, p1, Le4/a$b$a;->b:Le4/b;
 
-    iget-object p1, p1, Le4/b;->a:Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+    iget-object p1, p1, Le4/b;->a:Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
 
     const/4 v0, 0x1
 
-    iput-boolean v0, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
+    iput-boolean v0, p1, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->g:Z
 
     return-void
 .end method

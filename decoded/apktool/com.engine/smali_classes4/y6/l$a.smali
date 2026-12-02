@@ -71,9 +71,9 @@
         }
     .end annotation
 
-    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;-><init>()V
 
     if-eqz p1, :cond_0
 
@@ -97,13 +97,13 @@
     const-string p1, "Attribute"
 
     :goto_0
-    iput-object p1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->name:Ljava/lang/String;
 
     iget-object p1, p0, Ly6/l$a;->a:Lwa/H;
 
     iget-object v1, p0, Ly6/l$a;->b:Lwa/H;
 
-    invoke-virtual {v0, p1, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeStoredValue;->i(Lwa/H;Lwa/H;)V
+    invoke-virtual {v0, p1, v1}, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeStoredValue;->i(Lwa/H;Lwa/H;)V
 
     iget-object p1, p0, Ly6/l$a;->c:Ly6/l;
 
@@ -115,7 +115,7 @@
 
     xor-int/2addr p1, v1
 
-    iput-boolean p1, v0, Lcom/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
+    iput-boolean p1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/NoCodeAttribute;->visible:Z
 
     iget-object p1, p0, Ly6/l$a;->c:Ly6/l;
 

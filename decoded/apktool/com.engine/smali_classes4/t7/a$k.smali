@@ -73,7 +73,7 @@
 
     invoke-direct {v1, p0}, Lt7/a$k$a;-><init>(Lt7/a$k;)V
 
-    invoke-static {p1, v0, v1}, Ls6/d;->V1(Ljava/lang/String;Ljava/lang/String;Ls6/e;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    invoke-static {p1, v0, v1}, Ls6/d;->V1(Ljava/lang/String;Ljava/lang/String;Ls6/e;)Lcom/itsmagic/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
 
     return-void
 .end method

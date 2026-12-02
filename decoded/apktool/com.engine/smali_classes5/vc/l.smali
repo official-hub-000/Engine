@@ -65,11 +65,11 @@
 
     invoke-virtual {v3, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v4
 
-    iget v4, v4, Lcom/engine/Engines/Engine/Settings/GameSettings;->buildID:I
+    iget v4, v4, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->buildID:I
 
     invoke-virtual {v3, v4}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 
@@ -107,11 +107,11 @@
 
     invoke-virtual {p0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
 
-    invoke-static {}, Lb9/a;->k()Lcom/engine/Engines/Engine/Settings/GameSettings;
+    invoke-static {}, Lb9/a;->k()Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;
 
     move-result-object v1
 
-    iget v1, v1, Lcom/engine/Engines/Engine/Settings/GameSettings;->buildID:I
+    iget v1, v1, Lcom/itsmagic/engine/Engines/Engine/Settings/GameSettings;->buildID:I
 
     invoke-virtual {p0, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
 

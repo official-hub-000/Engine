@@ -70,21 +70,21 @@
 
     if-nez v1, :cond_0
 
-    new-instance v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;
 
-    invoke-direct {v1}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
+    invoke-direct {v1}, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;-><init>()V
 
     const/4 v3, 0x1
 
-    iput-boolean v3, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
+    iput-boolean v3, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->allowModifications:Z
 
-    iput-boolean v0, v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
+    iput-boolean v0, v1, Lcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;->genMipmaps:Z
 
     iget-object v3, p0, Lg7/a$b;->c:Lg7/a;
 
     new-instance v4, LGb/n;
 
-    invoke-direct {v4, v2, v2, v1}, LGb/n;-><init>(IILcom/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
+    invoke-direct {v4, v2, v2, v1}, LGb/n;-><init>(IILcom/itsmagic/engine/Engines/Engine/Texture/Utils/TextureConfig;)V
 
     invoke-static {v3, v4}, Lg7/a;->q1(Lg7/a;LGb/n;)LGb/n;
 
@@ -104,7 +104,7 @@
     :goto_0
     iget-object v1, p0, Lg7/a$b;->c:Lg7/a;
 
-    invoke-static {v1}, Lg7/a;->r1(Lg7/a;)Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+    invoke-static {v1}, Lg7/a;->r1(Lg7/a;)Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;
 
     move-result-object v1
 
@@ -118,7 +118,7 @@
 
     invoke-direct {v4, p0}, Lg7/a$b$a;-><init>(Lg7/a$b;)V
 
-    invoke-virtual {v1, v3, v4}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->x0(LGb/n;Lka/c;)Z
+    invoke-virtual {v1, v3, v4}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Styles/UIStyle;->x0(LGb/n;Lka/c;)Z
 
     iget-object v1, p0, Lg7/a$b;->c:Lg7/a;
 
@@ -154,11 +154,11 @@
 
     move-result-object v7
 
-    invoke-virtual {v7, v4, v1}, LGb/n;->v(II)Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v7, v4, v1}, LGb/n;->v(II)Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v7
 
-    iget v7, v7, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+    iget v7, v7, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->intColor:I
 
     aput v7, v5, v3
 

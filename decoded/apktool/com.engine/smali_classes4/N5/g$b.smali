@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LN5/g;->n1(Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;Lcom/engine/Engines/Engine/Curve/Curve;LZ9/d;)V
+    value = LN5/g;->n1(Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;LZ9/d;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;
@@ -18,17 +18,17 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/Curve/Curve;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
 .field public final synthetic b:LZ9/d;
 
-.field public final synthetic c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+.field public final synthetic c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
 .field public final synthetic d:LN5/g;
 
 
 # direct methods
-.method public constructor <init>(LN5/g;Lcom/engine/Engines/Engine/Curve/Curve;LZ9/d;Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;)V
+.method public constructor <init>(LN5/g;Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;LZ9/d;Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -53,11 +53,11 @@
 
     iput-object p1, p0, LN5/g$b;->d:LN5/g;
 
-    iput-object p2, p0, LN5/g$b;->a:Lcom/engine/Engines/Engine/Curve/Curve;
+    iput-object p2, p0, LN5/g$b;->a:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     iput-object p3, p0, LN5/g$b;->b:LZ9/d;
 
-    iput-object p4, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iput-object p4, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -69,32 +69,32 @@
 .method public a()V
     .locals 6
 
-    iget-object v0, p0, LN5/g$b;->a:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LN5/g$b;->a:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->clear()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->clear()V
 
     const/4 v0, 0x0
 
     :goto_0
-    iget-object v1, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iget-object v1, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->j()I
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->j()I
 
     move-result v1
 
     if-ge v0, v1, :cond_0
 
-    iget-object v1, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iget-object v1, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
-    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->i(I)Landroid/graphics/PointF;
+    invoke-virtual {v1, v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->i(I)Landroid/graphics/PointF;
 
     move-result-object v1
 
     iget v2, v1, Landroid/graphics/PointF;->x:F
 
-    iget-object v3, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iget-object v3, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
-    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->p()F
+    invoke-virtual {v3}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->p()F
 
     move-result v3
 
@@ -110,9 +110,9 @@
 
     iget v1, v1, Landroid/graphics/PointF;->y:F
 
-    iget-object v5, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iget-object v5, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
-    invoke-virtual {v5}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->q()F
+    invoke-virtual {v5}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->q()F
 
     move-result v5
 
@@ -122,18 +122,18 @@
 
     move-result v1
 
-    iget-object v3, p0, LN5/g$b;->a:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v3, p0, LN5/g$b;->a:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v3, v2, v1}, Lcom/engine/Engines/Engine/Curve/Curve;->t(FF)V
+    invoke-virtual {v3, v2, v1}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->t(FF)V
 
     add-int/lit8 v0, v0, 0x1
 
     goto :goto_0
 
     :cond_0
-    iget-object v0, p0, LN5/g$b;->a:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LN5/g$b;->a:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/Curve;->apply()V
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->apply()V
 
     return-void
 .end method
@@ -151,13 +151,13 @@
 
     iget-object p1, p0, LN5/g$b;->d:LN5/g;
 
-    invoke-static {p1}, LN5/g;->m1(LN5/g;)Lcom/engine/Engines/Engine/Curve/Curve;
+    invoke-static {p1}, LN5/g;->m1(LN5/g;)Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
     move-result-object p1
 
-    iget-object v0, p0, LN5/g$b;->a:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object v0, p0, LN5/g$b;->a:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Curve/Curve;->Q(Lcom/engine/Engines/Engine/Curve/Curve;)V
+    invoke-virtual {p1, v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->Q(Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;)V
 
     iget-object p1, p0, LN5/g$b;->b:LZ9/d;
 
@@ -179,57 +179,57 @@
         }
     .end annotation
 
-    iget-object p1, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iget-object p1, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->d()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->d()V
 
     const/4 p1, 0x0
 
     :goto_0
-    iget-object p2, p0, LN5/g$b;->a:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p2, p0, LN5/g$b;->a:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Curve/Curve;->N()I
+    invoke-virtual {p2}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->N()I
 
     move-result p2
 
     if-ge p1, p2, :cond_0
 
-    iget-object p2, p0, LN5/g$b;->a:Lcom/engine/Engines/Engine/Curve/Curve;
+    iget-object p2, p0, LN5/g$b;->a:Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;
 
-    invoke-virtual {p2, p1}, Lcom/engine/Engines/Engine/Curve/Curve;->L(I)Lcom/engine/Engines/Engine/Vector/Vector2;
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Engines/Engine/Curve/Curve;->L(I)Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;
 
     move-result-object p2
 
-    iget-object v0, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iget-object v0, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
-    iget v1, p2, Lcom/engine/Engines/Engine/Vector/Vector2;->x:F
+    iget v1, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->x:F
 
-    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->p()F
+    invoke-virtual {v0}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->p()F
 
     move-result v2
 
     mul-float/2addr v1, v2
 
-    iget p2, p2, Lcom/engine/Engines/Engine/Vector/Vector2;->y:F
+    iget p2, p2, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector2;->y:F
 
-    iget-object v2, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iget-object v2, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
-    invoke-virtual {v2}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->q()F
+    invoke-virtual {v2}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->q()F
 
     move-result v2
 
     mul-float/2addr p2, v2
 
-    invoke-virtual {v0, v1, p2}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->a(FF)V
+    invoke-virtual {v0, v1, p2}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->a(FF)V
 
     add-int/lit8 p1, p1, 0x1
 
     goto :goto_0
 
     :cond_0
-    iget-object p1, p0, LN5/g$b;->c:Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;
+    iget-object p1, p0, LN5/g$b;->c:Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Curve/graphkit/EditGraphView;->v()V
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Curve/graphkit/EditGraphView;->v()V
 
     return-void
 .end method

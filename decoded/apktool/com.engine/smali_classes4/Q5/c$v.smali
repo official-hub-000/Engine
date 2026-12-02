@@ -8,7 +8,7 @@
 
 # annotations
 .annotation system Ldalvik/annotation/EnclosingMethod;
-    value = LQ5/c;->H(Landroid/content/Context;Ljava/lang/String;Lcom/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;LQ5/l;)V
+    value = LQ5/c;->H(Landroid/content/Context;Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Vertex/Vertex$v;Ljava/lang/String;LQ5/l;)V
 .end annotation
 
 .annotation system Ldalvik/annotation/InnerClass;

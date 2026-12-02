@@ -15,9 +15,9 @@
 
 
 # instance fields
-.field public final a:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-.field public final b:Lcom/engine/Engines/Engine/Vector/Vector3;
+.field public final b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
 .field public c:Lqa/a;
 
@@ -38,18 +38,18 @@
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
     .line 2
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, LVa/a$b;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, LVa/a$b;->a:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     .line 3
-    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
-    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+    invoke-direct {v0}, Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;-><init>()V
 
-    iput-object v0, p0, LVa/a$b;->b:Lcom/engine/Engines/Engine/Vector/Vector3;
+    iput-object v0, p0, LVa/a$b;->b:Lcom/itsmagic/engine/Engines/Engine/Vector/Vector3;
 
     const/high16 v0, -0x80000000
 

@@ -18,13 +18,13 @@
 
 
 # instance fields
-.field public final synthetic a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
+.field public final synthetic a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
 
 .field public final synthetic b:Ly6/E;
 
 
 # direct methods
-.method public constructor <init>(Ly6/E;Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;)V
+.method public constructor <init>(Ly6/E;Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;)V
     .locals 0
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -45,7 +45,7 @@
 
     iput-object p1, p0, Ly6/E$i;->b:Ly6/E;
 
-    iput-object p2, p0, Ly6/E$i;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
+    iput-object p2, p0, Ly6/E$i;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
 
     invoke-direct {p0}, Ljava/lang/Object;-><init>()V
 
@@ -54,39 +54,39 @@
 
 
 # virtual methods
-.method public get()Lcom/engine/Engines/Utils/Variable;
+.method public get()Lcom/itsmagic/engine/Engines/Utils/Variable;
     .locals 3
 
-    new-instance v0, Lcom/engine/Engines/Utils/Variable;
+    new-instance v0, Lcom/itsmagic/engine/Engines/Utils/Variable;
 
-    iget-object v1, p0, Ly6/E$i;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
+    iget-object v1, p0, Ly6/E$i;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
 
-    iget-object v1, v1, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;->value:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object v1, v1, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;->value:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz v1, :cond_0
 
-    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {v1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object v1
 
     goto :goto_0
 
     :cond_0
-    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+    new-instance v1, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     const/high16 v2, 0x3f800000    # 1.0f
 
-    invoke-direct {v1, v2, v2, v2, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
+    invoke-direct {v1, v2, v2, v2, v2}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;-><init>(FFFF)V
 
     :goto_0
     const-string v2, ""
 
-    invoke-direct {v0, v2, v1}, Lcom/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    invoke-direct {v0, v2, v1}, Lcom/itsmagic/engine/Engines/Utils/Variable;-><init>(Ljava/lang/String;Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;)V
 
     return-object v0
 .end method
 
-.method public set(Lcom/engine/Engines/Utils/Variable;)V
+.method public set(Lcom/itsmagic/engine/Engines/Utils/Variable;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -99,17 +99,17 @@
 
     if-eqz p1, :cond_0
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->color_value:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->color_value:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     if-eqz p1, :cond_0
 
-    iget-object v0, p0, Ly6/E$i;->a:Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
+    iget-object v0, p0, Ly6/E$i;->a:Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;
 
-    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Color/ColorINT;->w()Lcom/engine/Engines/Engine/Color/ColorINT;
+    invoke-virtual {p1}, Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;->w()Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     move-result-object p1
 
-    iput-object p1, v0, Lcom/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;->value:Lcom/engine/Engines/Engine/Color/ColorINT;
+    iput-object p1, v0, Lcom/itsmagic/engine/Engines/Engine/NoCode/Nodes/Raw/RawColorNode;->value:Lcom/itsmagic/engine/Engines/Engine/Color/ColorINT;
 
     iget-object p1, p0, Ly6/E$i;->b:Ly6/E;
 

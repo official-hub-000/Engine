@@ -4,7 +4,7 @@
 
 
 # virtual methods
-.method public abstract a(LJAVARuntime/ViewPanel;Ljava/lang/Class;Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)V
+.method public abstract a(LJAVARuntime/ViewPanel;Ljava/lang/Class;Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;)V
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
             0x0,

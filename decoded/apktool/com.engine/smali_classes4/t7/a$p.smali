@@ -22,7 +22,7 @@
 .method static constructor <clinit>()V
     .locals 3
 
-    invoke-static {}, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;->values()[Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;
+    invoke-static {}, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;->values()[Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;
 
     move-result-object v0
 
@@ -33,7 +33,7 @@
     sput-object v0, Lt7/a$p;->a:[I
 
     :try_start_0
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;->EditMode:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;->EditMode:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 
@@ -49,7 +49,7 @@
     :try_start_1
     sget-object v0, Lt7/a$p;->a:[I
 
-    sget-object v1, Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;->BakePreview:Lcom/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;
+    sget-object v1, Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;->BakePreview:Lcom/itsmagic/engine/Activities/Editor/Extensions/Area/AreaEditorComponent$s;
 
     invoke-virtual {v1}, Ljava/lang/Enum;->ordinal()I
 

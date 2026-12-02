@@ -12,10 +12,10 @@
     return-void
 .end method
 
-.method public static synthetic a(LY5/a;LW5/b;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
+.method public static synthetic a(LY5/a;LW5/b;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
     .locals 0
 
-    invoke-virtual {p0, p1, p2}, LY5/a;->c(LW5/b;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
+    invoke-virtual {p0, p1, p2}, LY5/a;->c(LW5/b;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
 
     return-void
 .end method
@@ -47,11 +47,11 @@
 
     move-result-object p2
 
-    check-cast p2, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
+    check-cast p2, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;
 
     if-eqz p2, :cond_1
 
-    invoke-virtual {p0, p1, p2}, LY5/a;->c(LW5/b;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
+    invoke-virtual {p0, p1, p2}, LY5/a;->c(LW5/b;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
 
     invoke-static {}, Ld8/c;->I()LU3/o;
 
@@ -61,7 +61,7 @@
 
     new-instance v2, LY5/a$a;
 
-    invoke-direct {v2, p0, p1, p2}, LY5/a$a;-><init>(LY5/a;LW5/b;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
+    invoke-direct {v2, p0, p1, p2}, LY5/a$a;-><init>(LY5/a;LW5/b;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
 
     sget-object v3, Lm8/b;->f:LT8/a;
 
@@ -77,7 +77,7 @@
 
     new-instance v0, LY5/a$b;
 
-    invoke-direct {v0, p0, p2, p1}, LY5/a$b;-><init>(LY5/a;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;LW5/b;)V
+    invoke-direct {v0, p0, p2, p1}, LY5/a$b;-><init>(LY5/a;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;LW5/b;)V
 
     iput-object v0, p1, LW5/b;->k:LX5/f;
 
@@ -85,7 +85,7 @@
 
     new-instance v0, LY5/a$c;
 
-    invoke-direct {v0, p0, p2}, LY5/a$c;-><init>(LY5/a;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
+    invoke-direct {v0, p0, p2}, LY5/a$c;-><init>(LY5/a;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
 
     invoke-virtual {p3, v0}, Landroid/view/View;->setOnClickListener(Landroid/view/View$OnClickListener;)V
 
@@ -94,13 +94,13 @@
 
     invoke-direct {p3, p0, p1}, LY5/a$d;-><init>(LY5/a;LW5/b;)V
 
-    invoke-virtual {p2, p3}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
+    invoke-virtual {p2, p3}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setOnCheckedChangeListener(Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox$a;)V
 
     :cond_1
     return-void
 .end method
 
-.method public final c(LW5/b;Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
+.method public final c(LW5/b;Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;)V
     .locals 1
     .annotation system Ldalvik/annotation/MethodParameters;
         accessFlags = {
@@ -125,11 +125,11 @@
 
     iget-object p1, p1, LW5/b;->b:LX5/h;
 
-    invoke-interface {p1}, LX5/h;->get()Lcom/engine/Engines/Utils/Variable;
+    invoke-interface {p1}, LX5/h;->get()Lcom/itsmagic/engine/Engines/Utils/Variable;
 
     move-result-object p1
 
-    iget-object p1, p1, Lcom/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
+    iget-object p1, p1, Lcom/itsmagic/engine/Engines/Utils/Variable;->str_value:Ljava/lang/String;
 
     const-string v0, "true"
 
@@ -137,7 +137,7 @@
 
     move-result p1
 
-    invoke-virtual {p2, p1}, Lcom/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
+    invoke-virtual {p2, p1}, Lcom/itsmagic/engine/Activities/Editor/Utils/UIComponents/CustomCheckBox/CustomCheckBox;->setChecked(Z)V
 
     :cond_0
     return-void

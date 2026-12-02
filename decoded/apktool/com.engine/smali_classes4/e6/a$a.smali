@@ -59,7 +59,7 @@
 
     invoke-static {v0, v1}, Lvc/l;->d(Landroid/content/Context;Ljava/io/File;)V
 
-    invoke-static {}, Lcom/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->preloadShaderCache()V
+    invoke-static {}, Lcom/itsmagic/engine/Engines/Engine/ImGUI/Backend/ImguiBackend;->preloadShaderCache()V
 
     iget-object v0, p0, Le6/a$a;->b:Le6/a;
 

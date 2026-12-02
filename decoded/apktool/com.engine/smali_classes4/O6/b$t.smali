@@ -1,5 +1,5 @@
 .class public LO6/b$t;
-.super Lcom/engine/Activities/Editor/Utils/a;
+.super Lcom/itsmagic/engine/Activities/Editor/Utils/a;
 .source "SourceFile"
 
 
@@ -32,7 +32,7 @@
 
     iput-object p1, p0, LO6/b$t;->b:LO6/b;
 
-    invoke-direct {p0}, Lcom/engine/Activities/Editor/Utils/a;-><init>()V
+    invoke-direct {p0}, Lcom/itsmagic/engine/Activities/Editor/Utils/a;-><init>()V
 
     return-void
 .end method
@@ -73,7 +73,7 @@
 
     invoke-direct {v0, p0}, LO6/b$t$a;-><init>(LO6/b$t;)V
 
-    invoke-static {p1, v0}, Lcom/engine/Core/Components/ProjectController/a;->e0(Ljava/lang/String;Lcom/engine/Core/Components/ProjectController/a$e;)V
+    invoke-static {p1, v0}, Lcom/itsmagic/engine/Core/Components/ProjectController/a;->e0(Ljava/lang/String;Lcom/itsmagic/engine/Core/Components/ProjectController/a$e;)V
 
     return-void
 .end method
