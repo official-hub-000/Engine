@@ -11,9 +11,10 @@ on:
   workflow_dispatch: {}
   push:
     branches: [ main, master, arena/* ]
+    tags: [ 'v*' ]
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -45,6 +46,7 @@ jobs:
       - name: Sign APKs with a FRESH keystore
         env:
           KEY_PASS: ${{ secrets.ENGINE_KS_PASS || 'enginepass' }}
+          ENGINE_KS_B64: ${{ secrets.ENGINE_KS_B64 }}
         run: bash scripts/sign.sh "$GITHUB_WORKSPACE/build/unsigned" "$GITHUB_WORKSPACE/build/signed"
 
       - name: Repack XAPK (canonical artifact)
@@ -53,6 +55,40 @@ jobs:
       - name: Best-effort universal single APK
         continue-on-error: true
         run: bash scripts/build-universal.sh "$GITHUB_WORKSPACE/build/signed" "$GITHUB_WORKSPACE/build/Engine-universal.apk" || true
+
+      - name: Publish GitHub Release (tag builds)
+        if: startsWith(github.ref, 'refs/tags/')
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -e
+          cat > /tmp/release-notes.md <<'EOF'
+          **Engine** `vB2.2026.05f8` — package `com.engine`
+
+          Rebranded, rebuilt and freshly signed build of the app (app name **Engine**, appId **com.engine**, version **B2.2026.05f8** / versionCode 2107, minSdk 26, targetSdk 36, arm64-v8a).
+
+          ## Downloads
+          | File | Use |
+          |---|---|
+          | `Engine-universal.apk` | **Single installable APK** (all splits merged). Install directly or `adb install -r Engine-universal.apk` |
+          | `Engine_vB2.2026.05f8_com.engine.xapk` | XAPK bundle (base + arm64 + en + mdpi + gallery splits, manifest, icon) for XAPK installers (SAI, APKMirror Installer, etc.) |
+
+          Signed with a fresh build key (CN=Engine) — not the original developer key, so it will not update-install over an existing installation of the original app.
+
+          *Disclaimer: community rebuild of the open-sourced project under the Engine brand; original app © ITsMagic Software.*
+          EOF
+          ASSETS=()
+          [ -f build/Engine-universal.apk ] && ASSETS+=(build/Engine-universal.apk)
+          [ -f build/Engine_vB2.2026.05f8_com.engine.xapk ] && ASSETS+=(build/Engine_vB2.2026.05f8_com.engine.xapk)
+          echo "release assets: ${ASSETS[*]:-NONE}"
+          ls -lh build/Engine-universal.apk build/Engine_vB2.2026.05f8_com.engine.xapk 2>/dev/null || true
+          gh release create "$GITHUB_REF_NAME" \
+            --title "Engine vB2.2026.05f8" \
+            --notes-file /tmp/release-notes.md \
+            "${ASSETS[@]}" \
+          || gh release upload "$GITHUB_REF_NAME" --clobber "${ASSETS[@]}"
+          gh release view "$GITHUB_REF_NAME" --json name,tagName,assets --jq '{name, tagName, assets: [.assets[] | {name, size}]}'
 
       - name: Upload artifacts
         if: always()

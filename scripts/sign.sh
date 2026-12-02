@@ -22,6 +22,12 @@ ALIAS=engine
 PASS="${KEY_PASS:-enginepass}"
 
 mkdir -p "$OUT"
+if [ -n "${ENGINE_KS_B64:-}" ] && [ ! -f "$KS" ]; then
+  # Persist a signing key across builds: store a base64 of the keystore in the
+  # ENGINE_KS_B64 repo secret. Falls back to a fresh key when unset.
+  echo "== restoring keystore from ENGINE_KS_B64 secret =="
+  printf '%s' "$ENGINE_KS_B64" | base64 -d > "$KS"
+fi
 if [ ! -f "$KS" ]; then
   keytool -genkeypair -keystore "$KS" -alias "$ALIAS" -keyalg RSA -keysize 2048 \
     -validity 10000 -storepass "$PASS" -keypass "$PASS" \
