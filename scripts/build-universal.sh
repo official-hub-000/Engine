@@ -60,12 +60,12 @@ PASS="${KEY_PASS:-enginepass}"
 [ -f "$KS" ] || keytool -genkeypair -keystore "$KS" -alias "$ALIAS" -keyalg RSA -keysize 2048 \
   -validity 10000 -storepass "$PASS" -keypass "$PASS" -dname "CN=Engine,O=Engine,C=US"
 java -jar "$UBER" --apks "$UNSIGNED" --out "$(dirname "$OUT_APK")" \
-  --ks "$KS" --ks-key-alias "$ALIAS" --ks-pass "pass:$PASS" --key-pass "pass:$PASS" \
-  --allowResign --overwrite
+  --ks "$KS" --ksAlias "$ALIAS" --ksPass "$PASS" --ksKeyPass "$PASS" \
+  --allowResign
 OUTDIR="$(dirname "$OUT_APK")"
-# uber-apk-signer writes <in>-signed.apk and <in>-signed-aligned.apk when a
-# keystore is given (the *debugSigned* names only appear without one).
-mv -f "$OUTDIR/base-unsigned-signed-aligned.apk" "$OUT_APK" 2>/dev/null \
+# uber-apk-signer v1.x writes <in>-aligned-signed.apk (zipalign then sign) when
+# a keystore is given; *debugSigned* names only appear without one.
+mv -f "$OUTDIR/base-unsigned-aligned-signed.apk" "$OUT_APK" 2>/dev/null \
   || mv -f "$OUTDIR/base-unsigned-signed.apk" "$OUT_APK" 2>/dev/null \
   || mv -f "$OUTDIR"/*debugSigned*.apk "$OUT_APK" 2>/dev/null \
   || { echo "!! could not locate signed universal apk"; ls -lh "$OUTDIR"; exit 1; }

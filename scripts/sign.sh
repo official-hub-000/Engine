@@ -22,9 +22,13 @@ if [ ! -f "$KS" ]; then
 fi
 
 echo "== signing with uber-apk-signer =="
+# NOTE: uber-apk-signer v1.x uses camelCase options (--ksPass, --ksKeyPass,
+# --ksAlias). The dash-case apksig-style options (--ks-pass, --key-pass,
+# --ks-key-alias) are UNKNOWN in v1.x: the CLI parser prints usage and exits 0
+# without signing anything. Also never combine --overwrite with --out (rejected).
 java -jar "$UBER" --apks "$IN" --out "$OUT" \
-  --ks "$KS" --ks-key-alias "$ALIAS" \
-  --ks-pass "pass:$PASS" --key-pass "pass:$PASS" \
+  --ks "$KS" --ksAlias "$ALIAS" \
+  --ksPass "$PASS" --ksKeyPass "$PASS" \
   --allowResign
 
 echo "##[warning] uber output listing: $(ls -1 "$OUT" 2>/dev/null | tr '\n' ' ')"
