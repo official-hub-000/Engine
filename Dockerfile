@@ -14,7 +14,7 @@ COPY . /workspace
 RUN curl -fsSL -o apktool.jar \
       https://github.com/iBotPeaches/Apktool/releases/download/v2.10.0/apktool_2.10.0.jar \
  && curl -fsSL -o uber-apk-signer.jar \
-      https://github.com/patrickfav/uber-apk-signer/releases/download/v1.4.0/uber-apk-signer-1.4.0.jar
+      https://github.com/patrickfav/uber-apk-signer/releases/download/v1.3.0/uber-apk-signer-1.3.0.jar
 
 # Pull LFS assets, then build.
 RUN git lfs install && git lfs pull || echo "LFS pull unavailable in this image (assets may be stubs)"
