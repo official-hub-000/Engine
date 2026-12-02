@@ -1,0 +1,86 @@
+.class public abstract Lcom/engine/Activities/Editor/Extensions/PackageManager/s$c;
+.super LI7/c;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/engine/Activities/Editor/Extensions/PackageManager/s;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x401
+    name = "c"
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LI7/c<",
+        "Lcom/engine/Activities/Editor/Extensions/PackageManager/s$i;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic e:Lcom/engine/Activities/Editor/Extensions/PackageManager/s;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Activities/Editor/Extensions/PackageManager/s;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1010
+        }
+        names = {
+            "this$0"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/engine/Activities/Editor/Extensions/PackageManager/s$c;->e:Lcom/engine/Activities/Editor/Extensions/PackageManager/s;
+
+    invoke-direct {p0}, LI7/c;-><init>()V
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/engine/Activities/Editor/Extensions/PackageManager/s;Lcom/engine/Activities/Editor/Extensions/PackageManager/s$a;)V
+    .locals 0
+
+    .line 2
+    invoke-direct {p0, p1}, Lcom/engine/Activities/Editor/Extensions/PackageManager/s$c;-><init>(Lcom/engine/Activities/Editor/Extensions/PackageManager/s;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public z(I)Landroid/view/View;
+    .locals 2
+    .annotation build Landroid/annotation/SuppressLint;
+        value = {
+            "InflateParams"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "layoutRes"
+        }
+    .end annotation
+
+    iget-object v0, p0, LI7/c;->a:Landroid/view/LayoutInflater;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, p1, v1}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+
+    move-result-object p1
+
+    return-object p1
+.end method

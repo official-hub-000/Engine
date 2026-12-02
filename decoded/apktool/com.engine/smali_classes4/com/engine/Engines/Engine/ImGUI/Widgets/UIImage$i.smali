@@ -1,0 +1,53 @@
+.class public Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage$i;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LZ5/c$s0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            "this$0"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage$i;->a:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage$i;->a:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;
+
+    invoke-static {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;->access$500(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIImage;)V
+
+    return-void
+.end method

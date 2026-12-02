@@ -1,0 +1,132 @@
+.class public Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$i;
+.super LZ5/c$m0;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LZ5/c$m0<",
+        "Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            "this$0"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$i;->a:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+
+    invoke-direct {p0}, LZ5/c$m0;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$i;->a:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->reloadInspector()V
+
+    return-void
+.end method
+
+.method public bridge synthetic c(Ljava/lang/Object;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000
+        }
+        names = {
+            "enumObject"
+        }
+    .end annotation
+
+    check-cast p1, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
+
+    invoke-virtual {p0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$i;->e(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public d(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "value"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$i;->a:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;
+
+    iput-object p1, v0, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter;->worldSpace:Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
+
+    return-void
+.end method
+
+.method public e(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "enumObject"
+        }
+    .end annotation
+
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public bridge synthetic set(Ljava/lang/Object;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000
+        }
+        names = {
+            "value"
+        }
+    .end annotation
+
+    check-cast p1, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;
+
+    invoke-virtual {p0, p1}, Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$i;->d(Lcom/engine/Engines/Engine/ComponentsV2/ParticleSystem/ParticleEmitter$v;)V
+
+    return-void
+.end method

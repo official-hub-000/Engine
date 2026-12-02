@@ -1,11 +1,17 @@
 #!/usr/bin/env bash
-# Rebuild an XAPK container from original/splits + original manifest (unpacked contents).
+# Reassemble the signed split APKs into an installable XAPK container
+# (the original distribution format) with a correct manifest.json.
 set -euo pipefail
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-OUT="${1:-$ROOT/build/repacked.xapk}"
-mkdir -p "$(dirname "$OUT")"
+IN="${1:-$ROOT/build/signed}"
+OUT="${2:-$ROOT/build/Engine.xapk}"
+PKG=com.engine
+VER_NAME=B2.2026.05f8
+VER_CODE=2107
 TMP="$(mktemp -d)"
-cp -r "$ROOT"/original/splits/* "$TMP"/ 2>/dev/null || true
-cp "$ROOT"/original/manifest.json "$TMP"/manifest.json 2>/dev/null || true
-( cd "$TMP" && zip -qr "$OUT" . )
-echo "Repacked: $OUT"
+cp "$IN"/*.apk "$TMP"/ 2>/dev/null || { echo "no signed apks in $IN"; exit 1; }
+python3 "$ROOT/scripts/_xapk_manifest.py" "$PKG" "$VER_NAME" "$VER_CODE" "$TMP" "$ROOT/original/manifest.json"
+[ -f "$ROOT/original/icon.png" ] && cp "$ROOT/original/icon.png" "$TMP/icon.png"
+( cd "$TMP" && zip -qXr "$OUT" . )
+rm -rf "$TMP"
+echo "Repacked XAPK: $OUT"

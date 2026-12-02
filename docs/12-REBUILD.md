@@ -15,7 +15,8 @@ Everything needed to rebuild is in this repo; nothing secret is required.
 1. `git lfs pull` (large binaries/assets are LFS-tracked).
 2. `apktool b decoded/apktool/<split> -o <split>.apk` for each split
    (or `bash scripts/rebuild-apk.sh`).
-3. Sign every output with `apksigner` + your own keystore.
+3. Sign every output with a **fresh** keystore via `uber-apk-signer`
+   (`bash scripts/sign.sh`). Never reuse the original ItsMagic key.
 4. Reassemble splits into one **XAPK** with `bash scripts/repack-xapk.sh`,
    or install splits together (`adb install-multiple`, or `bundletool`).
 5. Optional CI: run `.github/workflows/rebuild.yml` on GitHub Actions

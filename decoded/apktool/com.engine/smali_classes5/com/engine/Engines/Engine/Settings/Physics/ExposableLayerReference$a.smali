@@ -1,0 +1,171 @@
+.class public Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LX5/h;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->d(Ljava/lang/String;Landroid/content/Context;LDb/a;)LW5/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:LDb/a;
+
+.field public final synthetic b:Ljava/util/List;
+
+.field public final synthetic c:Landroid/content/Context;
+
+.field public final synthetic d:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;LDb/a;Ljava/util/List;Landroid/content/Context;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            "this$0",
+            "val$layerListener",
+            "val$types",
+            "val$context"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->d:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+
+    iput-object p2, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->a:LDb/a;
+
+    iput-object p3, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->b:Ljava/util/List;
+
+    iput-object p4, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->c:Landroid/content/Context;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public get()Lcom/engine/Engines/Utils/Variable;
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public set(Lcom/engine/Engines/Utils/Variable;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "variable"
+        }
+    .end annotation
+
+    if-eqz p1, :cond_2
+
+    iget p1, p1, Lcom/engine/Engines/Utils/Variable;->int_value:I
+
+    if-nez p1, :cond_0
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->d:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+
+    const/4 v0, 0x0
+
+    iput-object v0, p1, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->layerGUID:LKc/b;
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->a:LDb/a;
+
+    if-eqz p1, :cond_2
+
+    invoke-interface {p1, v0}, LDb/a;->a(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->d:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+
+    iget-object v1, v0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->layerGUID:LKc/b;
+
+    if-nez v1, :cond_1
+
+    new-instance v1, LKc/b;
+
+    invoke-direct {v1}, LKc/b;-><init>()V
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->layerGUID:LKc/b;
+
+    :cond_1
+    iget-object v0, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->b:Ljava/util/List;
+
+    invoke-interface {v0, p1}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object p1
+
+    check-cast p1, Ljava/lang/String;
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->d:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->c:Landroid/content/Context;
+
+    invoke-static {v1}, Lb9/a;->l(Landroid/content/Context;)Lcom/engine/Engines/Engine/Settings/GameSettings;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Settings/GameSettings;->f()Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;
+
+    move-result-object v1
+
+    new-instance v2, LKc/b;
+
+    invoke-direct {v2, p1}, LKc/b;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v2}, Lcom/engine/Engines/Engine/Settings/Physics/PhysicsSettings;->c(LKc/b;)Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->a(Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;Lcom/engine/Engines/Engine/Settings/Physics/Layer;)Lcom/engine/Engines/Engine/Settings/Physics/Layer;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->d:Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference;->layerGUID:LKc/b;
+
+    iget-object v1, p1, Lcom/engine/Engines/Engine/Settings/Physics/Layer;->guid:LKc/b;
+
+    invoke-virtual {v0, v1}, LKc/b;->I0(LKc/b;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/Settings/Physics/ExposableLayerReference$a;->a:LDb/a;
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {v0, p1}, LDb/a;->a(Lcom/engine/Engines/Engine/Settings/Physics/Layer;)V
+
+    :cond_2
+    :goto_0
+    return-void
+.end method

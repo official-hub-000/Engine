@@ -1,0 +1,40 @@
+.class public final synthetic Lna/r;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic b:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$j$a;
+
+.field public final synthetic c:Lka/b;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$j$a;Lka/b;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lna/r;->b:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$j$a;
+
+    iput-object p2, p0, Lna/r;->c:Lka/b;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 2
+
+    iget-object v0, p0, Lna/r;->b:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$j$a;
+
+    iget-object v1, p0, Lna/r;->c:Lka/b;
+
+    invoke-static {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$j$a;->d(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$j$a;Lka/b;)V
+
+    return-void
+.end method

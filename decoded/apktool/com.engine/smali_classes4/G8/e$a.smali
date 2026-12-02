@@ -1,0 +1,83 @@
+.class public LG8/e$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lmd/d;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LG8/e;->a(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Lmd/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+.field public final synthetic b:LG8/e;
+
+
+# direct methods
+.method public constructor <init>(LG8/e;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010
+        }
+        names = {
+            "this$0",
+            "val$object"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, LG8/e$a;->b:LG8/e;
+
+    iput-object p2, p0, LG8/e$a;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onSelected(Landroid/view/View;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "view"
+        }
+    .end annotation
+
+    iget-object p1, p0, LG8/e$a;->b:LG8/e;
+
+    invoke-static {p1}, LG8/e;->b(LG8/e;)LJAVARuntime/ObjectsPanelMenu;
+
+    move-result-object p1
+
+    iget-object v0, p0, LG8/e$a;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Y1()LJAVARuntime/SpatialObject;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, LJAVARuntime/ObjectsPanelMenu;->onClick(LJAVARuntime/SpatialObject;)V
+
+    return-void
+.end method

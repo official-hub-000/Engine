@@ -1,0 +1,73 @@
+.class public Lrb/e$a$h$a$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LJAVARuntime/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lrb/e$a$h$a;->b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+.field public final synthetic c:Lrb/e$a$h$a;
+
+
+# direct methods
+.method public constructor <init>(Lrb/e$a$h$a;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010
+        }
+        names = {
+            "this$2",
+            "val$object"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lrb/e$a$h$a$a;->c:Lrb/e$a$h$a;
+
+    iput-object p2, p0, Lrb/e$a$h$a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lrb/e$a$h$a$a;->c:Lrb/e$a$h$a;
+
+    iget-object v0, v0, Lrb/e$a$h$a;->a:Lrb/e$a$h;
+
+    iget-object v0, v0, Lrb/e$a$h;->a:Lrb/e$a;
+
+    iget-object v0, v0, Lrb/e$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v1, p0, Lrb/e$a$h$a$a;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->I1(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+
+    return-void
+.end method

@@ -1,0 +1,295 @@
+.class public LNa/k;
+.super Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.source "SourceFile"
+
+# interfaces
+.implements Lwa/F;
+
+
+# static fields
+.field public static final i:Ljava/lang/String; = "GetPosition"
+
+.field public static final j:I
+
+.field public static final k:I
+
+
+# instance fields
+.field public final g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+.field public final h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LNa/k$a;
+
+    invoke-direct {v0}, LNa/k$a;-><init>()V
+
+    invoke-static {v0}, Lwa/o;->a(Lwa/p;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 3
+
+    invoke-direct {p0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;-><init>()V
+
+    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const-string v1, "Object"
+
+    sget-object v2, Lwa/H;->GAME_OBJECT:Lwa/H;
+
+    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+
+    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_OBJECT:LKc/b;
+
+    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    move-result-object v0
+
+    filled-new-array {v0}, [Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    move-result-object v0
+
+    iput-object v0, p0, LNa/k;->g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    new-instance v0, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const-string v1, "Position"
+
+    sget-object v2, Lwa/H;->FLOAT3:Lwa/H;
+
+    invoke-direct {v0, v1, v2}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;-><init>(Ljava/lang/String;Lwa/H;)V
+
+    sget-object v1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_SLOT_POSITION:LKc/b;
+
+    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;->c(Ljava/lang/String;)Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    move-result-object v0
+
+    filled-new-array {v0}, [Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    move-result-object v0
+
+    iput-object v0, p0, LNa/k;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const-string v0, "GetPosition"
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->serializedNodeType:Ljava/lang/String;
+
+    return-void
+.end method
+
+.method private C0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    .locals 2
+
+    iget-object v0, p0, LNa/k;->g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    const/4 v1, 0x0
+
+    aget-object v0, v0, v1
+
+    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->R(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)Ljava/lang/Object;
+
+    move-result-object v0
+
+    instance-of v1, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    if-eqz v1, :cond_0
+
+    check-cast v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    invoke-static {v0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->a:Lcom/engine/Engines/Engine/NoCode/NoCodeData;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeData;->h0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    move-result-object v0
+
+    :cond_1
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public G()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    .locals 1
+
+    iget-object v0, p0, LNa/k;->g:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    return-object v0
+.end method
+
+.method public K()[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+    .locals 1
+
+    iget-object v0, p0, LNa/k;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    return-object v0
+.end method
+
+.method public N()Lwa/B;
+    .locals 1
+
+    sget-object v0, Lwa/B;->BOTH:Lwa/B;
+
+    return-object v0
+.end method
+
+.method public O(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "graphData"
+        }
+    .end annotation
+
+    const-string p1, "Get Position"
+
+    return-object p1
+.end method
+
+.method public a(ILwa/H;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "inputIndex",
+            "desiredType"
+        }
+    .end annotation
+
+    if-nez p1, :cond_0
+
+    const-string p1, "Owner"
+
+    return-object p1
+
+    :cond_0
+    const-string p1, ""
+
+    return-object p1
+.end method
+
+.method public i0()V
+    .locals 4
+
+    invoke-direct {p0}, LNa/k;->C0()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    move-result-object v0
+
+    const-class v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-virtual {p0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->e(Ljava/lang/Class;)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-static {v0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result v2
+
+    const/4 v3, 0x0
+
+    if-nez v2, :cond_0
+
+    const/4 v0, 0x0
+
+    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/Vector/Vector3;->S1(F)Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    iget-object v0, p0, LNa/k;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    aget-object v0, v0, v3
+
+    invoke-virtual {p0, v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->u0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;Ljava/lang/Object;)V
+
+    iget-object v0, p0, LNa/k;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    aget-object v0, v0, v3
+
+    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->v(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+
+    return-void
+
+    :cond_0
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->Q0()Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    move-result-object v0
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->l1(Lcom/engine/Engines/Engine/Vector/Vector3;)Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    iget-object v0, p0, LNa/k;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    aget-object v0, v0, v3
+
+    invoke-virtual {p0, v0, v1}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->u0(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;Ljava/lang/Object;)V
+
+    iget-object v0, p0, LNa/k;->h:[Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;
+
+    aget-object v0, v0, v3
+
+    invoke-virtual {p0, v0}, Lcom/engine/Engines/Engine/NoCode/NoCodeNode;->v(Lcom/engine/Engines/Engine/NoCode/NoCodeSlot;)V
+
+    return-void
+.end method
+
+.method public w0()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public y(Lcom/engine/Engines/Engine/NoCode/NoCodeData;)Ljava/lang/String;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "graphData"
+        }
+    .end annotation
+
+    sget-object p1, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->NOCODE_GET_POSITION:LKc/b;
+
+    invoke-static {p1}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object p1
+
+    return-object p1
+.end method

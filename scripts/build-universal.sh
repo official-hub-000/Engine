@@ -1,0 +1,67 @@
+#!/usr/bin/env bash
+# Best-effort: merge the split APKs' native libs / assets / density & locale
+# resources into the base tree and rebuild ONE installable universal APK
+# (so the app can be installed with a single `adb install`).
+#
+# This is best-effort: if a split or its resources are missing it is skipped,
+# and the caller should treat failure as non-fatal (the XAPK is the canonical
+# artifact). Not run as part of the mandatory build.
+set -uo pipefail
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+SIGNED="${1:-$ROOT/build/signed}"
+OUT_APK="${2:-$ROOT/build/Engine-universal.apk}"
+APKTOOL_JAR="${APKTOOL_JAR:-$ROOT/apktool.jar}"
+UBER="${UBER_APK_SIGNER:-$ROOT/uber-apk-signer.jar}"
+SRC="$ROOT/decoded/apktool"
+WORK="$(mktemp -d)"
+TRAP="rm -rf '$WORK'"; trap "$TRAP" EXIT
+
+echo "== building universal APK =="
+cp -r "$SRC/com.engine" "$WORK/base"
+
+# native libs
+if [ -d "$SRC/config.arm64_v8a/lib" ]; then
+  echo "  merging lib/ (arm64)"
+  mkdir -p "$WORK/base/lib"
+  cp -r "$SRC/config.arm64_v8a/lib/." "$WORK/base/lib/"
+fi
+# gallery + extra assets
+if [ -d "$SRC/gallery_files/assets" ]; then
+  echo "  merging gallery assets"
+  mkdir -p "$WORK/base/assets"
+  cp -r "$SRC/gallery_files/assets/." "$WORK/base/assets/"
+fi
+# density / locale resources
+for s in config.mdpi config.en; do
+  if [ -d "$SRC/$s/res" ]; then
+    echo "  merging res/ from $s"
+    cp -r "$SRC/$s/res/." "$WORK/base/res/" 2>/dev/null || true
+  fi
+done
+
+# Make the base manifest standalone (drop split attributes).
+python3 - "$WORK/base/AndroidManifest.xml" <<'PY'
+import sys, re
+p = sys.argv[1]
+t = open(p, encoding="utf-8").read()
+t = re.sub(r'\s*android:requiredSplitTypes="[^"]*"', "", t)
+t = re.sub(r'\s*android:splitTypes="[^"]*"', "", t)
+open(p, "w", encoding="utf-8").write(t)
+print("  stripped split attributes")
+PY
+
+UNSIGNED="$WORK/base-unsigned.apk"
+echo "  apktool build base (universal)"
+java -jar "$APKTOOL_JAR" b "$WORK/base" -o "$UNSIGNED" || { echo "!! universal build failed"; exit 1; }
+
+KS="$ROOT/build/engine.keystore"
+ALIAS=engine
+PASS="${KEY_PASS:-enginepass}"
+[ -f "$KS" ] || keytool -genkeypair -keystore "$KS" -alias "$ALIAS" -keyalg RSA -keysize 2048 \
+  -validity 10000 -storepass "$PASS" -keypass "$PASS" -dname "CN=Engine,O=Engine,C=US"
+java -jar "$UBER" --apks "$UNSIGNED" --out "$(dirname "$OUT_APK")" \
+  --ks "$KS" --ks-key-alias "$ALIAS" --ks-pass "pass:$PASS" --key-pass "pass:$PASS" \
+  --allowResign --overwrite
+mv -f "$(dirname "$OUT_APK")/$(basename "$UNSIGNED" .apk)-aligned-debugSigned.apk" "$OUT_APK" 2>/dev/null \
+  || mv -f "$(dirname "$OUT_APK")"/*debugSigned.apk "$OUT_APK" 2>/dev/null || true
+echo "Universal APK: $OUT_APK"

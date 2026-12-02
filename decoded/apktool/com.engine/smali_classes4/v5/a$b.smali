@@ -1,0 +1,106 @@
+.class public Lv5/a$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lv5/a;->W(Lv5/a$c;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Components/EditorCamera;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Activities/Editor/Panels/Editor3DViewer/Base/Panel3DView;Lcom/engine/Engines/Engine/Vector/Vector3;ZLcom/engine/Engines/Engine/Vector/Vector3;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+.field public final synthetic c:Lcom/engine/Engines/Engine/Vector/Vector3;
+
+.field public final synthetic d:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+
+.field public final synthetic e:Lv5/a;
+
+
+# direct methods
+.method public constructor <init>(Lv5/a;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/Vector/Vector3;Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            "this$0",
+            "val$gameObject",
+            "val$finalPosition",
+            "val$finalRotation"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lv5/a$b;->e:Lv5/a;
+
+    iput-object p2, p0, Lv5/a$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iput-object p3, p0, Lv5/a$b;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    iput-object p4, p0, Lv5/a$b;->d:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lv5/a$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    iget-object v1, p0, Lv5/a$b;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->s3(Lcom/engine/Engines/Engine/Vector/Vector3;)V
+
+    iget-object v0, p0, Lv5/a$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-static {v0}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->P2(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+
+    iget-object v0, p0, Lv5/a$b;->d:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, Lv5/a$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v1, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    invoke-virtual {v1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->t3(Lcom/engine/Engines/Engine/Quaternion/Quaternion;)V
+
+    iget-object v0, p0, Lv5/a$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-static {v0}, Lcom/engine/Activities/Editor/Panels/Animation/AnimationTimeLine/a;->Q2(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+
+    :cond_0
+    iget-object v0, p0, Lv5/a$b;->b:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->R2()V
+
+    return-void
+.end method

@@ -1,0 +1,299 @@
+.class public LA6/a;
+.super LV7/i;
+.source "SourceFile"
+
+
+# static fields
+.field public static final n:I = 0x1
+
+.field public static final o:LV7/e;
+
+
+# instance fields
+.field public m:Ljava/lang/ref/WeakReference;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/lang/ref/WeakReference<",
+            "Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LV7/e;
+
+    invoke-direct {v0}, LV7/e;-><init>()V
+
+    sput-object v0, LA6/a;->o:LV7/e;
+
+    return-void
+.end method
+
+.method public constructor <init>(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;ZZZ)V
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0,
+            0x0,
+            0x0
+        }
+        names = {
+            "gameObject",
+            "showEnableToggle",
+            "showVisionBtn",
+            "showTouchButton"
+        }
+    .end annotation
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    new-instance v1, LA6/c;
+
+    invoke-direct {v1}, LA6/c;-><init>()V
+
+    invoke-direct {p0, v0, v1}, LV7/i;-><init>(Ljava/lang/String;LV7/j;)V
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->i1()Z
+
+    move-result v0
+
+    if-nez v0, :cond_1
+
+    const/4 v0, 0x4
+
+    if-eqz p3, :cond_0
+
+    new-instance p3, LW7/d;
+
+    new-instance v1, LA6/a$a;
+
+    invoke-direct {v1, p0}, LA6/a$a;-><init>(LA6/a;)V
+
+    invoke-direct {p3, v1}, LW7/d;-><init>(LW7/g;)V
+
+    const v1, 0x7f07025a
+
+    invoke-virtual {p3, v1}, LW7/d;->o(I)V
+
+    invoke-virtual {p3, v1}, LW7/d;->q(I)V
+
+    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BACKGROUND:LKc/b;
+
+    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+
+    move-result v1
+
+    invoke-virtual {p3, v1}, LW7/d;->n(I)V
+
+    sget-object v1, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+
+    invoke-static {v1}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+
+    move-result v1
+
+    invoke-virtual {p3, v1}, LW7/d;->p(I)V
+
+    invoke-virtual {p3, v0}, LW7/d;->r(I)V
+
+    invoke-super {p0, p3}, LV7/i;->b(LW7/a;)LV7/i;
+
+    :cond_0
+    if-eqz p4, :cond_1
+
+    new-instance p3, LW7/d;
+
+    new-instance p4, LA6/a$b;
+
+    invoke-direct {p4, p0}, LA6/a$b;-><init>(LA6/a;)V
+
+    invoke-direct {p3, p4}, LW7/d;-><init>(LW7/g;)V
+
+    const p4, 0x7f070243
+
+    invoke-virtual {p3, p4}, LW7/d;->o(I)V
+
+    invoke-virtual {p3, p4}, LW7/d;->q(I)V
+
+    sget-object p4, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->BACKGROUND:LKc/b;
+
+    invoke-static {p4}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+
+    move-result p4
+
+    invoke-virtual {p3, p4}, LW7/d;->n(I)V
+
+    sget-object p4, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+
+    invoke-static {p4}, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme;->i(LKc/b;)I
+
+    move-result p4
+
+    invoke-virtual {p3, p4}, LW7/d;->p(I)V
+
+    invoke-virtual {p3, v0}, LW7/d;->r(I)V
+
+    invoke-super {p0, p3}, LV7/i;->b(LW7/a;)LV7/i;
+
+    :cond_1
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->i1()Z
+
+    move-result p3
+
+    if-nez p3, :cond_2
+
+    if-eqz p2, :cond_2
+
+    new-instance p2, LW7/f;
+
+    new-instance p3, LA6/a$c;
+
+    invoke-direct {p3, p0}, LA6/a$c;-><init>(LA6/a;)V
+
+    invoke-direct {p2, p3}, LW7/f;-><init>(LW7/g;)V
+
+    invoke-super {p0, p2}, LV7/i;->a(LW7/a;)LV7/i;
+
+    :cond_2
+    new-instance p2, LA6/a$d;
+
+    invoke-direct {p2, p0}, LA6/a$d;-><init>(LA6/a;)V
+
+    iput-object p2, p0, LV7/i;->j:LV7/c;
+
+    new-instance p2, Ljava/lang/ref/WeakReference;
+
+    invoke-direct {p2, p1}, Ljava/lang/ref/WeakReference;-><init>(Ljava/lang/Object;)V
+
+    iput-object p2, p0, LA6/a;->m:Ljava/lang/ref/WeakReference;
+
+    return-void
+.end method
+
+.method public static synthetic u(LA6/a;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    .locals 0
+
+    invoke-virtual {p0, p1}, LA6/a;->w(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+
+# virtual methods
+.method public g()Ljava/lang/String;
+    .locals 2
+
+    iget-object v0, p0, LA6/a;->m:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, LA6/a;->m:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-static {v0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+
+    move-result-object v0
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public v()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    .locals 2
+
+    iget-object v0, p0, LA6/a;->m:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, LA6/a;->m:Ljava/lang/ref/WeakReference;
+
+    invoke-virtual {v0}, Ljava/lang/ref/Reference;->get()Ljava/lang/Object;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-static {v0}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_0
+
+    return-object v0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    return-object v0
+.end method
+
+.method public final w(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "gameObject"
+        }
+    .end annotation
+
+    invoke-static {p1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    sget-object v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->PrefabLink:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/engine/Engines/Engine/ComponentsV2/Link/PrefabLink;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ComponentsV2/Link/PrefabLink;->isChild()Z
+
+    move-result p1
+
+    return p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method

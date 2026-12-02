@@ -1,0 +1,83 @@
+.class public Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LJAVARuntime/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a;->onSelected(Ljava/lang/String;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Ljava/lang/String;
+
+.field public final synthetic c:Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a;Ljava/lang/String;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010
+        }
+        names = {
+            "this$5",
+            "val$file"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a$a;->c:Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a;
+
+    iput-object p2, p0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a$a;->b:Ljava/lang/String;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a$a;->c:Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a;
+
+    iget-object v0, v0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a;->a:Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c;
+
+    iget-object v0, v0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c;->a:Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a;
+
+    iget-object v0, v0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a;->c:Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d;
+
+    iget-object v0, v0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d;->c:Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e;
+
+    iget-object v0, v0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e;->f:Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder;
+
+    iget-object v1, p0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a$a;->b:Ljava/lang/String;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder;->Z1(Ljava/lang/String;)V
+
+    new-instance v0, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a$a$a;
+
+    invoke-direct {v0, p0}, Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a$a$a;-><init>(Lcom/engine/Engines/Graphics/MaterialShader/DefaultShaders/Lit/LitPBRBinder$e$d$a$c$a$a;)V
+
+    invoke-static {v0}, Ld8/c;->h0(Ljava/lang/Runnable;)V
+
+    return-void
+.end method

@@ -1,0 +1,1755 @@
+.class public Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+.super Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+.source "SourceFile"
+
+
+# static fields
+.field public static final V:Ljava/lang/String; = "UIJoystick"
+
+.field public static final W:Ljava/lang/Class;
+
+
+# instance fields
+.field public final O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+.field public final P:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+.field public final Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+.field public final R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+.field public S:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+.field public T:I
+
+.field public U:LJAVARuntime/Component;
+
+.field private backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private handleSizePercentage:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field public invertX:Z
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field public invertY:Z
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private lerpSpeed:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const-class v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+
+    sput-object v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->W:Ljava/lang/Class;
+
+    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$a;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$a;-><init>()V
+
+    invoke-static {v0}, Lqb/a;->b(Lqb/b;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    const-string v0, "UIJoystick"
+
+    invoke-direct {p0, v0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;-><init>(Ljava/lang/String;)V
+
+    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    const v0, 0x3f19999a    # 0.6f
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->invertY:Z
+
+    iput-boolean v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->invertX:Z
+
+    const/high16 v1, 0x3f800000    # 1.0f
+
+    iput v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-direct {v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;-><init>()V
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-direct {v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;-><init>()V
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->P:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    new-instance v1, Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-direct {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>()V
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->T:I
+
+    return-void
+.end method
+
+.method public static synthetic access$000(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$100(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$200(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$300(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$400(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    return p0
+.end method
+
+.method public static synthetic access$402(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;F)F
+    .locals 0
+
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    return p1
+.end method
+
+.method public static synthetic access$500(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    return p0
+.end method
+
+.method public static synthetic access$502(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;F)F
+    .locals 0
+
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    return p1
+.end method
+
+.method private getAxisEventListener()Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+    .locals 3
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->S:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    if-eq v0, v1, :cond_0
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->S:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    :cond_0
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->S:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    if-eqz v0, :cond_1
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    if-nez v0, :cond_4
+
+    :cond_1
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    sget-object v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIAxisEventListener:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+
+    move-result-object v0
+
+    if-nez v0, :cond_2
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    new-instance v2, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    invoke-direct {v2}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;-><init>()V
+
+    invoke-virtual {v0, v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->D(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;)V
+
+    :cond_2
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->S:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    if-eqz v0, :cond_3
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    if-nez v0, :cond_4
+
+    :cond_3
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->k0(Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->S:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    :cond_4
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->S:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    return-object v0
+.end method
+
+
+# virtual methods
+.method public afterTouchUpdate()V
+    .locals 1
+
+    invoke-super {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->afterTouchUpdate()V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->getTouchTrigger()Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+
+    move-result-object v0
+
+    if-nez v0, :cond_1
+
+    return-void
+
+    :cond_1
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->getTouchTrigger()Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getSelectedTouch()LCc/h;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    :cond_2
+    return-void
+.end method
+
+.method public calculateInternalSizeEnd(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "controller"
+        }
+    .end annotation
+
+    return-void
+.end method
+
+.method public calculateInternalSizeStart(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    .locals 8
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "controller"
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object p1
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalSize()Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalSize()Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    float-to-int v6, p1
+
+    float-to-int v7, v0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    move-object v1, p0
+
+    move v4, v6
+
+    move v5, v7
+
+    invoke-virtual/range {v1 .. v7}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->setInternalWidgetRect(IIIIII)V
+
+    return-void
+.end method
+
+.method public clone()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    .locals 2
+
+    .line 2
+    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;-><init>()V
+
+    .line 3
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    .line 4
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    .line 5
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->d()Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    .line 6
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->d()Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    .line 7
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    .line 8
+    iget-boolean v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->invertX:Z
+
+    iput-boolean v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->invertX:Z
+
+    .line 9
+    iget-boolean v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->invertY:Z
+
+    iput-boolean v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->invertY:Z
+
+    .line 10
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    return-object v0
+.end method
+
+.method public bridge synthetic clone()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/CloneNotSupportedException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->clone()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public countAsync()I
+    .locals 1
+
+    const/4 v0, 0x2
+
+    return v0
+.end method
+
+.method public getAxisValue()Lcom/engine/Engines/Engine/Vector/Vector2;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    return-object v0
+.end method
+
+.method public getBackgroundColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object v0
+.end method
+
+.method public getBackgroundTexture()LGb/p;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->j()LGb/p;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getDependencyFiles(LRc/h;)LRc/k;
+    .locals 3
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "dependencyRequest"
+        }
+    .end annotation
+
+    new-instance v0, LRc/k;
+
+    invoke-direct {v0}, LRc/k;-><init>()V
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->f(LRc/h;)LRc/k;
+
+    move-result-object v1
+
+    iget-object v2, v0, LRc/k;->a:Ljava/util/List;
+
+    iget-object v1, v1, LRc/k;->a:Ljava/util/List;
+
+    invoke-interface {v2, v1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->f(LRc/h;)LRc/k;
+
+    move-result-object p1
+
+    iget-object v1, v0, LRc/k;->a:Ljava/util/List;
+
+    iget-object p1, p1, LRc/k;->a:Ljava/util/List;
+
+    invoke-interface {v1, p1}, Ljava/util/List;->addAll(Ljava/util/Collection;)Z
+
+    return-object v0
+.end method
+
+.method public getHandleSizePercentage()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    return v0
+.end method
+
+.method public getHandlerColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object v0
+.end method
+
+.method public getHandlerTexture()LGb/p;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->j()LGb/p;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getIconResource()I
+    .locals 1
+
+    const v0, 0x7f07022c
+
+    return v0
+.end method
+
+.method public getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+    .locals 9
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "context"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            ")",
+            "Ljava/util/List<",
+            "LW5/b;",
+            ">;"
+        }
+    .end annotation
+
+    invoke-super {p0, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    :cond_0
+    if-nez p1, :cond_1
+
+    return-object v0
+
+    :cond_1
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$b;
+
+    invoke-direct {v1, p0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$b;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;Landroid/content/Context;)V
+
+    const-string v2, "Background"
+
+    invoke-static {v2, v1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$c;
+
+    invoke-direct {v1, p0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$c;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;Landroid/content/Context;)V
+
+    const-string v2, "Handle"
+
+    invoke-static {v2, v1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, LW5/b;
+
+    new-instance v3, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$d;
+
+    invoke-direct {v3, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$d;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
+
+    sget-object v5, LW5/b$a;->SLFloatSlider:LW5/b$a;
+
+    const/high16 v7, 0x3f800000    # 1.0f
+
+    const/4 v8, 0x0
+
+    const-string v4, "Handle size"
+
+    const/4 v6, 0x0
+
+    move-object v2, v1
+
+    invoke-direct/range {v2 .. v8}, LW5/b;-><init>(LX5/h;Ljava/lang/String;LW5/b$a;FFF)V
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    sget-object v3, Lcom/engine/Engines/Engine/Animation/c;->FLOAT:Lcom/engine/Engines/Engine/Animation/c;
+
+    const-string v4, "handleSizePercentage"
+
+    invoke-virtual {v1, v2, p0, v4, v3}, LW5/b;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, LW5/b;
+
+    new-instance v2, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$e;
+
+    invoke-direct {v2, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$e;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
+
+    sget-object v4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVERT_X:LKc/b;
+
+    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object v4
+
+    sget-object v5, LW5/b$a;->SLBoolean:LW5/b$a;
+
+    invoke-direct {v1, v2, v4, v5, p1}, LW5/b;-><init>(LX5/h;Ljava/lang/String;LW5/b$a;Landroid/content/Context;)V
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, LW5/b;
+
+    new-instance v2, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$f;
+
+    invoke-direct {v2, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$f;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
+
+    sget-object v4, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->INVERT_Y:LKc/b;
+
+    invoke-static {v4}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-direct {v1, v2, v4, v5, p1}, LW5/b;-><init>(LX5/h;Ljava/lang/String;LW5/b$a;Landroid/content/Context;)V
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, LW5/b;
+
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$g;
+
+    invoke-direct {v1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick$g;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
+
+    const-string v2, "Lerp speed"
+
+    sget-object v4, LW5/b$a;->SLFloat:LW5/b$a;
+
+    invoke-direct {p1, v1, v2, v4}, LW5/b;-><init>(LX5/h;Ljava/lang/String;LW5/b$a;)V
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    const-string v2, "lerpSpeed"
+
+    invoke-virtual {p1, v1, p0, v2, v3}, LW5/b;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-object v0
+.end method
+
+.method public getLerpSpeed()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    return v0
+.end method
+
+.method public getTitle()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "Joystick"
+
+    return-object v0
+.end method
+
+.method public getType()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+    .locals 1
+
+    sget-object v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;->UIJoystick:Lcom/engine/Engines/Engine/ObjectOriented/Components/Component$e;
+
+    return-object v0
+.end method
+
+.method public iconPriority()I
+    .locals 1
+
+    const/4 v0, 0x2
+
+    return v0
+.end method
+
+.method public loadAsync(LWb/a;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "listener"
+        }
+    .end annotation
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    const-string v1, "("
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+
+    move-result-object v2
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v2, "),(Joystick),(Loading),(background)"
+
+    invoke-virtual {v0, v2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, LWb/a;->a(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->m()V
+
+    invoke-interface {p1}, LWb/a;->d()V
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    invoke-direct {v0}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->getName()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    const-string v1, "),(Joystick),(Loading),(handler)"
+
+    invoke-virtual {v0, v1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    invoke-virtual {v0}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, LWb/a;->a(Ljava/lang/String;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->m()V
+
+    invoke-interface {p1}, LWb/a;->d()V
+
+    return-void
+.end method
+
+.method public onAttach()V
+    .locals 1
+
+    invoke-super {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->onAttach()V
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->T:I
+
+    return-void
+.end method
+
+.method public onGuiEnd(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "controller"
+        }
+    .end annotation
+
+    return-void
+.end method
+
+.method public onGuiStart(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    .locals 8
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "controller"
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalPosition()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->f()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalPosition()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->g()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalSize()Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalSize()Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v3
+
+    int-to-float v3, v3
+
+    invoke-static {v2, v3}, LWc/b;->X0(FF)F
+
+    move-result v4
+
+    iget v5, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    mul-float/2addr v5, v4
+
+    iget-object v6, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    const/high16 v7, 0x40000000    # 2.0f
+
+    div-float/2addr v2, v7
+
+    add-float/2addr v0, v2
+
+    float-to-int v0, v0
+
+    div-float/2addr v3, v7
+
+    add-float/2addr v1, v3
+
+    float-to-int v1, v1
+
+    invoke-virtual {v6, v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->g(II)V
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->getTouchTrigger()Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->getTouchTrigger()Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->isPressed()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->getTouchTrigger()Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getSelectedTouch()LCc/h;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_2
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->getTouchTrigger()Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UITouchTrigger;->getSelectedTouch()LCc/h;
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;->getTouchPos(LCc/h;)Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object p1
+
+    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result v1
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result v2
+
+    sub-int/2addr v1, v2
+
+    int-to-float v1, v1
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result p1
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v2
+
+    sub-int/2addr p1, v2
+
+    int-to-float p1, p1
+
+    invoke-direct {v0, v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;-><init>(FF)V
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->p0()F
+
+    move-result p1
+
+    div-float v1, v4, v7
+
+    cmpl-float p1, p1, v1
+
+    if-lez p1, :cond_1
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->G0()Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->v0(F)Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    goto :goto_0
+
+    :cond_1
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->T0(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1, v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->R(F)Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    :goto_0
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->P:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+
+    move-result v2
+
+    add-float/2addr v1, v2
+
+    float-to-int v1, v1
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+
+    move-result v0
+
+    add-float/2addr v2, v0
+
+    float-to-int v0, v2
+
+    invoke-virtual {p1, v1, v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->g(II)V
+
+    goto :goto_1
+
+    :cond_2
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->P:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->h(Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    const/4 v0, 0x0
+
+    invoke-virtual {p1, v0, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->S0(FF)V
+
+    :goto_1
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    div-float v0, v4, v7
+
+    sub-float/2addr p1, v0
+
+    float-to-int p1, p1
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->O:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    sub-float/2addr v1, v0
+
+    float-to-int v0, v1
+
+    invoke-static {p1, v0}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->B(II)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->j()LGb/p;
+
+    move-result-object p1
+
+    invoke-static {}, Lfa/a;->h()Lla/q;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lla/q;->g()LGb/g;
+
+    move-result-object v0
+
+    invoke-virtual {p0, p1, v0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->or(LGb/p;LGb/p;)LGb/p;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {p1, v0, v4, v4}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->i(LGb/p;Lcom/engine/Engines/Engine/Color/ColorINT;FF)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+
+    move-result p1
+
+    div-float v0, v5, v7
+
+    sub-float/2addr p1, v0
+
+    float-to-int p1, p1
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+
+    move-result v1
+
+    sub-float/2addr v1, v0
+
+    float-to-int v0, v1
+
+    invoke-static {p1, v0}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->B(II)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->j()LGb/p;
+
+    move-result-object p1
+
+    invoke-static {}, Lfa/a;->h()Lla/q;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lla/q;->h()LGb/g;
+
+    move-result-object v0
+
+    invoke-virtual {p0, p1, v0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->or(LGb/p;LGb/p;)LGb/p;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {p1, v0, v5, v5}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->i(LGb/p;Lcom/engine/Engines/Engine/Color/ColorINT;FF)V
+
+    iget-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->invertX:Z
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    const/high16 v1, -0x40800000    # -1.0f
+
+    if-eqz p1, :cond_3
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1, v1, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->w0(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    :cond_3
+    iget-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->invertY:Z
+
+    if-nez p1, :cond_4
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1, v0, v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->w0(FF)Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    :cond_4
+    invoke-direct {p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->getAxisEventListener()Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->R:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAxisEventListener;->setValue(Lcom/engine/Engines/Engine/Vector/Vector2;)V
+
+    return-void
+.end method
+
+.method public preUpdate(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
+    .locals 4
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "gameObject",
+            "isEditor"
+        }
+    .end annotation
+
+    invoke-super {p0, p1, p2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->preUpdate(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getRequestUIDirtyRunnable()Ljava/lang/Runnable;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->e(Ljava/lang/Runnable;)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getRequestUIDirtyRunnable()Ljava/lang/Runnable;
+
+    move-result-object p2
+
+    invoke-virtual {p1, p2}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->e(Ljava/lang/Runnable;)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+
+    move-result p1
+
+    iget-object p2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->P:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {p2}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result p2
+
+    int-to-float p2, p2
+
+    invoke-static {}, Lb9/d;->b()F
+
+    move-result v0
+
+    const/high16 v1, 0x41700000    # 15.0f
+
+    mul-float/2addr v0, v1
+
+    iget v2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    mul-float/2addr v0, v2
+
+    invoke-static {p1, p2, v0}, LWc/b;->z(FFF)F
+
+    move-result p1
+
+    iget-object p2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p2}, Lcom/engine/Engines/Engine/Vector/Vector2;->k0()F
+
+    move-result p2
+
+    cmpl-float p2, p2, p1
+
+    const/4 v0, 0x1
+
+    if-eqz p2, :cond_0
+
+    move p2, v0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p2, 0x0
+
+    :goto_0
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {v2, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->X0(F)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+
+    move-result p1
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->P:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v2
+
+    int-to-float v2, v2
+
+    invoke-static {}, Lb9/d;->b()F
+
+    move-result v3
+
+    mul-float/2addr v3, v1
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    mul-float/2addr v3, v1
+
+    invoke-static {p1, v2, v3}, LWc/b;->z(FFF)F
+
+    move-result p1
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Vector/Vector2;->l0()F
+
+    move-result v1
+
+    cmpl-float v1, v1, p1
+
+    if-eqz v1, :cond_1
+
+    move p2, v0
+
+    :cond_1
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    invoke-virtual {v1, p1}, Lcom/engine/Engines/Engine/Vector/Vector2;->Y0(F)V
+
+    iget p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->T:I
+
+    const/4 v1, 0x3
+
+    if-ge p1, v1, :cond_2
+
+    add-int/2addr p1, v0
+
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->T:I
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->P:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->X0(F)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->Q:Lcom/engine/Engines/Engine/Vector/Vector2;
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->P:Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/Vector/Vector2;->Y0(F)V
+
+    :cond_2
+    if-eqz p2, :cond_3
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->markLayoutDirty()V
+
+    :cond_3
+    return-void
+.end method
+
+.method public reloadFilesPaths(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "dictionary"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->o(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->o(Lcom/engine/Core/Components/PackageBuilder/BuilderUtils/BuildDictionary;)V
+
+    return-void
+.end method
+
+.method public setBackgroundColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    .locals 2
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "backgroundColor"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    if-nez v0, :cond_0
+
+    if-eqz p1, :cond_1
+
+    :cond_0
+    if-eqz v0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    iget v1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setBackgroundTexture(LGb/p;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "texture"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->j()LGb/p;
+
+    move-result-object v0
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->backgroundImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->r(LGb/p;)V
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setHandleSizePercentage(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "handleSizePercentage"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handleSizePercentage:F
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setHandlerColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    .locals 2
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "handlerColor"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    if-nez v0, :cond_0
+
+    if-eqz p1, :cond_1
+
+    :cond_0
+    if-eqz v0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    iget v1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setHandlerTexture(LGb/p;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "texture"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->j()LGb/p;
+
+    move-result-object v0
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->handlerImgH:Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;
+
+    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/UIImageHandler;->r(LGb/p;)V
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setLerpSpeed(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "lerpSpeed"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->lerpSpeed:F
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setRuntime(LJAVARuntime/Component;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "run"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->U:LJAVARuntime/Component;
+
+    return-void
+.end method
+
+.method public shouldTintIcon()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public toJAVARuntime()LJAVARuntime/Component;
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->U:LJAVARuntime/Component;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, LJAVARuntime/UIJoystick;
+
+    invoke-direct {v0, p0}, LJAVARuntime/UIJoystick;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;)V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIJoystick;->U:LJAVARuntime/Component;
+
+    :cond_0
+    return-object v0
+.end method

@@ -1,0 +1,118 @@
+.class public Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR$q;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ltb/h;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            "this$0"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR$q;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(LMb/f;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "globalMatrix"
+        }
+    .end annotation
+
+    invoke-static {}, Lac/a;->d()V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR$q;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+    iget-object v1, v0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v1, v1, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    const/4 v2, 0x0
+
+    iget v3, v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->J:I
+
+    invoke-virtual {v1, v2, v3}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->K4([FI)I
+
+    move-result v1
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->J:I
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR$q;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+    invoke-static {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->access$100(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)Lbc/c;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR$q;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+    invoke-static {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->access$200(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)[F
+
+    move-result-object v0
+
+    invoke-virtual {p1, v0}, LMb/f;->B([F)[F
+
+    invoke-static {}, Lac/a;->i()Lcom/google/android/filament/TransformManager;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR$q;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+    invoke-static {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->access$100(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)Lbc/c;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lbc/c;->getId()I
+
+    move-result v0
+
+    invoke-virtual {p1, v0}, Lcom/google/android/filament/TransformManager;->h(I)I
+
+    move-result v0
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR$q;->a:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->access$200(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)[F
+
+    move-result-object v1
+
+    invoke-virtual {p1, v0, v1}, Lcom/google/android/filament/TransformManager;->u(I[F)V
+
+    :cond_0
+    return-void
+.end method

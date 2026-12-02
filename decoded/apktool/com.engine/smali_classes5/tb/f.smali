@@ -1,0 +1,39 @@
+.class public Ltb/f;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final a:Lcom/engine/Engines/Engine/Vector/Vector3;
+
+.field public final b:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+
+.field public final c:Lcom/engine/Engines/Engine/Vector/Vector3;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+
+    iput-object v0, p0, Ltb/f;->a:Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    new-instance v0, Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/Quaternion/Quaternion;-><init>()V
+
+    iput-object v0, p0, Ltb/f;->b:Lcom/engine/Engines/Engine/Quaternion/Quaternion;
+
+    new-instance v0, Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/Vector/Vector3;-><init>()V
+
+    iput-object v0, p0, Ltb/f;->c:Lcom/engine/Engines/Engine/Vector/Vector3;
+
+    return-void
+.end method

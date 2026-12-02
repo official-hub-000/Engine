@@ -1,0 +1,162 @@
+.class public Lp7/f$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/engine/Activities/Editor/Utils/D$e;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lp7/f;->s1(Landroid/view/View;LL4/a$e;Ljava/lang/String;Ljava/lang/String;Lp7/f$g;Lp7/f$h;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Ljava/lang/String;
+
+.field public final synthetic b:Ljava/lang/String;
+
+.field public final synthetic c:Lp7/f$g;
+
+.field public final synthetic d:Landroid/view/View;
+
+.field public final synthetic e:LL4/a$e;
+
+.field public final synthetic f:F
+
+.field public final synthetic g:F
+
+.field public final synthetic h:I
+
+.field public final synthetic i:Lp7/f$h;
+
+
+# direct methods
+.method public constructor <init>(Ljava/lang/String;Ljava/lang/String;Lp7/f$g;Landroid/view/View;LL4/a$e;FFILp7/f$h;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            "val$tittle",
+            "val$defaultText",
+            "val$listener",
+            "val$anchor",
+            "val$anchorSide",
+            "val$w",
+            "val$h",
+            "val$totalW",
+            "val$showListener"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lp7/f$a;->a:Ljava/lang/String;
+
+    iput-object p2, p0, Lp7/f$a;->b:Ljava/lang/String;
+
+    iput-object p3, p0, Lp7/f$a;->c:Lp7/f$g;
+
+    iput-object p4, p0, Lp7/f$a;->d:Landroid/view/View;
+
+    iput-object p5, p0, Lp7/f$a;->e:LL4/a$e;
+
+    iput p6, p0, Lp7/f$a;->f:F
+
+    iput p7, p0, Lp7/f$a;->g:F
+
+    iput p8, p0, Lp7/f$a;->h:I
+
+    iput-object p9, p0, Lp7/f$a;->i:Lp7/f$h;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/engine/Activities/Editor/Utils/D;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "blockPanel"
+        }
+    .end annotation
+
+    new-instance v0, Lp7/f;
+
+    iget-object v1, p0, Lp7/f$a;->a:Ljava/lang/String;
+
+    iget-object v2, p0, Lp7/f$a;->b:Ljava/lang/String;
+
+    iget-object v3, p0, Lp7/f$a;->c:Lp7/f$g;
+
+    invoke-direct {v0, v1, v2, v3}, Lp7/f;-><init>(Ljava/lang/String;Ljava/lang/String;Lp7/f$g;)V
+
+    invoke-static {v0, p1}, Lp7/f;->m1(Lp7/f;Lcom/engine/Activities/Editor/Utils/D;)Lcom/engine/Activities/Editor/Utils/D;
+
+    iget-object p1, p0, Lp7/f$a;->d:Landroid/view/View;
+
+    iget-object v1, p0, Lp7/f$a;->e:LL4/a$e;
+
+    iget v2, p0, Lp7/f$a;->f:F
+
+    iget v3, p0, Lp7/f$a;->g:F
+
+    invoke-static {p1, v0, v1, v2, v3}, LL4/a;->g(Landroid/view/View;Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;LL4/a$e;FF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+
+    move-result-object p1
+
+    invoke-static {v0, p1}, Lp7/f;->n1(Lp7/f;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+
+    invoke-virtual {p1}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {p1, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->D1(Z)V
+
+    const/4 v1, 0x1
+
+    invoke-virtual {p1, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->C1(Z)V
+
+    iget v1, p0, Lp7/f$a;->h:I
+
+    const/16 v2, 0x8c
+
+    sget-object v3, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;->Fixed:Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;
+
+    invoke-virtual {p1, v1, v2, v3}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->G1(IILcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea$i;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+
+    iget-object v1, p0, Lp7/f$a;->i:Lp7/f$h;
+
+    if-eqz v1, :cond_0
+
+    invoke-interface {v1, v0, p1}, Lp7/f$h;->a(Lp7/f;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)V
+
+    :cond_0
+    return-void
+.end method

@@ -1,0 +1,100 @@
+.class public Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x9
+    name = "B"
+.end annotation
+
+
+# instance fields
+.field public a:Lcom/engine/Engines/Input/Key;
+
+.field public b:LJAVARuntime/Component;
+
+.field public c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+.field public final d:LF8/d;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    .line 1
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 2
+    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B$a;
+
+    invoke-direct {v0, p0}, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B$a;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;)V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;->d:LF8/d;
+
+    return-void
+.end method
+
+.method public synthetic constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$k;)V
+    .locals 0
+
+    .line 3
+    invoke-direct {p0}, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic a(Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;)LJAVARuntime/Component;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;->b:LJAVARuntime/Component;
+
+    return-object p0
+.end method
+
+.method public static synthetic b(Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;)Lcom/engine/Engines/Input/Key;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;->a:Lcom/engine/Engines/Input/Key;
+
+    return-object p0
+.end method
+
+
+# virtual methods
+.method public c(Lcom/engine/Engines/Input/Key;LJAVARuntime/Component;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0,
+            0x0
+        }
+        names = {
+            "collision",
+            "runtimeComponent",
+            "gameObject"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;->a:Lcom/engine/Engines/Input/Key;
+
+    iput-object p2, p0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;->b:LJAVARuntime/Component;
+
+    iput-object p3, p0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;->c:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    if-eqz p2, :cond_0
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/JavaComponent/JavaComponent$B;->d:LF8/d;
+
+    invoke-static {p3, p1}, Lt8/m;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;LF8/d;)Z
+
+    :cond_0
+    return-void
+.end method

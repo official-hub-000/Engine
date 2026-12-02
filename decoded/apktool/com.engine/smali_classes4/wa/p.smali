@@ -1,0 +1,43 @@
+.class public interface abstract Lwa/p;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# virtual methods
+.method public abstract a()Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+.end method
+
+.method public abstract b()Ljava/lang/Class;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()",
+            "Ljava/lang/Class<",
+            "+",
+            "Lcom/engine/Engines/Engine/NoCode/NoCodeNode;",
+            ">;"
+        }
+    .end annotation
+.end method
+
+.method public abstract c()Ljava/lang/String;
+.end method
+
+.method public abstract d(Lcom/google/gson/JsonObject;)Lcom/engine/Engines/Engine/NoCode/NoCodeNode;
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "json"
+        }
+    .end annotation
+.end method
+
+.method public abstract e()Ljava/lang/String;
+.end method
+
+.method public abstract f()Ljava/lang/String;
+.end method
+
+.method public abstract g()Z
+.end method

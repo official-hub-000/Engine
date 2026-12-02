@@ -1,0 +1,521 @@
+.class public Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
+.super Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/engine/Engines/Engine/ComponentsV2/Terrain/b;
+
+
+# static fields
+.field public static final K:Ljava/lang/String; = "StickToTerrain"
+
+.field public static final L:Ljava/lang/Class;
+
+
+# instance fields
+.field public D:F
+
+.field public E:F
+
+.field public volatile F:Z
+
+.field public G:F
+
+.field public H:F
+
+.field public final I:Ltb/h;
+
+.field public J:LJAVARuntime/Component;
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const-class v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
+
+    sput-object v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->L:Ljava/lang/Class;
+
+    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain$a;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain$a;-><init>()V
+
+    invoke-static {v0}, Lqb/a;->b(Lqb/b;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 1
+
+    const-string v0, "StickToTerrain"
+
+    invoke-direct {p0, v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;-><init>(Ljava/lang/String;)V
+
+    const/high16 v0, 0x7fc00000    # Float.NaN
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->D:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->E:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->G:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->H:F
+
+    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain$b;
+
+    invoke-direct {v0, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain$b;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->I:Ltb/h;
+
+    return-void
+.end method
+
+.method public static synthetic access$000(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->G:F
+
+    return p0
+.end method
+
+.method public static synthetic access$002(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;F)F
+    .locals 0
+
+    iput p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->G:F
+
+    return p1
+.end method
+
+.method public static synthetic access$100(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->H:F
+
+    return p0
+.end method
+
+.method public static synthetic access$102(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;F)F
+    .locals 0
+
+    iput p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->H:F
+
+    return p1
+.end method
+
+.method public static synthetic access$200(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->D:F
+
+    return p0
+.end method
+
+.method public static synthetic access$300(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->E:F
+
+    return p0
+.end method
+
+.method public static synthetic access$402(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;Z)Z
+    .locals 0
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->F:Z
+
+    return p1
+.end method
+
+
+# virtual methods
+.method public afterLevel(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "terrain"
+        }
+    .end annotation
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->F:Z
+
+    return-void
+.end method
+
+.method public allowLeveling(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "terrain"
+        }
+    .end annotation
+
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public clone()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    .locals 1
+
+    .line 2
+    new-instance v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;-><init>()V
+
+    return-object v0
+.end method
+
+.method public bridge synthetic clone()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/CloneNotSupportedException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->clone()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "context"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            ")",
+            "Ljava/util/List<",
+            "LW5/b;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance p1, Ljava/util/ArrayList;
+
+    invoke-direct {p1}, Ljava/util/ArrayList;-><init>()V
+
+    return-object p1
+.end method
+
+.method public getTitle()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "StickToTerrain"
+
+    return-object v0
+.end method
+
+.method public getWorldY(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;FFFFLcom/engine/Engines/Engine/ComponentsV2/Terrain/b$a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0,
+            0x0,
+            0x0,
+            0x0,
+            0x0
+        }
+        names = {
+            "terrain",
+            "worldX",
+            "worldZ",
+            "minY",
+            "maxY",
+            "output"
+        }
+    .end annotation
+
+    return-void
+.end method
+
+.method public lowTaskUpdate(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
+    .locals 8
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "gameObject",
+            "isEditor"
+        }
+    .end annotation
+
+    invoke-super {p0, p1, p2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->lowTaskUpdate(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
+
+    iget-boolean p2, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->F:Z
+
+    if-nez p2, :cond_0
+
+    return-void
+
+    :cond_0
+    if-nez p1, :cond_1
+
+    return-void
+
+    :cond_1
+    iget v3, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->G:F
+
+    iget v5, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->H:F
+
+    const/4 p2, 0x0
+
+    iput-boolean p2, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->F:Z
+
+    iput v3, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->D:F
+
+    iput v5, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->E:F
+
+    const-class v0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+
+    invoke-static {v0}, Li9/f;->h(Ljava/lang/Class;)Ljava/util/List;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_a
+
+    invoke-interface {v0}, Ljava/util/List;->isEmpty()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_2
+
+    goto :goto_3
+
+    :cond_2
+    const v1, -0x800001
+
+    move v4, v1
+
+    move v1, p2
+
+    :goto_0
+    const/4 v2, 0x1
+
+    :try_start_0
+    invoke-interface {v0}, Ljava/util/List;->size()I
+
+    move-result v6
+
+    if-ge p2, v6, :cond_8
+
+    invoke-interface {v0, p2}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v6
+
+    check-cast v6, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+
+    instance-of v7, v6, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+
+    if-nez v7, :cond_3
+
+    goto :goto_1
+
+    :cond_3
+    check-cast v6, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;
+
+    invoke-virtual {v6}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->isEnabled()Z
+
+    move-result v7
+
+    if-nez v7, :cond_4
+
+    goto :goto_1
+
+    :cond_4
+    invoke-virtual {v6, v3, v5}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->isInsideTerrain(FF)Z
+
+    move-result v7
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_1
+
+    if-nez v7, :cond_5
+
+    goto :goto_1
+
+    :cond_5
+    :try_start_1
+    invoke-virtual {v6, v3, v5}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Terrain;->getWorldY(FF)F
+
+    move-result v6
+    :try_end_1
+    .catch Ljava/lang/Exception; {:try_start_1 .. :try_end_1} :catch_0
+
+    if-eqz v1, :cond_6
+
+    cmpl-float v7, v6, v4
+
+    if-lez v7, :cond_7
+
+    :cond_6
+    move v1, v2
+
+    move v4, v6
+
+    :catch_0
+    :cond_7
+    :goto_1
+    add-int/lit8 p2, p2, 0x1
+
+    goto :goto_0
+
+    :catch_1
+    move-exception p1
+
+    goto :goto_2
+
+    :cond_8
+    if-eqz v1, :cond_9
+
+    new-instance p2, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain$c;
+
+    move-object v0, p2
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    invoke-direct/range {v0 .. v5}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain$c;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;FFF)V
+
+    invoke-static {p2}, Lb9/a;->H(Ljava/lang/Runnable;)V
+
+    :cond_9
+    return-void
+
+    :goto_2
+    invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
+
+    iput-boolean v2, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->F:Z
+
+    :cond_a
+    :goto_3
+    return-void
+.end method
+
+.method public onAttach()V
+    .locals 2
+
+    invoke-super {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->onAttach()V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->I:Ltb/h;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->G(Ltb/h;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->K0()F
+
+    move-result v0
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->G:F
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->M0()F
+
+    move-result v0
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->H:F
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->F:Z
+
+    return-void
+.end method
+
+.method public onDetach()V
+    .locals 2
+
+    invoke-super {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->onDetach()V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    if-eqz v0, :cond_0
+
+    iget-object v0, v0, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->transform:Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;
+
+    if-eqz v0, :cond_0
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->I:Ltb/h;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ObjectOriented/Transform/Transform;->X2(Ltb/h;)V
+
+    :cond_0
+    const/high16 v0, 0x7fc00000    # Float.NaN
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->G:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->H:F
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->F:Z
+
+    return-void
+.end method
+
+.method public setRuntime(LJAVARuntime/Component;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "run"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->J:LJAVARuntime/Component;
+
+    return-void
+.end method
+
+.method public toJAVARuntime()LJAVARuntime/Component;
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->J:LJAVARuntime/Component;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, LJAVARuntime/StickToTerrain;
+
+    invoke-direct {v0, p0}, LJAVARuntime/StickToTerrain;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;)V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/StickToTerrain;->J:LJAVARuntime/Component;
+
+    :cond_0
+    return-object v0
+.end method

@@ -1,0 +1,81 @@
+.class public LJ7/a;
+.super LI7/b;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "LI7/b<",
+        "LI7/a;",
+        ">;"
+    }
+.end annotation
+
+
+# static fields
+.field public static final l0:Ljava/lang/String; = "ExemplePanel"
+
+
+# instance fields
+.field public final k0:LK7/a;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 1
+
+    const-string v0, "Example panel"
+
+    invoke-direct {p0, v0}, LI7/b;-><init>(Ljava/lang/String;)V
+
+    new-instance v0, LK7/a;
+
+    invoke-direct {v0}, LK7/a;-><init>()V
+
+    iput-object v0, p0, LJ7/a;->k0:LK7/a;
+
+    invoke-super {p0, v0}, LI7/b;->z1(LI7/c;)V
+
+    return-void
+.end method
+
+.method public static B1()Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+    .locals 6
+
+    new-instance v0, LJ7/a;
+
+    invoke-direct {v0}, LJ7/a;-><init>()V
+
+    const/16 v1, 0x1c2
+
+    invoke-static {v1}, Ld8/c;->g(I)F
+
+    move-result v1
+
+    const/16 v2, 0x15e
+
+    invoke-static {v2}, Ld8/c;->f(I)F
+
+    move-result v2
+
+    const/high16 v3, 0x40000000    # 2.0f
+
+    div-float v4, v1, v3
+
+    const/high16 v5, 0x3f000000    # 0.5f
+
+    sub-float v4, v5, v4
+
+    div-float v3, v2, v3
+
+    sub-float/2addr v5, v3
+
+    invoke-static {v0, v4, v5, v1, v2}, LL4/a;->n(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FFFF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+
+    return-object v0
+.end method

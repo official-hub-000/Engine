@@ -1,0 +1,103 @@
+.class public Lt8/j$p$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/util/function/Predicate;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lt8/j$p;->run()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Ljava/lang/Object;",
+        "Ljava/util/function/Predicate<",
+        "Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lt8/j$p;
+
+
+# direct methods
+.method public constructor <init>(Lt8/j$p;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            "this$0"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lt8/j$p$a;->b:Lt8/j$p;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "javaMetaInfo"
+        }
+    .end annotation
+
+    iget-object p1, p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;->a:Ljava/lang/String;
+
+    const-string v0, "_PROJECT"
+
+    invoke-virtual {p1, v0}, Ljava/lang/String;->startsWith(Ljava/lang/String;)Z
+
+    move-result p1
+
+    if-nez p1, :cond_0
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_0
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public bridge synthetic test(Ljava/lang/Object;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1000
+        }
+        names = {
+            "javaMetaInfo"
+        }
+    .end annotation
+
+    check-cast p1, Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;
+
+    invoke-virtual {p0, p1}, Lt8/j$p$a;->a(Lcom/engine/Core/Components/JCompiler/JavaMetaInfo;)Z
+
+    move-result p1
+
+    return p1
+.end method

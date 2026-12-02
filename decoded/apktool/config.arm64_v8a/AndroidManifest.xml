@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:splitTypes="base__abi" package="com.itsmagic.enginestable" split="config.arm64_v8a">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:splitTypes="base__abi" package="com.engine" split="config.arm64_v8a">
     <application android:extractNativeLibs="false" android:hasCode="false">
         <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
     </application>

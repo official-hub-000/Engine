@@ -1,0 +1,208 @@
+.class public Leh/d;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# annotations
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static a(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+    .locals 4
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "vertex"
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_4
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+
+    move-result v0
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->H0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+
+    move-result v2
+
+    if-eq v0, v2, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    move v0, v1
+
+    :goto_1
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->P0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_3
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->P0()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+
+    move-result v2
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->p1()Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v3
+
+    invoke-virtual {v3}, Lcom/engine/Engines/Native/Base/NativeFloatBuffer;->i()I
+
+    move-result v3
+
+    if-eq v2, v3, :cond_2
+
+    goto :goto_2
+
+    :cond_2
+    move v1, v0
+
+    :cond_3
+    :goto_2
+    if-eqz v1, :cond_4
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+
+    :cond_4
+    return-void
+.end method
+
+.method public static b(Lfh/o;LQb/a;)Lcom/engine/Engines/Engine/Vertex/Vertex;
+    .locals 4
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "obj",
+            "importSettings"
+        }
+    .end annotation
+
+    if-eqz p0, :cond_3
+
+    invoke-static {p0}, Lfh/p;->G(Lfh/A;)[F
+
+    move-result-object v0
+
+    invoke-static {v0}, LDc/a;->m([F)Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v0
+
+    invoke-static {p0}, Lfh/p;->v(Lfh/A;)[F
+
+    move-result-object v1
+
+    invoke-static {v1}, LDc/a;->m([F)Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v1
+
+    const/4 v2, 0x2
+
+    invoke-static {p0, v2}, Lfh/p;->B(Lfh/A;I)[F
+
+    move-result-object v2
+
+    invoke-static {v2}, LDc/a;->m([F)Lcom/engine/Engines/Native/Base/NativeFloatBuffer;
+
+    move-result-object v2
+
+    invoke-static {p0}, Lfh/p;->r(Lfh/A;)[I
+
+    move-result-object p0
+
+    invoke-static {p0}, LDc/a;->q([I)Lcom/engine/Engines/Native/Base/NativeIntBuffer;
+
+    move-result-object p0
+
+    new-instance v3, Lcom/engine/Engines/Engine/Vertex/Vertex;
+
+    invoke-direct {v3}, Lcom/engine/Engines/Engine/Vertex/Vertex;-><init>()V
+
+    invoke-virtual {v3, v0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->w2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+
+    invoke-virtual {v3, v1}, Lcom/engine/Engines/Engine/Vertex/Vertex;->e2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+
+    invoke-virtual {v3, v2}, Lcom/engine/Engines/Engine/Vertex/Vertex;->s2(Lcom/engine/Engines/Native/Base/NativeFloatBuffer;)V
+
+    invoke-virtual {v3, p0}, Lcom/engine/Engines/Engine/Vertex/Vertex;->o2(Lcom/engine/Engines/Native/Base/NativeIntBuffer;)V
+
+    invoke-static {v3}, Leh/d;->a(Lcom/engine/Engines/Engine/Vertex/Vertex;)V
+
+    if-eqz p1, :cond_1
+
+    iget-boolean p0, p1, LQb/a;->a:Z
+
+    if-eqz p0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    if-eqz p1, :cond_2
+
+    iget-boolean p0, p1, LQb/a;->b:Z
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->m0()Lcom/engine/Engines/Engine/Vector/AABB;
+
+    goto :goto_1
+
+    :cond_1
+    :goto_0
+    invoke-virtual {v3}, Lcom/engine/Engines/Engine/Vertex/Vertex;->apply()V
+
+    :cond_2
+    :goto_1
+    return-object v3
+
+    :cond_3
+    const/4 p0, 0x0
+
+    return-object p0
+.end method

@@ -2,6 +2,11 @@
 build/
 *.class
 
+# Build tooling (downloaded at build time from GitHub-hosted releases)
+apktool.jar
+uber-apk-signer.jar
+*.keystore
+
 # IDE / editor
 .idea/
 .vscode/

@@ -1,0 +1,34 @@
+.class public final synthetic Lr9/b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/Runnable;
+
+
+# instance fields
+.field public final synthetic b:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lr9/b;->b:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final run()V
+    .locals 1
+
+    iget-object v0, p0, Lr9/b;->b:Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;
+
+    invoke-static {v0}, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;->u(Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/EmbeddedMatMR;)V
+
+    return-void
+.end method

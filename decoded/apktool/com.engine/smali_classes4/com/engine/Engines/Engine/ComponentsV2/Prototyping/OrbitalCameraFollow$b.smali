@@ -1,0 +1,76 @@
+.class public Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/OrbitalCameraFollow$b;
+.super Li9/c;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/OrbitalCameraFollow;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/OrbitalCameraFollow;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/OrbitalCameraFollow;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            "this$0"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/OrbitalCameraFollow$b;->a:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/OrbitalCameraFollow;
+
+    invoke-direct {p0}, Li9/c;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/OrbitalCameraFollow$b;->a:Lcom/engine/Engines/Engine/ComponentsV2/Prototyping/OrbitalCameraFollow;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->reloadInspector()V
+
+    return-void
+.end method
+
+.method public b()V
+    .locals 0
+
+    invoke-super {p0}, Li9/c;->b()V
+
+    return-void
+.end method
+
+.method public c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "gameObject"
+        }
+    .end annotation
+
+    invoke-super {p0, p1}, Li9/c;->c(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result p1
+
+    return p1
+.end method

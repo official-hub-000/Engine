@@ -1,0 +1,87 @@
+.class public LRc/l$a$a$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Led/e$l;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = LRc/l$a$a;->run()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:LRc/l$a$a;
+
+
+# direct methods
+.method public constructor <init>(LRc/l$a$a;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            "this$1"
+        }
+    .end annotation
+
+    iput-object p1, p0, LRc/l$a$a$a;->a:LRc/l$a$a;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Landroid/graphics/drawable/Drawable;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "drawable"
+        }
+    .end annotation
+
+    iget-object v0, p0, LRc/l$a$a$a;->a:LRc/l$a$a;
+
+    iget-object v0, v0, LRc/l$a$a;->d:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig;->j()Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+
+    move-result-object v0
+
+    sget-object v1, Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;->Nearest:Lcom/engine/Engines/Engine/Texture/Utils/TextureConfig$a;
+
+    if-eq v0, v1, :cond_0
+
+    const/4 v0, 0x1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    invoke-virtual {p1, v0}, Landroid/graphics/drawable/Drawable;->setFilterBitmap(Z)V
+
+    iget-object v0, p0, LRc/l$a$a$a;->a:LRc/l$a$a;
+
+    iget-object v0, v0, LRc/l$a$a;->e:LRc/l$a;
+
+    iget-object v0, v0, LRc/l$a;->d:Landroid/widget/ImageView;
+
+    invoke-virtual {v0, p1}, Landroid/widget/ImageView;->setImageDrawable(Landroid/graphics/drawable/Drawable;)V
+
+    return-void
+.end method

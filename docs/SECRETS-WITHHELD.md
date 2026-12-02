@@ -6,7 +6,7 @@ APK/XAPK and even though this repository is private. Secrets must never be
 copied into commits, logs, or notes. They remain extractable from the original
 artifact at any time.
 
-Withheld files (original location `com.itsmagic.enginestable/assets/Editor/Builder/`):
+Withheld files (original location `com.engine/assets/Editor/Builder/`):
 
 | File | What it is | Why withheld |
 |------|-----------|--------------|
@@ -21,11 +21,11 @@ No password or key bytes are reproduced in this repo.
 Re-extract locally if you legitimately need them for rebuilding/signing:
 
 ```sh
-unzip -o original.xapk com.itsmagic.enginestable.apk
-unzip -o com.itsmagic.enginestable.apk 'assets/Editor/Builder/*'
+unzip -o original.xapk com.engine.apk
+unzip -o com.engine.apk 'assets/Editor/Builder/*'
 # read the password from assets/Editor/Builder/pass.txt (never commit it)
 ```
 
-Note: ITsMagic's builder ships this **shared** signing key inside every
+Note: Engine's builder ships this **shared** signing key inside every
 install. Apps it exports would all share one signature. For your own clone,
 generate a **new** keystore and sign with it; do not reuse the original key.

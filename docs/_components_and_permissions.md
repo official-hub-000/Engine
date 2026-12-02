@@ -14,7 +14,7 @@
 - `com.android.vending.BILLING`
 - `com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE`
 - `com.google.android.gms.permission.AD_ID`
-- `com.itsmagic.enginestable.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`
+- `com.engine.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION`
 
 ## uses-feature
 
@@ -27,13 +27,13 @@
 - `com.google.android.gms.auth.api.signin.internal.SignInHubActivity`
 - `com.google.android.gms.common.api.GoogleApiActivity`
 - `com.google.android.play.core.common.PlayCoreDialogWrapperActivity`
-- `com.itsmagic.engine.Activities.Editor.EditorActivity`
-- `com.itsmagic.engine.Activities.Editor.Receivers.ReturnModelReceiverActivity`
-- `com.itsmagic.engine.Activities.Editor.TextOutputActivity`
-- `com.itsmagic.engine.Activities.Editor.Utils.ImGuiExampleActivity`
-- `com.itsmagic.engine.Activities.Editor.Utils.LegalInformation`
-- `com.itsmagic.engine.Activities.InitScreen.InitActivity`
-- `com.itsmagic.engine.Activities.Share.ShareImportActivity`
+- `com.engine.Activities.Editor.EditorActivity`
+- `com.engine.Activities.Editor.Receivers.ReturnModelReceiverActivity`
+- `com.engine.Activities.Editor.TextOutputActivity`
+- `com.engine.Activities.Editor.Utils.ImGuiExampleActivity`
+- `com.engine.Activities.Editor.Utils.LegalInformation`
+- `com.engine.Activities.InitScreen.InitActivity`
+- `com.engine.Activities.Share.ShareImportActivity`
 - `com.karumi.dexter.DexterActivity`
 
 ## activity-alias (0)
@@ -54,12 +54,12 @@
 
 - `com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver`
 - `com.google.android.gms.measurement.AppMeasurementReceiver`
-- `com.itsmagic.engine.Utils.Network.NetworkChangeReceiver`
+- `com.engine.Utils.Network.NetworkChangeReceiver`
 
 ## provider (4)
 
 - `androidx.core.content.FileProvider`
 - `androidx.startup.InitializationProvider`
 - `com.google.firebase.provider.FirebaseInitProvider`
-- `com.itsmagic.engine.Activities.Editor.Extensions.ManagerDocumentsProvider`
+- `com.engine.Activities.Editor.Extensions.ManagerDocumentsProvider`
 

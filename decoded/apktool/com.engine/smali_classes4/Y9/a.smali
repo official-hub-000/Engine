@@ -1,0 +1,43 @@
+.class public LY9/a;
+.super Lta/b;
+.source "SourceFile"
+
+
+# instance fields
+.field public a:Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lta/b;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+    .locals 1
+
+    iget-object v0, p0, LY9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+
+    return-object v0
+.end method
+
+.method public b(Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "windEffect"
+        }
+    .end annotation
+
+    iput-object p1, p0, LY9/a;->a:Lcom/engine/Engines/Engine/ComponentsV2/Wind/WindEffect;
+
+    return-void
+.end method

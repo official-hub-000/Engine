@@ -1,0 +1,299 @@
+.class public final LS9/a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# static fields
+.field public static final a:LVc/d;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LVc/d<",
+            "Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, LS9/a$a;
+
+    invoke-direct {v0}, LS9/a$a;-><init>()V
+
+    invoke-static {v0}, Lcom/engine/Core/Components/ProjectController/a;->g(LO8/b;)V
+
+    new-instance v0, LVc/d;
+
+    invoke-direct {v0}, LVc/d;-><init>()V
+
+    sput-object v0, LS9/a;->a:LVc/d;
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static synthetic a()LVc/d;
+    .locals 1
+
+    sget-object v0, LS9/a;->a:LVc/d;
+
+    return-object v0
+.end method
+
+.method public static b(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "chunk"
+        }
+    .end annotation
+
+    invoke-static {}, Lb9/a;->F()V
+
+    if-eqz p0, :cond_0
+
+    sget-object v0, LS9/a;->a:LVc/d;
+
+    invoke-virtual {v0, p0}, LVc/d;->add(Ljava/lang/Object;)Z
+
+    return-void
+
+    :cond_0
+    new-instance p0, Ljava/lang/NullPointerException;
+
+    const-string v0, "chunk can\'t be null"
+
+    invoke-direct {p0, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method
+
+.method public static c(I)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "x"
+        }
+    .end annotation
+
+    sget-object v0, LS9/a;->a:LVc/d;
+
+    invoke-virtual {v0, p0}, LVc/d;->get(I)Ljava/lang/Object;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+
+    return-object p0
+.end method
+
+.method public static d()I
+    .locals 1
+
+    sget-object v0, LS9/a;->a:LVc/d;
+
+    invoke-virtual {v0}, LVc/d;->size()I
+
+    move-result v0
+
+    return v0
+.end method
+
+.method public static e(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "chunk"
+        }
+    .end annotation
+
+    sget-object v0, LS9/a;->a:LVc/d;
+
+    invoke-virtual {v0, p0}, LVc/d;->contains(Ljava/lang/Object;)Z
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static f(III)I
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0,
+            0x0
+        }
+        names = {
+            "x",
+            "y",
+            "z"
+        }
+    .end annotation
+
+    invoke-static {p0, p1, p2}, LS9/a;->h(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0, p0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->getBlock(III)I
+
+    move-result p0
+
+    return p0
+
+    :cond_0
+    const/4 p0, -0x1
+
+    return p0
+.end method
+
+.method public static g(LJAVARuntime/Vector3;)I
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "pos"
+        }
+    .end annotation
+
+    invoke-virtual {p0}, LJAVARuntime/Vector3;->getX()F
+
+    move-result v0
+
+    float-to-int v0, v0
+
+    invoke-virtual {p0}, LJAVARuntime/Vector3;->getY()F
+
+    move-result v1
+
+    float-to-int v1, v1
+
+    invoke-virtual {p0}, LJAVARuntime/Vector3;->getZ()F
+
+    move-result p0
+
+    float-to-int p0, p0
+
+    invoke-static {v0, v1, p0}, LS9/a;->f(III)I
+
+    move-result p0
+
+    return p0
+.end method
+
+.method public static h(III)Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+    .locals 4
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0,
+            0x0
+        }
+        names = {
+            "x",
+            "y",
+            "z"
+        }
+    .end annotation
+
+    sget-object v0, LS9/a;->a:LVc/d;
+
+    invoke-virtual {v0}, LVc/d;->size()I
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    :goto_0
+    if-ge v1, v0, :cond_1
+
+    sget-object v2, LS9/a;->a:LVc/d;
+
+    invoke-virtual {v2, v1}, LVc/d;->get(I)Ljava/lang/Object;
+
+    move-result-object v2
+
+    check-cast v2, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;
+
+    if-eqz v2, :cond_0
+
+    iget-object v3, v2, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-static {v3}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    invoke-virtual {v2, p0, p1, p2}, Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;->containsBlock(III)Z
+
+    move-result v3
+
+    if-eqz v3, :cond_0
+
+    return-object v2
+
+    :cond_0
+    add-int/lit8 v1, v1, 0x1
+
+    goto :goto_0
+
+    :cond_1
+    const/4 p0, 0x0
+
+    return-object p0
+.end method
+
+.method public static i(Lcom/engine/Engines/Engine/ComponentsV2/VoxelSystem/ChunkSystem/VoxelChunk;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "chunk"
+        }
+    .end annotation
+
+    invoke-static {}, Lb9/a;->F()V
+
+    if-eqz p0, :cond_0
+
+    sget-object v0, LS9/a;->a:LVc/d;
+
+    invoke-virtual {v0, p0}, LVc/d;->remove(Ljava/lang/Object;)Z
+
+    return-void
+
+    :cond_0
+    new-instance p0, Ljava/lang/NullPointerException;
+
+    const-string v0, "chunk can\'t be null"
+
+    invoke-direct {p0, v0}, Ljava/lang/NullPointerException;-><init>(Ljava/lang/String;)V
+
+    throw p0
+.end method

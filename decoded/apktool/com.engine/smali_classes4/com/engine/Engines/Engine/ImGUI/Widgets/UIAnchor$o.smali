@@ -1,0 +1,139 @@
+.class public Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lja/h;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;->createAnchorObjectEntry(Landroid/content/Context;Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;Ljava/lang/String;Lja/e;)LW5/b;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lja/e;
+
+.field public final synthetic b:Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;
+
+.field public final synthetic c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;Lja/e;Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            "this$0",
+            "val$injectionEntryListener",
+            "val$UIAnchorObject"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+
+    iput-object p2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->a:Lja/e;
+
+    iput-object p3, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->b:Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->a:Lja/e;
+
+    invoke-interface {v0}, Lja/e;->a()V
+
+    return-void
+.end method
+
+.method public b(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "object"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->b:Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;
+
+    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;->h(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->markLayoutDirty()V
+
+    return-void
+.end method
+
+.method public c()Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->b:Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;->o()Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public d(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "value"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->b:Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;
+
+    invoke-virtual {v0, p1}, Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;->q(Lcom/engine/Engines/Engine/ImGUI/Enums/VerticalConstraintTarget;)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->c:Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor;
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->markLayoutDirty()V
+
+    return-void
+.end method
+
+.method public e()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIAnchor$o;->b:Lcom/engine/Engines/Engine/ImGUI/Utils/VerticalUIAnchorObject;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ComponentUtils/ObjectReference;->e()Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    move-result-object v0
+
+    return-object v0
+.end method

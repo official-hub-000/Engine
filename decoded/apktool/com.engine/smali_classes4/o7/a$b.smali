@@ -1,0 +1,145 @@
+.class public Lo7/a$b;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/engine/Activities/Editor/Utils/D$e;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lo7/a;->A1(IILjava/util/List;Landroid/content/Context;Lo7/b;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Ljava/util/List;
+
+.field public final synthetic b:Lo7/b;
+
+.field public final synthetic c:F
+
+.field public final synthetic d:F
+
+.field public final synthetic e:Landroid/content/Context;
+
+
+# direct methods
+.method public constructor <init>(Ljava/util/List;Lo7/b;FFLandroid/content/Context;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            "val$items",
+            "val$listener",
+            "val$x",
+            "val$y",
+            "val$context"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lo7/a$b;->a:Ljava/util/List;
+
+    iput-object p2, p0, Lo7/a$b;->b:Lo7/b;
+
+    iput p3, p0, Lo7/a$b;->c:F
+
+    iput p4, p0, Lo7/a$b;->d:F
+
+    iput-object p5, p0, Lo7/a$b;->e:Landroid/content/Context;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a(Lcom/engine/Activities/Editor/Utils/D;)V
+    .locals 7
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "blockPanel"
+        }
+    .end annotation
+
+    new-instance v6, Lo7/a;
+
+    iget-object v1, p0, Lo7/a$b;->a:Ljava/util/List;
+
+    iget-object v2, p0, Lo7/a$b;->b:Lo7/b;
+
+    sget-object v3, LL4/a$e;->Right:LL4/a$e;
+
+    const/4 v5, 0x0
+
+    move-object v0, v6
+
+    move-object v4, p1
+
+    invoke-direct/range {v0 .. v5}, Lo7/a;-><init>(Ljava/util/List;Lo7/b;LL4/a$e;Lcom/engine/Activities/Editor/Utils/D;Lo7/a$a;)V
+
+    iget v0, p0, Lo7/a$b;->c:F
+
+    iget v1, p0, Lo7/a$b;->d:F
+
+    iget-object v2, p0, Lo7/a$b;->a:Ljava/util/List;
+
+    invoke-static {v2}, Lo7/a;->m1(Ljava/util/List;)F
+
+    move-result v2
+
+    iget-object v3, p0, Lo7/a$b;->a:Ljava/util/List;
+
+    iget-object v4, p0, Lo7/a$b;->e:Landroid/content/Context;
+
+    invoke-static {v3, v4}, Lo7/a;->n1(Ljava/util/List;Landroid/content/Context;)F
+
+    move-result v3
+
+    invoke-static {v6, v0, v1, v2, v3}, LL4/a;->n(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;FFFF)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+
+    move-result-object v0
+
+    invoke-static {v6, v0}, Lo7/a;->o1(Lo7/a;Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;)Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;
+
+    invoke-virtual {v0}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->S()Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;
+
+    const/4 v1, 0x0
+
+    invoke-virtual {v0, v1}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->L1(Z)V
+
+    const/4 v2, 0x1
+
+    invoke-virtual {v0, v1, v1, v2, v1}, Lcom/engine/Activities/Editor/Interface/Areas/PanelArea;->L0(ZZZZ)V
+
+    invoke-virtual {v0, v2}, Lcom/engine/Activities/Editor/Interface/FloatingPanel/FloatingPanelArea;->M1(Z)V
+
+    new-instance v0, Lo7/a$b$a;
+
+    invoke-direct {v0, p0, v6, p1}, Lo7/a$b$a;-><init>(Lo7/a$b;Lo7/a;Lcom/engine/Activities/Editor/Utils/D;)V
+
+    invoke-virtual {p1, v0}, Lcom/engine/Activities/Editor/Utils/D;->o1(Landroid/view/View$OnClickListener;)V
+
+    return-void
+.end method

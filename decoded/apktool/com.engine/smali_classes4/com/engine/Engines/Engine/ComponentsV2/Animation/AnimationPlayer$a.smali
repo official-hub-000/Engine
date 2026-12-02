@@ -1,0 +1,95 @@
+.class public Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LJAVARuntime/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->addTransition(Lcom/engine/Engines/Engine/Animation/d;FLcom/engine/Engines/Engine/Curve/Curve;)Lcom/engine/Engines/Engine/Animation/e;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Ljava/util/concurrent/atomic/AtomicReference;
+
+.field public final synthetic c:Lcom/engine/Engines/Engine/Animation/d;
+
+.field public final synthetic d:F
+
+.field public final synthetic e:Lcom/engine/Engines/Engine/Curve/Curve;
+
+.field public final synthetic f:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;Ljava/util/concurrent/atomic/AtomicReference;Lcom/engine/Engines/Engine/Animation/d;FLcom/engine/Engines/Engine/Curve/Curve;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010,
+            0x1010,
+            0x1010,
+            0x1010
+        }
+        names = {
+            "this$0",
+            "val$transitionRef",
+            "val$to",
+            "val$delay",
+            "val$curve"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->f:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+
+    iput-object p2, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->b:Ljava/util/concurrent/atomic/AtomicReference;
+
+    iput-object p3, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->c:Lcom/engine/Engines/Engine/Animation/d;
+
+    iput p4, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->d:F
+
+    iput-object p5, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->e:Lcom/engine/Engines/Engine/Curve/Curve;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 5
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->b:Ljava/util/concurrent/atomic/AtomicReference;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->f:Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->c:Lcom/engine/Engines/Engine/Animation/d;
+
+    iget v3, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->d:F
+
+    iget-object v4, p0, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer$a;->e:Lcom/engine/Engines/Engine/Curve/Curve;
+
+    invoke-static {v1, v2, v3, v4}, Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;->access$800(Lcom/engine/Engines/Engine/ComponentsV2/Animation/AnimationPlayer;Lcom/engine/Engines/Engine/Animation/d;FLcom/engine/Engines/Engine/Curve/Curve;)Lcom/engine/Engines/Engine/Animation/e;
+
+    move-result-object v1
+
+    invoke-virtual {v0, v1}, Ljava/util/concurrent/atomic/AtomicReference;->set(Ljava/lang/Object;)V
+
+    return-void
+.end method

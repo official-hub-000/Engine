@@ -1,0 +1,3081 @@
+.class public Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+.super Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;
+.source "SourceFile"
+
+
+# static fields
+.field public static final U:Ljava/lang/String; = "UIShape"
+
+.field public static final V:Ljava/lang/Class;
+
+
+# instance fields
+.field public O:Z
+
+.field public final P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+.field public Q:Lka/g;
+
+.field public R:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+
+.field public final S:Lka/c;
+
+.field public T:LJAVARuntime/Component;
+
+.field private bottomLeftCorner:Lka/b;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private bottomRightCorner:Lka/b;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private color:Lcom/engine/Engines/Engine/Color/ColorINT;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private corner:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private gradientAngle:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private gradientMode:Lka/d;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private hole:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private innerGlowSize:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private innerGlowSmooth:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private innerShadowAngle:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private innerShadowSize:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private innerShadowSmooth:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private maskAngle:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private maskMode:Lka/e;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private maskValue:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private outerGlowSize:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private outerGlowSmooth:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private outerShadowAngle:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private outerShadowSize:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private outerShadowSmooth:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private quality:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private stroke:F
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+
+    .annotation runtime Lpb/f;
+    .end annotation
+.end field
+
+.field private topLeftCorner:Lka/b;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private topRightCorner:Lka/b;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const-class v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+
+    sput-object v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->V:Ljava/lang/Class;
+
+    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$f;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$f;-><init>()V
+
+    invoke-static {v0}, Lqb/a;->b(Lqb/b;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 4
+
+    const-string v0, "UIShape"
+
+    invoke-direct {p0, v0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;-><init>(Ljava/lang/String;)V
+
+    sget-object v0, Lka/d;->Solid:Lka/d;
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientMode:Lka/d;
+
+    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->color:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    new-instance v0, Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    const/16 v1, 0xde
+
+    invoke-direct {v0, v1, v1, v1}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    new-instance v0, Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    const/4 v0, 0x0
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientAngle:F
+
+    const/high16 v1, 0x41000000    # 8.0f
+
+    iput v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->corner:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->stroke:F
+
+    const v1, 0x3f4ccccd    # 0.8f
+
+    iput v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    sget-object v1, Lka/b;->Round:Lka/b;
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topLeftCorner:Lka/b;
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topRightCorner:Lka/b;
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomRightCorner:Lka/b;
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomLeftCorner:Lka/b;
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->hole:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSize:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSmooth:F
+
+    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    const/4 v2, 0x0
+
+    const/16 v3, 0xff
+
+    invoke-direct {v1, v2, v3, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSize:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSmooth:F
+
+    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-direct {v1, v2, v3, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSize:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSmooth:F
+
+    const v1, 0x3e0f5c29    # 0.14f
+
+    iput v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowAngle:F
+
+    new-instance v3, Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-direct {v3, v2, v2, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+
+    iput-object v3, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSize:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSmooth:F
+
+    iput v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowAngle:F
+
+    new-instance v1, Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-direct {v1, v2, v2, v2}, Lcom/engine/Engines/Engine/Color/ColorINT;-><init>(III)V
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    sget-object v1, Lka/e;->Linear:Lka/e;
+
+    iput-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskMode:Lka/e;
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskValue:F
+
+    iput v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskAngle:F
+
+    iput-boolean v2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$g;
+
+    invoke-direct {v0, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$g;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->S:Lka/c;
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Gradient/Gradient;->A()V
+
+    return-void
+.end method
+
+.method public static synthetic access$000(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->R:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$100(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    return p0
+.end method
+
+.method public static synthetic access$1000(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskValue:F
+
+    return p0
+.end method
+
+.method public static synthetic access$1100(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskAngle:F
+
+    return p0
+.end method
+
+.method public static synthetic access$1200(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lka/d;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientMode:Lka/d;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$1300(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->color:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$1400(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lcom/engine/Engines/Engine/Gradient/Gradient;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$1500(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientAngle:F
+
+    return p0
+.end method
+
+.method public static synthetic access$1600(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$1700(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->stroke:F
+
+    return p0
+.end method
+
+.method public static synthetic access$1800(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$1900(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSize:F
+
+    return p0
+.end method
+
+.method public static synthetic access$200(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+    .locals 0
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public static synthetic access$2000(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSmooth:F
+
+    return p0
+.end method
+
+.method public static synthetic access$2100(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$2200(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSize:F
+
+    return p0
+.end method
+
+.method public static synthetic access$2300(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSmooth:F
+
+    return p0
+.end method
+
+.method public static synthetic access$2400(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$2500(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSize:F
+
+    return p0
+.end method
+
+.method public static synthetic access$2600(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSmooth:F
+
+    return p0
+.end method
+
+.method public static synthetic access$2700(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowAngle:F
+
+    return p0
+.end method
+
+.method public static synthetic access$2800(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$2900(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSize:F
+
+    return p0
+.end method
+
+.method public static synthetic access$300(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->corner:F
+
+    return p0
+.end method
+
+.method public static synthetic access$3000(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSmooth:F
+
+    return p0
+.end method
+
+.method public static synthetic access$3100(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowAngle:F
+
+    return p0
+.end method
+
+.method public static synthetic access$400(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lka/b;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topLeftCorner:Lka/b;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$500(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lka/b;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topRightCorner:Lka/b;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$600(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lka/b;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomRightCorner:Lka/b;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$700(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lka/b;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomLeftCorner:Lka/b;
+
+    return-object p0
+.end method
+
+.method public static synthetic access$800(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)F
+    .locals 0
+
+    iget p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->hole:F
+
+    return p0
+.end method
+
+.method public static synthetic access$900(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)Lka/e;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskMode:Lka/e;
+
+    return-object p0
+.end method
+
+.method private syncStyleRuntime()V
+    .locals 2
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientMode:Lka/d;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->M0(Lka/d;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->color:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->I0(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->i1(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->J0(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientAngle:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->L0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->corner:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->K0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->stroke:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->h1(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topLeftCorner:Lka/b;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->j1(Lka/b;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topRightCorner:Lka/b;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->k1(Lka/b;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomRightCorner:Lka/b;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->H0(Lka/b;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomLeftCorner:Lka/b;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->G0(Lka/b;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->hole:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->N0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSize:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->P0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSmooth:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Q0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->O0(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSize:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->a1(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSmooth:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->b1(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->Z0(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSize:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->T0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSmooth:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->U0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowAngle:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->R0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->S0(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSize:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->e1(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSmooth:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->f1(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowAngle:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->c1(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->d1(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskMode:Lka/e;
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->W0(Lka/e;)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskValue:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->X0(F)V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskAngle:F
+
+    invoke-virtual {v0, v1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->V0(F)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public calculateInternalSizeEnd(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "controller"
+        }
+    .end annotation
+
+    return-void
+.end method
+
+.method public calculateInternalSizeStart(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    .locals 8
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "controller"
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object p1
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalSize()Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalSize()Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    float-to-int v6, p1
+
+    float-to-int v7, v0
+
+    const/4 v2, 0x0
+
+    const/4 v3, 0x0
+
+    move-object v1, p0
+
+    move v4, v6
+
+    move v5, v7
+
+    invoke-virtual/range {v1 .. v7}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->setInternalWidgetRect(IIIIII)V
+
+    return-void
+.end method
+
+.method public clone()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+    .locals 2
+
+    .line 2
+    new-instance v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;
+
+    invoke-direct {v0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;-><init>()V
+
+    .line 3
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientMode:Lka/d;
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientMode:Lka/d;
+
+    .line 4
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->color:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->color:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    .line 5
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    .line 6
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/Gradient/Gradient;->t()Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    move-result-object v1
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v1, Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    invoke-direct {v1}, Lcom/engine/Engines/Engine/Gradient/Gradient;-><init>()V
+
+    :goto_0
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    .line 7
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientAngle:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientAngle:F
+
+    .line 8
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->corner:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->corner:F
+
+    .line 9
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->stroke:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->stroke:F
+
+    .line 10
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    .line 11
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topLeftCorner:Lka/b;
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topLeftCorner:Lka/b;
+
+    .line 12
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topRightCorner:Lka/b;
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topRightCorner:Lka/b;
+
+    .line 13
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomRightCorner:Lka/b;
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomRightCorner:Lka/b;
+
+    .line 14
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomLeftCorner:Lka/b;
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomLeftCorner:Lka/b;
+
+    .line 15
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->hole:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->hole:F
+
+    .line 16
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSize:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSize:F
+
+    .line 17
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSmooth:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSmooth:F
+
+    .line 18
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    .line 19
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSize:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSize:F
+
+    .line 20
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSmooth:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSmooth:F
+
+    .line 21
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    .line 22
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSize:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSize:F
+
+    .line 23
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSmooth:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSmooth:F
+
+    .line 24
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowAngle:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowAngle:F
+
+    .line 25
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    .line 26
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSize:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSize:F
+
+    .line 27
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSmooth:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSmooth:F
+
+    .line 28
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowAngle:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowAngle:F
+
+    .line 29
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    invoke-static {v1}, Lcom/engine/Engines/Engine/Color/ColorINT;->x(Lcom/engine/Engines/Engine/Color/ColorINT;)Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    move-result-object v1
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    .line 30
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskMode:Lka/e;
+
+    iput-object v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskMode:Lka/e;
+
+    .line 31
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskValue:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskValue:F
+
+    .line 32
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskAngle:F
+
+    iput v1, v0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskAngle:F
+
+    return-object v0
+.end method
+
+.method public bridge synthetic clone()Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/lang/CloneNotSupportedException;
+        }
+    .end annotation
+
+    .line 1
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->clone()Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public getBottomLeftCorner()Lka/b;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomLeftCorner:Lka/b;
+
+    return-object v0
+.end method
+
+.method public getBottomRightCorner()Lka/b;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomRightCorner:Lka/b;
+
+    return-object v0
+.end method
+
+.method public getColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->color:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object v0
+.end method
+
+.method public getColorGradient()Lcom/engine/Engines/Engine/Gradient/Gradient;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    return-object v0
+.end method
+
+.method public getCorner()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->corner:F
+
+    return v0
+.end method
+
+.method public getGradientAngle()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientAngle:F
+
+    return v0
+.end method
+
+.method public getGradientMode()Lka/d;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientMode:Lka/d;
+
+    return-object v0
+.end method
+
+.method public getHole()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->hole:F
+
+    return v0
+.end method
+
+.method public getIconResource()I
+    .locals 1
+
+    const v0, 0x7f070229
+
+    return v0
+.end method
+
+.method public getInnerGlowColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object v0
+.end method
+
+.method public getInnerGlowSize()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSize:F
+
+    return v0
+.end method
+
+.method public getInnerGlowSmooth()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSmooth:F
+
+    return v0
+.end method
+
+.method public getInnerShadowAngle()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowAngle:F
+
+    return v0
+.end method
+
+.method public getInnerShadowColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object v0
+.end method
+
+.method public getInnerShadowSize()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSize:F
+
+    return v0
+.end method
+
+.method public getInnerShadowSmooth()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSmooth:F
+
+    return v0
+.end method
+
+.method public getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+    .locals 5
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "context"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Landroid/content/Context;",
+            ")",
+            "Ljava/util/List<",
+            "LW5/b;",
+            ">;"
+        }
+    .end annotation
+
+    invoke-super {p0, p1}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiRenderableComponent;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+
+    move-result-object v0
+
+    if-nez v0, :cond_0
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    :cond_0
+    if-nez p1, :cond_1
+
+    return-object v0
+
+    :cond_1
+    new-instance v1, LW5/b;
+
+    new-instance v2, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$i;
+
+    invoke-direct {v2, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$i;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v3, "Corner"
+
+    sget-object v4, LW5/b$a;->SLFloat:LW5/b$a;
+
+    invoke-direct {v1, v2, v3, v4}, LW5/b;-><init>(LX5/h;Ljava/lang/String;LW5/b$a;)V
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    const-string v3, "corner"
+
+    sget-object v4, Lcom/engine/Engines/Engine/Animation/c;->FLOAT:Lcom/engine/Engines/Engine/Animation/c;
+
+    invoke-virtual {v1, v2, p0, v3, v4}, LW5/b;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$j;
+
+    invoke-direct {v1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$j;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v2, "Corners"
+
+    invoke-static {v2, v1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$k;
+
+    invoke-direct {v1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$k;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v2, "Hole"
+
+    invoke-static {v2, v1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$l;
+
+    invoke-direct {v1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$l;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v2, "Mask"
+
+    invoke-static {v2, v1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object v1
+
+    invoke-interface {v0, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$m;
+
+    invoke-direct {v1, p0, p1}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$m;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;Landroid/content/Context;)V
+
+    const-string p1, "Color"
+
+    invoke-static {p1, v1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$n;
+
+    invoke-direct {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$n;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v1, "Stroke"
+
+    invoke-static {v1, p1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$a;
+
+    invoke-direct {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$a;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v1, "Inner glow"
+
+    invoke-static {v1, p1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$b;
+
+    invoke-direct {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$b;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v1, "Outer glow"
+
+    invoke-static {v1, p1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$c;
+
+    invoke-direct {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$c;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v1, "Inner shadow"
+
+    invoke-static {v1, p1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$d;
+
+    invoke-direct {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$d;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v1, "Outer shadow"
+
+    invoke-static {v1, p1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance p1, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$e;
+
+    invoke-direct {p1, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$e;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    const-string v1, "Others"
+
+    invoke-static {v1, p1}, LZ5/c;->d(Ljava/lang/String;LZ5/c$n0;)LW5/b;
+
+    move-result-object p1
+
+    invoke-interface {v0, p1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-object v0
+.end method
+
+.method public getMaskAngle()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskAngle:F
+
+    return v0
+.end method
+
+.method public getMaskMode()Lka/e;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskMode:Lka/e;
+
+    return-object v0
+.end method
+
+.method public getMaskValue()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskValue:F
+
+    return v0
+.end method
+
+.method public getOuterGlowColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object v0
+.end method
+
+.method public getOuterGlowSize()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSize:F
+
+    return v0
+.end method
+
+.method public getOuterGlowSmooth()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSmooth:F
+
+    return v0
+.end method
+
+.method public getOuterShadowAngle()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowAngle:F
+
+    return v0
+.end method
+
+.method public getOuterShadowColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object v0
+.end method
+
+.method public getOuterShadowSize()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSize:F
+
+    return v0
+.end method
+
+.method public getOuterShadowSmooth()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSmooth:F
+
+    return v0
+.end method
+
+.method public getQuality()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    return v0
+.end method
+
+.method public getStroke()F
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->stroke:F
+
+    return v0
+.end method
+
+.method public getStrokeColor()Lcom/engine/Engines/Engine/Color/ColorINT;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    return-object v0
+.end method
+
+.method public getTitle()Ljava/lang/String;
+    .locals 1
+
+    const-string v0, "Shape"
+
+    return-object v0
+.end method
+
+.method public getTopLeftCorner()Lka/b;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topLeftCorner:Lka/b;
+
+    return-object v0
+.end method
+
+.method public getTopRightCorner()Lka/b;
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topRightCorner:Lka/b;
+
+    return-object v0
+.end method
+
+.method public iconPriority()I
+    .locals 1
+
+    const/4 v0, 0x2
+
+    return v0
+.end method
+
+.method public onDetach()V
+    .locals 1
+
+    invoke-super {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->onDetach()V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lka/g;->i()V
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    :cond_0
+    return-void
+.end method
+
+.method public onDrawFrame()V
+    .locals 1
+
+    invoke-super {p0}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->onDrawFrame()V
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Lka/g;->s()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public onGuiEnd(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "controller"
+        }
+    .end annotation
+
+    return-void
+.end method
+
+.method public onGuiStart(Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "controller"
+        }
+    .end annotation
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object p1
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalPosition()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->f()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalPosition()Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/Vec2I;->g()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    invoke-static {p1, v0}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->nativeSetCursorPos(FF)V
+
+    sget-object p1, LJb/b;->g:LGb/p;
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lka/g;->p()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    invoke-virtual {p1}, Lka/g;->n()LGb/p;
+
+    move-result-object p1
+
+    :cond_1
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalSize()Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->e()I
+
+    move-result v0
+
+    int-to-float v0, v0
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getGlobalSize()Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ImGUI/Vectors/UVec2I;->f()I
+
+    move-result v1
+
+    int-to-float v1, v1
+
+    invoke-static {p1, v0, v1}, Lcom/engine/Engines/Engine/ImGUI/ImGui;->f(LGb/p;FF)V
+
+    return-void
+.end method
+
+.method public preUpdate(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
+    .locals 4
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0,
+            0x0
+        }
+        names = {
+            "gameObject",
+            "isEditor"
+        }
+    .end annotation
+
+    invoke-super {p0, p1, p2}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->preUpdate(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Z)V
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIControllerComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+
+    move-result-object p1
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->R:Lcom/engine/Engines/Engine/ImGUI/Controller/UIController;
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object p1
+
+    if-nez p1, :cond_0
+
+    return-void
+
+    :cond_0
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->getUIRectComponent()Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ImGUI/Controller/UIRect;->getScreenRect()Lma/b;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lma/b;->c()I
+
+    move-result p2
+
+    int-to-float p2, p2
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    mul-float/2addr p2, v0
+
+    const/high16 v0, 0x3f800000    # 1.0f
+
+    invoke-static {v0, p2}, LWc/b;->M(FF)F
+
+    move-result p2
+
+    float-to-int p2, p2
+
+    invoke-virtual {p1}, Lma/b;->b()I
+
+    move-result p1
+
+    int-to-float p1, p1
+
+    iget v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    mul-float/2addr p1, v1
+
+    invoke-static {v0, p1}, LWc/b;->M(FF)F
+
+    move-result p1
+
+    float-to-int p1, p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    const/4 v1, 0x1
+
+    if-nez v0, :cond_1
+
+    new-instance v0, Lka/g;
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->S:Lka/c;
+
+    new-instance v3, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$h;
+
+    invoke-direct {v3, p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape$h;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    invoke-direct {v0, p2, p1, v2, v3}, Lka/g;-><init>(IILka/c;Ljava/lang/Runnable;)V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    iput-boolean v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    goto :goto_0
+
+    :cond_1
+    invoke-virtual {v0, p2, p1}, Lka/g;->y(II)Z
+
+    move-result p1
+
+    if-eqz p1, :cond_2
+
+    iput-boolean v1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    :cond_2
+    :goto_0
+    iget-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    if-eqz p1, :cond_3
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    invoke-virtual {p1}, Lka/g;->r()V
+
+    invoke-direct {p0}, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->syncStyleRuntime()V
+
+    const/4 p1, 0x0
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    :cond_3
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    iget-object p2, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->P:Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;
+
+    invoke-virtual {p1, p2}, Lka/g;->z(Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    const/4 p2, 0x0
+
+    invoke-virtual {p1, p2}, Lka/g;->w(LGb/p;)V
+
+    iget-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->Q:Lka/g;
+
+    invoke-virtual {p1}, Lka/g;->j()V
+
+    return-void
+.end method
+
+.method public requestDraw()V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    const/4 v0, 0x1
+
+    iput-boolean v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setBottomLeftCorner(Lka/b;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    invoke-static {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomLeftCorner:Lka/b;
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomLeftCorner:Lka/b;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setBottomRightCorner(Lka/b;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    invoke-static {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomRightCorner:Lka/b;
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->bottomRightCorner:Lka/b;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    .locals 2
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->color:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    if-nez v0, :cond_0
+
+    if-eqz p1, :cond_1
+
+    :cond_0
+    if-eqz v0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    iget v1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->color:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setColorGradient(Lcom/engine/Engines/Engine/Gradient/Gradient;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->colorGradient:Lcom/engine/Engines/Engine/Gradient/Gradient;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setCorner(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->corner:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->corner:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setGradientAngle(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientAngle:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientAngle:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setGradientMode(Lka/d;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientMode:Lka/d;
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->gradientMode:Lka/d;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setHole(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->hole:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->hole:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setInnerGlowColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    .locals 2
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    if-nez v0, :cond_0
+
+    if-eqz p1, :cond_1
+
+    :cond_0
+    if-eqz v0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    iget v1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setInnerGlowSize(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSize:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSize:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setInnerGlowSmooth(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSmooth:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerGlowSmooth:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setInnerShadowAngle(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowAngle:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowAngle:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setInnerShadowColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    .locals 2
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    if-nez v0, :cond_0
+
+    if-eqz p1, :cond_1
+
+    :cond_0
+    if-eqz v0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    iget v1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setInnerShadowSize(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSize:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSize:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setInnerShadowSmooth(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSmooth:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->innerShadowSmooth:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setMaskAngle(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskAngle:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskAngle:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setMaskMode(Lka/e;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskMode:Lka/e;
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskMode:Lka/e;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setMaskValue(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskValue:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->maskValue:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setOuterGlowColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    .locals 2
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    if-nez v0, :cond_0
+
+    if-eqz p1, :cond_1
+
+    :cond_0
+    if-eqz v0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    iget v1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setOuterGlowSize(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSize:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSize:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setOuterGlowSmooth(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSmooth:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerGlowSmooth:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setOuterShadowAngle(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowAngle:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowAngle:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setOuterShadowColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    .locals 2
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    if-nez v0, :cond_0
+
+    if-eqz p1, :cond_1
+
+    :cond_0
+    if-eqz v0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    iget v1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setOuterShadowSize(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSize:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSize:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setOuterShadowSmooth(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSmooth:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->outerShadowSmooth:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setQuality(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->quality:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setRuntime(LJAVARuntime/Component;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "run"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->T:LJAVARuntime/Component;
+
+    return-void
+.end method
+
+.method public setStroke(F)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->stroke:F
+
+    cmpl-float v0, v0, p1
+
+    if-nez v0, :cond_0
+
+    return-void
+
+    :cond_0
+    iput p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->stroke:F
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setStrokeColor(Lcom/engine/Engines/Engine/Color/ColorINT;)V
+    .locals 2
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    if-nez v0, :cond_0
+
+    if-eqz p1, :cond_1
+
+    :cond_0
+    if-eqz v0, :cond_2
+
+    if-eqz p1, :cond_2
+
+    iget v0, v0, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    iget v1, p1, Lcom/engine/Engines/Engine/Color/ColorINT;->intColor:I
+
+    if-ne v0, v1, :cond_2
+
+    :cond_1
+    return-void
+
+    :cond_2
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->strokeColor:Lcom/engine/Engines/Engine/Color/ColorINT;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setTopLeftCorner(Lka/b;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    invoke-static {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topLeftCorner:Lka/b;
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topLeftCorner:Lka/b;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public setTopRightCorner(Lka/b;)V
+    .locals 1
+    .annotation runtime LJ8/a;
+    .end annotation
+
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "v"
+        }
+    .end annotation
+
+    invoke-static {p1}, Lcom/engine/Engines/Engine/ImGUI/Styles/UIStyle;->B0(Lka/b;)Lka/b;
+
+    move-result-object p1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topRightCorner:Lka/b;
+
+    if-ne v0, p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->topRightCorner:Lka/b;
+
+    const/4 p1, 0x1
+
+    iput-boolean p1, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->O:Z
+
+    invoke-virtual {p0}, Lcom/engine/Engines/Engine/ImGUI/BaseComponents/ImGuiBaseComponent;->requestUIDirty()V
+
+    return-void
+.end method
+
+.method public shouldTintIcon()Z
+    .locals 1
+
+    const/4 v0, 0x1
+
+    return v0
+.end method
+
+.method public toJAVARuntime()LJAVARuntime/Component;
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->T:LJAVARuntime/Component;
+
+    if-nez v0, :cond_0
+
+    new-instance v0, LJAVARuntime/UIShape;
+
+    invoke-direct {v0, p0}, LJAVARuntime/UIShape;-><init>(Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;)V
+
+    iput-object v0, p0, Lcom/engine/Engines/Engine/ImGUI/Widgets/UIShape;->T:LJAVARuntime/Component;
+
+    :cond_0
+    return-object v0
+.end method

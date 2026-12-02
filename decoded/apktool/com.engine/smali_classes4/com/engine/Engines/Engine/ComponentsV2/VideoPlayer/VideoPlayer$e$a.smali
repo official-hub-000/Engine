@@ -1,0 +1,113 @@
+.class public Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LJAVARuntime/Runnable;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e;->set(Lcom/engine/Engines/Utils/Variable;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic b:Lcom/engine/Engines/Utils/Variable;
+
+.field public final synthetic c:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e;Lcom/engine/Engines/Utils/Variable;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010,
+            0x1010
+        }
+        names = {
+            "this$1",
+            "val$variable"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e$a;->c:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e;
+
+    iput-object p2, p0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e$a;->b:Lcom/engine/Engines/Utils/Variable;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public run()V
+    .locals 4
+
+    invoke-static {}, LL6/j;->G1()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    const-string v0, "VideoPlayer - set width"
+
+    invoke-static {v0}, LL6/j;->P1(Ljava/lang/String;)LL6/e;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    :try_start_0
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e$a;->c:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e;
+
+    iget-object v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e;->a:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+
+    iget-object v2, p0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e$a;->b:Lcom/engine/Engines/Utils/Variable;
+
+    iget v2, v2, Lcom/engine/Engines/Utils/Variable;->int_value:I
+
+    const/4 v3, 0x1
+
+    invoke-static {v3, v2}, Ljava/lang/Math;->max(II)I
+
+    move-result v2
+
+    invoke-static {v1, v2}, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;->access$402(Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;I)I
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e$a;->c:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e;
+
+    iget-object v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer$e;->a:Lcom/engine/Engines/Engine/ComponentsV2/VideoPlayer/VideoPlayer;
+
+    invoke-virtual {v1}, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->reloadInspector()V
+    :try_end_0
+    .catchall {:try_start_0 .. :try_end_0} :catchall_0
+
+    invoke-static {v0}, LL6/j;->M1(LL6/e;)V
+
+    return-void
+
+    :catchall_0
+    move-exception v1
+
+    invoke-static {v0}, LL6/j;->M1(LL6/e;)V
+
+    throw v1
+.end method

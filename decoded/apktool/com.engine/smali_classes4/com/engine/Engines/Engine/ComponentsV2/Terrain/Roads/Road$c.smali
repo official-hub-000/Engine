@@ -1,0 +1,157 @@
+.class public Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LZ5/c$n0;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;->getInspectorEntries(Landroid/content/Context;)Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x1
+    name = null
+.end annotation
+
+
+# instance fields
+.field public final synthetic a:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+
+
+# direct methods
+.method public constructor <init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x8010
+        }
+        names = {
+            "this$0"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c;->a:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public a()Z
+    .locals 1
+
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public b(Ljava/util/List;)Ljava/util/List;
+    .locals 7
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "entries"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "LW5/b;",
+            ">;)",
+            "Ljava/util/List<",
+            "LW5/b;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance v0, LW5/b;
+
+    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c$a;
+
+    invoke-direct {v1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c$a;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c;)V
+
+    sget-object v2, LW5/b$a;->SLFloat:LW5/b$a;
+
+    const-string v3, "Size"
+
+    const/4 v4, 0x0
+
+    invoke-direct {v0, v1, v3, v2, v4}, LW5/b;-><init>(LX5/h;Ljava/lang/String;LW5/b$a;Z)V
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c;->a:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+
+    iget-object v3, v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    sget-object v5, Lcom/engine/Engines/Engine/Animation/c;->FLOAT:Lcom/engine/Engines/Engine/Animation/c;
+
+    const-string v6, "roadBorder"
+
+    invoke-virtual {v0, v3, v1, v6, v5}, LW5/b;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, LW5/b;
+
+    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c$b;
+
+    invoke-direct {v1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c$b;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c;)V
+
+    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ROAD_BORDER_VERTICAL_OFFSET:LKc/b;
+
+    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-direct {v0, v1, v3, v2, v4}, LW5/b;-><init>(LX5/h;Ljava/lang/String;LW5/b$a;Z)V
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c;->a:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+
+    iget-object v3, v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    const-string v6, "roadBorderVerticalOffset"
+
+    invoke-virtual {v0, v3, v1, v6, v5}, LW5/b;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v0, LW5/b;
+
+    new-instance v1, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c$c;
+
+    invoke-direct {v1, p0}, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c$c;-><init>(Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c;)V
+
+    sget-object v3, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang$T;->ROAD_BORDER_UV:LKc/b;
+
+    invoke-static {v3}, Lcom/engine/Activities/Editor/Extensions/LanguageSystem/Lang;->l(LKc/b;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-direct {v0, v1, v3, v2, v4}, LW5/b;-><init>(LX5/h;Ljava/lang/String;LW5/b$a;Z)V
+
+    iget-object v1, p0, Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road$c;->a:Lcom/engine/Engines/Engine/ComponentsV2/Terrain/Roads/Road;
+
+    iget-object v2, v1, Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;->n:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    const-string v3, "roadBorderUV"
+
+    invoke-virtual {v0, v2, v1, v3, v5}, LW5/b;->d(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;Ljava/lang/String;Lcom/engine/Engines/Engine/Animation/c;)LW5/b;
+
+    move-result-object v0
+
+    invoke-interface {p1, v0}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    return-object p1
+.end method

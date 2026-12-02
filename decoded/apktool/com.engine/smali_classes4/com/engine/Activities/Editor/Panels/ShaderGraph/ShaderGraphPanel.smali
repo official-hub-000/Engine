@@ -1,0 +1,900 @@
+.class public Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
+.super Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+.source "SourceFile"
+
+
+# static fields
+.field public static final d0:Ljava/lang/String; = "ShaderGraphPanel"
+
+.field public static final e0:Ljava/lang/Class;
+
+.field public static final f0:LKc/b;
+
+.field public static final g0:LKc/b;
+
+
+# instance fields
+.field public W:Lcom/engine/Engines/Engine/Material/Material;
+
+.field public X:Le7/H;
+
+.field public Y:Lc8/e;
+
+.field public Z:Lc8/c;
+
+.field public a0:Lc8/c;
+
+.field public final b0:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lc8/g;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field public final c0:Ljava/util/List;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "Ljava/util/List<",
+            "Lc8/g;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field private graphFile:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+.field private materialFile:Ljava/lang/String;
+    .annotation runtime Lcom/google/gson/annotations/Expose;
+    .end annotation
+.end field
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const-class v0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
+
+    sput-object v0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->e0:Ljava/lang/Class;
+
+    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PANEL_TOPBAR:LKc/b;
+
+    sput-object v0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->f0:LKc/b;
+
+    sget-object v0, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->PRIMARY_DARK:LKc/b;
+
+    sput-object v0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->g0:LKc/b;
+
+    new-instance v0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$a;
+
+    invoke-direct {v0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$a;-><init>()V
+
+    invoke-static {v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->a(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel$k;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 3
+
+    const-string v0, "Graph editor"
+
+    const-string v1, "ShaderGraphPanel"
+
+    const/4 v2, 0x0
+
+    invoke-direct {p0, v2, v0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;-><init>(Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->b0:Ljava/util/List;
+
+    new-instance v0, Ljava/util/ArrayList;
+
+    invoke-direct {v0}, Ljava/util/ArrayList;-><init>()V
+
+    iput-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    return-void
+.end method
+
+.method public static synthetic m1(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)Le7/H;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    return-object p0
+.end method
+
+.method public static synthetic n1(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)Ljava/lang/String;
+    .locals 0
+
+    iget-object p0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->graphFile:Ljava/lang/String;
+
+    return-object p0
+.end method
+
+.method private o1(Ljava/util/List;)V
+    .locals 2
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "elements"
+        }
+    .end annotation
+
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/util/List<",
+            "Lc8/g;",
+            ">;)V"
+        }
+    .end annotation
+
+    if-eqz p1, :cond_2
+
+    invoke-interface {p1}, Ljava/util/List;->isEmpty()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_1
+
+    :cond_0
+    const/4 v0, 0x0
+
+    :goto_0
+    invoke-interface {p1}, Ljava/util/List;->size()I
+
+    move-result v1
+
+    if-ge v0, v1, :cond_2
+
+    invoke-interface {p1, v0}, Ljava/util/List;->get(I)Ljava/lang/Object;
+
+    move-result-object v1
+
+    check-cast v1, Lc8/g;
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1}, Lc8/g;->k()V
+
+    :cond_1
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    :goto_1
+    return-void
+.end method
+
+.method private r1(Landroid/widget/LinearLayout;)V
+    .locals 6
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "toolbar"
+        }
+    .end annotation
+
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->removeAllViews()V
+
+    new-instance v0, Lc8/h;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-direct {v0, p1, v1}, Lc8/h;-><init>(Landroid/widget/LinearLayout;Landroid/content/Context;)V
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->b0:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->clear()V
+
+    new-instance v1, Lc8/c;
+
+    new-instance v2, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$c;
+
+    invoke-direct {v2, p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$c;-><init>(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)V
+
+    sget-object v3, Lc8/c$b;->Left:Lc8/c$b;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v4
+
+    const v5, 0x7f070096
+
+    invoke-direct {v1, v5, v2, v3, v4}, Lc8/c;-><init>(ILc8/d;Lc8/c$b;Landroid/content/Context;)V
+
+    iput-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->a0:Lc8/c;
+
+    new-instance v1, Lc8/c;
+
+    new-instance v2, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$d;
+
+    invoke-direct {v2, p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$d;-><init>(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)V
+
+    sget-object v3, Lc8/c$b;->Right:Lc8/c$b;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    const v4, 0x7f0700d8
+
+    invoke-direct {v1, v4, v2, v3, p1}, Lc8/c;-><init>(ILc8/d;Lc8/c$b;Landroid/content/Context;)V
+
+    iput-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Z:Lc8/c;
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->b0:Ljava/util/List;
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->a0:Lc8/c;
+
+    invoke-interface {p1, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->b0:Ljava/util/List;
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Z:Lc8/c;
+
+    invoke-interface {p1, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->b0:Ljava/util/List;
+
+    invoke-virtual {v0, p1}, Lc8/h;->g(Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method private s1(Landroid/widget/LinearLayout;)V
+    .locals 8
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "toolbar"
+        }
+    .end annotation
+
+    invoke-virtual {p1}, Landroid/view/ViewGroup;->removeAllViews()V
+
+    new-instance v0, Lc8/h;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v1
+
+    invoke-direct {v0, p1, v1}, Lc8/h;-><init>(Landroid/widget/LinearLayout;Landroid/content/Context;)V
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    invoke-interface {v1}, Ljava/util/List;->clear()V
+
+    new-instance v1, Lc8/e;
+
+    new-instance v2, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$e;
+
+    invoke-direct {v2, p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$e;-><init>(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)V
+
+    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->M()Landroid/content/Context;
+
+    move-result-object v3
+
+    const v4, 0x7f07021e
+
+    const-string v5, ""
+
+    invoke-direct {v1, v4, v5, v2, v3}, Lc8/e;-><init>(ILjava/lang/String;Lc8/f;Landroid/content/Context;)V
+
+    sget-object v2, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->f0:LKc/b;
+
+    invoke-virtual {v1, v2}, Lc8/e;->T(LKc/b;)Lc8/e;
+
+    move-result-object v1
+
+    sget-object v2, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->g0:LKc/b;
+
+    invoke-virtual {v1, v2}, Lc8/e;->M(LKc/b;)Lc8/e;
+
+    move-result-object v1
+
+    sget-object v2, Lcom/engine/Activities/Editor/Extensions/ThemeSystem/Theme$T;->HIGH_ICON_TINT:LKc/b;
+
+    invoke-virtual {v1, v2}, Lc8/e;->a0(LKc/b;)Lc8/e;
+
+    move-result-object v1
+
+    iput-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Y:Lc8/e;
+
+    invoke-direct {p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->t1()V
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    iget-object v2, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Y:Lc8/e;
+
+    invoke-interface {v1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    new-instance v1, Lc8/c;
+
+    new-instance v2, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$f;
+
+    invoke-direct {v2, p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$f;-><init>(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)V
+
+    sget-object v3, Lc8/c$b;->Left:Lc8/c$b;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v4
+
+    const v5, 0x7f07020f
+
+    invoke-direct {v1, v5, v2, v3, v4}, Lc8/c;-><init>(ILc8/d;Lc8/c$b;Landroid/content/Context;)V
+
+    new-instance v2, Lc8/c;
+
+    new-instance v3, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$g;
+
+    invoke-direct {v3, p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$g;-><init>(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)V
+
+    sget-object v4, Lc8/c$b;->Middle:Lc8/c$b;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v5
+
+    const v6, 0x7f0701dc
+
+    invoke-direct {v2, v6, v3, v4, v5}, Lc8/c;-><init>(ILc8/d;Lc8/c$b;Landroid/content/Context;)V
+
+    new-instance v3, Lc8/c;
+
+    new-instance v5, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$h;
+
+    invoke-direct {v5, p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$h;-><init>(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)V
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v6
+
+    const v7, 0x7f07023c
+
+    invoke-direct {v3, v7, v5, v4, v6}, Lc8/c;-><init>(ILc8/d;Lc8/c$b;Landroid/content/Context;)V
+
+    new-instance v4, Lc8/c;
+
+    new-instance v5, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$i;
+
+    invoke-direct {v5, p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$i;-><init>(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)V
+
+    sget-object v6, Lc8/c$b;->Right:Lc8/c$b;
+
+    invoke-virtual {p1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object p1
+
+    const v7, 0x7f0700ab
+
+    invoke-direct {v4, v7, v5, v6, p1}, Lc8/c;-><init>(ILc8/d;Lc8/c$b;Landroid/content/Context;)V
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    invoke-interface {p1, v1}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    invoke-interface {p1, v2}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    invoke-interface {p1, v3}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    invoke-interface {p1, v4}, Ljava/util/List;->add(Ljava/lang/Object;)Z
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    invoke-virtual {v0, p1}, Lc8/h;->g(Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method private t1()V
+    .locals 3
+
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->graphFile:Ljava/lang/String;
+
+    const/4 v1, 0x1
+
+    if-eqz v0, :cond_0
+
+    iget-object v2, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Y:Lc8/e;
+
+    invoke-static {v0, v1}, Lcd/b;->w(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Lc8/e;->h0(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->W:Lcom/engine/Engines/Engine/Material/Material;
+
+    if-eqz v0, :cond_1
+
+    iget-object v2, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Y:Lc8/e;
+
+    invoke-virtual {v0}, Lcom/engine/Engines/Engine/Material/Material;->getFile()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0, v1}, Lcd/b;->w(Ljava/lang/String;Z)Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-virtual {v2, v0}, Lc8/e;->h0(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_1
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Y:Lc8/e;
+
+    const-string v1, "Select material"
+
+    invoke-virtual {v0, v1}, Lc8/e;->h0(Ljava/lang/String;)V
+
+    :goto_0
+    return-void
+.end method
+
+
+# virtual methods
+.method public A0()Landroid/view/View;
+    .locals 8
+
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->j:Landroid/view/LayoutInflater;
+
+    const v1, 0x7f0c0194
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Landroid/view/LayoutInflater;->inflate(ILandroid/view/ViewGroup;)Landroid/view/View;
+
+    move-result-object v0
+
+    const v1, 0x7f09043d
+
+    invoke-virtual {v0, v1}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v1
+
+    check-cast v1, Landroid/widget/FrameLayout;
+
+    const v2, 0x7f09043f
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v2
+
+    check-cast v2, Landroid/widget/LinearLayout;
+
+    const v3, 0x7f090440
+
+    invoke-virtual {v0, v3}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v3
+
+    check-cast v3, Landroid/widget/LinearLayout;
+
+    const v4, 0x7f09043c
+
+    invoke-virtual {v0, v4}, Landroid/view/View;->findViewById(I)Landroid/view/View;
+
+    move-result-object v4
+
+    check-cast v4, Landroid/widget/TextView;
+
+    const/16 v5, 0x8
+
+    invoke-virtual {v4, v5}, Landroid/view/View;->setVisibility(I)V
+
+    new-instance v5, Le7/H;
+
+    invoke-virtual {v1}, Landroid/view/View;->getContext()Landroid/content/Context;
+
+    move-result-object v6
+
+    invoke-direct {v5, v6}, Le7/H;-><init>(Landroid/content/Context;)V
+
+    iput-object v5, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    new-instance v6, Landroid/widget/FrameLayout$LayoutParams;
+
+    const/4 v7, -0x1
+
+    invoke-direct {v6, v7, v7}, Landroid/widget/FrameLayout$LayoutParams;-><init>(II)V
+
+    invoke-virtual {v1, v5, v6}, Landroid/view/ViewGroup;->addView(Landroid/view/View;Landroid/view/ViewGroup$LayoutParams;)V
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    invoke-virtual {v1, v4}, Le7/H;->setCompileStatusView(Landroid/widget/TextView;)V
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->graphFile:Ljava/lang/String;
+
+    if-eqz v1, :cond_0
+
+    iget-object v4, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    invoke-virtual {v4, v1}, Le7/H;->s(Ljava/lang/String;)V
+
+    const-string v1, "Graph Editor"
+
+    invoke-virtual {p0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    iget-object v4, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->W:Lcom/engine/Engines/Engine/Material/Material;
+
+    invoke-virtual {v1, v4}, Le7/H;->t(Lcom/engine/Engines/Engine/Material/Material;)V
+
+    const-string v1, "Material Graph"
+
+    invoke-virtual {p0, v1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
+
+    :goto_0
+    invoke-direct {p0, v2}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->r1(Landroid/widget/LinearLayout;)V
+
+    invoke-direct {p0, v3}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->s1(Landroid/widget/LinearLayout;)V
+
+    return-object v0
+.end method
+
+.method public E0()V
+    .locals 3
+
+    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->E0()V
+
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    if-eqz v0, :cond_1
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->graphFile:Ljava/lang/String;
+
+    const/4 v2, 0x0
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v0, v2}, Le7/H;->s(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {v0, v2}, Le7/H;->t(Lcom/engine/Engines/Engine/Material/Material;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public H0()V
+    .locals 1
+
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Le7/H;->k0()V
+
+    :cond_0
+    return-void
+.end method
+
+.method public K0()V
+    .locals 1
+
+    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->K0()V
+
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {v0}, Le7/H;->e0()V
+
+    :cond_0
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->b0:Ljava/util/List;
+
+    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->o1(Ljava/util/List;)V
+
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->c0:Ljava/util/List;
+
+    invoke-direct {p0, v0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->o1(Ljava/util/List;)V
+
+    return-void
+.end method
+
+.method public M0(LH4/f;)Z
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "panelIntent"
+        }
+    .end annotation
+
+    instance-of v0, p1, LH4/e;
+
+    if-eqz v0, :cond_1
+
+    check-cast p1, LH4/e;
+
+    iget-object v0, p1, LH4/e;->b:Ljava/lang/String;
+
+    if-eqz v0, :cond_0
+
+    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->p1(Ljava/lang/String;)V
+
+    goto :goto_0
+
+    :cond_0
+    iget-object p1, p1, LH4/e;->a:Lcom/engine/Engines/Engine/Material/Material;
+
+    invoke-virtual {p0, p1}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->q1(Lcom/engine/Engines/Engine/Material/Material;)V
+
+    :goto_0
+    invoke-virtual {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->Q0()V
+
+    const/4 p1, 0x1
+
+    return p1
+
+    :cond_1
+    const/4 p1, 0x0
+
+    return p1
+.end method
+
+.method public k()Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;
+    .locals 1
+
+    new-instance v0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;
+
+    invoke-direct {v0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;-><init>()V
+
+    return-object v0
+.end method
+
+.method public k1()V
+    .locals 2
+
+    invoke-super {p0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->k1()V
+
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0, p0}, Le7/H;->q0(Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;)V
+
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    invoke-virtual {v0}, Le7/H;->O()Z
+
+    move-result v0
+
+    xor-int/lit8 v0, v0, 0x1
+
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Z:Lc8/c;
+
+    if-eqz v1, :cond_0
+
+    if-eqz v1, :cond_0
+
+    invoke-virtual {v1, v0}, Lc8/g;->o(Z)V
+
+    :cond_0
+    iget-object v1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->a0:Lc8/c;
+
+    if-eqz v1, :cond_1
+
+    if-eqz v1, :cond_1
+
+    invoke-virtual {v1, v0}, Lc8/g;->o(Z)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public p1(Ljava/lang/String;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "graphFile"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->graphFile:Ljava/lang/String;
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->W:Lcom/engine/Engines/Engine/Material/Material;
+
+    iput-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->materialFile:Ljava/lang/String;
+
+    if-eqz p1, :cond_0
+
+    const-string v0, "Graph Editor"
+
+    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
+
+    :cond_0
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0, p1}, Le7/H;->s(Ljava/lang/String;)V
+
+    :cond_1
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Y:Lc8/e;
+
+    if-eqz p1, :cond_2
+
+    invoke-direct {p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->t1()V
+
+    :cond_2
+    return-void
+.end method
+
+.method public q1(Lcom/engine/Engines/Engine/Material/Material;)V
+    .locals 1
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "material"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->W:Lcom/engine/Engines/Engine/Material/Material;
+
+    const/4 v0, 0x0
+
+    iput-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->graphFile:Ljava/lang/String;
+
+    if-eqz p1, :cond_0
+
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/Material/Material;->getFile()Ljava/lang/String;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->materialFile:Ljava/lang/String;
+
+    const-string v0, "Material Graph"
+
+    invoke-virtual {p0, v0}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->c1(Ljava/lang/String;)V
+
+    :cond_0
+    iget-object v0, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->X:Le7/H;
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0, p1}, Le7/H;->t(Lcom/engine/Engines/Engine/Material/Material;)V
+
+    :cond_1
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->Y:Lc8/e;
+
+    if-eqz p1, :cond_2
+
+    invoke-direct {p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->t1()V
+
+    :cond_2
+    return-void
+.end method
+
+.method public z(LI4/b;)V
+    .locals 3
+    .annotation system Ldalvik/annotation/MethodParameters;
+        accessFlags = {
+            0x0
+        }
+        names = {
+            "engineUpdateData"
+        }
+    .end annotation
+
+    invoke-super {p0, p1}, Lcom/engine/Activities/Editor/Interface/Objects/EditorPanel;->z(LI4/b;)V
+
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->graphFile:Ljava/lang/String;
+
+    if-eqz p1, :cond_0
+
+    return-void
+
+    :cond_0
+    iget-object p1, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->W:Lcom/engine/Engines/Engine/Material/Material;
+
+    if-eqz p1, :cond_3
+
+    sget-object p1, Lm8/b;->i:Lq8/a;
+
+    iget-object p1, p1, Lq8/a;->a:Lq8/b;
+
+    iget-object p1, p1, Lq8/b;->a:Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;
+
+    invoke-static {p1}, Lrb/e;->J(Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;)Z
+
+    move-result v0
+
+    if-eqz v0, :cond_3
+
+    const/4 v0, 0x0
+
+    :goto_0
+    invoke-virtual {p1}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->X()I
+
+    move-result v1
+
+    if-ge v0, v1, :cond_2
+
+    invoke-virtual {p1, v0}, Lcom/engine/Engines/Engine/ObjectOriented/GameObject/GameObject;->V(I)Lcom/engine/Engines/Engine/ObjectOriented/Components/Component;
+
+    move-result-object v1
+
+    instance-of v2, v1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+
+    if-eqz v2, :cond_1
+
+    check-cast v1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;
+
+    iget-object v1, v1, Lcom/engine/Engines/Engine/ComponentsV2/ModelRenderer/ModelRenderer;->E:Lcom/engine/Engines/Engine/Material/Material;
+
+    if-eqz v1, :cond_1
+
+    iget-object v2, p0, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;->W:Lcom/engine/Engines/Engine/Material/Material;
+
+    if-ne v1, v2, :cond_1
+
+    goto :goto_1
+
+    :cond_1
+    add-int/lit8 v0, v0, 0x1
+
+    goto :goto_0
+
+    :cond_2
+    new-instance p1, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$b;
+
+    invoke-direct {p1, p0}, Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel$b;-><init>(Lcom/engine/Activities/Editor/Panels/ShaderGraph/ShaderGraphPanel;)V
+
+    invoke-static {p1}, Ld8/c;->h0(Ljava/lang/Runnable;)V
+
+    :cond_3
+    :goto_1
+    return-void
+.end method

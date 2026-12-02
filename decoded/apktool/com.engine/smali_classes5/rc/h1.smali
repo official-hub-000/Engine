@@ -1,0 +1,35 @@
+.class public Lrc/h1;
+.super Lrc/g1;
+.source "SourceFile"
+
+
+# static fields
+.field public static final g:Ljava/lang/String; = "Sin"
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lrc/h1$a;
+
+    invoke-direct {v0}, Lrc/h1$a;-><init>()V
+
+    invoke-static {v0}, Lcom/engine/Engines/Graphics/ShaderGraph/p;->a(Lcom/engine/Engines/Graphics/ShaderGraph/q;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 2
+
+    const-string v0, "sin"
+
+    const-string v1, "Sin"
+
+    invoke-direct {p0, v1, v0}, Lrc/g1;-><init>(Ljava/lang/String;Ljava/lang/String;)V
+
+    iput-object v1, p0, Lcom/engine/Engines/Graphics/ShaderGraph/ShaderGraphNode;->serializedNodeType:Ljava/lang/String;
+
+    return-void
+.end method
