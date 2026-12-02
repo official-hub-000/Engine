@@ -26,10 +26,13 @@ echo "== signing with uber-apk-signer =="
 # --ksAlias). The dash-case apksig-style options (--ks-pass, --key-pass,
 # --ks-key-alias) are UNKNOWN in v1.x: the CLI parser prints usage and exits 0
 # without signing anything. Also never combine --overwrite with --out (rejected).
-java -jar "$UBER" --apks "$IN" --out "$OUT" \
-  --ks "$KS" --ksAlias "$ALIAS" \
-  --ksPass "$PASS" --ksKeyPass "$PASS" \
-  --allowResign
+UBER_LOG="$ROOT/build/uber-sign.log"
+if ! java -jar "$UBER" --apks "$IN" --out "$OUT" \
+    --ks "$KS" --ksAlias "$ALIAS" \
+    --ksPass "$PASS" --ksKeyPass "$PASS" \
+    --allowResign --verbose 2>&1 | tee "$UBER_LOG"; then
+  echo "::error::uber-apk-signer exited non-zero; log tail:$(tail -c 3000 "$UBER_LOG" | tail -20 | sed ':a;N;$!ba;s/\n/%0A/g')"
+fi
 
 echo "##[warning] uber output listing: $(ls -1 "$OUT" 2>/dev/null | tr '\n' ' ')"
 
