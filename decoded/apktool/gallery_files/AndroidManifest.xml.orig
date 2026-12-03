@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:dist="http://schemas.android.com/apk/distribution" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" android:isFeatureSplit="true" package="com.itsmagic.enginestable" platformBuildVersionCode="36" platformBuildVersionName="16" split="gallery_files">
+    <dist:module dist:type="asset-pack">
+        <dist:fusing dist:include="true"/>
+        <dist:delivery>
+            <dist:install-time/>
+        </dist:delivery>
+    </dist:module>
+    <application android:hasCode="false"/>
+</manifest>

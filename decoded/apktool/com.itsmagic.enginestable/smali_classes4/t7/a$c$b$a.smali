@@ -54,7 +54,7 @@
 
     move-result-object v0
 
-    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;->Lite:Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;
+    sget-object v1, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;->Advanced:Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;
 
     invoke-virtual {v0, v1}, Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings;->g(Lcom/itsmagic/engine/Engines/Engine/Settings/GraphicsSettings$e;)V
 
