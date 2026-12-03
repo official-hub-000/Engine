@@ -14,20 +14,28 @@ jobs:
       - name: Commit real LFS content to lfs-real-content branch
         run: |
           set -euo pipefail
-          # Bypass LFS filters so the real (smudged) bytes are stored as regular git blobs
-          git config filter.lfs.required false
-          git config filter.lfs.smudge "git-lfs smudge --skip -- %f"
-          git config filter.lfs.process "git-lfs filter-process --skip --"
-          git config filter.lfs.clean "git-lfs clean --skip -- %f"
+          SUM="$GITHUB_STEP_SUMMARY"
+          note() { echo "$1" | tee -a "$SUM"; }
 
-          git add clones \
+          note "== git lfs env =="
+          git lfs env || note "git-lfs not available (continuing)"
+
+          # Bypass LFS filters entirely (cat passthrough) so real bytes become regular git blobs
+          export GIT_LFS_SKIP_SMUDGE=1
+          git -c filter.lfs.smudge=cat -c filter.lfs.clean=cat -c filter.lfs.process= \
+              -c filter.lfs.required=false \
+              add clones \
                   decoded/apktool/com.itsmagic.enginestable \
                   decoded/apktool/config.arm64_v8a \
                   decoded/apktool/config.en \
                   decoded/apktool/config.mdpi
 
+          note "== staged changes: $(git diff --cached --name-only | wc -l) files =="
+          git diff --cached --name-only | head -5 | tee -a "$SUM"
+
           git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
             commit -m "Export real LFS content for clone and code splits"
+          note "== commit done: $(git rev-parse --short HEAD) =="
 
           git push --force origin HEAD:refs/heads/lfs-real-content
-          echo "Exported branch pushed."
+          note "== branch lfs-real-content pushed =="
