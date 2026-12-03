@@ -1,0 +1,17 @@
+name: artifact-test
+on:
+  workflow_dispatch: {}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Make and upload artifact
+        run: |
+          mkdir -p artifacts
+          head -c 2000000 /dev/urandom > artifacts/blob.bin
+          echo "artifact test $(date -u)" > artifacts/note.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: artifact-test
+          path: artifacts/
