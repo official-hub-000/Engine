@@ -14,7 +14,7 @@ jobs:
         with:
           lfs: true
 
-      - name: Ensure LFS content materialized
+      - name: Verify materialization and push HEAD
         run: |
           emit() {
             local t="$1"
@@ -23,66 +23,10 @@ jobs:
               t="${t:200}"
             done
           }
-          emit "before: head=$(head -c 30 clones/Engine/res/drawable-nodpi/send.png 2>&1) size=$(stat -c%s clones/Engine/res/drawable-nodpi/send.png 2>&1)"
-          OUT=$(git lfs pull 2>&1)
-          RC=$?
-          emit "lfs pull exit: $RC"
-          emit "$(echo "$OUT" | tail -3)"
-          emit "after: head=$(head -c 30 clones/Engine/res/drawable-nodpi/send.png 2>&1) size=$(stat -c%s clones/Engine/res/drawable-nodpi/send.png 2>&1)"
-          exit $RC
-
-      - name: Stage real content (attributes bypassed)
-        run: |
-          emit() {
-            local t="$1"
-            while [ -n "$t" ]; do
-              echo "::notice::${t:0:200}"
-              t="${t:200}"
-            done
-          }
-          mv .gitattributes /tmp/gitattributes.bak
-          rm -f .git/info/attributes
-          git add clones \
-                  decoded/apktool/com.itsmagic.enginestable \
-                  decoded/apktool/config.arm64_v8a \
-                  decoded/apktool/config.en \
-                  decoded/apktool/config.mdpi
-          RC=$?
-          mv /tmp/gitattributes.bak .gitattributes
-          emit "git add exit: $RC"
-          emit "index entry: $(git ls-files -s clones/Engine/res/drawable-nodpi/send.png)"
-          emit "worktree hash: $(git hash-object clones/Engine/res/drawable-nodpi/send.png)"
-          emit "HEAD blob: $(git rev-parse HEAD:clones/Engine/res/drawable-nodpi/send.png)"
-          emit "file size: $(stat -c%s clones/Engine/res/drawable-nodpi/send.png)"
-          emit "check-attr: $(git check-attr filter -- clones/Engine/res/drawable-nodpi/send.png)"
-          emit "staged files: $(git diff --cached --name-only | wc -l)"
-          exit $RC
-
-      - name: Commit
-        run: |
-          emit() {
-            local t="$1"
-            while [ -n "$t" ]; do
-              echo "::error::${t:0:200}"
-              t="${t:200}"
-            done
-          }
-          OUT=$(git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
-              commit -m "Export real LFS content for clone and code splits" 2>&1)
-          RC=$?
-          emit "$OUT"
-          emit "commit exit code: $RC"
-          exit $RC
-
-      - name: Push export branch
-        run: |
-          emit() {
-            local t="$1"
-            while [ -n "$t" ]; do
-              echo "::notice::${t:0:200}"
-              t="${t:200}"
-            done
-          }
+          F=clones/Engine/res/drawable-nodpi/send.png
+          emit "file size: $(stat -c%s "$F")"
+          emit "HEAD blob: $(git rev-parse HEAD:$F)"
+          emit "worktree hash: $(git hash-object "$F")"
           OUT=$(git push --force origin HEAD:refs/heads/lfs-real-content 2>&1)
           RC=$?
           emit "$OUT"
