@@ -1,0 +1,33 @@
+name: export-lfs-real-content
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Commit real LFS content to lfs-real-content branch
+        run: |
+          set -euo pipefail
+          # Bypass LFS filters so the real (smudged) bytes are stored as regular git blobs
+          git config filter.lfs.required false
+          git config filter.lfs.smudge "git-lfs smudge --skip -- %f"
+          git config filter.lfs.process "git-lfs filter-process --skip --"
+          git config filter.lfs.clean "git-lfs clean --skip -- %f"
+
+          git add clones \
+                  decoded/apktool/com.itsmagic.enginestable \
+                  decoded/apktool/config.arm64_v8a \
+                  decoded/apktool/config.en \
+                  decoded/apktool/config.mdpi
+
+          git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
+            commit -m "Export real LFS content for clone and code splits"
+
+          git push --force origin HEAD:refs/heads/lfs-real-content
+          echo "Exported branch pushed."
