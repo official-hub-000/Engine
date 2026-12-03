@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Engine AI Script Studio</title>
+<style>
+  :root{
+    --bg:#0d0f12; --panel:#161a20; --panel2:#1c2129; --border:#2a313b;
+    --text:#e8eaed; --dim:#9aa3ad; --accent:#ff7a3d; --accent2:#e91e63;
+    --ok:#4caf50; --err:#ef5350; --mono:'JetBrains Mono','Cascadia Code',Consolas,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+  header{display:flex;align-items:center;gap:14px;padding:14px 22px;border-bottom:1px solid var(--border);background:var(--panel)}
+  .logo{width:34px;height:34px;border-radius:9px;background:linear-gradient(135deg,var(--accent),var(--accent2));display:flex;align-items:center;justify-content:center;font-weight:900;font-size:19px;color:#fff}
+  header h1{font-size:17px;font-weight:700}
+  header .sub{color:var(--dim);font-size:12px;margin-left:auto;text-align:right}
+  main{flex:1;display:grid;grid-template-columns:400px 1fr;gap:0;overflow:hidden;height:calc(100vh - 63px)}
+  .left{border-right:1px solid var(--border);padding:16px;overflow-y:auto;background:var(--panel)}
+  .right{display:flex;flex-direction:column;overflow:hidden}
+  .field{margin-bottom:14px}
+  .field label{display:block;font-size:12px;font-weight:600;color:var(--dim);margin-bottom:6px;text-transform:uppercase;letter-spacing:.5px}
+  select,input[type=text],input[type=password],textarea{width:100%;background:var(--panel2);border:1px solid var(--border);border-radius:8px;color:var(--text);padding:10px 12px;font-size:13.5px;outline:none;font-family:inherit}
+  select:focus,input:focus,textarea:focus{border-color:var(--accent)}
+  textarea#prompt{min-height:150px;resize:vertical;line-height:1.5}
+  .row{display:flex;gap:8px}
+  .btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;border-radius:8px;padding:12px;font-size:14px;font-weight:700;cursor:pointer;width:100%;transition:filter .15s}
+  .btn:hover{filter:brightness(1.12)}
+  .btn:disabled{opacity:.5;cursor:not-allowed}
+  .btn.ghost{background:var(--panel2);border:1px solid var(--border);font-weight:600}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+  .chip{background:var(--panel2);border:1px solid var(--border);border-radius:20px;padding:5px 11px;font-size:12px;color:var(--dim);cursor:pointer;user-select:none}
+  .chip:hover{color:var(--text);border-color:var(--accent)}
+  .chip.on{color:#fff;border-color:var(--accent);background:rgba(255,122,61,.12)}
+  .hint{font-size:11.5px;color:var(--dim);line-height:1.5;margin-top:6px}
+  .status{font-size:12px;padding:8px 10px;border-radius:7px;margin-top:10px;display:none}
+  .status.err{display:block;background:rgba(239,83,80,.12);color:var(--err)}
+  .status.ok{display:block;background:rgba(76,175,80,.12);color:var(--ok)}
+  .status.info{display:block;background:rgba(255,122,61,.1);color:var(--accent)}
+  .tabs{display:flex;border-bottom:1px solid var(--border);background:var(--panel)}
+  .tab{padding:11px 20px;font-size:13px;font-weight:600;color:var(--dim);cursor:pointer;border-bottom:2px solid transparent}
+  .tab.on{color:var(--accent);border-bottom-color:var(--accent)}
+  .pane{flex:1;overflow:auto;display:none}
+  .pane.on{display:flex;flex-direction:column}
+  #output{flex:1;padding:18px 22px;white-space:pre-wrap;font-family:var(--mono);font-size:13px;line-height:1.65;color:#d8e0ea}
+  .outbar{display:flex;gap:8px;padding:10px 16px;border-top:1px solid var(--border);background:var(--panel);align-items:center}
+  .outbar .btn{width:auto;padding:8px 18px;font-size:13px}
+  .apibar{padding:10px 16px;border-top:1px solid var(--border);background:var(--panel)}
+  #apilist{max-height:180px;overflow-y:auto;font-family:var(--mono);font-size:12px;background:var(--panel2);border:1px solid var(--border);border-radius:8px;margin-top:8px}
+  .apicls{padding:7px 12px;border-bottom:1px solid var(--border);cursor:pointer}
+  .apicls:hover{background:rgba(255,122,61,.08)}
+  .apicls .m{color:var(--dim);font-size:11px;display:block;margin-top:2px}
+  .apicls.sel{border-left:3px solid var(--accent);background:rgba(255,122,61,.08)}
+  .badge{font-size:10px;background:var(--panel2);border:1px solid var(--border);padding:2px 8px;border-radius:10px;color:var(--dim)}
+  @media(max-width:900px){main{grid-template-columns:1fr}.left{border-right:none;border-bottom:1px solid var(--border);max-height:45vh}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">E</div>
+  <div><h1>Engine AI Script Studio</h1></div>
+  <div class="sub">Generates Java scripts for the <b>Engine</b> app (com.engine)<br>paste results into the editor's script panel &middot; API ref: <span id="refcount">…</span></div>
+</header>
+<main>
+  <div class="left">
+    <div class="field">
+      <label>AI provider</label>
+      <select id="provider">
+        <option value="gemini">Google Gemini (AI Studio key)</option>
+        <option value="openai">OpenAI-compatible (OpenAI / OpenRouter / local)</option>
+      </select>
+    </div>
+    <div class="field" id="basewrap" style="display:none">
+      <label>Base URL</label>
+      <input type="text" id="baseurl" placeholder="https://api.openai.com/v1">
+    </div>
+    <div class="field" id="modelwrap" style="display:none">
+      <label>Model</label>
+      <input type="text" id="model" placeholder="gpt-4o-mini">
+    </div>
+    <div class="field">
+      <label>API key (stored only in your browser)</label>
+      <input type="password" id="apikey" placeholder="paste your key">
+    </div>
+    <div class="field">
+      <label>What do you want?</label>
+      <div class="chips" id="tasks">
+        <div class="chip on" data-t="script">Java game script</div>
+        <div class="chip" data-t="blueprint">Game blueprint / steps</div>
+        <div class="chip" data-t="explain">Explain Engine API</div>
+        <div class="chip" data-t="fix">Debug my script</div>
+      </div>
+    </div>
+    <div class="field">
+      <label>Your idea / code</label>
+      <textarea id="prompt" placeholder="e.g. A spinning coin that gives points when the player touches it, then respawns after 3 seconds."></textarea>
+    </div>
+    <div class="chips">
+      <div class="chip" data-p="spinning collectible coin that gives points on touch and respawns after 3s">coin example</div>
+      <div class="chip" data-p="third person camera that smoothly follows the player object">follow camera</div>
+      <div class="chip" data-p="day night cycle that changes the directional light and sky color over time">day-night cycle</div>
+      <div class="chip" data-p="enemy that patrols between two points and chases the player when close">patrol enemy</div>
+    </div>
+    <div class="field">
+      <label>Engine API classes to include (auto-searched)</label>
+      <input type="text" id="apisearch" placeholder="search e.g. Transform, RigidBody, Camera…">
+      <div id="apilist"></div>
+      <div class="hint">Click classes to pin them into the AI context. Auto-search picks classes from your prompt too.</div>
+    </div>
+    <button class="btn" id="go">Generate with AI</button>
+    <div class="status" id="status"></div>
+    <div class="hint">Your key never leaves this page except to call the provider directly. The Engine app itself has no AI — this studio writes Engine scripts you paste into the editor (the app compiles them with its built-in Java compiler).</div>
+  </div>
+  <div class="right">
+    <div class="tabs">
+      <div class="tab on" data-v="out">Generated code</div>
+      <div class="tab" data-v="how">How to use in the app</div>
+    </div>
+    <div class="pane on" id="pane-out"><div id="output">// Your generated Engine script will appear here.
+//
+// 1. Pick a provider + paste your API key on the left
+// 2. Describe the mechanic you want
+// 3. Generate, copy, then in the Engine editor:
+//    add a Script component to an object and paste the Java code.</div>
+      <div class="outbar"><button class="btn ghost" id="copy">Copy</button><span class="badge" id="ctxinfo"></span></div>
+    </div>
+    <div class="pane" id="pane-how" style="padding:18px 22px;font-size:13.5px;line-height:1.7;color:var(--dim)">
+      <p><b style="color:var(--text)">Using AI to build games in Engine:</b></p>
+      <p>1. The <b>Engine</b> app (com.engine) compiles Java scripts with its built-in Eclipse compiler — that is the automation hook.</p>
+      <p>2. In the editor, select an object → add a <b>Script</b> component → paste the Java generated here.</p>
+      <p>3. Scripts run inside your game and inside exported APKs.</p>
+      <p>4. Use the API search to give the AI the exact classes (Transform, Camera, RigidBody…) so the code compiles first try.</p>
+      <p><b style="color:var(--text)">Notes:</b> generated code targets the Engine Java API (harvested from the app itself). Treat it as a strong first draft — the editor's compiler errors will tell you if a signature differs.</p>
+    </div>
+  </div>
+</main>
+<script>
+let REF={}, PINNED=new Set(), TASK='script';
+fetch('api-reference.json').then(r=>r.json()).then(j=>{REF=j;
+  document.getElementById('refcount').textContent=Object.keys(REF).length+' classes';});
+const $=id=>document.getElementById(id);
+const save=()=>{localStorage.setItem('engine_ai_cfg',JSON.stringify({p:$('provider').value,k:$('apikey').value,b:$('baseurl').value,m:$('model').value}))};
+const load=()=>{try{const c=JSON.parse(localStorage.getItem('engine_ai_cfg')||'{}');
+  if(c.p)$('provider').value=c.p; if(c.k)$('apikey').value=c.k; if(c.b)$('baseurl').value=c.b; if(c.m)$('model').value=c.m; prov();}catch(e){}};
+function prov(){const g=$('provider').value==='gemini';
+  $('basewrap').style.display=g?'none':'block'; $('modelwrap').style.display=g?'none':'block';}
+$('provider').onchange=()=>{prov();save()}; ['apikey','baseurl','model'].forEach(i=>$(i).onchange=save);
+document.querySelectorAll('#tasks .chip').forEach(c=>c.onclick=()=>{TASK=c.dataset.t;
+  document.querySelectorAll('#tasks .chip').forEach(x=>x.classList.toggle('on',x===c));});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));
+  document.querySelectorAll('.pane').forEach(p=>p.classList.remove('on'));
+  $('pane-'+t.dataset.v).classList.add('on');});
+document.querySelectorAll('[data-p]').forEach(c=>c.onclick=()=>{$('prompt').value=c.dataset.p;});
+
+function search(q){
+  q=q.toLowerCase(); if(q.length<3) return [];
+  const terms=q.split(/[^a-z]+/).filter(w=>w.length>3).slice(0,6);
+  const scored=[];
+  for(const cls in REF){
+    const lc=cls.toLowerCase(); let s=0;
+    for(const t of terms){ if(lc.includes(t)) s+=3; for(const m of REF[cls].methods) if(m.toLowerCase().includes(t)){s+=1;break;} }
+    if(s>0) scored.push([s,cls]);
+  }
+  return scored.sort((a,b)=>b[0]-a[0]).slice(0,10).map(x=>x[1]);
+}
+let searchTimer;
+$('apisearch').oninput=()=>{clearTimeout(searchTimer);searchTimer=setTimeout(()=>{
+  const res=search($('apisearch').value);
+  $('apilist').innerHTML=res.map(c=>`<div class="apicls ${PINNED.has(c)?'sel':''}" data-c="${c}">
+    <b>${c.split('.').slice(-2).join('.')}</b>${PINNED.has(c)?' ✓':''}
+    <span class="m">${REF[c].methods.slice(0,3).join(' · ')||REF[c].fields.slice(0,3).join(' · ')||'—'}</span></div>`).join('')
+    || '<div class="apicls"><span class="m">no matches — try shorter words</span></div>';
+  document.querySelectorAll('.apicls[data-c]').forEach(el=>el.onclick=()=>{
+    const c=el.dataset.c; PINNED.has(c)?PINNED.delete(c):PINNED.add(c); $('apisearch').oninput();});
+},250);};
+
+function ctxBlock(){
+  if(!PINNED.size) return '';
+  let out='\n\nENGINE API REFERENCE (exact signatures — use only these):\n';
+  for(const c of PINNED){
+    out+=`\nCLASS ${c}\n`;
+    (REF[c].methods||[]).forEach(m=>out+='  '+m+'\n');
+    (REF[c].fields||[]).forEach(f=>out+='  field '+f+'\n');
+  }
+  return out;
+}
+function sys(){
+  const base=`You are an expert developer for the "Engine" Android 3D game editor (package com.engine, internal Java package com.itsmagic.engine).
+Game logic lives in Java scripts attached to scene objects. Scripts are plain Java compiled with ECJ inside the app — no Android SDK imports needed unless asked, no lambdas that need newer APIs, Java 8-level syntax.
+RULES: output ONE complete Java file in a single \`\`\`java code block first, minimal prose after; use ONLY the Engine API classes given in the reference when provided (their exact signatures); if you need a class not in the reference, say so explicitly after the code.`;
+  const t={script:'Write a complete, self-contained Engine script class for the user request.',
+    blueprint:'Produce a step-by-step build plan for this game in the Engine editor (objects, components, settings, scripts). For each script step include the full Java code.',
+    explain:'Explain the requested Engine API area concisely with short code examples using the exact reference signatures.',
+    fix:'Debug the user\'s Engine script. Return the corrected full file in one ```java block, then list the fixes.'};
+  return base+'\nTASK: '+(t[TASK]||t.script);
+}
+function autoPin(){
+  const found=search($('prompt').value);
+  found.slice(0,6).forEach(c=>PINNED.add(c));
+  return found;
+}
+function setStatus(msg,cls){const s=$('status');s.className='status '+(cls||'');s.textContent=msg;}
+
+async function callGemini(key,sys,user){
+  const r=await fetch(`https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${encodeURIComponent(key)}`,{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({systemInstruction:{parts:[{text:sys}]},contents:[{role:'user',parts:[{text:user}]}],
+      generationConfig:{temperature:0.4,maxOutputTokens:8192}})});
+  if(!r.ok) throw new Error('Gemini '+r.status+': '+(await r.text()).slice(0,300));
+  const j=await r.json();
+  return (j.candidates?.[0]?.content?.parts||[]).map(p=>p.text||'').join('')||'(empty response)';
+}
+async function callOpenAI(key,sys,user){
+  const base=($('baseurl').value||'https://api.openai.com/v1').replace(/\/+$/,'');
+  const model=$('model').value||'gpt-4o-mini';
+  const r=await fetch(base+'/chat/completions',{method:'POST',
+    headers:{'Content-Type':'application/json','Authorization':'Bearer '+key},
+    body:JSON.stringify({model,messages:[{role:'system',content:sys},{role:'user',content:user}],temperature:0.4})});
+  if(!r.ok) throw new Error('API '+r.status+': '+(await r.text()).slice(0,300));
+  const j=await r.json();
+  return j.choices?.[0]?.message?.content||'(empty response)';
+}
+$('go').onclick=async()=>{
+  const key=$('apikey').value.trim();
+  if(!key) return setStatus('Paste your API key first (Gemini free keys: aistudio.google.com)','err');
+  if($('prompt').value.trim().length<5) return setStatus('Describe what you want first.','err');
+  $('go').disabled=true; setStatus('Searching Engine API for relevant classes…','info');
+  autoPin(); $('apisearch').oninput();
+  const user=$('prompt').value+ctxBlock();
+  $('ctxinfo').textContent='context: '+PINNED.size+' classes pinned';
+  setStatus('Generating…','info');
+  try{
+    const out=$('provider').value==='gemini'?await callGemini(key,sys(),user):await callOpenAI(key,sys(),user);
+    $('output').textContent=out; setStatus('Done.','ok');
+  }catch(e){ setStatus(e.message,'err'); }
+  $('go').disabled=false;
+};
+$('copy').onclick=()=>{navigator.clipboard.writeText($('output').textContent);
+  $('copy').textContent='Copied!'; setTimeout(()=>$('copy').textContent='Copy',1200);};
+load();
+</script>
+</body>
+</html>
