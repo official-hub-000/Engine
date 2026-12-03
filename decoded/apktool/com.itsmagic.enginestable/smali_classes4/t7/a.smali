@@ -1111,11 +1111,7 @@
     :goto_0
     iget-object v0, p0, Lt7/a;->m:Lc8/e;
 
-    sget-object v3, Lt8/j;->C:Ljava/lang/String;
-
-    invoke-virtual {v3}, Ljava/lang/String;->trim()Ljava/lang/String;
-
-    move-result-object v3
+    const-string v3, "Adv"
 
     invoke-virtual {v0, v3}, Lc8/e;->h0(Ljava/lang/String;)V
 

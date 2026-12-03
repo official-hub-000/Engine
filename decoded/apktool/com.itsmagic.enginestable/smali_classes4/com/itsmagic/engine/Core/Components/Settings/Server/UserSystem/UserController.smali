@@ -681,7 +681,7 @@
 .method public Q()Z
     .locals 1
 
-    iget-boolean v0, p0, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->removeAds:Z
+    const/4 v0, 0x1
 
     return v0
 .end method

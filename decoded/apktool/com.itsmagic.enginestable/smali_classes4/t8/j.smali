@@ -4606,52 +4606,8 @@
 .end method
 
 .method public static V()Z
-    .locals 4
+    .locals 1
 
-    const/4 v0, 0x0
-
-    move v1, v0
-
-    :goto_0
-    sget-object v2, Lt8/j;->r:Ljava/util/List;
-
-    invoke-interface {v2}, Ljava/util/List;->size()I
-
-    move-result v3
-
-    if-ge v1, v3, :cond_1
-
-    :try_start_0
-    invoke-interface {v2, v1}, Ljava/util/List;->get(I)Ljava/lang/Object;
-
-    move-result-object v2
-
-    check-cast v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;
-
-    if-eqz v2, :cond_0
-
-    iget-boolean v2, v2, Lcom/itsmagic/engine/Core/Components/JCompiler/JavaMetaInfo;->f:Z
-    :try_end_0
-    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
-
-    if-nez v2, :cond_0
-
-    return v0
-
-    :catch_0
-    move-exception v0
-
-    goto :goto_1
-
-    :cond_0
-    add-int/lit8 v1, v1, 0x1
-
-    goto :goto_0
-
-    :goto_1
-    invoke-virtual {v0}, Ljava/lang/Throwable;->printStackTrace()V
-
-    :cond_1
     const/4 v0, 0x1
 
     return v0
@@ -4660,11 +4616,7 @@
 .method public static W()Z
     .locals 1
 
-    sget-object v0, Lt8/j;->w:Ljava/util/concurrent/atomic/AtomicBoolean;
-
-    invoke-virtual {v0}, Ljava/util/concurrent/atomic/AtomicBoolean;->get()Z
-
-    move-result v0
+    const/4 v0, 0x0
 
     return v0
 .end method
