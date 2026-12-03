@@ -14,7 +14,7 @@ jobs:
         with:
           lfs: true
 
-      - name: Diagnose LFS state
+      - name: Stage real content (attributes bypassed)
         run: |
           emit() {
             local t="$1"
@@ -23,35 +23,17 @@ jobs:
               t="${t:200}"
             done
           }
-          {
-            echo "== lfs env =="
-            git lfs env 2>&1 | head -8
-            echo "== sample file head =="
-            head -c 60 clones/Engine/res/drawable-nodpi/send.png 2>&1
-            echo
-            echo "== lfs ls-files =="
-            git lfs ls-files 2>&1 | head -3
-          } > /tmp/diag1.txt 2>&1 || true
-          emit "$(cat /tmp/diag1.txt)"
-
-      - name: Stage real content (LFS bypassed)
-        run: |
-          emit() {
-            local t="$1"
-            while [ -n "$t" ]; do
-              echo "::notice::${t:0:200}"
-              t="${t:200}"
-            done
-          }
-          git -c filter.lfs.smudge=cat -c filter.lfs.clean=cat -c filter.lfs.process= \
-              -c filter.lfs.required=false \
-              add clones \
+          mv .gitattributes /tmp/gitattributes.bak
+          git add clones \
                   decoded/apktool/com.itsmagic.enginestable \
                   decoded/apktool/config.arm64_v8a \
                   decoded/apktool/config.en \
-                  decoded/apktool/config.mdpi 2>&1 | tail -5
-          N=$(git diff --cached --name-only | wc -l)
-          emit "staged files: $N"
+                  decoded/apktool/config.mdpi
+          RC=$?
+          mv /tmp/gitattributes.bak .gitattributes
+          emit "git add exit: $RC"
+          emit "staged files: $(git diff --cached --name-only | wc -l)"
+          exit $RC
 
       - name: Commit
         run: |
