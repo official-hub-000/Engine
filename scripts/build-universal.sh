@@ -31,13 +31,19 @@ if [ -d "$SRC/gallery_files/assets" ]; then
   mkdir -p "$WORK/base/assets"
   cp -r "$SRC/gallery_files/assets/." "$WORK/base/assets/"
 fi
-# density / locale resources
+# density / locale resources — ID-SAFE merge:
+# NEVER overwrite values/public.xml (it pins every resource ID; the naive
+# cp clobbered it with the split's tiny file and reassigned ~6k IDs, breaking
+# compiled lookups -> missing features). Split-only resources keep their
+# original ids via a public.xml union (collision-checked).
+SPLIT_ARGS=""
 for s in config.mdpi config.en; do
-  if [ -d "$SRC/$s/res" ]; then
-    echo "  merging res/ from $s"
-    cp -r "$SRC/$s/res/." "$WORK/base/res/" 2>/dev/null || true
-  fi
+  [ -d "$SRC/$s/res" ] && SPLIT_ARGS="$SPLIT_ARGS $SRC/$s/res"
 done
+if [ -n "$SPLIT_ARGS" ]; then
+  echo "  merging res/ from:${SPLIT_ARGS//\/res/}"
+  python3 "$ROOT/scripts/_merge_split_res.py" "$WORK/base/res" $SPLIT_ARGS
+fi
 
 # Make the base manifest standalone and installable:
 # - drop split attributes (requiredSplitTypes/splitTypes/isSplitRequired)
