@@ -13,13 +13,17 @@ jobs:
 
       - name: Diagnose LFS state
         run: |
-          echo "== git lfs env =="
-          git lfs env || echo "git-lfs missing"
-          echo "== sample file head =="
-          head -c 60 clones/Engine/res/drawable-nodpi/send.png || true
-          echo
-          echo "== lfs tracked files =="
-          git lfs ls-files 2>/dev/null | head -3 || true
+          {
+            echo "== git lfs env =="
+            git lfs env 2>&1 || echo "git-lfs missing"
+            echo "== sample file head =="
+            head -c 60 clones/Engine/res/drawable-nodpi/send.png 2>&1 || true
+            echo
+            echo "== lfs tracked files =="
+            git lfs ls-files 2>&1 | head -3 || true
+            echo "== git status =="
+            git status --short | head -5
+          } | tee lfs-diagnostics.txt
 
       - name: Stage real content (LFS bypassed)
         run: |
@@ -32,16 +36,34 @@ jobs:
                   decoded/apktool/config.en \
                   decoded/apktool/config.mdpi
           echo "staged: $(git diff --cached --name-only | wc -l) files"
+          {
+            echo "== staged count: $(git diff --cached --name-only | wc -l) =="
+            git diff --cached --stat | tail -3
+          } | tee -a lfs-diagnostics.txt
 
       - name: Commit
         run: |
-          set -euo pipefail
-          git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
-            commit -m "Export real LFS content for clone and code splits"
-          echo "committed: $(git rev-parse --short HEAD)"
+          set -uo pipefail
+          {
+            echo "== attempting commit =="
+            git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
+              commit -m "Export real LFS content for clone and code splits" 2>&1
+            echo "commit exit: $?"
+          } | tee -a lfs-diagnostics.txt
+          test "${PIPESTATUS[0]}" -eq 0
 
-      - name: Push branch
+      - name: Push export branch
         run: |
           set -euo pipefail
           git push --force origin HEAD:refs/heads/lfs-real-content
           echo "pushed lfs-real-content"
+
+      - name: Push diagnostics (always)
+        if: always()
+        run: |
+          set -euo pipefail
+          git add lfs-diagnostics.txt
+          git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
+            commit -m "LFS export diagnostics" || true
+          git push --force origin HEAD:refs/heads/lfs-diag
+          echo "pushed lfs-diag"
