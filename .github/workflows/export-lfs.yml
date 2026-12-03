@@ -50,6 +50,11 @@ jobs:
           RC=$?
           mv /tmp/gitattributes.bak .gitattributes
           emit "git add exit: $RC"
+          emit "index entry: $(git ls-files -s clones/Engine/res/drawable-nodpi/send.png)"
+          emit "worktree hash: $(git hash-object clones/Engine/res/drawable-nodpi/send.png)"
+          emit "HEAD blob: $(git rev-parse HEAD:clones/Engine/res/drawable-nodpi/send.png)"
+          emit "file size: $(stat -c%s clones/Engine/res/drawable-nodpi/send.png)"
+          emit "check-attr: $(git check-attr filter -- clones/Engine/res/drawable-nodpi/send.png)"
           emit "staged files: $(git diff --cached --name-only | wc -l)"
           exit $RC
 
