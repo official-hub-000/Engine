@@ -1,0 +1,30 @@
+.class public interface abstract annotation LTf/n;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Ljava/lang/annotation/Annotation;
+
+
+# annotations
+.annotation runtime Ljava/lang/annotation/Retention;
+    value = .enum Ljava/lang/annotation/RetentionPolicy;->SOURCE:Ljava/lang/annotation/RetentionPolicy;
+.end annotation
+
+.annotation runtime Ljava/lang/annotation/Target;
+    value = {}
+.end annotation
+
+.annotation build Lvf/l0;
+    version = "1.8"
+.end annotation
+
+.annotation runtime Lwf/e;
+    value = .enum Lwf/a;->SOURCE:Lwf/a;
+.end annotation
+
+.annotation runtime Lwf/f;
+    allowedTargets = {
+        .enum Lwf/b;->EXPRESSION:Lwf/b;
+    }
+.end annotation

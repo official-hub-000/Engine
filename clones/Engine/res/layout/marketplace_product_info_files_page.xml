@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/package_files_section" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <View android:background="?android:listDivider" android:layout_width="match_parent" android:layout_height="1.0dp" android:backgroundTint="#ffffff" android:backgroundTintMode="src_in" />
+        <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <TextView android:textSize="14.0sp" android:textColor="@color/theme_high_text_color" android:id="@id/package_files_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Arquivos do pacote" android:fontFamily="@font/base_bold" />
+        <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="6.0dp" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ProgressBar android:id="@id/package_files_progress" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:maxWidth="20.0dp" android:maxHeight="20.0dp" android:minWidth="20.0dp" android:minHeight="20.0dp" android:indeterminateTint="@color/theme_selected_elements" style="@android:style/Widget.DeviceDefault.ProgressBar" />
+            <androidx.legacy.widget.Space android:layout_width="6.0dp" android:layout_height="match_parent" />
+            <TextView android:textSize="12.0sp" android:textColor="@color/theme_mid_text_color" android:id="@id/package_files_status" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Carregando arquivos..." android:fontFamily="@font/base_regular" />
+        </LinearLayout>
+        <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="8.0dp" />
+        <HorizontalScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/package_files_recycler" android:layout_width="10000.0dp" android:layout_height="wrap_content" />
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+</LinearLayout>

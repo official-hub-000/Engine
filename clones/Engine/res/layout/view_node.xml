@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/card" android:background="@drawable/bg_node" android:padding="10.0dp" android:layout_width="180.0dp" android:layout_height="72.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#222" android:gravity="center" android:id="@id/title" android:layout_width="match_parent" android:layout_height="match_parent" android:text="New State" android:textAlignment="center" />
+</FrameLayout>
