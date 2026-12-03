@@ -42,6 +42,11 @@ jobs:
           rm -f .git/info/attributes
           git rm --cached -q .gitattributes
           mv .gitattributes /tmp/gitattributes.bak
+          # Invalidate git's stat cache so files are re-hashed (smudge changed content but not stat)
+          find clones decoded/apktool/com.itsmagic.enginestable \
+                  decoded/apktool/config.arm64_v8a \
+                  decoded/apktool/config.en \
+                  decoded/apktool/config.mdpi -type f -exec touch {} +
           git -c filter.lfs.clean=cat -c filter.lfs.smudge=cat \
               -c filter.lfs.process="git-lfs filter-process --skip" \
               -c filter.lfs.required=false \
