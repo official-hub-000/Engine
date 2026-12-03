@@ -16,33 +16,70 @@ jobs:
 
       - name: Diagnose LFS state
         run: |
-          echo "== sample file head =="
-          head -c 60 clones/Engine/res/drawable-nodpi/send.png 2>&1 || true
-          echo
-          echo "== lfs tracked =="
-          git lfs ls-files 2>&1 | head -3 || true
+          emit() {
+            local t="$1"
+            while [ -n "$t" ]; do
+              echo "::notice::${t:0:200}"
+              t="${t:200}"
+            done
+          }
+          {
+            echo "== lfs env =="
+            git lfs env 2>&1 | head -8
+            echo "== sample file head =="
+            head -c 60 clones/Engine/res/drawable-nodpi/send.png 2>&1
+            echo
+            echo "== lfs ls-files =="
+            git lfs ls-files 2>&1 | head -3
+          } > /tmp/diag1.txt 2>&1 || true
+          emit "$(cat /tmp/diag1.txt)"
 
       - name: Stage real content (LFS bypassed)
         run: |
-          set -euo pipefail
+          emit() {
+            local t="$1"
+            while [ -n "$t" ]; do
+              echo "::notice::${t:0:200}"
+              t="${t:200}"
+            done
+          }
           git -c filter.lfs.smudge=cat -c filter.lfs.clean=cat -c filter.lfs.process= \
               -c filter.lfs.required=false \
               add clones \
                   decoded/apktool/com.itsmagic.enginestable \
                   decoded/apktool/config.arm64_v8a \
                   decoded/apktool/config.en \
-                  decoded/apktool/config.mdpi
-          echo "staged: $(git diff --cached --name-only | wc -l) files"
+                  decoded/apktool/config.mdpi 2>&1 | tail -5
+          N=$(git diff --cached --name-only | wc -l)
+          emit "staged files: $N"
 
       - name: Commit
         run: |
-          set -euo pipefail
-          git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
-            commit -m "Export real LFS content for clone and code splits"
-          echo "committed: $(git rev-parse --short HEAD)"
+          emit() {
+            local t="$1"
+            while [ -n "$t" ]; do
+              echo "::error::${t:0:200}"
+              t="${t:200}"
+            done
+          }
+          OUT=$(git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
+              commit -m "Export real LFS content for clone and code splits" 2>&1)
+          RC=$?
+          emit "$OUT"
+          emit "commit exit code: $RC"
+          exit $RC
 
       - name: Push export branch
         run: |
-          set -euo pipefail
-          git push --force origin HEAD:refs/heads/lfs-real-content
-          echo "pushed lfs-real-content"
+          emit() {
+            local t="$1"
+            while [ -n "$t" ]; do
+              echo "::notice::${t:0:200}"
+              t="${t:200}"
+            done
+          }
+          OUT=$(git push --force origin HEAD:refs/heads/lfs-real-content 2>&1)
+          RC=$?
+          emit "$OUT"
+          emit "push exit code: $RC"
+          exit $RC
