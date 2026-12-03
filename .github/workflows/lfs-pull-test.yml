@@ -1,0 +1,31 @@
+name: lfs-pull-test
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Test explicit lfs pull
+        run: |
+          emit() {
+            local t="$1"
+            while [ -n "$t" ]; do
+              echo "::notice::${t:0:200}"
+              t="${t:200}"
+            done
+          }
+          emit "== before pull =="
+          emit "head: $(head -c 40 clones/Engine/res/drawable-nodpi/send.png 2>&1)"
+          OUT=$(git lfs pull 2>&1)
+          RC=$?
+          emit "lfs pull exit: $RC"
+          emit "$(echo "$OUT" | tail -5)"
+          emit "== after pull =="
+          emit "head: $(head -c 40 clones/Engine/res/drawable-nodpi/send.png 2>&1)"
+          emit "size: $(stat -c%s clones/Engine/res/drawable-nodpi/send.png 2>&1)"
