@@ -3,6 +3,9 @@ name: export-lfs-real-content
 on:
   workflow_dispatch: {}
 
+permissions:
+  contents: write
+
 jobs:
   export:
     runs-on: ubuntu-latest
@@ -11,49 +14,35 @@ jobs:
         with:
           lfs: true
 
-      - name: Diagnose and attempt export
+      - name: Diagnose LFS state
         run: |
-          set -uo pipefail
-          DIAG=""
-          add() { DIAG="${DIAG}${1}"$'\n'; }
-
-          add "== git lfs env =="
-          git lfs env 2>&1 | head -10 || add "git-lfs missing"
-
-          add "== sample file head =="
+          echo "== sample file head =="
           head -c 60 clones/Engine/res/drawable-nodpi/send.png 2>&1 || true
-          add ""
-
-          add "== lfs tracked files (head) =="
+          echo
+          echo "== lfs tracked =="
           git lfs ls-files 2>&1 | head -3 || true
 
-          add "== git remote -v =="
-          git remote -v
-
-          # Stage with LFS bypassed
+      - name: Stage real content (LFS bypassed)
+        run: |
+          set -euo pipefail
           git -c filter.lfs.smudge=cat -c filter.lfs.clean=cat -c filter.lfs.process= \
               -c filter.lfs.required=false \
               add clones \
                   decoded/apktool/com.itsmagic.enginestable \
                   decoded/apktool/config.arm64_v8a \
                   decoded/apktool/config.en \
-                  decoded/apktool/config.mdpi 2>&1
-          add "== staged: $(git diff --cached --name-only 2>/dev/null | wc -l) files =="
+                  decoded/apktool/config.mdpi
+          echo "staged: $(git diff --cached --name-only | wc -l) files"
 
-          # Commit
-          add "== commit =="
+      - name: Commit
+        run: |
+          set -euo pipefail
           git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
-            commit -m "Export real LFS content" 2>&1
-          add "commit exit: $?"
+            commit -m "Export real LFS content for clone and code splits"
+          echo "committed: $(git rev-parse --short HEAD)"
 
-          # Push
-          add "== push =="
-          git push --force origin HEAD:refs/heads/lfs-real-content 2>&1
-          add "push exit: $?"
-
-          add "== branch list =="
-          git branch -a 2>&1 | head -5
-
-          gh issue create --repo "$GITHUB_REPOSITORY" \
-            --title "LFS export diagnostics $(date -u +%H:%M:%S)" \
-            --body "$DIAG"
+      - name: Push export branch
+        run: |
+          set -euo pipefail
+          git push --force origin HEAD:refs/heads/lfs-real-content
+          echo "pushed lfs-real-content"
