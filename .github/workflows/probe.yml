@@ -1,0 +1,47 @@
+name: probe
+
+on:
+  workflow_dispatch: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Collect diagnostics
+        id: diag
+        run: |
+          {
+            echo "== lfs env =="
+            git lfs env 2>&1 | head -8
+            echo "== sample file =="
+            head -c 60 clones/Engine/res/drawable-nodpi/send.png 2>&1
+            echo
+            echo "== staged test =="
+            git -c filter.lfs.smudge=cat -c filter.lfs.clean=cat -c filter.lfs.process= \
+                -c filter.lfs.required=false add clones 2>&1
+            echo "staged: $(git diff --cached --name-only | wc -l)"
+            git -c user.name="x" -c user.email="x@y.z" commit -m probe 2>&1
+            echo "commit exit: $?"
+            git push --force origin HEAD:refs/heads/probe-push 2>&1
+            echo "push exit: $?"
+          } > diag.txt 2>&1 || true
+
+      - name: Try push (oracle)
+        run: git push --force origin HEAD:refs/heads/probe-push 2>&1 | tail -3
+
+      - name: Try issue (oracle)
+        run: gh issue create --repo "$GITHUB_REPOSITORY" --title "probe" --body "probe issue" 2>&1 | tail -2
+
+      - name: Try release with diagnostics (oracle)
+        run: |
+          {
+            echo "DIAGNOSTICS START"
+            cat diag.txt
+            echo "DIAGNOSTICS END"
+          } > /tmp/body.txt
+          gh release create probe-release --repo "$GITHUB_REPOSITORY" \
+            --name "probe" --body "$(cat /tmp/body.txt)" 2>&1 | tail -2
