@@ -27,8 +27,9 @@ echo "== Engine AI Studio build: BT=$BT platform=$(basename "$PLATFORM") =="
 find "$APP/src" "$WORK/gen" -name '*.java' > "$WORK/sources.txt"
 javac --release 8 -cp "$AJAR" -d "$WORK/classes" @"$WORK/sources.txt"
 
-# 3) dex
-"$BT/d8" --release --lib "$AJAR" --output "$WORK/dex" \
+# 3) dex (d8 does NOT create the output dir — must mkdir first)
+mkdir -p "$WORK/dex"
+"$BT/d8" --release --lib "$AJAR" --min-api 24 --output "$WORK/dex" \
   $(find "$WORK/classes" -name '*.class')
 ( cd "$WORK/dex" && zip -q -X -0 "$WORK/base.apk" classes.dex )
 
