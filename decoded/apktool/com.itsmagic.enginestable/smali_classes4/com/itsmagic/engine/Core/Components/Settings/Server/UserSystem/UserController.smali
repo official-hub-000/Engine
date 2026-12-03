@@ -185,148 +185,24 @@
 .end method
 
 .method public static M()Z
-    .locals 3
-
-    sget-object v0, Lm8/b;->f:LT8/a;
-
-    iget-object v1, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    const/4 v2, 0x0
-
-    if-nez v1, :cond_0
-
-    return v2
-
-    :cond_0
-    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    iget-object v1, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
-
-    move-result-object v1
-
-    if-nez v1, :cond_2
-
-    return v2
-
-    :cond_2
-    iget-object v0, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v1, "ITsMagic"
-
-    invoke-virtual {v0, v1}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_3
+    .locals 1
 
     const/4 v0, 0x1
-
     return v0
-
-    :cond_3
-    return v2
 .end method
 
 .method public static O()Z
-    .locals 3
-
-    sget-object v0, LS3/a;->g:Ljava/lang/Boolean;
-
-    invoke-virtual {v0}, Ljava/lang/Boolean;->booleanValue()Z
-
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-eqz v0, :cond_0
-
-    return v1
-
-    :cond_0
-    sget-object v0, Lm8/b;->f:LT8/a;
-
-    iget-object v2, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    if-eqz v2, :cond_1
-
-    invoke-virtual {v2}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
-
-    move-result v2
-
-    if-eqz v2, :cond_1
-
-    iget-object v0, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->K()Ljava/lang/String;
-
-    move-result-object v0
-
-    const-string v2, "javabuilder"
-
-    invoke-virtual {v0, v2}, Ljava/lang/String;->equalsIgnoreCase(Ljava/lang/String;)Z
-
-    move-result v0
-
-    if-eqz v0, :cond_1
+    .locals 1
 
     const/4 v0, 0x1
-
     return v0
-
-    :cond_1
-    return v1
 .end method
 
 .method public static T()Z
-    .locals 3
-
-    sget-object v0, Lm8/b;->f:LT8/a;
-
-    iget-object v1, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    const/4 v2, 0x0
-
-    if-nez v1, :cond_0
-
-    return v2
-
-    :cond_0
-    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    iget-object v0, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
-
-    move-result v0
-
-    if-eqz v0, :cond_2
+    .locals 1
 
     const/4 v0, 0x1
-
     return v0
-
-    :cond_2
-    return v2
 .end method
 
 .method public static V()V
@@ -372,41 +248,9 @@
 .end method
 
 .method public static Y(Landroid/content/Context;)Z
-    .locals 0
-    .annotation system Ldalvik/annotation/MethodParameters;
-        accessFlags = {
-            0x0
-        }
-        names = {
-            "context"
-        }
-    .end annotation
+    .locals 1
 
-    sget-object p0, Lm8/b;->f:LT8/a;
-
-    iget-object p0, p0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    if-eqz p0, :cond_1
-
-    invoke-virtual {p0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
-
-    move-result p0
-
-    if-nez p0, :cond_0
-
-    goto :goto_0
-
-    :cond_0
     const/4 p0, 0x1
-
-    return p0
-
-    :cond_1
-    :goto_0
-    invoke-static {}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->V()V
-
-    const/4 p0, 0x0
-
     return p0
 .end method
 
@@ -589,41 +433,9 @@
 .end method
 
 .method public static v()Z
-    .locals 3
+    .locals 1
 
-    sget-object v0, Lm8/b;->f:LT8/a;
-
-    iget-object v1, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    const/4 v2, 0x1
-
-    if-nez v1, :cond_0
-
-    return v2
-
-    :cond_0
-    invoke-virtual {v1}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
-
-    move-result v1
-
-    if-nez v1, :cond_1
-
-    return v2
-
-    :cond_1
-    iget-object v0, v0, LT8/a;->d:Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;
-
-    invoke-virtual {v0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->S()Z
-
-    move-result v0
-
-    if-nez v0, :cond_2
-
-    return v2
-
-    :cond_2
     const/4 v0, 0x0
-
     return v0
 .end method
 
@@ -861,7 +673,7 @@
 .method public P()Z
     .locals 1
 
-    iget-boolean v0, p0, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->logged:Z
+    const/4 v0, 0x1
 
     return v0
 .end method
@@ -883,33 +695,11 @@
 .end method
 
 .method public S()Z
-    .locals 2
+    .locals 1
 
-    invoke-virtual {p0}, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->P()Z
+    const/4 v0, 0x1
 
-    move-result v0
-
-    const/4 v1, 0x0
-
-    if-nez v0, :cond_0
-
-    return v1
-
-    :cond_0
-    iget-object v0, p0, Lcom/itsmagic/engine/Core/Components/Settings/Server/UserSystem/UserController;->partner:Ljava/lang/String;
-
-    if-eqz v0, :cond_1
-
-    invoke-virtual {v0}, Ljava/lang/String;->isEmpty()Z
-
-    move-result v0
-
-    if-nez v0, :cond_1
-
-    const/4 v1, 0x1
-
-    :cond_1
-    return v1
+    return v0
 .end method
 
 .method public U()V
