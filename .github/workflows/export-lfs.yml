@@ -14,6 +14,23 @@ jobs:
         with:
           lfs: true
 
+      - name: Ensure LFS content materialized
+        run: |
+          emit() {
+            local t="$1"
+            while [ -n "$t" ]; do
+              echo "::notice::${t:0:200}"
+              t="${t:200}"
+            done
+          }
+          emit "before: head=$(head -c 30 clones/Engine/res/drawable-nodpi/send.png 2>&1) size=$(stat -c%s clones/Engine/res/drawable-nodpi/send.png 2>&1)"
+          OUT=$(git lfs pull 2>&1)
+          RC=$?
+          emit "lfs pull exit: $RC"
+          emit "$(echo "$OUT" | tail -3)"
+          emit "after: head=$(head -c 30 clones/Engine/res/drawable-nodpi/send.png 2>&1) size=$(stat -c%s clones/Engine/res/drawable-nodpi/send.png 2>&1)"
+          exit $RC
+
       - name: Stage real content (attributes bypassed)
         run: |
           emit() {
