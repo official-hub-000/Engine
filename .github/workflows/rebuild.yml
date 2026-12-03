@@ -88,7 +88,7 @@ jobs:
         run: |
           set -e
           cat > /tmp/release-notes.md <<'EOF'
-          **Engine** `vB2.2026.05f8` — package `com.engine`
+          **Engine** `vB2.2026.05f8` — package `com.engine`\n\n🤖 **NEW: in-app Engine AI mode** — a second launcher icon "Engine AI" opens an AI assistant inside the app that generates Java game scripts / build plans and saves them into the app (works with free Gemini keys, OpenAI-compatible APIs, or fully-local LLMs).
 
           Rebranded, rebuilt and freshly signed build of the app (app name **Engine**, appId **com.engine**, version **B2.2026.05f8** / versionCode 2107, minSdk 26, targetSdk 36, arm64-v8a).
 
