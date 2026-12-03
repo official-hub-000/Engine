@@ -11,17 +11,19 @@ jobs:
         with:
           lfs: true
 
-      - name: Commit real LFS content to lfs-real-content branch
+      - name: Diagnose LFS state
+        run: |
+          echo "== git lfs env =="
+          git lfs env || echo "git-lfs missing"
+          echo "== sample file head =="
+          head -c 60 clones/Engine/res/drawable-nodpi/send.png || true
+          echo
+          echo "== lfs tracked files =="
+          git lfs ls-files 2>/dev/null | head -3 || true
+
+      - name: Stage real content (LFS bypassed)
         run: |
           set -euo pipefail
-          SUM="$GITHUB_STEP_SUMMARY"
-          note() { echo "$1" | tee -a "$SUM"; }
-
-          note "== git lfs env =="
-          git lfs env || note "git-lfs not available (continuing)"
-
-          # Bypass LFS filters entirely (cat passthrough) so real bytes become regular git blobs
-          export GIT_LFS_SKIP_SMUDGE=1
           git -c filter.lfs.smudge=cat -c filter.lfs.clean=cat -c filter.lfs.process= \
               -c filter.lfs.required=false \
               add clones \
@@ -29,13 +31,17 @@ jobs:
                   decoded/apktool/config.arm64_v8a \
                   decoded/apktool/config.en \
                   decoded/apktool/config.mdpi
+          echo "staged: $(git diff --cached --name-only | wc -l) files"
 
-          note "== staged changes: $(git diff --cached --name-only | wc -l) files =="
-          git diff --cached --name-only | head -5 | tee -a "$SUM"
-
+      - name: Commit
+        run: |
+          set -euo pipefail
           git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
             commit -m "Export real LFS content for clone and code splits"
-          note "== commit done: $(git rev-parse --short HEAD) =="
+          echo "committed: $(git rev-parse --short HEAD)"
 
+      - name: Push branch
+        run: |
+          set -euo pipefail
           git push --force origin HEAD:refs/heads/lfs-real-content
-          note "== branch lfs-real-content pushed =="
+          echo "pushed lfs-real-content"
