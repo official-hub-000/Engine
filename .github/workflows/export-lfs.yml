@@ -11,59 +11,49 @@ jobs:
         with:
           lfs: true
 
-      - name: Diagnose LFS state
+      - name: Diagnose and attempt export
         run: |
-          {
-            echo "== git lfs env =="
-            git lfs env 2>&1 || echo "git-lfs missing"
-            echo "== sample file head =="
-            head -c 60 clones/Engine/res/drawable-nodpi/send.png 2>&1 || true
-            echo
-            echo "== lfs tracked files =="
-            git lfs ls-files 2>&1 | head -3 || true
-            echo "== git status =="
-            git status --short | head -5
-          } | tee lfs-diagnostics.txt
+          set -uo pipefail
+          DIAG=""
+          add() { DIAG="${DIAG}${1}"$'\n'; }
 
-      - name: Stage real content (LFS bypassed)
-        run: |
-          set -euo pipefail
+          add "== git lfs env =="
+          git lfs env 2>&1 | head -10 || add "git-lfs missing"
+
+          add "== sample file head =="
+          head -c 60 clones/Engine/res/drawable-nodpi/send.png 2>&1 || true
+          add ""
+
+          add "== lfs tracked files (head) =="
+          git lfs ls-files 2>&1 | head -3 || true
+
+          add "== git remote -v =="
+          git remote -v
+
+          # Stage with LFS bypassed
           git -c filter.lfs.smudge=cat -c filter.lfs.clean=cat -c filter.lfs.process= \
               -c filter.lfs.required=false \
               add clones \
                   decoded/apktool/com.itsmagic.enginestable \
                   decoded/apktool/config.arm64_v8a \
                   decoded/apktool/config.en \
-                  decoded/apktool/config.mdpi
-          echo "staged: $(git diff --cached --name-only | wc -l) files"
-          {
-            echo "== staged count: $(git diff --cached --name-only | wc -l) =="
-            git diff --cached --stat | tail -3
-          } | tee -a lfs-diagnostics.txt
+                  decoded/apktool/config.mdpi 2>&1
+          add "== staged: $(git diff --cached --name-only 2>/dev/null | wc -l) files =="
 
-      - name: Commit
-        run: |
-          set -uo pipefail
-          {
-            echo "== attempting commit =="
-            git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
-              commit -m "Export real LFS content for clone and code splits" 2>&1
-            echo "commit exit: $?"
-          } | tee -a lfs-diagnostics.txt
-          test "${PIPESTATUS[0]}" -eq 0
-
-      - name: Push export branch
-        run: |
-          set -euo pipefail
-          git push --force origin HEAD:refs/heads/lfs-real-content
-          echo "pushed lfs-real-content"
-
-      - name: Push diagnostics (always)
-        if: always()
-        run: |
-          set -euo pipefail
-          git add lfs-diagnostics.txt
+          # Commit
+          add "== commit =="
           git -c user.name="lfs-export" -c user.email="lfs-export@users.noreply.github.com" \
-            commit -m "LFS export diagnostics" || true
-          git push --force origin HEAD:refs/heads/lfs-diag
-          echo "pushed lfs-diag"
+            commit -m "Export real LFS content" 2>&1
+          add "commit exit: $?"
+
+          # Push
+          add "== push =="
+          git push --force origin HEAD:refs/heads/lfs-real-content 2>&1
+          add "push exit: $?"
+
+          add "== branch list =="
+          git branch -a 2>&1 | head -5
+
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "LFS export diagnostics $(date -u +%H:%M:%S)" \
+            --body "$DIAG"
