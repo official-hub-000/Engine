@@ -41,6 +41,7 @@ jobs:
             done
           }
           mv .gitattributes /tmp/gitattributes.bak
+          rm -f .git/info/attributes
           git add clones \
                   decoded/apktool/com.itsmagic.enginestable \
                   decoded/apktool/config.arm64_v8a \
