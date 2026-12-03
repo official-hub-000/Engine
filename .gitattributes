@@ -45,3 +45,14 @@ decoded/apktool/com.engine/res/mipmap-xxhdpi/ic_launcher.png -filter -diff -merg
 decoded/apktool/com.engine/res/mipmap-xxxhdpi/icon_square.png -filter -diff -merge -text
 decoded/apktool/com.engine/res/mipmap-xxxhdpi/icon_round.png -filter -diff -merge -text
 decoded/apktool/com.engine/res/drawable-nodpi/loading_splashscreen_v4.png -filter -diff -merge -text
+# Engine AI Studio app icons are plain git blobs (no LFS filter).
+aistudio-app/res/mipmap-mdpi/ic_launcher.png -filter -diff -merge -text
+aistudio-app/res/mipmap-mdpi/ic_launcher_round.png -filter -diff -merge -text
+aistudio-app/res/mipmap-hdpi/ic_launcher.png -filter -diff -merge -text
+aistudio-app/res/mipmap-hdpi/ic_launcher_round.png -filter -diff -merge -text
+aistudio-app/res/mipmap-xhdpi/ic_launcher.png -filter -diff -merge -text
+aistudio-app/res/mipmap-xhdpi/ic_launcher_round.png -filter -diff -merge -text
+aistudio-app/res/mipmap-xxhdpi/ic_launcher.png -filter -diff -merge -text
+aistudio-app/res/mipmap-xxhdpi/ic_launcher_round.png -filter -diff -merge -text
+aistudio-app/res/mipmap-xxxhdpi/ic_launcher.png -filter -diff -merge -text
+aistudio-app/res/mipmap-xxxhdpi/ic_launcher_round.png -filter -diff -merge -text

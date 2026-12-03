@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Engine AI Studio</title>
+<style>
+  :root{--bg:#0d0f12;--panel:#161a20;--panel2:#1c2129;--border:#2a313b;--text:#e8eaed;
+    --dim:#9aa3ad;--accent:#ff7a3d;--accent2:#e91e63;--ok:#4caf50;--err:#ef5350;
+    --mono:'JetBrains Mono',Consolas,monospace}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    display:flex;flex-direction:column;height:100vh;overflow:hidden}
+  header{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--border);background:var(--panel)}
+  .logo{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));
+    display:flex;align-items:center;justify-content:center;font-weight:900;font-size:17px;color:#fff}
+  header b{font-size:15px}
+  header span{margin-left:auto;color:var(--dim);font-size:11px;text-align:right}
+  .scroll{flex:1;overflow-y:auto;-webkit-overflow-scrolling:touch}
+  .wrap{padding:14px}
+  .field{margin-bottom:12px}
+  .field label{display:block;font-size:11px;font-weight:700;color:var(--dim);margin-bottom:5px;text-transform:uppercase;letter-spacing:.5px}
+  select,input,textarea{width:100%;background:var(--panel2);border:1px solid var(--border);border-radius:9px;
+    color:var(--text);padding:11px 12px;font-size:14px;outline:none;font-family:inherit}
+  textarea{min-height:110px;resize:vertical;line-height:1.5}
+  .row{display:flex;gap:8px}
+  .row>*{flex:1}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+  .chip{background:var(--panel2);border:1px solid var(--border);border-radius:18px;padding:6px 12px;
+    font-size:12px;color:var(--dim);cursor:pointer;user-select:none}
+  .chip.on{color:#fff;border-color:var(--accent);background:rgba(255,122,61,.14)}
+  .btn{background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border:none;border-radius:10px;
+    padding:13px;font-size:14px;font-weight:800;cursor:pointer;width:100%}
+  .btn.mini{background:var(--panel2);border:1px solid var(--border);font-weight:600;padding:9px;font-size:12.5px;width:auto;flex:1}
+  .btn:disabled{opacity:.5}
+  .hint{font-size:11.5px;color:var(--dim);line-height:1.55;margin-top:8px}
+  .status{font-size:12px;padding:9px 11px;border-radius:8px;margin-top:10px;display:none;line-height:1.5}
+  .status.err{display:block;background:rgba(239,83,80,.13);color:var(--err);word-break:break-all}
+  .status.ok{display:block;background:rgba(76,175,80,.13);color:var(--ok);word-break:break-all}
+  .status.info{display:block;background:rgba(255,122,61,.1);color:var(--accent)}
+  .out{padding:14px;white-space:pre-wrap;font-family:var(--mono);font-size:12px;line-height:1.6;color:#d8e0ea;
+    background:var(--panel2);border:1px solid var(--border);border-radius:10px;max-height:42vh;overflow:auto}
+  .tabs{display:flex;gap:6px;margin-bottom:10px}
+  .tab{flex:1;text-align:center;padding:8px;font-size:12px;font-weight:700;border-radius:8px;
+    background:var(--panel2);border:1px solid var(--border);color:var(--dim);cursor:pointer}
+  .tab.on{color:var(--accent);border-color:var(--accent)}
+  h3{font-size:13px;margin:6px 0 8px}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">E</div><b>Engine AI Studio</b>
+  <span id="refinfo">API ref: …</span>
+</header>
+<div class="scroll"><div class="wrap">
+  <div class="tabs">
+    <div class="tab on" data-v="gen">Create</div>
+    <div class="tab" data-v="lib">My scripts</div>
+    <div class="tab" data-v="how">Guide</div>
+  </div>
+
+  <div id="pane-gen">
+    <div class="field">
+      <label>Target engine</label>
+      <div class="chips" id="targets">
+        <div class="chip on" data-g="engine">Engine app (Java)</div>
+        <div class="chip" data-g="godot">Godot 4 (GDScript) — free</div>
+      </div>
+    </div>
+    <div class="field">
+      <label>AI provider</label>
+      <select id="provider">
+        <option value="gemini">Google Gemini (free key ok)</option>
+        <option value="openai">OpenAI-compatible / OpenRouter / local</option>
+      </select>
+    </div>
+    <div class="field" id="basewrap" style="display:none">
+      <label>Base URL + model</label>
+      <div class="row">
+        <input id="baseurl" placeholder="https://api.openai.com/v1">
+        <input id="model" placeholder="gpt-4o-mini">
+      </div>
+    </div>
+    <div class="field">
+      <label>API key (stored on this device only)</label>
+      <input type="password" id="apikey" placeholder="paste your key">
+    </div>
+    <div class="field">
+      <label>Mode</label>
+      <div class="chips" id="tasks">
+        <div class="chip on" data-t="script">Code</div>
+        <div class="chip" data-t="blueprint">Build plan</div>
+        <div class="chip" data-t="fix">Debug</div>
+        <div class="chip" data-t="explain">Explain</div>
+      </div>
+    </div>
+    <div class="field">
+      <label>Your idea / code</label>
+      <textarea id="prompt" placeholder="e.g. A spinning collectible coin that gives points on touch and respawns after 3 seconds."></textarea>
+    </div>
+    <div class="chips">
+      <div class="chip" data-p="A spinning collectible coin that gives points on touch and respawns after 3 seconds">coin</div>
+      <div class="chip" data-p="A third person camera that smoothly follows the player">follow cam</div>
+      <div class="chip" data-p="A day night cycle that changes the light color over time">day-night</div>
+      <div class="chip" data-p="An enemy that patrols between two points and chases the player when close">enemy AI</div>
+    </div>
+    <button class="btn" id="go">Generate with AI</button>
+    <div class="status" id="status"></div>
+    <div id="outwrap" style="display:none;margin-top:12px">
+      <div class="out" id="output"></div>
+      <div class="row" style="margin-top:10px">
+        <button class="btn mini" id="copy">Copy</button>
+        <button class="btn mini" id="save">Save</button>
+        <button class="btn mini" id="share">Share</button>
+      </div>
+    </div>
+    <div class="hint" id="targethint">Engine mode: paste generated Java into the Engine editor (object → Script component → paste). The app compiles it with its built-in Java compiler.</div>
+  </div>
+
+  <div id="pane-lib" style="display:none">
+    <h3>Saved scripts (this device)</h3>
+    <div class="out" id="savedlist" style="max-height:26vh">loading…</div>
+    <div class="row" style="margin-top:10px">
+      <button class="btn mini" id="refresh">Refresh</button>
+      <button class="btn mini" id="loadbtn">Open file</button>
+    </div>
+    <input id="loadname" placeholder="file name, e.g. SpinCoin.java" style="margin-top:10px">
+    <div class="out" id="loadview" style="display:none;margin-top:10px"></div>
+    <div class="hint">Files live in the app folder: Android/data/com.engineai.studio/files/scripts</div>
+  </div>
+
+  <div id="pane-how" style="display:none">
+    <h3>How to make games with AI — two paths</h3>
+    <p class="hint"><b style="color:var(--text)">Path 1 — Godot 4 (recommended, 100% free, no paywall):</b><br>
+    1. Install Godot (free editor, runs on Android via Godot editor app or on PC).<br>
+    2. Switch this app's target to <b>Godot 4 (GDScript)</b>.<br>
+    3. Ask for your mechanic → copy the .gd file → add it to a Node in your Godot project → play.<br>
+    4. Build complete games this way. Godot is fully open-source (MIT) — nothing is gated, ever.</p>
+    <p class="hint"><b style="color:var(--text)">Path 2 — Engine app (Java):</b><br>
+    In the Engine editor, select an object → add a Script component → paste the Java generated here (Engine mode). The built-in compiler runs it. Note: the Engine app has online/VIP-gated features that belong to its original developer and cannot be removed.</p>
+    <p class="hint"><b style="color:var(--text)">Keys:</b> free Gemini keys at aistudio.google.com; any OpenAI-compatible endpoint works, including fully local servers (Ollama/LM Studio at http://localhost:1234/v1 or your PC's LAN IP) — cleartext HTTP is allowed so local LLMs work.</p>
+  </div>
+</div></div>
+<script>
+let REF={}, TASK='script', TARGET='engine';
+const HAS_BRIDGE = (typeof StudioBridge!=='undefined');
+const $=id=>document.getElementById(id);
+(function(){try{const x=new XMLHttpRequest();x.overrideMimeType('application/json');
+x.open('GET','api-reference.json',true);
+x.onload=function(){try{REF=JSON.parse(x.responseText);
+  $('refinfo').textContent='Engine API: '+Object.keys(REF).length+' classes';}catch(e){}};
+x.send();}catch(e){}})();
+const saveCfg=()=>localStorage.setItem('eas_cfg',JSON.stringify({p:$('provider').value,k:$('apikey').value,b:$('baseurl').value,m:$('model').value}));
+(function(){try{const c=JSON.parse(localStorage.getItem('eas_cfg')||'{}');
+if(c.p)$('provider').value=c.p;if(c.k)$('apikey').value=c.k;if(c.b)$('baseurl').value=c.b;if(c.m)$('model').value=c.m;prov();}catch(e){}})();
+function prov(){const g=$('provider').value==='gemini';$('basewrap').style.display=g?'none':'block';}
+$('provider').onchange=()=>{prov();saveCfg()};
+['apikey','baseurl','model'].forEach(i=>$(i).onchange=saveCfg);
+document.querySelectorAll('#tasks .chip').forEach(c=>c.onclick=()=>{TASK=c.dataset.t;
+  document.querySelectorAll('#tasks .chip').forEach(x=>x.classList.toggle('on',x===c));});
+document.querySelectorAll('#targets .chip').forEach(c=>c.onclick=()=>{TARGET=c.dataset.g;
+  document.querySelectorAll('#targets .chip').forEach(x=>x.classList.toggle('on',x===c));
+  $('targethint').style.display=TARGET==='engine'?'block':'none';});
+document.querySelectorAll('.tab').forEach(t=>t.onclick=()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('on',x===t));
+  ['gen','lib','how'].forEach(v=>$('pane-'+v).style.display=v===t.dataset.v?'block':'none');
+  if(t.dataset.v==='lib')refreshList();});
+document.querySelectorAll('[data-p]').forEach(c=>c.onclick=()=>{$('prompt').value=c.dataset.p;});
+function setStatus(m,c){const s=$('status');s.className='status '+(c||'');s.textContent=m;}
+
+function search(q){
+  q=q.toLowerCase(); if(q.length<3)return[];
+  const terms=q.split(/[^a-z]+/).filter(w=>w.length>3).slice(0,6);
+  const sc=[];
+  for(const c in REF){const lc=c.toLowerCase();let s=0;
+    for(const t of terms){if(lc.includes(t))s+=3;
+      for(const m of REF[c].methods)if(m.toLowerCase().includes(t)){s+=1;break;}}
+    if(s>0)sc.push([s,c]);}
+  return sc.sort((a,b)=>b[0]-a[0]).slice(0,8).map(x=>x[1]);
+}
+function ctxBlock(){
+  if(TARGET!=='engine')return '';
+  const found=search($('prompt').value); if(!found.length)return '';
+  let o='\n\nENGINE API REFERENCE (exact signatures - use only these):\n';
+  for(const c of found){o+='\nCLASS '+c+'\n';
+    (REF[c].methods||[]).slice(0,12).forEach(m=>o+='  '+m+'\n');
+    (REF[c].fields||[]).slice(0,6).forEach(f=>o+='  field '+f+'\n');}
+  return o;
+}
+function sys(){
+  if(TARGET==='godot'){
+    const base='You are an expert Godot 4 (GDScript) game developer. Output ONE complete .gd script in a single ```gdscript code block first, minimal prose after. Use Godot 4.x syntax (@export, signals with .connect, _ready/_process, PackedScene, CharacterBody3D etc.), self-contained, well-commented.';
+    const t={script:'Write a complete Godot 4 GDScript node script implementing the request.',
+      blueprint:'Produce a step-by-step plan to build this game in Godot 4 (scenes, nodes, resources), with full GDScript for each step.',
+      fix:'Debug the user GDScript. Return the corrected full file in one ```gdscript block then list fixes.',
+      explain:'Explain the requested Godot 4 API area with short GDScript examples.'};
+    return base+'\nTASK: '+(t[TASK]||t.script);
+  }
+  const base='You are an expert developer for the "Engine" Android 3D game editor (package com.engine, internal Java package com.itsmagic.engine). Game logic lives in Java scripts attached to scene objects, compiled in-app with ECJ. Java 8-level syntax only. Output ONE complete Java file in a single ```java code block first, minimal prose after. Use ONLY Engine API classes provided in the reference when present; if a needed class is missing from the reference, say so after the code.';
+  const t={script:'Write a complete self-contained Engine script class for the request.',
+    blueprint:'Produce a step-by-step build plan for this game in the Engine editor (objects, components, settings), including full Java code for every script step.',
+    fix:'Debug the user Engine script. Return the corrected full file in one ```java block then list fixes.',
+    explain:'Explain the requested Engine API area with short examples using exact reference signatures.'};
+  return base+'\nTASK: '+(t[TASK]||t.script);
+}
+async function callGemini(key,sysm,user){
+  const r=await fetch('https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key='+encodeURIComponent(key),{
+    method:'POST',headers:{'Content-Type':'application/json'},
+    body:JSON.stringify({systemInstruction:{parts:[{text:sysm}]},contents:[{role:'user',parts:[{text:user}]}],
+      generationConfig:{temperature:0.4,maxOutputTokens:8192}})});
+  if(!r.ok)throw new Error('Gemini '+r.status+': '+(await r.text()).slice(0,300));
+  const j=await r.json();
+  return (j.candidates&&j.candidates[0]&&j.candidates[0].content&&j.candidates[0].content.parts||[]).map(p=>p.text||'').join('')||'(empty)';
+}
+async function callOpenAI(key,sysm,user){
+  const base=($('baseurl').value||'https://api.openai.com/v1').replace(/\/+$/,'');
+  const model=$('model').value||'gpt-4o-mini';
+  const r=await fetch(base+'/chat/completions',{method:'POST',
+    headers:{'Content-Type':'application/json','Authorization':'Bearer '+key},
+    body:JSON.stringify({model:model,messages:[{role:'system',content:sysm},{role:'user',content:user}],temperature:0.4})});
+  if(!r.ok)throw new Error('API '+r.status+': '+(await r.text()).slice(0,300));
+  const j=await r.json();
+  return (j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content)||'(empty)';
+}
+$('go').onclick=async()=>{
+  const key=$('apikey').value.trim();
+  if(!key)return setStatus('Paste your API key first (free Gemini keys: aistudio.google.com)','err');
+  if($('prompt').value.trim().length<5)return setStatus('Describe what you want first.','err');
+  $('go').disabled=true;setStatus('Generating…','info');
+  try{
+    const out=$('provider').value==='gemini'?await callGemini(key,sys(),$('prompt').value+ctxBlock())
+                                            :await callOpenAI(key,sys(),$('prompt').value+ctxBlock());
+    $('output').textContent=out;$('outwrap').style.display='block';setStatus('Done.','ok');
+  }catch(e){setStatus(e.message,'err');}
+  $('go').disabled=false;
+};
+$('copy').onclick=()=>{navigator.clipboard.writeText($('output').textContent).then(()=>setStatus('Copied.','ok'));};
+function codeOnly(){const t=$('output').textContent;const m=t.match(/```(?:java|gdscript|gd)?\s*([\s\S]*?)```/);return m?m[1]:t;}
+function baseName(){
+  const cls=(codeOnly().match(/class\s+([A-Za-z_]\w*)/)||[,''])[1];
+  if(cls)return cls;
+  const nm=($('prompt').value.trim().split(/\s+/).slice(0,3).join('_')||'ai_script').toLowerCase().replace(/[^a-z0-9_]+/g,'_').slice(0,40);
+  return nm||'ai_script';
+}
+$('save').onclick=()=>{
+  if(!HAS_BRIDGE)return setStatus('Bridge unavailable.','err');
+  const ext=TARGET==='godot'?'.gd':'.java';
+  const res=StudioBridge.saveScript(baseName()+ext,codeOnly());
+  setStatus(res.indexOf('ERROR')===0?res:'Saved: '+res,'ok');
+};
+$('share').onclick=()=>{
+  if(!HAS_BRIDGE)return;
+  StudioBridge.shareScript(baseName()+(TARGET==='godot'?'.gd':'.java'),codeOnly());
+};
+function refreshList(){
+  if(!HAS_BRIDGE){$('savedlist').textContent='Bridge unavailable.';return;}
+  const l=StudioBridge.listScripts();
+  $('savedlist').textContent=l.trim()?l.trim():'(no scripts saved yet)';
+}
+$('refresh').onclick=refreshList;
+$('loadbtn').onclick=()=>{
+  if(!HAS_BRIDGE)return;
+  const n=$('loadname').value.trim(); if(!n)return;
+  $('loadview').style.display='block';
+  $('loadview').textContent=StudioBridge.readScript(n);
+};
+</script>
+</body>
+</html>
