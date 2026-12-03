@@ -403,7 +403,7 @@ If you are interested in using Engine without internet, become a VIP user, very 
     <string name="nse_operators_division">Division</string>
     <string name="nse_operators_multiplication">Multiplication</string>
     <string name="nse_operators_subtraction">Subtraction</string>
-    <string name="obsoletescripts">NodeScript V1 and MagicScript are very deprecated, both use an old interpreter that is currently full of bugs, limitations and serious performance problems, this interpreter will be removed from itsmagic. Migrate your scripts to the new NodeScript or Java, after removing the old interpreter, all NS1 and MS scripts will stop working</string>
+    <string name="obsoletescripts">NodeScript V1 and MagicScript are very deprecated, both use an old interpreter that is currently full of bugs, limitations and serious performance problems, this interpreter will be removed from Engine. Migrate your scripts to the new NodeScript or Java, after removing the old interpreter, all NS1 and MS scripts will stop working</string>
     <string name="password_toggle_content_description">Show password</string>
     <string name="path_password_eye">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
     <string name="path_password_eye_mask_strike_through">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>

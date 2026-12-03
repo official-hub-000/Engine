@@ -21,11 +21,11 @@ We collect information and usage statistics from each user through frameworks su
 <p>The only data that are stored on our servers are:<br />
 Username, password (encrypted), email, contact number, coins, google photo address (we don&#39;t save your photo, google sends us a url link that redirects to your photo, we&#39;ll use it to display in the community) and your name .</p>
 
-<p>Your projects are not stored on our servers, they are offline on your cell phone, if you uninstall itsmagic, delete the data or lose your device, without backup you will lose your projects. We have no way to access your projects!</p>
+<p>Your projects are not stored on our servers, they are offline on your cell phone, if you uninstall Engine, delete the data or lose your device, without backup you will lose your projects. We have no way to access your projects!</p>
 
 <p>When you compile an APK or export your game in any format, a copy of your project and keystore data are sent to our servers so that they can build your game in an exportable format. right after the build completes or fails, we delete all files in your project including your keystore, keystore password, keystore alias and all necessary data for the build. We are storing ONLY the .apk or .aab generated as a result of your project&#39;s build, this file only stays on our servers for a period of 24 hours for you to download, then the file is deleted.</p>
 
-<p>Read itsmagic community, marketplace and Cloud Services privacy policy, as other clauses apply.</p>
+<p>Read Engine community, marketplace and Cloud Services privacy policy, as other clauses apply.</p>
 
 <p><strong>START OF LEGAL INFORMATION</strong></p>
 

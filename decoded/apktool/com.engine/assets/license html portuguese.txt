@@ -21,11 +21,11 @@ Coletamos informa&ccedil;&otilde;es e estatisticas de uso de cada usuario por me
 <p>Os unicos dados que ficam armazenados nos nossos servidores s&atilde;o:<br />
 Nome de usuario, senha (criptografado), email, numero de contato, moedas, google foto address (n&atilde;o salvamos a sua foto, google nos envia um link de url que redireciona para sua foto, utilizaremos para exibir na comunidade) e o seu nome.</p>
 
-<p>Seus projetos n&atilde;o ficam armazenados nos nosso servidores, eles ficam offline no seu celular, caso voc&ecirc; desinstale a itsmagic, apague os dados ou perca o seu dispositivo, sem backup voc&ecirc; ir&aacute; perder os seus projetos. N&atilde;o temos nenhuma forma de acessar seus projetos!</p>
+<p>Seus projetos n&atilde;o ficam armazenados nos nosso servidores, eles ficam offline no seu celular, caso voc&ecirc; desinstale a Engine, apague os dados ou perca o seu dispositivo, sem backup voc&ecirc; ir&aacute; perder os seus projetos. N&atilde;o temos nenhuma forma de acessar seus projetos!</p>
 
 <p>Quando voc&ecirc; compila um APK ou exporta seu jogo em qualquer formato, uma copia do seu projeto e dados como keystore s&atilde;o enviados a nossos servidores para que o mesmo possa construir o seu jogo em um formato exportavel. logo apos o build ser finalizado ou resultar em falha, deletamos todos os arquivos do seu projeto incluindo a sua keystore, senha da keystore, alias da keystore e todos os dados necessarios para o build. Ficamos armazenando APENAS o .apk ou .aab gerado como resultado do build do seu projeto, esse arquivo s&oacute; fica nos nossos servidores por um prazo de 24 horas para que voc&ecirc; possa baixar, logo em seguida o arquivo &eacute; deletado.</p>
 
-<p>Leia a politica de privacidade da comunidade, marketplace e Servi&ccedil;os em nuvem itsmagic, porque outras clausulas se aplicam.</p>
+<p>Leia a politica de privacidade da comunidade, marketplace e Servi&ccedil;os em nuvem Engine, porque outras clausulas se aplicam.</p>
 
 <p><strong>COME&Ccedil;O DAS INFORMA&Ccedil;&Otilde;ES LEGAIS</strong></p>
 

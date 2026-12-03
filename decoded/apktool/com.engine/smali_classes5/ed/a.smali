@@ -278,7 +278,7 @@
 
     if-nez v2, :cond_1
 
-    const-string p0, "File format incorrect, please select itsmagic backup (.itsmbp)"
+    const-string p0, "File format incorrect, please select Engine backup (.itsmbp)"
 
     invoke-static {p0}, Led/a$a;->b(Ljava/lang/String;)Led/a$a;
 

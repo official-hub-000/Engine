@@ -34,6 +34,7 @@ BRAND_SIMPLE = [
     (b"ITsMagic Engine", b"Engine"),
     (b"ITsMagic 2.0 Basic", b"Engine"),
     (b"ITs Magic", b"Engine"),
+    (b" itsmagic", b" Engine"),
     (b"ITsMagic Video", b"Engine Video"),
     (b"Foguinho", b"Engine"),
     (b"ITsMagic", b"Engine"),
@@ -42,12 +43,12 @@ BRAND_SIMPLE = [
     (b"ITSMAGIC", b"ENGINE"),
 ]
 
-RE_STRINGS_TEXT = re.compile(rb">(.*?(?:ITsMagic|ItsMagic|ITs Magic).*?)<", re.S)
+RE_STRINGS_TEXT = re.compile(rb">(.*?(?:ITsMagic|ItsMagic|itsmagic|ITs Magic).*?)<", re.S)
 DISPLAY_ATTRS = r"text|hint|contentDescription|title|summary|description|subtitle"
 RE_LAYOUT_ATTR = re.compile(
-    rb'(android:(?:' + DISPLAY_ATTRS.encode() + rb')=")([^"]*(?:ITsMagic|ItsMagic|ITs Magic)[^"]*)(")'
+    rb'(android:(?:' + DISPLAY_ATTRS.encode() + rb')=")([^"]*(?:ITsMagic|ItsMagic|itsmagic|ITs Magic)[^"]*)(")'
 )
-RE_JSON_VAL = re.compile(rb'(:\s*")([^"]*(?:ITsMagic|ItsMagic|ITs Magic)[^"]*)(")')
+RE_JSON_VAL = re.compile(rb'(:\s*")([^"]*(?:ITsMagic|ItsMagic|itsmagic|ITs Magic)[^"]*)(")')
 
 APPNAME_RULES = [
     (rb'(<string name="app_name">)[^<]*(</string>)', rb'\1Engine\2'),
@@ -143,7 +144,7 @@ def apply_brand_smali(data):
         val = m.group(2)
         if val in SMALI_EXACT_BRAND:
             return m.group(1) + SMALI_EXACT_BRAND[val] + m.group(3)
-        if not (b"ITsMagic" in val or b"ItsMagic" in val or b"ITs Magic" in val):
+        if not (b"ITsMagic" in val or b"ItsMagic" in val or b"itsmagic" in val or b"ITs Magic" in val):
             return m.group(0)
         if SMALI_KEEP.search(val) or b" " not in val:
             return m.group(0)  # identifier/path/URL/single-token: keep

@@ -193,7 +193,7 @@
 
     invoke-virtual {p1}, Ljava/lang/Throwable;->printStackTrace()V
 
-    const-string p1, "Failed to import file at itsmagic"
+    const-string p1, "Failed to import file at Engine"
 
     invoke-static {p0, p1, v2}, Landroid/widget/Toast;->makeText(Landroid/content/Context;Ljava/lang/CharSequence;I)Landroid/widget/Toast;
 

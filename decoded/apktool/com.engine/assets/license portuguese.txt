@@ -21,11 +21,11 @@ Coletamos informações e estatisticas de uso de cada usuario por meio de framew
 Os unicos dados que ficam armazenados nos nossos servidores são:
 Nome de usuario, senha (criptografado), email, numero de contato, moedas, google foto address (não salvamos a sua foto, google nos envia um link de url que redireciona para sua foto, utilizaremos para exibir na comunidade) e o seu nome.
 
-Seus projetos não ficam armazenados nos nosso servidores, eles ficam offline no seu celular, caso você desinstale a itsmagic, apague os dados ou perca o seu dispositivo, sem backup você irá perder os seus projetos. Não temos nenhuma forma de acessar seus projetos!
+Seus projetos não ficam armazenados nos nosso servidores, eles ficam offline no seu celular, caso você desinstale a Engine, apague os dados ou perca o seu dispositivo, sem backup você irá perder os seus projetos. Não temos nenhuma forma de acessar seus projetos!
 
 Quando você compila um APK ou exporta seu jogo em qualquer formato, uma copia do seu projeto e dados como keystore são enviados a nossos servidores para que o mesmo possa construir o seu jogo em um formato exportavel. logo apos o build ser finalizado ou resultar em falha, deletamos todos os arquivos do seu projeto incluindo a sua keystore, senha da keystore, alias da keystore e todos os dados necessarios para o build. Ficamos armazenando APENAS o .apk ou .aab gerado como resultado do build do seu projeto, esse arquivo só fica nos nossos servidores por um prazo de 24 horas para que você possa baixar, logo em seguida o arquivo é deletado.
 
-Leia a politica de privacidade da comunidade, marketplace e Serviços em nuvem itsmagic, porque outras clausulas se aplicam.
+Leia a politica de privacidade da comunidade, marketplace e Serviços em nuvem Engine, porque outras clausulas se aplicam.
 
 COMEÇO DAS INFORMAÇÕES LEGAIS
 

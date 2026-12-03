@@ -383,7 +383,7 @@
     if-eqz p0, :cond_1
 
     .line 4
-    const-string v0, "Loading vertex from project files without using a concrete TextureFile created by itsmagic properties panel, will broken in exported APK!"
+    const-string v0, "Loading vertex from project files without using a concrete TextureFile created by Engine properties panel, will broken in exported APK!"
 
     .line 5
     invoke-static {v0}, Ld5/d;->v2(Ljava/lang/String;)Ljava/lang/String;
@@ -519,7 +519,7 @@
     if-eqz p0, :cond_1
 
     .line 11
-    const-string v0, "Loading vertex from project files without using a concrete TextureFile created by itsmagic properties panel, will broken in exported APK!"
+    const-string v0, "Loading vertex from project files without using a concrete TextureFile created by Engine properties panel, will broken in exported APK!"
 
     .line 12
     invoke-static {v0}, Ld5/d;->v2(Ljava/lang/String;)Ljava/lang/String;

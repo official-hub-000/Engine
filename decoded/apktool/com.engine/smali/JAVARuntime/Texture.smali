@@ -526,7 +526,7 @@
     if-eqz p0, :cond_0
 
     .line 5
-    const-string v0, "Loading textures from project files without using a concrete TextureFile created by itsmagic properties panel, will broken in exported APK!"
+    const-string v0, "Loading textures from project files without using a concrete TextureFile created by Engine properties panel, will broken in exported APK!"
 
     .line 6
     invoke-static {v0}, Ld5/d;->v2(Ljava/lang/String;)Ljava/lang/String;
@@ -653,7 +653,7 @@
 
     move-result-object v0
 
-    const-string p0, "Loading textures from project files without using a concrete TextureFile created by itsmagic properties panel, will broken in exported APK!"
+    const-string p0, "Loading textures from project files without using a concrete TextureFile created by Engine properties panel, will broken in exported APK!"
 
     invoke-static {p0}, Ld5/d;->v2(Ljava/lang/String;)Ljava/lang/String;
 

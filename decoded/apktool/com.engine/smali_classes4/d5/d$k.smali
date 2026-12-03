@@ -84,7 +84,7 @@
 
     const-string v0, "start-anr-watch-dog"
 
-    const-string v1, "force crash itsmagic when ANR occurs."
+    const-string v1, "force crash Engine when ANR occurs."
 
     invoke-direct {p1, p0, v0, v1}, Ld5/d$k$d;-><init>(Ld5/d$k;Ljava/lang/String;Ljava/lang/String;)V
 

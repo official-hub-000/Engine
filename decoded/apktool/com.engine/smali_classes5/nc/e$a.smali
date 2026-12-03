@@ -624,7 +624,7 @@
     if-eqz v0, :cond_1
 
     :goto_0
-    const-string v0, "use itsmagic."
+    const-string v0, "use Engine."
 
     invoke-virtual {p1, v0}, Ljava/lang/String;->contains(Ljava/lang/CharSequence;)Z
 
