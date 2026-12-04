@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_card">#F2F3F5</color>
+    <color name="bg_user">#2962FF</color>
+    <color name="bg_ai">#FFFFFF</color>
+    <color name="text_primary">#202124</color>
+    <color name="accent">#2962FF</color>
+    <color name="card_border">#D0D3D8</color>
+</resources>
