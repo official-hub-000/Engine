@@ -5,7 +5,7 @@ on:
     branches:
       - arena/78b8088d-engine
 permissions:
-  contents: read
+  contents: write
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -58,3 +58,47 @@ jobs:
           retention-days: 14
           if-no-files-found: error
           compression-level: 0
+      - name: Publish release (direct download)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: vB2.2026.05f8-engine-mcp
+        run: |
+          set -euo pipefail
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || true
+          gh release create "$TAG" build/Engine-MCP.xapk \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Engine with opt-in in-app MCP (XAPK)" \
+            --latest=false \
+            --notes "$(cat <<'NOTES'
+          # Engine with opt-in in-app MCP
+
+          This XAPK bundles the full Engine app plus an **opt-in, in-app MCP server** so an
+          on-device agent (such as Ai'sHub) can connect to it.
+
+          ## What is included
+          - Full Engine app (base + arm64 / en / mdpi / gallery_files splits), freshly signed.
+          - An in-app HTTP MCP server at \`http://127.0.0.1:8787/mcp\`, off by default.
+          - A setup screen (Engine MCP in your launcher) that shows a per-install bearer token
+            and lets you enable / disable / reset it.
+
+          ## Tools exposed (read-only, by design)
+          - \`app_info\`, \`list_files\`, \`read_file\` — scoped to Engine's app-private storage.
+
+          ## How to connect from Ai'sHub
+          1. Open the **Engine MCP** app icon, tap Enable, and copy the URL + Authorization bearer token.
+          2. In Ai'sHub, add a custom remote MCP server with that URL and the \`Authorization: Bearer <token>\` header.
+          3. This only works if Ai'sHub's MCP client runs on the **same phone** (loopback). A remote/cloud
+             agent cannot reach 127.0.0.1 on your device.
+
+          ## Known limits (be aware before installing)
+          - MCP is **opt-in and off by default**; enable it only when you need it.
+          - Only the three read-only tools above are wired up. Full editor control (live project
+            editing, scene manipulation, build) is **not** exposed by this build.
+          - The server is bound to loopback and protected by a per-install token; it is not a
+            hardened, audited service.
+          - Install over the existing app only if signatures/package match; this build uses a
+            freshly generated signing key, so it will **not** update a prior install — back up
+            your data first.
+          - Built and signed in CI; unit tests pass, but **no physical-device install was performed**.
+          NOTES
+          )"
