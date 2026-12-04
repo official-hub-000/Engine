@@ -13,7 +13,7 @@ import java.io.FileOutputStream;
 import java.io.InputStream;
 import java.io.OutputStream;
 
-/** Picks a file from the phone and copies it into the assistant workspace. */
+/** Picks a file from the phone and copies it into the Engine files directory the AI works with. */
 public class FileImportActivity extends Activity {
     private static final int PICK = 7;
 
@@ -34,7 +34,8 @@ public class FileImportActivity extends Activity {
             try {
                 String name = queryName(uri);
                 if (name == null) name = "imported.bin";
-                File ws = new File(getExternalFilesDir(null), "workspace");
+                File ws = getExternalFilesDir(null);
+                if (ws == null) ws = new File(getFilesDir(), "engine-files");
                 ws.mkdirs();
                 File out = new File(ws, name);
                 try (InputStream in = getContentResolver().openInputStream(uri);

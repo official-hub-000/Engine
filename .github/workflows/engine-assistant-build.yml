@@ -1,0 +1,126 @@
+name: Build Engine Assistant XAPK (full app)
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - arena/78b8088d-engine
+permissions:
+  contents: write
+  issues: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore full app assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/full"
+          curl --fail --location --retry 3 -o "$RUNNER_TEMP/full.tar.gz" https://codeload.github.com/official-hub-000/Engine/tar.gz/038c7c4dc8a077fec67bff0f973758fa4a707344
+          tar -xzf "$RUNNER_TEMP/full.tar.gz" -C "$RUNNER_TEMP/full" --strip-components=1
+          rm "$RUNNER_TEMP/full.tar.gz"
+          python mcp/scripts/restore-assets.py "$RUNNER_TEMP/full"
+          rm -rf "$RUNNER_TEMP/full"
+      - name: Install build tools and test dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          pip install -r mcp/adb/requirements.txt
+          python -m unittest discover -s tests -p 'test_adb_mcp.py' -v
+          cd "$RUNNER_TEMP"
+          npm pack @postar/apktool-node@0.3.4 --silent
+          tar -xzf postar-apktool-node-0.3.4.tgz package/lib/apktool.jar
+          curl --fail --location --retry 3 -o gson.jar https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar
+          echo "APKTOOL_JAR=$RUNNER_TEMP/package/lib/apktool.jar" >> "$GITHUB_ENV"
+          echo "GSON_JAR=$RUNNER_TEMP/gson.jar" >> "$GITHUB_ENV"
+          echo "ANDROID_JAR=$ANDROID_HOME/platforms/android-35/android.jar" >> "$GITHUB_ENV"
+          echo "D8=$ANDROID_HOME/build-tools/35.0.0/d8" >> "$GITHUB_ENV"
+          echo "ZIPALIGN=$ANDROID_HOME/build-tools/35.0.0/zipalign" >> "$GITHUB_ENV"
+          echo "APKSIGNER=$ANDROID_HOME/build-tools/35.0.0/apksigner" >> "$GITHUB_ENV"
+          test -f "$ANDROID_HOME/platforms/android-35/android.jar"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/d8"
+      - name: Build and verify signed XAPK
+        run: |
+          set -o pipefail
+          bash assist/scripts/build-xapk.sh 2>&1 | tee build.log
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Engine-Assistant-XAPK
+          path: build/Engine-Assistant.xapk
+          retention-days: 14
+          if-no-files-found: error
+          compression-level: 0
+      - name: Publish release (direct download)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: vB2.2026.05f8-engine-assistant
+        run: |
+          set -euo pipefail
+          exec > >(tee publish.log) 2>&1
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes || true
+            git -C "$GITHUB_WORKSPACE" push --delete origin "$TAG" || true
+          fi
+          gh release create "$TAG" build/Engine-Assistant.xapk \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Full Engine app with in-app AI Assistant (XAPK)" \
+            --latest=false \
+            --notes "$(cat <<'NOTES'
+          # Engine — full app with in-app AI Assistant
+
+          This is the **full Engine app** (all splits and assets) with a **floating AI
+          assistant built in**: a draggable chat card that floats over Engine and any
+          other app. New launcher entry: **Engine AI Assistant**.
+
+          ## What is included
+          - Full Engine app (base + arm64 / en / mdpi / gallery_files splits), freshly signed.
+          - In-app floating AI assistant chat (cloud API only — **no offline/on-device model**).
+          - The existing opt-in in-app MCP server (off by default) from the previous build.
+
+          ## Assistant tools (it can actually act)
+          - `write_file` / `read_file` / `list_files` — work directly in Engine's own files
+            directory (your Engine projects), so the AI can write and edit real code.
+          - `download_file` — pull a model/asset/code file from a URL to your phone.
+          - **📂 Import from phone** button — copy any file from your device into Engine's
+            files directory for the AI to work with.
+
+          ## Setup
+          1. Install the XAPK (allow "install from this source").
+          2. Open the new **Engine AI Assistant** launcher entry, enter **your own**
+             OpenAI-compatible API key + base URL + model (OpenAI, OpenRouter, DeepSeek,
+             Groq, self-hosted…), tap **Save & start floating assistant**.
+          3. Grant the "display over other apps" permission — the chat card appears over
+             Engine. Drag it by the header; minimize (—) or close (✕) there too.
+
+          ## Honest caveats (read before relying on it)
+          - Built and signed in CI; **no physical-device install was performed** by the builder.
+          - Your API key is stored in the app's private preferences (plain text) — don't use
+            a shared device.
+          - The AI can read/write files under Engine's app directory; absolute paths are also
+            allowed and are limited only by Android's normal permission model.
+          - The signing key is generated fresh each build and deleted; this build will not
+            update a prior install (including Engine MCP) — uninstall the old one first and
+            back up your data.
+          NOTES
+          )"
+      - name: Surface build errors
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          BODY="$(tail -n 200 build.log 2>/dev/null; tail -n 80 publish.log 2>/dev/null; echo 'no logs captured')"
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Assistant XAPK build failed (run ${{ github.run_id }})" \
+            --body "$BODY" || true

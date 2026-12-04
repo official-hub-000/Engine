@@ -17,7 +17,12 @@ import java.nio.file.Files;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Local tools the assistant model can call via function/tool calling. */
+/**
+ * Local tools the assistant model can call via function/tool calling.
+ * Rooted at Engine's own external files directory so the AI can read and
+ * write real Engine project files. Absolute paths are also accepted
+ * (Android's own permission model remains the sandbox).
+ */
 public final class Tools {
     private static final int MAX_READ_CHARS = 60_000;
     private static final long MAX_DOWNLOAD_BYTES = 300L * 1024 * 1024;
@@ -25,7 +30,8 @@ public final class Tools {
     private final File workspace;
 
     public Tools(Context ctx) {
-        this.workspace = new File(ctx.getExternalFilesDir(null), "workspace");
+        this.workspace = ctx.getExternalFilesDir(null);
+        if (workspace == null) workspace = new File(ctx.getFilesDir(), "engine-files");
         workspace.mkdirs();
     }
 
@@ -34,14 +40,14 @@ public final class Tools {
     /** Returns the JSON schema list passed to the model. */
     public static JSONArray schemas() {
         JSONArray a = new JSONArray();
-        a.put(obj("write_file", "Write text content to a file in the workspace.",
-                new String[][]{{"path", "string", "File path relative to the workspace, e.g. main.py"},
+        a.put(obj("write_file", "Write text content to a file inside the Engine app's files directory (Engine projects live here). Absolute paths are also allowed.",
+                new String[][]{{"path", "string", "File path, relative to the Engine files directory or absolute."},
                                {"content", "string", "Full text content to write."}}));
-        a.put(obj("read_file", "Read a text file from the workspace.",
-                new String[][]{{"path", "string", "File path relative to the workspace."}}));
-        a.put(obj("list_files", "List files and folders in the workspace (or a subfolder).",
-                new String[][]{{"path", "string", "Optional subfolder path, defaults to workspace root."}}));
-        a.put(obj("download_file", "Download a file (model, asset, code) from a URL to the workspace.",
+        a.put(obj("read_file", "Read a text file from the Engine app's files directory (or an absolute path).",
+                new String[][]{{"path", "string", "File path, relative to the Engine files directory or absolute."}}));
+        a.put(obj("list_files", "List files and folders in the Engine app's files directory (or a subfolder).",
+                new String[][]{{"path", "string", "Optional folder path, defaults to the Engine files directory root."}}));
+        a.put(obj("download_file", "Download a file (model, asset, code) from a URL into the Engine files directory.",
                 new String[][]{{"url", "string", "Direct download URL."},
                                {"filename", "string", "Optional filename; derived from URL if omitted."}}));
         return a;
@@ -74,7 +80,7 @@ public final class Tools {
     }
 
     private File resolve(String path) {
-        if (path == null) path = "";
+        if (path == null || path.isEmpty()) return workspace;
         File f = new File(path);
         if (f.isAbsolute()) return f;
         return new File(workspace, path);
@@ -87,7 +93,8 @@ public final class Tools {
                 String path = args.getString("path");
                 String content = args.optString("content", "");
                 File f = resolve(path);
-                f.getParentFile().mkdirs();
+                File parent = f.getParentFile();
+                if (parent != null) parent.mkdirs();
                 Files.write(f.toPath(), content.getBytes(StandardCharsets.UTF_8));
                 return "Wrote " + content.length() + " chars to " + f.getAbsolutePath();
             }
@@ -130,7 +137,6 @@ public final class Tools {
             if (filename.isEmpty()) filename = "download.bin";
         }
         File out = new File(workspace, filename);
-        out.getParentFile().mkdirs();
         HttpURLConnection conn = (HttpURLConnection) new URL(urlStr).openConnection();
         conn.setRequestProperty("User-Agent", "EngineAIAssistant/1.0");
         conn.setConnectTimeout(20_000);
