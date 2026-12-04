@@ -5,6 +5,7 @@ import android.os.Handler;
 import android.os.Looper;
 
 import org.json.JSONArray;
+import org.json.JSONException;
 import org.json.JSONObject;
 
 import java.io.BufferedReader;
@@ -140,8 +141,12 @@ public final class ChatManager {
         return root.getJSONArray("choices").getJSONObject(0).getJSONObject("message");
     }
 
-    private static JSONObject msg(String role, String content) throws Exception {
-        return new JSONObject().put("role", role).put("content", content);
+    private static JSONObject msg(String role, String content) {
+        try {
+            return new JSONObject().put("role", role).put("content", content);
+        } catch (JSONException e) {
+            throw new RuntimeException(e);
+        }
     }
     private static String trimSlash(String s) { return s.endsWith("/") ? s.substring(0, s.length() - 1) : s; }
 }
