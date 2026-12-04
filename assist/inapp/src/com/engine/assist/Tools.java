@@ -30,9 +30,10 @@ public final class Tools {
     private final File workspace;
 
     public Tools(Context ctx) {
-        this.workspace = ctx.getExternalFilesDir(null);
-        if (workspace == null) workspace = new File(ctx.getFilesDir(), "engine-files");
-        workspace.mkdirs();
+        File root = ctx.getExternalFilesDir(null);
+        if (root == null) root = new File(ctx.getFilesDir(), "engine-files");
+        this.workspace = root;
+        root.mkdirs();
     }
 
     public File workspace() { return workspace; }
