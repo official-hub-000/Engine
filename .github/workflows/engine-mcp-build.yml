@@ -1,0 +1,60 @@
+name: Build Engine MCP XAPK
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - arena/78b8088d-engine
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore full app assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/full"
+          curl --fail --location --retry 3 -o "$RUNNER_TEMP/full.tar.gz" https://codeload.github.com/official-hub-000/Engine/tar.gz/038c7c4dc8a077fec67bff0f973758fa4a707344
+          tar -xzf "$RUNNER_TEMP/full.tar.gz" -C "$RUNNER_TEMP/full" --strip-components=1
+          rm "$RUNNER_TEMP/full.tar.gz"
+          python mcp/scripts/restore-assets.py "$RUNNER_TEMP/full"
+          rm -rf "$RUNNER_TEMP/full"
+      - name: Install build tools and test dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          pip install -r mcp/adb/requirements.txt
+          python -m unittest discover -s tests -p 'test_adb_mcp.py' -v
+          cd "$RUNNER_TEMP"
+          npm pack @postar/apktool-node@0.3.4 --silent
+          tar -xzf postar-apktool-node-0.3.4.tgz package/lib/apktool.jar
+          curl --fail --location --retry 3 -o gson.jar https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar
+          echo "APKTOOL_JAR=$RUNNER_TEMP/package/lib/apktool.jar" >> "$GITHUB_ENV"
+          echo "GSON_JAR=$RUNNER_TEMP/gson.jar" >> "$GITHUB_ENV"
+          echo "ANDROID_JAR=$ANDROID_HOME/platforms/android-35/android.jar" >> "$GITHUB_ENV"
+          echo "D8=$ANDROID_HOME/build-tools/35.0.0/d8" >> "$GITHUB_ENV"
+          echo "ZIPALIGN=$ANDROID_HOME/build-tools/35.0.0/zipalign" >> "$GITHUB_ENV"
+          echo "APKSIGNER=$ANDROID_HOME/build-tools/35.0.0/apksigner" >> "$GITHUB_ENV"
+          test -f "$ANDROID_HOME/platforms/android-35/android.jar"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/d8"
+      - name: Build and verify signed XAPK
+        run: mcp/scripts/build-xapk.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Engine-MCP-XAPK
+          path: build/Engine-MCP.xapk
+          retention-days: 14
+          if-no-files-found: error
+          compression-level: 0
