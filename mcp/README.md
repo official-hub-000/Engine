@@ -30,13 +30,20 @@ real MCP client; the integrated APK and Android lifecycle require device testing
 `.github/workflows/engine-mcp-build.yml` builds a signed XAPK on the current
 branch. It restores Git LFS assets from the pinned real-content export, verifies
 those assets against their LFS SHA-256 pointers, builds the APK splits, injects
-the MCP DEX, signs and verifies all splits, and uploads the XAPK as a GitHub
-Actions artifact. It generates and deletes a fresh signing key per build. **A
-later build cannot update this installation without uninstalling it first.**
-Back up data first. This is an experimental build, not a verified production
-release. Installing an XAPK requires a compatible split/XAPK installer, an
-arm64-v8a device and Android 8 or newer. A GitHub login and artifact access may
-be needed to download the artifact; artifacts expire after 14 days.
+the MCP DEX, signs and verifies all splits, and publishes the XAPK as a GitHub
+Release asset (tag `vB2.2026.05f8-engine-mcp`) for a direct, non-expiring
+download, and also keeps a 14-day Actions artifact. It generates and deletes a
+fresh signing key per build. **A later build cannot update this installation
+without uninstalling it first.** Back up data first. This is an experimental
+build, not a verified production release.
+
+Package identity: the MCP build repackages everything under `com.engine` so the
+base and split APKs share one package. The original app uses
+`com.itsmagic.enginestable`, so this XAPK installs as a **separate app**, not an
+in-place update of the original install. It requires a compatible split/XAPK
+installer, an arm64-v8a device and Android 8 or newer. The split repackaging has
+not been device-tested; if a XAPK installer rejects the splits, install via
+`adb install-multiple` or use a universal APK instead.
 
 Local building requires complete Git LFS content, JDK, Android SDK build tools,
 apktool, Gson, zipalign and apksigner. See `mcp/scripts/build-xapk.sh` for required
