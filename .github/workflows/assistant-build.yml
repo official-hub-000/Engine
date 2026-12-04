@@ -31,13 +31,16 @@ jobs:
           test -x "$ANDROID_HOME/build-tools/35.0.0/zipalign"
           test -x "$ANDROID_HOME/build-tools/35.0.0/apksigner"
       - name: Build signed APK
-        run: assistant/build.sh 2>&1 | tee build.log
+        run: |
+          set -o pipefail
+          bash assistant/build.sh 2>&1 | tee build.log
       - name: Publish release (direct download)
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: assistant-v1
         run: |
           set -euo pipefail
+          exec > >(tee publish.log) 2>&1
           if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes || true
             git -C "$GITHUB_WORKSPACE" push --delete origin "$TAG" || true
@@ -81,7 +84,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          BODY="$(tail -n 120 build.log 2>/dev/null || echo 'no log captured')"
+          BODY="$(tail -n 200 build.log 2>/dev/null; tail -n 80 publish.log 2>/dev/null; echo 'no logs captured')"
           gh issue create --repo "$GITHUB_REPOSITORY" \
-            --title "Assistant build failed" \
+            --title "Assistant build failed (run ${{ github.run_id }})" \
             --body "$BODY" || true
