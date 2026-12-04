@@ -19,6 +19,8 @@ import android.widget.ScrollView;
 import android.widget.TextView;
 import android.widget.Toast;
 
+import java.io.File;
+
 /** Launcher entry ("Engine AI Assistant") that configures the cloud API and starts the floating overlay. */
 public class AssistHomeActivity extends Activity {
     private Prefs prefs;
@@ -83,7 +85,7 @@ public class AssistHomeActivity extends Activity {
         v.setText(text);
         v.setTextSize(14);
         v.setTextColor(Color.parseColor("#333333"));
-        v.setPadding(0, dp(14), 0, dp(6));
+        v.setPadding(0, (int) dp(14), 0, (int) dp(6));
         form.addView(v);
         return v;
     }
@@ -96,7 +98,7 @@ public class AssistHomeActivity extends Activity {
         e.setTextSize(14);
         LinearLayout.LayoutParams p = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.MATCH_PARENT, LinearLayout.LayoutParams.WRAP_CONTENT);
-        p.topMargin = dp(8);
+        p.topMargin = (int) dp(8);
         e.setLayoutParams(p);
         return e;
     }
