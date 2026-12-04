@@ -21,7 +21,7 @@ rm -rf "$OUT" && mkdir -p "$OUT/r" "$OUT/classes" "$OUT/dex"
 echo ">> compiling resources"
 "$AAPT2" compile --dir assistant/res -o "$OUT/res.zip"
 "$AAPT2" link -o "$OUT/unsigned.apk" -I "$ANDROID_JAR" \
-    --manifest assistant/AndroidManifest.xml -R "$OUT/res.zip" \
+    --manifest assistant/AndroidManifest.xml "$OUT/res.zip" \
     --java "$OUT/r" --no-auto-version --no-version-vectors
 
 echo ">> compiling java"
