@@ -48,7 +48,7 @@ public class AssistHomeActivity extends Activity {
         title.setTextColor(Color.parseColor("#111111"));
         form.addView(title);
 
-        TextView sub = label("Chat with an AI over any app. The AI can read/write files in Engine, download assets, and import files from your phone.\n\nCloud API only — you supply your own OpenAI-compatible API key (OpenAI, OpenRouter, DeepSeek, Groq, self-hosted…). No offline model.");
+        TextView sub = label("The assistant starts automatically whenever you open Engine — this one-time screen connects it.\n\nEnter your own OpenAI-compatible API key (OpenAI, OpenRouter, DeepSeek, Groq, self-hosted…). Cloud API only — no offline model. After setup, the floating chat card appears over Engine.");
         form.addView(sub);
 
         apiKey = field("API key", prefs.get(Prefs.API_KEY, ""));

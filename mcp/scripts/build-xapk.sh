@@ -17,6 +17,12 @@ s = re.sub(r'<id name="([^"]+)"\s*/>', r'<item type="id" name="\1" />', s)
 p.write_text(s)
 p = Path('clones/Engine/AndroidManifest.xml')
 s = re.sub(r'\s+android:(?:requiredSplitTypes|splitTypes)="[^"]*"', '', p.read_text())
+# The MCP XAPK ships without the AI assistant: strip its components so there
+# are no dangling class references (its classes are not compiled here).
+s = re.sub(r'\s*<provider android:name="com\.engine\.assist\.Boot"[^>]*/>', '', s)
+s = re.sub(r'\s*<activity android:name="com\.engine\.assist\.AssistHomeActivity"[^>]*/>', '', s)
+s = re.sub(r'\s*<activity android:name="com\.engine\.assist\.FileImportActivity"[^>]*/>', '', s)
+s = re.sub(r'\s*<service android:name="com\.engine\.assist\.AssistantService".*?</service>', '', s, flags=re.S)
 p.write_text(s)
 PY
 javac -source 8 -target 8 -classpath "$ANDROID_JAR:$GSON_JAR" -d "$WORK/classes" mcp/inapp/src/com/engine/mcp/*.java
@@ -30,7 +36,7 @@ cp "$WORK/dex/classes.dex" "$WORK/classes9.dex"
 # splits: apktool packages content, binary manifests generated separately
 bash assist/scripts/rebuild-splits.sh "$WORK"
 VERSION="$(python3 -c "import json;print(json.load(open('original/manifest.json'))['version_code'])")"
-python3 assist/scripts/axml_tools.py validate-apk "$WORK/base.apk" 'com.engine' 'com.itsmagic.enginestable' "$VERSION"
+python3 assist/scripts/axml_tools.py validate-apk "$WORK/base.apk" 'com.engine,com.engine.mcp.SetupActivity' 'com.itsmagic.enginestable,com.engine.assist' "$VERSION"
 export MCP_STORE_PASS="$(openssl rand -hex 24)"
 keytool -genkeypair -noprompt -keystore "$WORK/build.keystore" -alias engine -keyalg RSA -keysize 2048 -validity 3650 -storepass:env MCP_STORE_PASS -keypass:env MCP_STORE_PASS -dname 'CN=Engine MCP local build' >/dev/null 2>&1
 for split in base config.arm64_v8a config.en config.mdpi gallery_files; do

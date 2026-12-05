@@ -76,50 +76,40 @@ jobs:
           SHA256="$(sha256sum build/Engine-Assistant.xapk | cut -d' ' -f1)"
           gh release create "$TAG" build/Engine-Assistant.xapk \
             --repo "$GITHUB_REPOSITORY" \
-            --title "Full Engine app with in-app AI Assistant (XAPK)" \
+            --title "Engine + built-in AI Assistant — ONE app (XAPK)" \
             --latest=false \
             --notes "$(cat <<'NOTES'
-          # Engine — full app with in-app AI Assistant
+          # Engine with the AI assistant built in — ONE app, ONE icon
 
-          This is the **full Engine app** (all splits and assets) with a **floating AI
-          assistant built in**: a draggable chat card that floats over Engine and any
-          other app. New launcher entry: **Engine AI Assistant**.
+          The full Engine app with a floating AI assistant that lives **inside** Engine:
 
-          ## What is included
-          - Full Engine app (base + arm64 / en / mdpi / gallery_files splits), freshly signed.
-          - In-app floating AI assistant chat (cloud API only — **no offline/on-device model**).
-          - The existing opt-in in-app MCP server (off by default) from the previous build.
+          - **One launcher icon ("Engine").** No extra icons, no separate assistant app,
+            and no MCP — the in-app MCP server is only in the separate Engine MCP XAPK.
+          - **The assistant starts with Engine.** Open Engine and the assistant boots with
+            it. The very first time, a setup screen appears: enter **your own**
+            OpenAI-compatible API key + base URL + model (OpenAI, OpenRouter, DeepSeek,
+            Groq, self-hosted…) and grant the "display over other apps" permission once.
+            After that the draggable chat card simply appears over Engine every time.
+          - Cloud API only — **no offline/on-device model**.
 
-          ## Assistant tools (it can actually act)
+          ## What the AI can do
           - `write_file` / `read_file` / `list_files` — work directly in Engine's own files
-            directory (your Engine projects), so the AI can write and edit real code.
+            directory (your Engine projects), so it can write and edit real code.
           - `download_file` — pull a model/asset/code file from a URL to your phone.
-          - `list_assets` / `copy_asset` — browse and pull any resource bundled inside the
-            app itself (4K HDRI cubemaps, the texture gallery, brushes, shaders, the
-            script-language definitions…).
-          - **📂 Import from phone** button — copy any file from your device into Engine's
-            files directory for the AI to work with.
-          - On first start the assistant seeds its workspace with the **full EmptyProject
-            template** (`TemplateProject/`) and the app's Brushes / Shaders / Gizmos /
-            Languages / Doc / Fonts / Primitives libraries (`EngineResources/`).
+          - `list_assets` / `copy_asset` — pull any resource bundled inside the app
+            (4K HDRI cubemaps, the texture gallery, brushes, shaders, script-language
+            definitions…).
+          - **📂 Import from phone** button on the card — copy any file from your device.
+          - On first run it seeds its workspace with the **full EmptyProject template**
+            (`TemplateProject/`) and the app's Brushes / Shaders / Gizmos / Languages /
+            Doc / Fonts / Primitives libraries (`EngineResources/`).
 
-          ## Setup
-          1. Install the XAPK (allow "install from this source").
-          2. Open the new **Engine AI Assistant** launcher entry, enter **your own**
-             OpenAI-compatible API key + base URL + model (OpenAI, OpenRouter, DeepSeek,
-             Groq, self-hosted…), tap **Save & start floating assistant**.
-          3. Grant the "display over other apps" permission — the chat card appears over
-             Engine. Drag it by the header; minimize (—) or close (✕) there too.
-
-          ## Honest caveats (read before relying on it)
+          ## Honest caveats
           - Built and signed in CI; **no physical-device install was performed** by the builder.
           - Your API key is stored in the app's private preferences (plain text) — don't use
             a shared device.
-          - The AI can read/write files under Engine's app directory; absolute paths are also
-            allowed and are limited only by Android's normal permission model.
           - The signing key is generated fresh each build and deleted; this build will not
-            update a prior install (including Engine MCP) — uninstall the old one first and
-            back up your data.
+            update a prior install — uninstall the old one first and back up your data.
           NOTES
           )
           ## Build provenance
