@@ -174,6 +174,12 @@ def parse(path=None, data=None):
 
 def root_attrs(path=None, data=None):
     """Returns {attr_name: (dataType, data)} of the root element (first startEl)."""
+    return element_attrs(path=path, data=data, tag=None)
+
+
+def element_attrs(path=None, data=None, tag=None):
+    """Returns {attr_name: (dataType, data)} of the first element named `tag`
+    (or the root element if tag is None)."""
     if data is None:
         data = open(path, 'rb').read()
     typ, hdrsz, size = struct.unpack_from('<HHI', data, 0)
@@ -184,6 +190,11 @@ def root_attrs(path=None, data=None):
         if ct == STRING_POOL:
             pool, _, _ = _parse_string_pool(data, off, [])
         elif ct == START_EL:
+            name = struct.unpack_from('<I', data, off + 20)[0]
+            nm = pool[name] if pool and name < len(pool) else None
+            if tag is not None and nm != tag:
+                off += csz
+                continue
             attrstart, attrsize, attrcount = struct.unpack_from('<HHH', data, off + 24)
             out = {}
             for a in range(attrcount):
@@ -191,8 +202,8 @@ def root_attrs(path=None, data=None):
                 aname = struct.unpack_from('<I', data, ao + 4)[0]
                 dtype = data[ao + 15]
                 adata = struct.unpack_from('<I', data, ao + 16)[0]
-                nm = pool[aname] if pool and aname < len(pool) else f'?{aname}'
-                out[nm] = (dtype, adata)
+                n = pool[aname] if pool and aname < len(pool) else f'?{aname}'
+                out[n] = (dtype, adata)
             return out
         off += csz
     return {}
@@ -388,13 +399,22 @@ if __name__ == '__main__':
             ra = root_attrs(data=data)
             vc = ra.get('versionCode')
             if vc is None:
-                print(f'   !! versionCode missing from root element'); ok = False
+                print('   !! versionCode missing from root element'); ok = False
             elif vc[0] != 0x10:
                 print(f'   !! versionCode wrong type 0x{vc[0]:02x} (want 0x10 int)'); ok = False
             elif vc[1] != expect:
                 print(f'   !! versionCode {vc[1]} != expected {expect}'); ok = False
             else:
                 print(f'   versionCode = {vc[1]} OK')
+        if len(sys.argv) > 6 and sys.argv[6] == 'check-has-code-false':
+            app = element_attrs(data=data, tag='application')
+            hc = app.get('hasCode')
+            if hc is None:
+                print('   !! <application> hasCode missing — installer would default it to true'); ok = False
+            elif hc[0] != 0x12 or hc[1] != 0:
+                print(f'   !! <application> hasCode not boolean false: type=0x{hc[0]:02x} data={hc[1]}'); ok = False
+            else:
+                print('   <application> hasCode = false OK')
         sys.exit(0 if ok else 1)
     if len(sys.argv) >= 4 and sys.argv[1] == 'serialize':
         out = serialize(open(sys.argv[2], 'rb').read().decode('utf-8'))
