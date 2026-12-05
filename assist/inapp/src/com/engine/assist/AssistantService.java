@@ -43,6 +43,7 @@ public class AssistantService extends Service implements ChatManager.Callback {
     private EditText input;
     private TextView status;
     private ChatManager chat;
+    private final android.os.Handler main = new android.os.Handler(android.os.Looper.getMainLooper());
     private boolean minimized = false;
     private TextView currentAi = null;
 
@@ -61,6 +62,26 @@ public class AssistantService extends Service implements ChatManager.Callback {
         chat = new ChatManager(this, this);
         wm = (WindowManager) getSystemService(Context.WINDOW_SERVICE);
         buildCard();
+        seedResources();
+    }
+
+    /** Copies the app's bundled resources + template project into the workspace (once). */
+    private void seedResources() {
+        Seed.runAsync(this, new Seed.Callback() {
+            public void onProgress(final String m) {
+                main.post(new Runnable() { public void run() { setStatus(m); } });
+            }
+            public void onDone(final String s) {
+                main.post(new Runnable() { public void run() { setStatus("Ready. " + s); } });
+            }
+            public void onError(final String s) {
+                main.post(new Runnable() { public void run() { setStatus(s); } });
+            }
+        });
+    }
+
+    private void setStatus(String s) {
+        if (status != null) status.setText(s);
     }
 
     private void buildCard() {

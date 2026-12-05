@@ -92,8 +92,14 @@ jobs:
           - `write_file` / `read_file` / `list_files` — work directly in Engine's own files
             directory (your Engine projects), so the AI can write and edit real code.
           - `download_file` — pull a model/asset/code file from a URL to your phone.
+          - `list_assets` / `copy_asset` — browse and pull any resource bundled inside the
+            app itself (4K HDRI cubemaps, the texture gallery, brushes, shaders, the
+            script-language definitions…).
           - **📂 Import from phone** button — copy any file from your device into Engine's
             files directory for the AI to work with.
+          - On first start the assistant seeds its workspace with the **full EmptyProject
+            template** (`TemplateProject/`) and the app's Brushes / Shaders / Gizmos /
+            Languages / Doc / Fonts / Primitives libraries (`EngineResources/`).
 
           ## Setup
           1. Install the XAPK (allow "install from this source").

@@ -27,13 +27,20 @@ public final class Tools {
     private static final int MAX_READ_CHARS = 60_000;
     private static final long MAX_DOWNLOAD_BYTES = 300L * 1024 * 1024;
 
+    private final Context ctx;
     private final File workspace;
 
     public Tools(Context ctx) {
+        this.ctx = ctx.getApplicationContext();
+        this.workspace = workspaceOf(ctx);
+    }
+
+    /** The shared workspace root: Engine's own external files directory. */
+    public static File workspaceOf(Context ctx) {
         File root = ctx.getExternalFilesDir(null);
         if (root == null) root = new File(ctx.getFilesDir(), "engine-files");
-        this.workspace = root;
         root.mkdirs();
+        return root;
     }
 
     public File workspace() { return workspace; }
@@ -51,6 +58,11 @@ public final class Tools {
         a.put(obj("download_file", "Download a file (model, asset, code) from a URL into the Engine files directory.",
                 new String[][]{{"url", "string", "Direct download URL."},
                                {"filename", "string", "Optional filename; derived from URL if omitted."}}));
+        a.put(obj("list_assets", "List files bundled inside the app itself: Editor/* (brushes, shaders, gizmos, script-language definitions, docs), Engine/* (fonts, graphics, primitives), EditorGallery/Cubemaps (4K HDRI environments) and EditorGallery/Textures (material texture library).",
+                new String[][]{{"path", "string", "Asset directory to list, e.g. EditorGallery/Cubemaps. Defaults to the roots."}}));
+        a.put(obj("copy_asset", "Copy one bundled app asset (cubemap, texture, brush, shader, language definition…) into the workspace so it can be used in a project.",
+                new String[][]{{"path", "string", "Asset path, e.g. EditorGallery/Cubemaps/DayEnvironmentHDRI004_4K-TONEMAPPED.cbm"},
+                               {"filename", "string", "Optional destination path relative to the workspace; defaults to the asset's own path."}}));
         return a;
     }
 
@@ -123,9 +135,33 @@ public final class Tools {
             case "download_file": {
                 return download(args.getString("url"), args.optString("filename", ""));
             }
+            case "list_assets": {
+                return listAssets(args.optString("path", ""));
+            }
+            case "copy_asset": {
+                String path = args.getString("path");
+                if (path.startsWith("/") || path.contains("..")) {
+                    return "Error: invalid asset path " + path;
+                }
+                String filename = args.optString("filename", "");
+                File dest = filename.isEmpty() ? resolve(path) : resolve(filename);
+                File f = Seed.copySingle(ctx, path, dest);
+                return "Copied asset to " + f.getAbsolutePath() + " (" + f.length() + " bytes)";
+            }
             default:
                 return "Error: unknown tool " + name;
         }
+    }
+
+    private String listAssets(String path) throws IOException {
+        String[] kids = ctx.getAssets().list(path);
+        if (kids == null || kids.length == 0) {
+            return "(empty or not a directory: " + (path.isEmpty() ? "<roots>" : path) + ")";
+        }
+        java.util.Arrays.sort(kids);
+        StringBuilder sb = new StringBuilder();
+        for (String k : kids) sb.append(k).append('\n');
+        return sb.toString().trim();
     }
 
     private String download(String urlStr, String filename) throws IOException {

@@ -1,0 +1,116 @@
+name: Publish Engine app resources
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - arena/78b8088d-engine
+    paths:
+      - 'template-project/**'
+      - '.github/workflows/engine-resources.yml'
+permissions:
+  contents: write
+  issues: write
+jobs:
+  resources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - name: Restore full app assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/full"
+          curl --fail --location --retry 3 -o "$RUNNER_TEMP/full.tar.gz" https://codeload.github.com/official-hub-000/Engine/tar.gz/038c7c4dc8a077fec67bff0f973758fa4a707344
+          tar -xzf "$RUNNER_TEMP/full.tar.gz" --wildcards \
+            'Engine-038c7c4dc8a077fec67bff0f973758fa4a707344/decoded/apktool/com.itsmagic.enginestable/assets/Editor/*' \
+            'Engine-038c7c4dc8a077fec67bff0f973758fa4a707344/decoded/apktool/com.itsmagic.enginestable/assets/Engine/*' \
+            'Engine-038c7c4dc8a077fec67bff0f973758fa4a707344/decoded/apktool/gallery_files/assets/EditorGallery/*'
+          rm "$RUNNER_TEMP/full.tar.gz"
+      - name: Assemble Engine-Resources bundle
+        shell: bash
+        run: |
+          set -euo pipefail
+          TB="Engine-038c7c4dc8a077fec67bff0f973758fa4a707344/decoded/apktool"
+          BASE="$TB/com.itsmagic.enginestable/assets"
+          GALL="$TB/gallery_files/assets"
+          mkdir -p pack
+          # Editor resources (everything except Builder: it holds the app's own signing material)
+          mkdir -p pack/Engine-Resources/Editor
+          for d in "$BASE"/Editor/*; do
+            name="$(basename "$d")"
+            [ "$name" = "Builder" ] && continue
+            cp -r "$d" "pack/Engine-Resources/Editor/$name"
+          done
+          cp "$BASE"/Editor/'radial coords method.txt' pack/Engine-Resources/Editor/ 2>/dev/null || true
+          cp -r "$BASE"/Engine pack/Engine-Resources/Engine
+          cp -r "$GALL"/EditorGallery pack/Engine-Resources/EditorGallery
+          cp -r template-project pack/template-project
+          cat > pack/README.md <<'EOF'
+          # Engine app resources
+
+          Full contents of the ITsMagic Engine app (v2.26.11 / 26110365):
+
+          - `Engine-Resources/Editor/` — brushes, shaders, gizmos, script-language
+            definitions, docs, themes, thermal flow, wind, Vulkan renderer data,
+            the EmptyProject template zip, AI model assets.
+          - `Engine-Resources/Engine/` — fonts, graphics, interface, primitives,
+            textures, UI, utils, voxels.
+          - `Engine-Resources/EditorGallery/` — 4K HDRI cubemaps and the material
+            texture library.
+          - `template-project/` — the EmptyProject template unpacked, organized
+            (same as the repository folder).
+
+          `Editor/Builder` (the app's build tooling, incl. signing material) is
+          intentionally excluded. See `template-project/README.md` in the repo.
+          EOF
+          echo "bundle: $(du -sh pack | cut -f1), $(find pack -type f | wc -l) files"
+          (cd pack && zip -q -r ../Engine-Resources.zip .)
+          ls -la Engine-Resources.zip
+      - name: Publish release (direct download)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: engine-resources
+        run: |
+          set -euo pipefail
+          exec > >(tee publish.log) 2>&1
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes || true
+            git -C "$GITHUB_WORKSPACE" push --delete origin "$TAG" || true
+          fi
+          gh release create "$TAG" Engine-Resources.zip \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "ITsMagic Engine app resources (full bundle)" \
+            --latest=false \
+            --notes "$(cat <<'NOTES'
+          # Full ITsMagic Engine app resources
+
+          Every creative resource shipped inside the Engine app, plus the unpacked
+          template project:
+
+          - **EditorGallery/Cubemaps** — 284 4K HDRI environment maps (~432 MB)
+          - **EditorGallery/Textures** — 5,137-file material texture library (~184 MB)
+          - **Editor/Vulkan** — Vulkan renderer shaders/data (~65 MB)
+          - **Editor/** — Brushes, Shaders templates, Gizmos, **Languages** (script
+            API definitions), Doc, Themes, ThermalFlow, Wind, AI assets, EmptyProject
+          - **Engine/** — Fonts, Graphics, Interface, Primitives, UI, Voxels, Utils
+          - **template-project/** — EmptyProject unpacked + organized, ready to use
+
+          Also available separately in the repository under `template-project/`.
+
+          Extracted from ITsMagic Engine 2.26.11 (26110365). `Editor/Builder`
+          (build tooling/signing material) is excluded on purpose.
+          NOTES
+          )"
+      - name: Surface build errors
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          BODY="$(tail -n 160 publish.log 2>/dev/null || echo 'no log captured')"
+          gh issue create --repo "$GITHUB_REPOSITORY" \
+            --title "Engine resources publish failed (run ${{ github.run_id }})" \
+            --body "$BODY" || true

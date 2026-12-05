@@ -41,6 +41,19 @@ public final class ChatManager {
         this.prefs = new Prefs(ctx);
         this.tools = new Tools(ctx);
         this.cb = cb;
+        history.add(msg("system",
+                "You are a game-development assistant embedded in the ITsMagic Engine Android app. "
+                + "Your tools operate on a file workspace (relative paths are rooted there) that contains: "
+                + "TemplateProject/ — a complete EmptyProject Engine template (Files/Worlds, Files/Materials, "
+                + "Files/Cubemaps, Files/Textures, _EDITOR scenes and manifests); EngineResources/ — Brushes, "
+                + "Shaders templates, Gizmos, Languages (the Engine script-language definitions: read them "
+                + "before writing scripts), Doc, Fonts, Graphics, Interface, Primitives, Textures, UI, Utils, "
+                + "Voxels, AI, Themes, ThermalFlow and Wind assets. Larger libraries (EditorGallery/Cubemaps "
+                + "4K HDRIs, EditorGallery/Textures, Editor/Vulkan) remain inside the app itself: use "
+                + "list_assets and copy_asset to pull exactly what you need. Use write_file/read_file/"
+                + "list_files to create and edit project files in place, and download_file for anything "
+                + "from a URL. When asked to build or modify a game, edit the template project under "
+                + "TemplateProject/ and keep its manifest structure intact."));
     }
 
     public Tools tools() { return tools; }

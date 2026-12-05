@@ -1,0 +1,5 @@
+S/Unix shell started, type your command.
+>- S:empty template/sh: can't find tty fd: No such device or address
+>- S:empty template/sh: warning: won't have full job control
+>- S:empty template/ :empty template $ 
+>- S:empty template/Shell finalized

@@ -77,7 +77,10 @@ public class AssistHomeActivity extends Activity {
 
         File ws = getExternalFilesDir(null);
         String wsPath = ws != null ? ws.getAbsolutePath() : "(unavailable)";
-        label("Files the AI works with: " + wsPath + "\n\nYour key is stored in this app's private preferences (plain text) — don't use a shared device.\nA floating card appears over Engine and other apps; drag it, minimize or close it from its header.").setTextColor(Color.parseColor("#555555"));
+        label("Files the AI works with: " + wsPath
+                + "\n\nOn first start the assistant seeds its workspace with the full EmptyProject template (TemplateProject/) and the app's Brushes, Shaders, Gizmos, script-language definitions, Docs, Fonts, Primitives and more (EngineResources/). Bigger libraries (4K cubemaps, the texture gallery, Vulkan shaders) stay inside the app — the AI pulls them on demand."
+                + "\n\nYour key is stored in this app's private preferences (plain text) — don't use a shared device."
+                + "\nA floating card appears over Engine and other apps; drag it, minimize or close it from its header.").setTextColor(Color.parseColor("#555555"));
     }
 
     private TextView label(String text) {
