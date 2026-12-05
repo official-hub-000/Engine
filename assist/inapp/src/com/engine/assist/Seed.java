@@ -45,7 +45,7 @@ public final class Seed {
 
     public static void runAsync(Context ctx, final Callback cb) {
         new Thread(new Runnable() {
-            public void run() { run(ctx.getApplicationContext(), cb); }
+            public void run() { Seed.run(ctx.getApplicationContext(), cb); }
         }, "assist-seed").start();
     }
 
