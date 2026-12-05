@@ -172,6 +172,32 @@ def parse(path=None, data=None):
     return pool, resmap, problems
 
 
+def root_attrs(path=None, data=None):
+    """Returns {attr_name: (dataType, data)} of the root element (first startEl)."""
+    if data is None:
+        data = open(path, 'rb').read()
+    typ, hdrsz, size = struct.unpack_from('<HHI', data, 0)
+    off = hdrsz
+    pool = None
+    while off < len(data):
+        ct, chdr, csz = struct.unpack_from('<HHI', data, off)
+        if ct == STRING_POOL:
+            pool, _, _ = _parse_string_pool(data, off, [])
+        elif ct == START_EL:
+            attrstart, attrsize, attrcount = struct.unpack_from('<HHH', data, off + 24)
+            out = {}
+            for a in range(attrcount):
+                ao = off + 16 + attrstart + a * attrsize
+                aname = struct.unpack_from('<I', data, ao + 4)[0]
+                dtype = data[ao + 15]
+                adata = struct.unpack_from('<I', data, ao + 16)[0]
+                nm = pool[aname] if pool and aname < len(pool) else f'?{aname}'
+                out[nm] = (dtype, adata)
+            return out
+        off += csz
+    return {}
+
+
 def validate(path=None, data=None, must_contain=(), must_not_contain=(), label=''):
     pool, resmap, problems = parse(path=path, data=data)
     for needle in must_contain:
@@ -357,6 +383,18 @@ if __name__ == '__main__':
         forbid = sys.argv[4].split(',') if len(sys.argv) > 4 and sys.argv[4] else ()
         ok = validate(data=data, must_contain=must, must_not_contain=forbid,
                       label=f'{apk}!AndroidManifest.xml')
+        if len(sys.argv) > 5 and sys.argv[5]:
+            expect = int(sys.argv[5])
+            ra = root_attrs(data=data)
+            vc = ra.get('versionCode')
+            if vc is None:
+                print(f'   !! versionCode missing from root element'); ok = False
+            elif vc[0] != 0x10:
+                print(f'   !! versionCode wrong type 0x{vc[0]:02x} (want 0x10 int)'); ok = False
+            elif vc[1] != expect:
+                print(f'   !! versionCode {vc[1]} != expected {expect}'); ok = False
+            else:
+                print(f'   versionCode = {vc[1]} OK')
         sys.exit(0 if ok else 1)
     if len(sys.argv) >= 4 and sys.argv[1] == 'serialize':
         out = serialize(open(sys.argv[2], 'rb').read().decode('utf-8'))

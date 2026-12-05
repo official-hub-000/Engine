@@ -24,11 +24,18 @@ for name in config.arm64_v8a config.en config.mdpi gallery_files; do
   echo ">> split $name"
   rm -rf "$WORK/$name" && cp -r "decoded/apktool/$name" "$WORK/$name"
   python3 - "$WORK/$name/AndroidManifest.xml" <<'PY'
-import re, sys
+import json, re, sys
 p = sys.argv[1]
 s = open(p).read()
 s = re.sub(r'\s+android:(?:requiredSplitTypes|splitTypes)="[^"]*"', '', s)
 s = s.replace('package="com.itsmagic.enginestable"', 'package="com.engine"')
+# Splits must carry the same versionCode/versionName as the base or the
+# installer rejects the XAPK ("version code 0 inconsistent with 2107").
+# apktool decodes them into apktool.yml only, so re-inject them here.
+meta = json.load(open('original/manifest.json'))
+s = s.replace('<manifest ',
+              '<manifest android:versionCode="%s" android:versionName="%s" '
+              % (meta['version_code'], meta.get('version_name', '')), 1)
 open(p, 'w').write(s)
 PY
   "$JAVA_BIN" -Xmx2g -jar "$APKTOOL_JAR" b "$WORK/$name" -o "$WORK/$name.text-manifest.apk"
@@ -36,6 +43,7 @@ PY
       "$WORK/$name.text-manifest.apk" "$OUT_DIR/$name.apk" \
       "$WORK/$name/AndroidManifest.xml"
   python3 "$ROOT/assist/scripts/axml_tools.py" validate-apk "$OUT_DIR/$name.apk" \
-      'com.engine' 'com.itsmagic.enginestable'
+      "com.engine,$name" 'com.itsmagic.enginestable' \
+      "$(python3 -c "import json;print(json.load(open('original/manifest.json'))['version_code'])")"
 done
 echo '>> all splits rebuilt with compiled binary manifests'
