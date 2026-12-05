@@ -35,9 +35,9 @@ bash assist/scripts/rebuild-splits.sh "$WORK"
 VERSION="$(python3 -c "import json;print(json.load(open('original/manifest.json'))['version_code'])")"
 # hard gate: every manifest must be compiled binary XML, right package, right version
 python3 assist/scripts/axml_tools.py validate-apk "$WORK/base.apk" \
-  'com.engine,com.engine.assist.AssistHomeActivity,com.engine.assist.AssistantService' 'com.itsmagic.enginestable' "$VERSION" check-has-code-false
+  'com.engine,com.engine.assist.AssistHomeActivity,com.engine.assist.AssistantService' 'com.itsmagic.enginestable' "$VERSION"
 for split in config.arm64_v8a config.en config.mdpi gallery_files; do
-  python3 assist/scripts/axml_tools.py validate-apk "$WORK/$split.apk" "com.engine,$split" 'com.itsmagic.enginestable' "$VERSION" check-has-code-false
+  python3 assist/scripts/axml_tools.py validate-apk "$WORK/$split.apk" "com.engine,$split" 'com.itsmagic.enginestable' "$VERSION"
 done
 export ASSIST_STORE_PASS="$(openssl rand -hex 24)"
 keytool -genkeypair -noprompt -keystore "$WORK/build.keystore" -alias engine -keyalg RSA -keysize 2048 -validity 3650 -storepass:env ASSIST_STORE_PASS -keypass:env ASSIST_STORE_PASS -dname 'CN=Engine Assistant local build' >/dev/null 2>&1

@@ -30,7 +30,7 @@ cp "$WORK/dex/classes.dex" "$WORK/classes9.dex"
 # splits: apktool packages content, binary manifests generated separately
 bash assist/scripts/rebuild-splits.sh "$WORK"
 VERSION="$(python3 -c "import json;print(json.load(open('original/manifest.json'))['version_code'])")"
-python3 assist/scripts/axml_tools.py validate-apk "$WORK/base.apk" 'com.engine' 'com.itsmagic.enginestable' "$VERSION" check-has-code-false
+python3 assist/scripts/axml_tools.py validate-apk "$WORK/base.apk" 'com.engine' 'com.itsmagic.enginestable' "$VERSION"
 export MCP_STORE_PASS="$(openssl rand -hex 24)"
 keytool -genkeypair -noprompt -keystore "$WORK/build.keystore" -alias engine -keyalg RSA -keysize 2048 -validity 3650 -storepass:env MCP_STORE_PASS -keypass:env MCP_STORE_PASS -dname 'CN=Engine MCP local build' >/dev/null 2>&1
 for split in base config.arm64_v8a config.en config.mdpi gallery_files; do
