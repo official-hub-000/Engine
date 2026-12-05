@@ -72,6 +72,7 @@ jobs:
             gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes || true
             git -C "$GITHUB_WORKSPACE" push --delete origin "$TAG" || true
           fi
+          SHA256="$(sha256sum build/Engine-Assistant.xapk | cut -d' ' -f1)"
           gh release create "$TAG" build/Engine-Assistant.xapk \
             --repo "$GITHUB_REPOSITORY" \
             --title "Full Engine app with in-app AI Assistant (XAPK)" \
@@ -119,7 +120,11 @@ jobs:
             update a prior install (including Engine MCP) — uninstall the old one first and
             back up your data.
           NOTES
-          )"
+          )
+          ## Build provenance
+          - Run: ${{ github.run_id }} · Commit: ${{ github.sha }}
+          - XAPK SHA-256: \`$SHA256\`
+          - All manifests (base + 4 splits) validated in-run: package com.engine, versionCode 2107, compiled binary AXML"
       - name: Surface build errors
         if: failure()
         env:
