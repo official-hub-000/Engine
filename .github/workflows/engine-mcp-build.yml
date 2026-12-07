@@ -1,0 +1,105 @@
+name: Build Engine MCP XAPK
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Restore full app assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/full"
+          curl --fail --location --retry 3 -o "$RUNNER_TEMP/full.tar.gz" https://codeload.github.com/official-hub-000/Engine/tar.gz/038c7c4dc8a077fec67bff0f973758fa4a707344
+          tar -xzf "$RUNNER_TEMP/full.tar.gz" -C "$RUNNER_TEMP/full" --strip-components=1
+          rm "$RUNNER_TEMP/full.tar.gz"
+          python mcp/scripts/restore-assets.py "$RUNNER_TEMP/full"
+          rm -rf "$RUNNER_TEMP/full"
+      - name: Install build tools and test dependencies
+        shell: bash
+        run: |
+          set -euo pipefail
+          pip install -r mcp/adb/requirements.txt
+          python -m unittest discover -s tests -p 'test_adb_mcp.py' -v
+          cd "$RUNNER_TEMP"
+          npm pack @postar/apktool-node@0.3.4 --silent
+          tar -xzf postar-apktool-node-0.3.4.tgz package/lib/apktool.jar
+          curl --fail --location --retry 3 -o gson.jar https://repo.maven.apache.org/maven2/com/google/code/gson/gson/2.8.9/gson-2.8.9.jar
+          echo "APKTOOL_JAR=$RUNNER_TEMP/package/lib/apktool.jar" >> "$GITHUB_ENV"
+          echo "GSON_JAR=$RUNNER_TEMP/gson.jar" >> "$GITHUB_ENV"
+          echo "ANDROID_JAR=$ANDROID_HOME/platforms/android-35/android.jar" >> "$GITHUB_ENV"
+          echo "AAPT2=$ANDROID_HOME/build-tools/35.0.0/aapt2" >> "$GITHUB_ENV"
+          echo "D8=$ANDROID_HOME/build-tools/35.0.0/d8" >> "$GITHUB_ENV"
+          echo "ZIPALIGN=$ANDROID_HOME/build-tools/35.0.0/zipalign" >> "$GITHUB_ENV"
+          echo "APKSIGNER=$ANDROID_HOME/build-tools/35.0.0/apksigner" >> "$GITHUB_ENV"
+          test -f "$ANDROID_HOME/platforms/android-35/android.jar"
+          test -x "$ANDROID_HOME/build-tools/35.0.0/d8"
+      - name: Build and verify signed XAPK
+        run: mcp/scripts/build-xapk.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Engine-MCP-XAPK
+          path: build/Engine-MCP.xapk
+          retention-days: 14
+          if-no-files-found: error
+          compression-level: 0
+      - name: Publish release (direct download)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: vB2.2026.05f8-engine-mcp
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes || true
+            git -C "$GITHUB_WORKSPACE" push --delete origin "$TAG" || true
+          fi
+          gh release create "$TAG" build/Engine-MCP.xapk \
+            --repo "$GITHUB_REPOSITORY" \
+            --title "Engine with opt-in in-app MCP (XAPK)" \
+            --latest=false \
+            --notes "$(cat <<'NOTES'
+          # Engine with opt-in in-app MCP
+
+          This XAPK bundles the full Engine app plus an **opt-in, in-app MCP server** so an
+          on-device agent (such as Ai'sHub) can connect to it.
+
+          ## What is included
+          - Full Engine app (base + arm64 / en / mdpi / gallery_files splits), freshly signed.
+          - An in-app HTTP MCP server at \`http://127.0.0.1:8787/mcp\`, off by default.
+          - A setup screen (Engine MCP in your launcher) that shows a per-install bearer token
+            and lets you enable / disable / reset it.
+
+          ## Tools exposed (read-only, by design)
+          - \`app_info\`, \`list_files\`, \`read_file\` — scoped to Engine's app-private storage.
+
+          ## How to connect from Ai'sHub
+          1. Open the **Engine MCP** app icon, tap Enable, and copy the URL + Authorization bearer token.
+          2. In Ai'sHub, add a custom remote MCP server with that URL and the \`Authorization: Bearer <token>\` header.
+          3. This only works if Ai'sHub's MCP client runs on the **same phone** (loopback). A remote/cloud
+             agent cannot reach 127.0.0.1 on your device.
+
+          ## Known limits (be aware before installing)
+          - MCP is **opt-in and off by default**; enable it only when you need it.
+          - Only the three read-only tools above are wired up. Full editor control (live project
+            editing, scene manipulation, build) is **not** exposed by this build.
+          - The server is bound to loopback and protected by a per-install token; it is not a
+            hardened, audited service.
+          - Install over the existing app only if signatures/package match; this build uses a
+            freshly generated signing key, so it will **not** update a prior install — back up
+            your data first.
+          - Built and signed in CI; unit tests pass, but **no physical-device install was performed**.
+          NOTES
+          )"

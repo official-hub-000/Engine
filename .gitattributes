@@ -34,3 +34,7 @@
 *.txt -text
 *.json -text
 *.c -text
+
+# Template project + resources ship as regular git content (git-lfs is not
+# available in the build environment and LFS objects are not served).
+template-project/** -filter -diff -merge -text
