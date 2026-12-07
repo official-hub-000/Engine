@@ -346,7 +346,41 @@ Not verified, and why:
 
 ---
 
+### Update — universal APK (run `47884424783`)
+
+The first release of this session shipped only the split set. Installing it the way
+most people install an XAPK — extracting with a file manager (ZArchiver) and tapping
+the base APK — produced an app that crashed the instant it started, because the base
+split contains **no native libraries** and **no gallery**, and this build strips
+`android:requiredSplitTypes`, so the installer accepts a base-only install.
+`System.loadLibrary("filament-jni")` then fails while the process is still starting.
+
+Fix shipped as a second artefact in the same release:
+
+| file | size (bytes) | SHA-256 | what it is |
+|---|---:|---|---|
+| **`Engine-universal.apk`** | **852 344 855** | `32401c39daf618e06c80443d8d3e4f13467067d5915712939aafef8dc72cd81f` | base + 37 `lib/arm64-v8a/*.so` + 5 422 gallery assets, one installable file |
+| `Engine-Assistant.xapk` | 852 527 877 | `a752178c8e80f5b690e610e0a1b6e9a4115502464858c2c1095f98a1eabd3ff7` | split set for split-aware installers |
+
+`assist/scripts/make_universal.py` merges the two content-only splits, stores the
+`.so` files uncompressed so `zipalign -P 16 4` can page-align them for
+`extractNativeLibs="false"`, and refuses to emit an APK unless it contains exactly 37
+libraries and the full gallery. The build re-runs `apksigner verify`, `zipalign -c`
+and a library-count gate on the merged APK. `config.en` and `config.mdpi` are not
+merged: the former restates 109 string ids that already exist in the base, and the
+latter's 59 AppCompat mdpi bitmaps cannot be referenced from base code.
+
+Still unverified: an actual launch on a device. The crash above was diagnosable from
+the install method alone (base-only install of a split app), not from a log.
+
 ## 13. Findings (severity-ordered)
+
+**S0 — A split-only release is not installable by hand.**
+`com.engine.apk` declares no `requiredSplitTypes` (it is stripped so the splits can be
+rebuilt), so tapping it in a file manager installs a base APK with no `lib/*.so` and
+no gallery, and the app dies at launch. Any release of this app must ship the
+universal APK alongside the XAPK and say which one to use. Fixed in the second build
+of this session (§12 Update).
 
 **S1 — Upstream private key and password reach the shipped APK.**
 `assets/Editor/Builder/pass.txt` is committed **in plaintext** (26 B, not LFS), and

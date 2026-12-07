@@ -30,6 +30,19 @@ Total: 129 471 files / 1.34 GiB checked out; **6 652 files are Git-LFS pointers*
 real bytes from the pinned export commit `038c7c4dc` and verifies every file
 against its pointer (`mcp/scripts/restore-assets.py`).
 
+## Install the built app
+
+Use **`Engine-universal.apk`** — one self-contained file (852 344 855 B) with the 37
+native libraries and the 631 MB HDRI/texture gallery inside it. Tap it in any file
+manager or `adb install` it. Requires arm64-v8a, Android 8+, ~2 GB free.
+
+`Engine-Assistant.xapk` is a **split set** and only works with a split-aware
+installer (APKPure, SAI, XAPK Installer) or `adb install-multiple`. Installing just
+the base APK out of an extracted XAPK crashes instantly on launch, because the
+native libraries live in `config.arm64_v8a.apk` and the gallery in
+`gallery_files.apk` — the base declares no `requiredSplitTypes`, so installers
+accept it and the process dies at `System.loadLibrary`.
+
 ## Build the full app
 
 The canonical build is CI — it has the JDK, Android SDK and network the dump needs:
@@ -54,7 +67,8 @@ export ANDROID_JAR=$ANDROID_HOME/platforms/android-36/android.jar \
        APKSIGNER=$ANDROID_HOME/build-tools/36.0.0/apksigner \
        APKTOOL_JAR=/path/apktool.jar GSON_JAR=/path/gson.jar
 python3 mcp/scripts/restore-assets.py /path/to/real-content-export
-bash assist/scripts/build-xapk.sh          # -> build/Engine-Assistant.xapk
+bash assist/scripts/build-xapk.sh          # -> build/Engine-universal.apk
+                                           #    build/Engine-Assistant.xapk
 ```
 
 `scripts/rebuild-apk.sh` (plain apktool rebuild) and `scripts/repack-xapk.sh`

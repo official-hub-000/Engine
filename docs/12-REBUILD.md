@@ -26,7 +26,8 @@ Script: `assist/scripts/build-xapk.sh` (+ `assist/scripts/rebuild-splits.sh`,
    `APKSIGNER`, `APKTOOL_JAR`, `GSON_JAR`.
 
 3. **Build.** `bash assist/scripts/build-xapk.sh` →
-   `build/Engine-Assistant.xapk` + `build/BUILD-INFO.txt`.
+   `build/Engine-universal.apk` (single APK, the one to hand to users),
+   `build/Engine-Assistant.xapk` (split set), `build/BUILD-INFO.txt`.
 
    What it does, in order: patch `res/values/ids.xml` and the base manifest, delete
    the upstream Builder key material, `javac`+`d8` the assistant into
@@ -36,8 +37,14 @@ Script: `assist/scripts/build-xapk.sh` (+ `assist/scripts/rebuild-splits.sh`,
    code-less splits), zipalign `-P 16 4`, sign with a fresh keystore,
    `apksigner verify`, `zipalign -c`, assemble and test the XAPK, delete the key.
 
-4. **Install.** Split-aware installer (XAPK) or
-   `adb install-multiple com.engine.apk config.*.apk gallery_files.apk`.
+4. **Install.** `Engine-universal.apk` via any package installer, or the split set
+   with a split-aware installer / `adb install-multiple com.engine.apk config.*.apk
+   gallery_files.apk`. Installing only the base APK of the split set crashes
+   immediately: no `lib/*.so`, no gallery. `make_universal.py` bakes both into the
+   universal APK (libs STORED so `zipalign -P 16 4` page-aligns them for
+   `extractNativeLibs=false`; the `config.en`/`config.mdpi` resource splits are
+   deliberately omitted — `config.en` duplicates base string ids and `config.mdpi`'s
+   59 AppCompat mdpi bitmaps are unreachable from base code).
 
 Not byte-reproducible: the signing key is fresh per build, so a new build cannot
 update an existing install. Content is reproducible.
