@@ -90,6 +90,7 @@ jobs:
           name: Engine-Full-App-XAPK
           path: |
             build/Engine-Assistant.xapk
+            build/Engine-universal.apk
             build/BUILD-INFO.txt
           retention-days: 14
           if-no-files-found: error
@@ -104,6 +105,18 @@ jobs:
           The complete ITsMagic Engine 2.0 Basic app (decompiled smali + resources +
           assets for all five splits), rebuilt as package **com.engine** with an
           in-app floating AI assistant compiled into the base APK.
+
+          ## Which file do I install?
+
+          **`Engine-universal.apk` — use this one.** A single self-contained APK with
+          the 37 native libraries and the 631 MB HDRI/texture gallery baked in. Tap it
+          in any file manager (ZArchiver, Mi File Manager, ...) or `adb install` it.
+          Needs arm64-v8a, Android 8+, and ~2 GB free while installing.
+
+          `Engine-Assistant.xapk` is only correct for **split-aware installers**
+          (APKPure, SAI, XAPK Installer) or `adb install-multiple`. Installing just the
+          base APK out of an extracted XAPK crashes instantly: the native libraries
+          live in `config.arm64_v8a.apk`, not in the base.
 
           - **One launcher icon ("Engine")** — the assistant rides along with Engine.
             First run shows a one-time setup screen: your own OpenAI-compatible API
@@ -122,6 +135,9 @@ jobs:
           - Every restored asset checked against its LFS SHA-256 pointer.
           - All five manifests validated as compiled binary AXML (`com.engine`,
             versionCode 2107, `hasCode=false` on the code-less splits).
+          - Universal APK re-verified: 37 `lib/arm64-v8a/*.so` present, 5 422 gallery
+            entries present, libs STORED and 16 KiB page-aligned, signature and
+            `zipalign -c` checked.
           - Each split zipaligned (`-P 16 4`), signed with a fresh key, verified with
             `apksigner verify`, then `zipalign -c` re-checked.
           - Upstream signing material (`assets/Editor/Builder/*` keystore, PKCS#8 key,
@@ -132,6 +148,11 @@ jobs:
           - Signed with a key generated for this run and then deleted, so a later
             build cannot update this install — uninstall the old one first and back
             up your data.
+          - The universal APK omits the `config.en` / `config.mdpi` resource splits:
+            `config.en` only restates 109 string ids the base already has, and
+            `config.mdpi`'s 59 AppCompat mdpi bitmaps are not reachable from base code.
+            Everything else (code, base resources, Editor/Engine assets, native libs,
+            gallery) is present.
           - No physical-device install was performed by the builder. Requires an
             arm64-v8a device, Android 8+, and a split/XAPK-aware installer (or
             `adb install-multiple`).
@@ -164,7 +185,7 @@ jobs:
             gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes || true
             git -C "$GITHUB_WORKSPACE" push --delete origin "$TAG" || true
           fi
-          gh release create "$TAG" build/Engine-Assistant.xapk build/BUILD-INFO.txt \
+          gh release create "$TAG" build/Engine-Assistant.xapk build/Engine-universal.apk build/BUILD-INFO.txt \
             --repo "$GITHUB_REPOSITORY" \
             --title "FULL APP — Engine vB2.2026.05f8 + built-in AI Assistant (XAPK)" \
             --latest=false \

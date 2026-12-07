@@ -72,6 +72,27 @@ for split in base config.arm64_v8a config.en config.mdpi gallery_files; do
 done
 # Name the base split after the package it actually declares (com.engine); the
 # vendor's file name would be misleading inside the clone XAPK.
+# ---------------------------------------------------------------------------
+# Universal single APK.
+# A split app must be installed as a set; users who extract the XAPK with a file
+# manager and tap the base APK get a process that dies instantly (no native
+# libraries, no gallery). This variant bakes config.arm64_v8a + gallery_files
+# into the base APK so one file installs anywhere, with libs STORED so
+# zipalign -P 16 4 can page-align them for extractNativeLibs="false".
+# ---------------------------------------------------------------------------
+python3 assist/scripts/make_universal.py "$WORK/base.apk" "$WORK/universal-unsigned.apk" \
+  decoded/apktool/config.arm64_v8a/lib/arm64-v8a \
+  decoded/apktool/gallery_files/assets/EditorGallery
+"$ZIPALIGN" -f -P 16 4 "$WORK/universal-unsigned.apk" "$WORK/aligned/universal.apk"
+"$APKSIGNER" sign --min-sdk-version 26 --ks "$WORK/build.keystore" --ks-key-alias engine \
+  --ks-pass env:ASSIST_STORE_PASS --key-pass env:ASSIST_STORE_PASS --v4-signing-enabled false \
+  --out "$WORK/final/Engine-universal.apk" "$WORK/aligned/universal.apk"
+"$APKSIGNER" verify --min-sdk-version 26 "$WORK/final/Engine-universal.apk"
+"$ZIPALIGN" -c -P 16 4 "$WORK/final/Engine-universal.apk"
+cp "$WORK/final/Engine-universal.apk" build/Engine-universal.apk
+unzip -l build/Engine-universal.apk 'lib/arm64-v8a/*.so' | grep -c '\.so$' | \
+  grep -qx 37 || { echo 'universal APK is missing native libraries' >&2; exit 1; }
+
 cp "$WORK/final/base.apk" build/assist-release/com.engine.apk
 for split in config.arm64_v8a config.en config.mdpi gallery_files; do cp "$WORK/final/$split.apk" "build/assist-release/$split.apk"; done
 cp clones/Engine/res/mipmap-xxxhdpi/icon_square.png build/assist-release/icon.png
@@ -102,8 +123,10 @@ rm -f "$WORK/build.keystore"
   echo "--- sha256 ---"
   (cd build/assist-release && sha256sum ./*.apk manifest.json icon.png)
   sha256sum build/Engine-Assistant.xapk
+  sha256sum build/Engine-universal.apk
   echo "--- sizes ---"
   (cd build/assist-release && du -b ./*.apk manifest.json icon.png)
+  du -b build/Engine-universal.apk
 } > build/BUILD-INFO.txt
 cat build/BUILD-INFO.txt
-echo 'Built build/Engine-Assistant.xapk. The ephemeral signing key has been deleted; future builds will not update this installation.'
+echo 'Built build/Engine-Assistant.xapk (split set) and build/Engine-universal.apk (single APK). The ephemeral signing key has been deleted; future builds will not update this installation.'
