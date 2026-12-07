@@ -91,6 +91,7 @@ jobs:
           path: |
             build/Engine-Assistant.xapk
             build/Engine-universal.apk
+            build/Engine-Demo-Project.zip
             build/BUILD-INFO.txt
           retention-days: 14
           if-no-files-found: error
@@ -185,7 +186,8 @@ jobs:
             gh release delete "$TAG" --repo "$GITHUB_REPOSITORY" --yes || true
             git -C "$GITHUB_WORKSPACE" push --delete origin "$TAG" || true
           fi
-          gh release create "$TAG" build/Engine-Assistant.xapk build/Engine-universal.apk build/BUILD-INFO.txt \
+          gh release create "$TAG" build/Engine-Assistant.xapk build/Engine-universal.apk \
+            build/Engine-Demo-Project.zip build/BUILD-INFO.txt \
             --repo "$GITHUB_REPOSITORY" \
             --title "FULL APP — Engine vB2.2026.05f8 + built-in AI Assistant (XAPK)" \
             --latest=false \

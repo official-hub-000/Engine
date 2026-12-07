@@ -37,6 +37,11 @@ BUILDER_SECRETS=(
   assets/Editor/Builder/pass.txt
 )
 for f in "${BUILDER_SECRETS[@]}"; do rm -f "clones/Engine/$f"; done
+# Demo project (gzip-JSON scene derived from the bundled template) — shipped both
+# as a release asset and inside the APK so the app carries a playable example.
+python3 tools/make_demo_project.py --zip build/Engine-Demo-Project.zip
+mkdir -p clones/Engine/assets/DemoProject
+cp build/Engine-Demo-Project.zip clones/Engine/assets/DemoProject/Files.zip
 javac -source 8 -target 8 -classpath "$ANDROID_JAR:$GSON_JAR" -d "$WORK/classes" \
     assist/inapp/src/com/engine/assist/*.java
 mapfile -d '' CLASSES < <(find "$WORK/classes" -name '*.class' -print0)
@@ -124,9 +129,11 @@ rm -f "$WORK/build.keystore"
   (cd build/assist-release && sha256sum ./*.apk manifest.json icon.png)
   sha256sum build/Engine-Assistant.xapk
   sha256sum build/Engine-universal.apk
+  sha256sum build/Engine-Demo-Project.zip
   echo "--- sizes ---"
   (cd build/assist-release && du -b ./*.apk manifest.json icon.png)
   du -b build/Engine-universal.apk
+  du -b build/Engine-Demo-Project.zip
 } > build/BUILD-INFO.txt
 cat build/BUILD-INFO.txt
 echo 'Built build/Engine-Assistant.xapk (split set) and build/Engine-universal.apk (single APK). The ephemeral signing key has been deleted; future builds will not update this installation.'

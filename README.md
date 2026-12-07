@@ -100,6 +100,27 @@ or unusable output on their own — see `docs/12-REBUILD.md`.
 - **`template-project/`** — the EmptyProject template and resource libraries the
   assistant copies at first run.
 
+## Projects and the demo scene
+
+ITsMagic project files are `gzip(JSON)` — recovered format, documented in
+`tools/itsproject.py`:
+
+```sh
+python3 tools/itsproject.py tree  build/demo-project/Files/Worlds/World.world
+python3 tools/itsproject.py unpack Files/Worlds/World.world     # -> editable JSON
+python3 tools/itsproject.py validate Files/Worlds/World.world
+```
+
+`tools/make_demo_project.py` derives a playable scene from the bundled
+EmptyProject template (4 spheres + a ramp, fresh GUIDs, unchanged component
+schemas) and emits `Engine-Demo-Project.zip`. The build ships it twice: as a
+release asset you can import, and inside the APK as `assets/DemoProject/Files.zip`,
+which the assistant unpacks to `DemoProject/` in its workspace on first run.
+
+Scripts are **not** plain Lua here: the editor compiles Java against the
+JAVARuntime API and keeps `.java` + `.meta/{class,dex,*.javac}` beside it, so
+gameplay scripts are written inside the app.
+
 ## Security notes
 
 - The upstream app's Builder signing material

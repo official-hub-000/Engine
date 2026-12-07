@@ -26,6 +26,7 @@ import java.util.zip.ZipInputStream;
 public final class Seed {
     private static final String MARKER = ".seeded-v1";
     private static final String TEMPLATE_MARKER = ".unpacked-v1";
+    private static final String DEMO_MARKER = ".unpacked-v1";
 
     /** Asset roots copied into EngineResources/ (small, always useful set). */
     private static final String[] RESOURCE_ROOTS = {
@@ -67,7 +68,20 @@ public final class Seed {
                 unzipAsset(ctx.getAssets(), "Editor/EmptyProject/Files.zip", tplDir);
                 writeFile(tplMarker, "unpacked\n");
             }
-            cb.onDone("Ready. Workspace: TemplateProject/ + EngineResources/ ("
+            // Demo scene shipped inside this build (built by tools/make_demo_project.py).
+            File demoDir = new File(ws, "DemoProject");
+            File demoMarker = new File(demoDir, DEMO_MARKER);
+            if (!demoMarker.exists()) {
+                cb.onProgress("Unpacking demo project…");
+                try {
+                    unzipAsset(ctx.getAssets(), "DemoProject/Files.zip", demoDir);
+                    writeFile(demoMarker, "unpacked\n");
+                } catch (IOException e) {
+                    // Older builds have no DemoProject asset; that must not fail seeding.
+                    demoDir.mkdirs();
+                }
+            }
+            cb.onDone("Ready. Workspace: TemplateProject/ + DemoProject/ + EngineResources/ ("
                     + copied + " files copied)");
         } catch (Throwable e) {
             String m = e.getMessage();
