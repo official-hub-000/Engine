@@ -294,7 +294,7 @@ the final, authoritative run is:
 
 | | |
 |---|---|
-| Run | [`47865416221`](https://github.com/official-hub-000/Engine/actions/runs/47865416221) — success, ~4 min |
+| Run | [`47865416221`](https://github.com/official-hub-000/Engine/actions/runs/47865416221) — success, 6m24s |
 | Commit | `b766a3a37828c94865cb90e667b8d68c0baf260c` (`arena/16a9390d-engine`) |
 | Release | `vB2.2026.05f8-full-app` — title *FULL APP — Engine vB2.2026.05f8 + built-in AI Assistant (XAPK)* |
 | Toolchain | Temurin 17, `apktool.jar` (npm `@postar/apktool-node@0.3.4`), SDK `build-tools/35.0.0` (`aapt2`, `d8`, `zipalign`, `apksigner`), Gson 2.8.9 |
