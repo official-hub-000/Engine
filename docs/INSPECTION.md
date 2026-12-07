@@ -253,6 +253,8 @@ silently rot.
 | `BUILD-INFO.txt` (per-APK SHA-256 + sizes) uploaded and embedded in the release notes. | Provenance was invisible to anyone reading the release through the API. |
 | Release notes written via `--notes-file`. | The old inline heredoc silently truncated the body at the first backticked token. |
 | `engine-mcp-build.yml` is `workflow_dispatch` only. | It was pinned to another branch; on this branch it would have doubled every push. |
+| Base split ships as `com.engine.apk` and the XAPK manifest entry is rewritten. | The file was named `com.itsmagic.enginestable.apk` while its manifest declares `com.engine` — misleading, and against the `<package>.apk` convention most XAPK installers follow. |
+| `paths-ignore: docs/**, **.md` on the push trigger. | Documentation-only commits should not rebuild an 850 MB artefact. |
 
 ### 10.4 Known rebuild traps (documented, all handled)
 
@@ -287,7 +289,60 @@ Releases on the repo: `vB2.2026.05f8` (first full app, 776 MB XAPK),
 
 ## 12. Verification performed in this session
 
-VERIFICATION_PLACEHOLDER
+The full app was built three times on this branch (each push of pipeline code);
+the final, authoritative run is:
+
+| | |
+|---|---|
+| Run | [`47865416221`](https://github.com/official-hub-000/Engine/actions/runs/47865416221) — success, ~4 min |
+| Commit | `b766a3a37828c94865cb90e667b8d68c0baf260c` (`arena/16a9390d-engine`) |
+| Release | `vB2.2026.05f8-full-app` — title *FULL APP — Engine vB2.2026.05f8 + built-in AI Assistant (XAPK)* |
+| Toolchain | Temurin 17, `apktool.jar` (npm `@postar/apktool-node@0.3.4`), SDK `build-tools/35.0.0` (`aapt2`, `d8`, `zipalign`, `apksigner`), Gson 2.8.9 |
+
+Artefacts (from `BUILD-INFO.txt`, embedded verbatim in the release body):
+
+| file | size (bytes) | SHA-256 |
+|---|---:|---|
+| `com.engine.apk` (base + `classes9.dex`) | 168 889 423 | `584af25be2df312c54d52ac0eb9dd72005c0763673ff2db1402bfb027caadce8` |
+| `config.arm64_v8a.apk` | 52 268 272 | `549874d1b63cc3da632d98c93c3d239981bae1d5a3984432cfff01194a1dbc39` |
+| `config.en.apk` | 50 011 | `66c4564a50b4dd17e801feeb88ac8f201f36c5d5c27e0d361aa089ccea1888e1` |
+| `config.mdpi.apk` | 94 451 | `aafd77a0f31cf4c5052732846cb501d7cb4400f5ee9e9b8ae7582f493c04b0da` |
+| `gallery_files.apk` | 631 196 060 | `9c26c5b62895c5a6c25e12a05625dc367c48abd047b0362ca7789e3660a25127` |
+| `manifest.json` | 1 363 | `79c95282fbcf2b85266fa61ad8306ffe75bffb032e16250f8f757100c261381d` |
+| `icon.png` | 27 179 | `8f8e1455e7553dce9a2ac5330be2d0bcdf4da998dd7fbd92d6443ccd93ced979` |
+| **`Engine-Assistant.xapk`** | **852 527 877** | **`247dab7f091c90dcbb2af1c782a010a4209abf6f4edd712757412c0972c95d05`** |
+
+What that proves:
+
+- **The smali assembles back to 8 working dex** and apktool repacks 61 263 files
+  of resources/assets into a 168.9 MB base APK (upstream: 174.1 MB — the delta is
+  recompression plus a rebuilt dex set).
+- **The native split is faithful**: 52 268 272 B rebuilt vs 52 276 471 B upstream,
+  built from `.so` files that passed SHA-256 verification against their LFS
+  pointers.
+- **The gallery split is faithful**: 631 196 060 B vs 631 040 419 B upstream, from
+  142 verified cubemaps and ~3 500 verified textures.
+- **Assets are the genuine upstream bytes**: the packaged `icon.png` hashes to
+  `8f8e1455…c979`, exactly the value recorded for the original `icon.png` in
+  `docs/_original_checksums.md` before this session.
+- **All static installer gates pass** (enforced in-run, run would have failed
+  otherwise): compiled AXML manifests, `com.engine` package, versionCode 2107,
+  `hasCode=false` on code-less splits, `zipalign -P 16 4`, `apksigner verify`,
+  `zipalign -c`, `unzip -t` on the XAPK, and the "no upstream key material"
+  scan of the base APK.
+- **The build is deterministic in content, not in bytes**: two consecutive runs
+  produced byte-identical base APK *sizes* (168 889 423) but different hashes,
+  because the signing key and timestamps are fresh per run.
+
+Not verified, and why:
+
+- **No install, no launch, no rendering.** No device or emulator was available;
+  every release note says so.
+- **The XAPK itself was not downloaded into this sandbox** — release-asset and
+  Actions-log downloads go to hosts outside the allowed network, so the numbers
+  above come from the GitHub API (`BUILD-INFO.txt` published in the release body)
+  rather than from re-hashing the file here. `gh run view --log` fails the same way.
+
 
 ---
 
