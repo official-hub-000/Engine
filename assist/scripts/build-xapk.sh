@@ -18,11 +18,9 @@ s = re.sub(r'<id name="([^"]+)"\s*/>', r'<item type="id" name="\1" />', s)
 p.write_text(s)
 p = Path('clones/Engine/AndroidManifest.xml')
 s = re.sub(r'\s+android:(?:requiredSplitTypes|splitTypes)="[^"]*"', '', p.read_text())
-# This build is ONE app: Engine + built-in AI assistant. The in-app MCP server
-# belongs to the separate MCP XAPK — strip its components here so there are no
-# extra launcher icons and no dangling class references.
-s = re.sub(r'\s*<provider android:name="com\.engine\.mcp\.BootstrapProvider"[^>]*/>', '', s)
-s = re.sub(r'\s*<activity android:name="com\.engine\.mcp\.SetupActivity".*?</activity>', '', s, flags=re.S)
+# FULL build: the in-app MCP server stays in the manifest next to the assistant
+# provider, so this APK carries the engine, the AI assistant and the opt-in MCP
+# endpoint (disabled until the user enables it on its setup screen).
 p.write_text(s)
 PY
 # Never redistribute the upstream app's signing material. The decoded tree (and
@@ -43,7 +41,8 @@ python3 tools/make_demo_project.py --zip build/Engine-Demo-Project.zip
 mkdir -p clones/Engine/assets/DemoProject
 cp build/Engine-Demo-Project.zip clones/Engine/assets/DemoProject/Files.zip
 javac -source 8 -target 8 -classpath "$ANDROID_JAR:$GSON_JAR" -d "$WORK/classes" \
-    assist/inapp/src/com/engine/assist/*.java
+    assist/inapp/src/com/engine/assist/*.java \
+    mcp/inapp/src/com/engine/mcp/*.java
 mapfile -d '' CLASSES < <(find "$WORK/classes" -name '*.class' -print0)
 "$D8" --min-api 26 --lib "$ANDROID_JAR" --classpath "$GSON_JAR" --output "$WORK/dex" "${CLASSES[@]}"
 test -s "$WORK/dex/classes.dex"
@@ -63,7 +62,7 @@ bash assist/scripts/rebuild-splits.sh "$WORK"
 VERSION="$(python3 -c "import json;print(json.load(open('original/manifest.json'))['version_code'])")"
 # hard gate: every manifest must be compiled binary XML, right package, right version
 python3 assist/scripts/axml_tools.py validate-apk "$WORK/base.apk" \
-  'com.engine,com.engine.assist.AssistHomeActivity,com.engine.assist.AssistantService,com.engine.assist.Boot,com.itsmagic.engine.Activities.InitScreen.InitActivity' 'com.itsmagic.enginestable,com.engine.mcp' "$VERSION"
+  'com.engine,com.engine.assist.AssistHomeActivity,com.engine.assist.AssistantService,com.engine.assist.Boot,com.engine.mcp.SetupActivity,com.engine.mcp.BootstrapProvider,com.itsmagic.engine.Activities.InitScreen.InitActivity' 'com.itsmagic.enginestable' "$VERSION"
 for split in config.arm64_v8a config.en config.mdpi gallery_files; do
   python3 assist/scripts/axml_tools.py validate-apk "$WORK/$split.apk" "com.engine,$split" 'com.itsmagic.enginestable' "$VERSION"
 done

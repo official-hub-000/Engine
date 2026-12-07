@@ -124,6 +124,13 @@ jobs:
             key + base URL + model, plus the "display over other apps" permission.
             After that the draggable chat card appears whenever Engine runs.
           - **Cloud API only** — no on-device model is bundled.
+          - **In-app MCP server included** (this is the full build): enable it on the
+            **Engine MCP** setup screen, then point a client at
+            `http://127.0.0.1:8787/mcp` with the header it shows. Off by default,
+            loopback only, per-install token.
+          - **Demo project bundled**: the assistant unpacks `DemoProject/` (ground,
+            four physics spheres, ramp, sun, camera) into its workspace on first run,
+            and `Engine-Demo-Project.zip` is attached for importing.
           - Assistant tools: `write_file` / `read_file` / `list_files` in Engine's own
             files directory, `download_file`, `list_assets` / `copy_asset` for the
             bundled gallery, plus "Import from phone".
@@ -189,7 +196,7 @@ jobs:
           gh release create "$TAG" build/Engine-Assistant.xapk build/Engine-universal.apk \
             build/Engine-Demo-Project.zip build/BUILD-INFO.txt \
             --repo "$GITHUB_REPOSITORY" \
-            --title "FULL APP — Engine vB2.2026.05f8 + built-in AI Assistant (XAPK)" \
+            --title "FULL APP — Engine vB2.2026.05f8: engine + AI assistant + MCP + demo project" \
             --latest=false \
             --notes-file "$RUNNER_TEMP/notes.md"
       - name: Surface build errors
