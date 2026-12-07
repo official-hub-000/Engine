@@ -1,0 +1,1588 @@
+{
+  "root": "/home/user/Engine",
+  "generated_by": "tools/inspect_repo.py",
+  "trees": {
+    "clones": {
+      "files": 61263,
+      "bytes": 511342809,
+      "lfs_pointers": 568,
+      "bytes_missing_lfs": 100342367,
+      "path": "clones"
+    },
+    "decoded": {
+      "files": 66821,
+      "bytes": 513440085,
+      "lfs_pointers": 6078,
+      "bytes_missing_lfs": 781182212,
+      "path": "decoded"
+    },
+    "native": {
+      "files": 108,
+      "bytes": 295688648,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "native"
+    },
+    "original": {
+      "files": 11,
+      "bytes": 5405989,
+      "lfs_pointers": 6,
+      "bytes_missing_lfs": 857603852,
+      "path": "original"
+    },
+    "shaders": {
+      "files": 836,
+      "bytes": 23432864,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "shaders"
+    },
+    "docs": {
+      "files": 6,
+      "bytes": 9597,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "docs"
+    },
+    "scripts": {
+      "files": 2,
+      "bytes": 1123,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "scripts"
+    },
+    "assist": {
+      "files": 12,
+      "bytes": 77864,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "assist"
+    },
+    "mcp": {
+      "files": 9,
+      "bytes": 35310,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "mcp"
+    },
+    "template-project": {
+      "files": 387,
+      "bytes": 60572738,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "template-project"
+    },
+    "tests": {
+      "files": 3,
+      "bytes": 7369,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "tests"
+    },
+    ".github": {
+      "files": 9,
+      "bytes": 26439,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": ".github"
+    },
+    "(whole repo)": {
+      "files": 129471,
+      "bytes": 1410063387,
+      "lfs_pointers": 6652,
+      "bytes_missing_lfs": 1739128431,
+      "path": "."
+    }
+  },
+  "extensions": [
+    {
+      "ext": ".smali",
+      "files": 117216,
+      "bytes": 855645077
+    },
+    {
+      "ext": ".jpg",
+      "files": 3514,
+      "bytes": 18590309
+    },
+    {
+      "ext": ".png",
+      "files": 2805,
+      "bytes": 4244168
+    },
+    {
+      "ext": ".xml",
+      "files": 1900,
+      "bytes": 4553336
+    },
+    {
+      "ext": ".vsc",
+      "files": 1057,
+      "bytes": 133012364
+    },
+    {
+      "ext": ".txt",
+      "files": 677,
+      "bytes": 321786324
+    },
+    {
+      "ext": ".glsl",
+      "files": 487,
+      "bytes": 695070
+    },
+    {
+      "ext": ".obj",
+      "files": 303,
+      "bytes": 769131
+    },
+    {
+      "ext": ".frag",
+      "files": 207,
+      "bytes": 556452
+    },
+    {
+      "ext": ".rsc",
+      "files": 146,
+      "bytes": 1075356
+    },
+    {
+      "ext": ".cbm",
+      "files": 143,
+      "bytes": 7010866
+    },
+    {
+      "ext": ".version",
+      "files": 124,
+      "bytes": 780
+    },
+    {
+      "ext": ".j3md",
+      "files": 108,
+      "bytes": 316767
+    },
+    {
+      "ext": ".vert",
+      "files": 102,
+      "bytes": 131334
+    },
+    {
+      "ext": ".j3sn",
+      "files": 96,
+      "bytes": 92280
+    },
+    {
+      "ext": ".properties",
+      "files": 90,
+      "bytes": 418184
+    },
+    {
+      "ext": ".glsllib",
+      "files": 75,
+      "bytes": 218193
+    },
+    {
+      "ext": ".so",
+      "files": 37,
+      "bytes": 4850
+    },
+    {
+      "ext": ".src",
+      "files": 32,
+      "bytes": 51920
+    },
+    {
+      "ext": ".ttf",
+      "files": 30,
+      "bytes": 2752100
+    },
+    {
+      "ext": ".json",
+      "files": 30,
+      "bytes": 2194259
+    },
+    {
+      "ext": ".kotlin_builtins",
+      "files": 30,
+      "bytes": 165946
+    },
+    {
+      "ext": ".yml",
+      "files": 15,
+      "bytes": 49543
+    },
+    {
+      "ext": ".config",
+      "files": 14,
+      "bytes": 7068
+    },
+    {
+      "ext": "(none)",
+      "files": 13,
+      "bytes": 1933
+    },
+    {
+      "ext": ".java",
+      "files": 13,
+      "bytes": 68797
+    },
+    {
+      "ext": ".css",
+      "files": 12,
+      "bytes": 635614
+    },
+    {
+      "ext": ".zip",
+      "files": 9,
+      "bytes": 25097198
+    },
+    {
+      "ext": ".blend",
+      "files": 9,
+      "bytes": 2708346
+    },
+    {
+      "ext": ".j3m",
+      "files": 9,
+      "bytes": 1107
+    },
+    {
+      "ext": ".md",
+      "files": 8,
+      "bytes": 22006
+    },
+    {
+      "ext": ".map",
+      "files": 8,
+      "bytes": 993762
+    },
+    {
+      "ext": ".py",
+      "files": 7,
+      "bytes": 50295
+    },
+    {
+      "ext": ".sh",
+      "files": 7,
+      "bytes": 14764
+    },
+    {
+      "ext": ".otf",
+      "files": 6,
+      "bytes": 1904208
+    },
+    {
+      "ext": ".clh",
+      "files": 6,
+      "bytes": 36668
+    },
+    {
+      "ext": ".fnt",
+      "files": 6,
+      "bytes": 355560
+    },
+    {
+      "ext": ".js",
+      "files": 6,
+      "bytes": 212612
+    },
+    {
+      "ext": ".apk",
+      "files": 5,
+      "bytes": 661
+    },
+    {
+      "ext": ".html",
+      "files": 4,
+      "bytes": 17530
+    }
+  ],
+  "lfs": {
+    "pointer_files": 6652,
+    "distinct_objects": 6652,
+    "expected_bytes_missing": 1739988956,
+    "by_top_dir": {
+      "clones": 568,
+      "decoded": 6078,
+      "original": 6
+    },
+    "samples": [
+      {
+        "path": "clones/Engine/assets/javaruntimelibraries.zip",
+        "size": 345316
+      },
+      {
+        "path": "clones/Engine/assets/Editor/javaLibs.zip",
+        "size": 22865578
+      },
+      {
+        "path": "clones/Engine/assets/Editor/AI/Models/Gift/gift.obj",
+        "size": 1828
+      },
+      {
+        "path": "clones/Engine/assets/Editor/AI/Models/Gift/gift_texture.jpg",
+        "size": 7175
+      },
+      {
+        "path": "clones/Engine/assets/Editor/Brushes/brush_0.png",
+        "size": 31500
+      },
+      {
+        "path": "clones/Engine/assets/Editor/Brushes/brush_1.png",
+        "size": 43092
+      },
+      {
+        "path": "clones/Engine/assets/Editor/Brushes/brush_10.png",
+        "size": 43769
+      },
+      {
+        "path": "clones/Engine/assets/Editor/Brushes/brush_11.png",
+        "size": 28264
+      }
+    ]
+  },
+  "splits": {
+    "com.itsmagic.enginestable": {
+      "files": 61263,
+      "bytes": 511341312,
+      "lfs_pointers": 568,
+      "bytes_missing_lfs": 100342367,
+      "path": "decoded/apktool/com.itsmagic.enginestable",
+      "manifest": {
+        "path": "/home/user/Engine/decoded/apktool/com.itsmagic.enginestable/AndroidManifest.xml",
+        "package": "com.itsmagic.enginestable",
+        "permissions": [
+          "android.permission.ACCESS_NETWORK_STATE",
+          "android.permission.INTERNET",
+          "android.permission.VIBRATE",
+          "android.permission.WAKE_LOCK",
+          "android.permission.MODIFY_AUDIO_SETTINGS",
+          "android.permission.RECORD_AUDIO",
+          "android.permission.ACCESS_WIFI_STATE",
+          "com.google.android.gms.permission.AD_ID",
+          "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+          "android.permission.ACCESS_ADSERVICES_AD_ID",
+          "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+          "com.android.vending.BILLING",
+          "com.itsmagic.enginestable.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        ],
+        "components": {
+          "activity": [
+            {
+              "name": "com.itsmagic.engine.Activities.Editor.Utils.ImGuiExampleActivity",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.itsmagic.engine.Activities.Editor.TextOutputActivity",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.itsmagic.engine.Activities.InitScreen.InitActivity",
+              "exported": "true",
+              "authorities": null,
+              "intent_actions": [
+                "android.intent.action.MAIN"
+              ]
+            },
+            {
+              "name": "com.itsmagic.engine.Activities.Editor.Utils.LegalInformation",
+              "exported": null,
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.itsmagic.engine.Activities.Editor.EditorActivity",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.itsmagic.engine.Activities.Share.ShareImportActivity",
+              "exported": "true",
+              "authorities": null,
+              "intent_actions": [
+                "android.intent.action.SEND",
+                "android.intent.action.SEND_MULTIPLE"
+              ]
+            },
+            {
+              "name": "com.itsmagic.engine.Activities.Editor.Receivers.ReturnModelReceiverActivity",
+              "exported": "true",
+              "authorities": null,
+              "intent_actions": [
+                "android.intent.action.SEND",
+                "android.intent.action.SEND"
+              ]
+            },
+            {
+              "name": "com.karumi.dexter.DexterActivity",
+              "exported": null,
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.android.billingclient.api.ProxyBillingActivity",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.android.billingclient.api.ProxyBillingActivityV2",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.gms.common.api.GoogleApiActivity",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            }
+          ],
+          "service": [
+            {
+              "name": "com.google.firebase.components.ComponentDiscoveryService",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.gms.measurement.AppMeasurementService",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.gms.measurement.AppMeasurementJobService",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+              "exported": "true",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "androidx.room.MultiInstanceInvalidationService",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            }
+          ],
+          "provider": [
+            {
+              "name": "androidx.core.content.FileProvider",
+              "exported": "false",
+              "authorities": "com.itsmagic.enginestable.provider",
+              "intent_actions": []
+            },
+            {
+              "name": "com.itsmagic.engine.Activities.Editor.Extensions.ManagerDocumentsProvider",
+              "exported": "true",
+              "authorities": "com.itsmagic.enginestable.documents",
+              "intent_actions": [
+                "android.content.action.DOCUMENTS_PROVIDER"
+              ]
+            },
+            {
+              "name": "com.google.firebase.provider.FirebaseInitProvider",
+              "exported": "false",
+              "authorities": "com.itsmagic.enginestable.firebaseinitprovider",
+              "intent_actions": []
+            },
+            {
+              "name": "androidx.startup.InitializationProvider",
+              "exported": "false",
+              "authorities": "com.itsmagic.enginestable.androidx-startup",
+              "intent_actions": []
+            }
+          ],
+          "receiver": [
+            {
+              "name": "com.itsmagic.engine.Utils.Network.NetworkChangeReceiver",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": [
+                "android.net.conn.CONNECTIVITY_CHANGE",
+                "android.net.wifi.WIFI_STATE_CHANGED"
+              ]
+            },
+            {
+              "name": "com.google.android.gms.measurement.AppMeasurementReceiver",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            },
+            {
+              "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+              "exported": "false",
+              "authorities": null,
+              "intent_actions": []
+            }
+          ]
+        },
+        "application": {
+          "name": "com.itsmagic.engine.Activities.App",
+          "theme": "@style/Default",
+          "usesCleartextTraffic": "true",
+          "networkSecurityConfig": "@xml/network_security_config",
+          "extractNativeLibs": "false"
+        }
+      },
+      "apktool_version": "3.0.3-dirty",
+      "do_not_compress": [
+        "arsc",
+        "dex",
+        "jpg",
+        "mp4",
+        "png",
+        "Common/MatDefs/ShaderNodes/Basic/alphaDiscard.frag"
+      ]
+    },
+    "config.arm64_v8a": {
+      "files": 45,
+      "bytes": 15904,
+      "lfs_pointers": 37,
+      "bytes_missing_lfs": 51933126,
+      "path": "decoded/apktool/config.arm64_v8a",
+      "manifest": {
+        "path": "/home/user/Engine/decoded/apktool/config.arm64_v8a/AndroidManifest.xml",
+        "package": "com.itsmagic.enginestable",
+        "permissions": [],
+        "components": {
+          "activity": [],
+          "service": [],
+          "provider": [],
+          "receiver": []
+        },
+        "application": {
+          "name": null,
+          "theme": null,
+          "usesCleartextTraffic": null,
+          "networkSecurityConfig": null,
+          "extractNativeLibs": "false"
+        }
+      },
+      "apktool_version": "3.0.3-dirty",
+      "do_not_compress": [
+        "so"
+      ]
+    },
+    "config.en": {
+      "files": 14,
+      "bytes": 41905,
+      "lfs_pointers": 0,
+      "bytes_missing_lfs": 0,
+      "path": "decoded/apktool/config.en",
+      "manifest": {
+        "path": "/home/user/Engine/decoded/apktool/config.en/AndroidManifest.xml",
+        "package": "com.itsmagic.enginestable",
+        "permissions": [],
+        "components": {
+          "activity": [],
+          "service": [],
+          "provider": [],
+          "receiver": []
+        },
+        "application": {
+          "name": null,
+          "theme": null,
+          "usesCleartextTraffic": null,
+          "networkSecurityConfig": null,
+          "extractNativeLibs": "false"
+        }
+      },
+      "apktool_version": "3.0.3-dirty",
+      "do_not_compress": [
+        "arsc"
+      ]
+    },
+    "config.mdpi": {
+      "files": 69,
+      "bytes": 32780,
+      "lfs_pointers": 52,
+      "bytes_missing_lfs": 6761,
+      "path": "decoded/apktool/config.mdpi",
+      "manifest": {
+        "path": "/home/user/Engine/decoded/apktool/config.mdpi/AndroidManifest.xml",
+        "package": "com.itsmagic.enginestable",
+        "permissions": [],
+        "components": {
+          "activity": [],
+          "service": [],
+          "provider": [],
+          "receiver": []
+        },
+        "application": {
+          "name": null,
+          "theme": null,
+          "usesCleartextTraffic": null,
+          "networkSecurityConfig": null,
+          "extractNativeLibs": "false"
+        }
+      },
+      "apktool_version": "3.0.3-dirty",
+      "do_not_compress": [
+        "arsc",
+        "png"
+      ]
+    },
+    "gallery_files": {
+      "files": 5430,
+      "bytes": 2008184,
+      "lfs_pointers": 5421,
+      "bytes_missing_lfs": 628899958,
+      "path": "decoded/apktool/gallery_files",
+      "manifest": {
+        "path": "/home/user/Engine/decoded/apktool/gallery_files/AndroidManifest.xml",
+        "package": "com.itsmagic.enginestable",
+        "permissions": [],
+        "components": {
+          "activity": [],
+          "service": [],
+          "provider": [],
+          "receiver": []
+        },
+        "application": {
+          "name": null,
+          "theme": null,
+          "usesCleartextTraffic": null,
+          "networkSecurityConfig": null,
+          "extractNativeLibs": null
+        }
+      },
+      "apktool_version": "3.0.3-dirty",
+      "do_not_compress": [
+        "jpg",
+        "png",
+        "assets/EditorGallery/Cubemaps/DayEnvironmentHDRI004_4K-TONEMAPPED.cbm",
+        "assets/EditorGallery/Cubemaps/DayEnvironmentHDRI027_4K-TONEMAPPED.cbm",
+        "assets/EditorGallery/Cubemaps/DayEnvironmentHDRI030_4K-TONEMAPPED.cbm",
+        "assets/EditorGallery/Cubemaps/DayEnvironmentHDRI032_4K-TONEMAPPED.cbm"
+      ]
+    }
+  },
+  "xapk_manifest": {
+    "xapk_version": 2,
+    "package_name": "com.itsmagic.enginestable",
+    "name": "ITsMagic 2.0 Basic",
+    "version_code": "2107",
+    "version_name": "B2.2026.05f8",
+    "min_sdk_version": "26",
+    "target_sdk_version": "36",
+    "permissions": [
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.INTERNET",
+      "android.permission.VIBRATE",
+      "android.permission.WAKE_LOCK",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.ACCESS_WIFI_STATE",
+      "com.google.android.gms.permission.AD_ID",
+      "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+      "android.permission.ACCESS_ADSERVICES_AD_ID",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "com.android.vending.BILLING",
+      "com.itsmagic.enginestable.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "split_configs": [
+      "config.arm64_v8a",
+      "config.en",
+      "config.mdpi",
+      "gallery_files"
+    ],
+    "total_size": 857577740,
+    "icon": "icon.png",
+    "split_apks": [
+      {
+        "file": "com.itsmagic.enginestable.apk",
+        "id": "base"
+      },
+      {
+        "file": "config.arm64_v8a.apk",
+        "id": "config.arm64_v8a"
+      },
+      {
+        "file": "config.en.apk",
+        "id": "config.en"
+      },
+      {
+        "file": "config.mdpi.apk",
+        "id": "config.mdpi"
+      },
+      {
+        "file": "gallery_files.apk",
+        "id": "gallery_files"
+      }
+    ]
+  },
+  "clone_base_manifest": {
+    "path": "/home/user/Engine/clones/Engine/AndroidManifest.xml",
+    "package": "com.engine",
+    "permissions": [
+      "android.permission.ACCESS_NETWORK_STATE",
+      "android.permission.INTERNET",
+      "android.permission.VIBRATE",
+      "android.permission.WAKE_LOCK",
+      "android.permission.MODIFY_AUDIO_SETTINGS",
+      "android.permission.RECORD_AUDIO",
+      "android.permission.ACCESS_WIFI_STATE",
+      "com.google.android.gms.permission.AD_ID",
+      "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+      "android.permission.ACCESS_ADSERVICES_AD_ID",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "com.android.vending.BILLING",
+      "com.engine.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+      "android.permission.SYSTEM_ALERT_WINDOW",
+      "android.permission.POST_NOTIFICATIONS",
+      "android.permission.FOREGROUND_SERVICE",
+      "android.permission.FOREGROUND_SERVICE_SPECIAL_USE"
+    ],
+    "components": {
+      "activity": [
+        {
+          "name": "com.engine.mcp.SetupActivity",
+          "exported": "true",
+          "authorities": null,
+          "intent_actions": [
+            "android.intent.action.MAIN"
+          ]
+        },
+        {
+          "name": "com.engine.assist.AssistHomeActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.engine.assist.FileImportActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.itsmagic.engine.Activities.Editor.Utils.ImGuiExampleActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.itsmagic.engine.Activities.Editor.TextOutputActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.itsmagic.engine.Activities.InitScreen.InitActivity",
+          "exported": "true",
+          "authorities": null,
+          "intent_actions": [
+            "android.intent.action.MAIN"
+          ]
+        },
+        {
+          "name": "com.itsmagic.engine.Activities.Editor.Utils.LegalInformation",
+          "exported": null,
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.itsmagic.engine.Activities.Editor.EditorActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.itsmagic.engine.Activities.Share.ShareImportActivity",
+          "exported": "true",
+          "authorities": null,
+          "intent_actions": [
+            "android.intent.action.SEND",
+            "android.intent.action.SEND_MULTIPLE"
+          ]
+        },
+        {
+          "name": "com.itsmagic.engine.Activities.Editor.Receivers.ReturnModelReceiverActivity",
+          "exported": "true",
+          "authorities": null,
+          "intent_actions": [
+            "android.intent.action.SEND",
+            "android.intent.action.SEND"
+          ]
+        },
+        {
+          "name": "com.karumi.dexter.DexterActivity",
+          "exported": null,
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.android.billingclient.api.ProxyBillingActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.android.billingclient.api.ProxyBillingActivityV2",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.gms.auth.api.signin.internal.SignInHubActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.gms.common.api.GoogleApiActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.play.core.common.PlayCoreDialogWrapperActivity",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        }
+      ],
+      "service": [
+        {
+          "name": "com.engine.assist.AssistantService",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.firebase.components.ComponentDiscoveryService",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.gms.measurement.AppMeasurementService",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.gms.measurement.AppMeasurementJobService",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.gms.auth.api.signin.RevocationBoundService",
+          "exported": "true",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "androidx.room.MultiInstanceInvalidationService",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        }
+      ],
+      "provider": [
+        {
+          "name": "com.engine.mcp.BootstrapProvider",
+          "exported": "false",
+          "authorities": "com.engine.mcp.bootstrap",
+          "intent_actions": []
+        },
+        {
+          "name": "com.engine.assist.Boot",
+          "exported": "false",
+          "authorities": "com.engine.assist.bootstrap",
+          "intent_actions": []
+        },
+        {
+          "name": "androidx.core.content.FileProvider",
+          "exported": "false",
+          "authorities": "com.engine.provider",
+          "intent_actions": []
+        },
+        {
+          "name": "com.itsmagic.engine.Activities.Editor.Extensions.ManagerDocumentsProvider",
+          "exported": "true",
+          "authorities": "com.engine.documents",
+          "intent_actions": [
+            "android.content.action.DOCUMENTS_PROVIDER"
+          ]
+        },
+        {
+          "name": "com.google.firebase.provider.FirebaseInitProvider",
+          "exported": "false",
+          "authorities": "com.engine.firebaseinitprovider",
+          "intent_actions": []
+        },
+        {
+          "name": "androidx.startup.InitializationProvider",
+          "exported": "false",
+          "authorities": "com.engine.androidx-startup",
+          "intent_actions": []
+        }
+      ],
+      "receiver": [
+        {
+          "name": "com.itsmagic.engine.Utils.Network.NetworkChangeReceiver",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": [
+            "android.net.conn.CONNECTIVITY_CHANGE",
+            "android.net.wifi.WIFI_STATE_CHANGED"
+          ]
+        },
+        {
+          "name": "com.google.android.gms.measurement.AppMeasurementReceiver",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        },
+        {
+          "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+          "exported": "false",
+          "authorities": null,
+          "intent_actions": []
+        }
+      ]
+    },
+    "application": {
+      "name": "com.itsmagic.engine.Activities.App",
+      "theme": "@style/Default",
+      "usesCleartextTraffic": "true",
+      "networkSecurityConfig": "@xml/network_security_config",
+      "extractNativeLibs": "false"
+    }
+  },
+  "clone_base_tree": {
+    "files": 61263,
+    "bytes": 511342809,
+    "lfs_pointers": 568,
+    "bytes_missing_lfs": 100342367,
+    "path": "clones/Engine"
+  },
+  "clone_vs_decoded_base": [
+    "Files /home/user/Engine/clones/Engine/AndroidManifest.xml and /home/user/Engine/decoded/apktool/com.itsmagic.enginestable/AndroidManifest.xml differ",
+    "Files /home/user/Engine/clones/Engine/res/values/strings.xml and /home/user/Engine/decoded/apktool/com.itsmagic.enginestable/res/values/strings.xml differ",
+    "Files /home/user/Engine/clones/Engine/smali_classes4/S3/a.smali and /home/user/Engine/decoded/apktool/com.itsmagic.enginestable/smali_classes4/S3/a.smali differ",
+    "Files /home/user/Engine/clones/Engine/smali_classes4/V3/l.smali and /home/user/Engine/decoded/apktool/com.itsmagic.enginestable/smali_classes4/V3/l.smali differ",
+    "Files /home/user/Engine/clones/Engine/smali_classes4/d8/a.smali and /home/user/Engine/decoded/apktool/com.itsmagic.enginestable/smali_classes4/d8/a.smali differ"
+  ],
+  "smali_roots": {
+    "smali": {
+      "classes": 8467,
+      "bytes": 58043013
+    },
+    "smali_classes2": {
+      "classes": 11554,
+      "bytes": 65515985
+    },
+    "smali_classes3": {
+      "classes": 8639,
+      "bytes": 56433293
+    },
+    "smali_classes4": {
+      "classes": 11057,
+      "bytes": 63012031
+    },
+    "smali_classes5": {
+      "classes": 6070,
+      "bytes": 53030247
+    },
+    "smali_classes6": {
+      "classes": 7661,
+      "bytes": 57357520
+    },
+    "smali_classes7": {
+      "classes": 5159,
+      "bytes": 74429827
+    },
+    "smali_classes8": {
+      "classes": 1,
+      "bytes": 600
+    }
+  },
+  "smali_total_classes": 58608,
+  "engine_packages": [
+    {
+      "package": "com/android/tools/r8",
+      "classes": 1667
+    },
+    {
+      "package": "JAVARuntime",
+      "classes": 1100
+    },
+    {
+      "package": "androidx/privacysandbox/ads/adservices",
+      "classes": 362
+    },
+    {
+      "package": "androidx/core/view",
+      "classes": 277
+    },
+    {
+      "package": "androidx/appcompat/widget",
+      "classes": 252
+    },
+    {
+      "package": "com/android/apksig/internal",
+      "classes": 193
+    },
+    {
+      "package": "com/android/billingclient/api",
+      "classes": 193
+    },
+    {
+      "package": "androidx/core/app",
+      "classes": 181
+    },
+    {
+      "package": "androidx/recyclerview/widget",
+      "classes": 176
+    },
+    {
+      "package": "androidx/room",
+      "classes": 165
+    },
+    {
+      "package": "androidx/transition",
+      "classes": 158
+    },
+    {
+      "package": "androidx/fragment/app",
+      "classes": 149
+    },
+    {
+      "package": "t",
+      "classes": 141
+    },
+    {
+      "package": "com/android/dx/dex",
+      "classes": 136
+    },
+    {
+      "package": "androidx/lifecycle",
+      "classes": 125
+    },
+    {
+      "package": "androidx/preference",
+      "classes": 114
+    },
+    {
+      "package": "androidx/appcompat/app",
+      "classes": 111
+    },
+    {
+      "package": "com/android/dx/cf",
+      "classes": 99
+    },
+    {
+      "package": "androidx/constraintlayout/core/motion",
+      "classes": 79
+    },
+    {
+      "package": "androidx/annotation",
+      "classes": 78
+    },
+    {
+      "package": "com/android/dx/rop",
+      "classes": 76
+    },
+    {
+      "package": "androidx/core/content",
+      "classes": 75
+    },
+    {
+      "package": "androidx/core/view/accessibility",
+      "classes": 71
+    },
+    {
+      "package": "com/android/dx/ssa",
+      "classes": 69
+    },
+    {
+      "package": "androidx/core/os",
+      "classes": 68
+    }
+  ],
+  "native": [
+    {
+      "dir": "aarch64__com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dylib",
+      "file_desc": "Mach-O 64-bit arm64 shared library",
+      "arch": "arm64",
+      "soname": null,
+      "needed": [],
+      "analysis_bytes": 8585014
+    },
+    {
+      "dir": "amd64__com.itsmagic.enginestable__libzstd-jni-1.5.5-4.dll",
+      "file_desc": "MS PE32+ executable (DLL) (console) x86-64",
+      "arch": "x86-64",
+      "soname": null,
+      "needed": [],
+      "analysis_bytes": 15272226
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libLiteRt.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 26, built by NDK r29 (14206865), BuildID=80fa0688ac32301185275c903cec97bd, stripped",
+      "arch": "arm64",
+      "soname": "libLiteRt.so",
+      "needed": [
+        "libdl.so",
+        "libGLESv3.so",
+        "libEGL.so",
+        "libm.so",
+        "liblog.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 57534890
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libLiteRtClGlAccelerator.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 26, built by NDK r29 (14206865), BuildID=7703de4e247a2df3dc180a632027b91a, stripped",
+      "arch": "arm64",
+      "soname": "libLiteRtClGlAccelerator.so",
+      "needed": [
+        "libGLESv3.so",
+        "libEGL.so",
+        "libm.so",
+        "libdl.so",
+        "liblog.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 25037040
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libMeshSerializer.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 26, built by NDK r29-beta2 (13599879), BuildID=ed168ace43048b2226f915a657112c14388d1b28, stripped",
+      "arch": "arm64",
+      "soname": "libMeshSerializer.so",
+      "needed": [
+        "libGLESv2.so",
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 3305474
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libassimp.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 21, built by NDK r29-beta2 (13599879), BuildID=723ea8779537792673d22be8b2cc0637f4ea579d, stripped",
+      "arch": "arm64",
+      "soname": "libassimp.so",
+      "needed": [
+        "libz.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 46684899
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libaudio-utils.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 26, built by NDK r29-beta2 (13599879), BuildID=601d8de29214cd42c06bddaddcfb01a3a5ae351a, stripped",
+      "arch": "arm64",
+      "soname": "libaudio-utils.so",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 2344460
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libbatcher.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 26, built by NDK r29-beta2 (13599879), BuildID=b28c091a10dbf90961cdea1f604cf0421f2c644b, stripped",
+      "arch": "arm64",
+      "soname": "libbatcher.so",
+      "needed": [
+        "libGLESv2.so",
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 2326953
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libbulletjme.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 22, built by NDK r27c (12479018), BuildID=d367672f447f027d28b92e27029ee607c18a8a33, stripped",
+      "arch": "arm64",
+      "soname": "libbulletjme.so",
+      "needed": [
+        "libc.so",
+        "libm.so",
+        "libdl.so"
+      ],
+      "analysis_bytes": 37123187
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libdemo.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 26, built by NDK r29-beta2 (13599879), BuildID=a650596bb62ee04879bd574127ac4541b095f9b7, stripped",
+      "arch": "arm64",
+      "soname": "libdemo.so",
+      "needed": [
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 6407778
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libfilamat-jni.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 21, built by NDK r27-beta1 (11718014), BuildID=9ccd2d24757fd6ce7b07871fbf85bdcb6d0040c4, stripped",
+      "arch": "arm64",
+      "soname": "libfilamat-jni.so",
+      "needed": [
+        "liblog.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 81987091
+    },
+    {
+      "dir": "arm64-v8a__config.arm64_v8a__libfilament-jni.so",
+      "file_desc": "ELF shared object, 64-bit LSB arm64, for Android 21, built by NDK r27-beta1 (11718014), BuildID=40f598320cf80b0da22ab6350c2e5c0227eef142, stripped",
+      "arch": "arm64",
+      "soname": "libfilament-jni.so",
+      "needed": [
+        "liblog.so",
+        "libGLESv3.so",
+        "libEGL.so",
+        "libandroid.so",
+        "libjnigraphics.so",
+        "libm.so",
+        "libdl.so",
+        "libc.so"
+      ],
+      "analysis_bytes": 9079636
+    }
+  ],
+  "shaders": {
+    "by_ext": {
+      ".txt": 515,
+      ".glsl": 122,
+      ".frag": 69,
+      ".j3md": 36,
+      ".vert": 34,
+      ".j3sn": 32,
+      ".glsllib": 25,
+      ".j3m": 3
+    },
+    "files": 836,
+    "bytes": 23432864
+  },
+  "vulkan_shaders": 488,
+  "editor_assets": {
+    "files": 601,
+    "bytes": 68993023,
+    "lfs_pointers": 89,
+    "bytes_missing_lfs": 88264974,
+    "path": "clones/Engine/assets/Editor"
+  },
+  "engine_assets": {
+    "files": 259,
+    "bytes": 375555,
+    "lfs_pointers": 104,
+    "bytes_missing_lfs": 1649646,
+    "path": "clones/Engine/assets/Engine"
+  },
+  "gallery": {
+    "files": 5422,
+    "bytes": 701804,
+    "lfs_pointers": 5421,
+    "bytes_missing_lfs": 628899958,
+    "path": "decoded/apktool/gallery_files/assets/EditorGallery"
+  },
+  "app_additions": {
+    "assist": {
+      "files": 12,
+      "bytes": 77864,
+      "loc": 1807
+    },
+    "mcp": {
+      "files": 9,
+      "bytes": 35310,
+      "loc": 627
+    },
+    "template-project": {
+      "files": 387,
+      "bytes": 60572738,
+      "loc": 71
+    },
+    "tests": {
+      "files": 3,
+      "bytes": 7369,
+      "loc": 161
+    }
+  },
+  "workflows": {
+    "artifact-test.yml": {
+      "triggers": [
+        "workflow_dispatch"
+      ],
+      "branches": [],
+      "jobs": [
+        "t"
+      ],
+      "has_lfs": false,
+      "publishes_release": false
+    },
+    "engine-assistant-build.yml": {
+      "triggers": [
+        "workflow_dispatch",
+        "push"
+      ],
+      "branches": [
+        "arena/16a9390d-engine"
+      ],
+      "jobs": [
+        "workflow_dispatch",
+        "push",
+        "build"
+      ],
+      "has_lfs": false,
+      "publishes_release": true
+    },
+    "engine-mcp-build.yml": {
+      "triggers": [
+        "workflow_dispatch"
+      ],
+      "branches": [],
+      "jobs": [
+        "workflow_dispatch",
+        "build"
+      ],
+      "has_lfs": false,
+      "publishes_release": true
+    },
+    "engine-resources.yml": {
+      "triggers": [
+        "workflow_dispatch",
+        "push"
+      ],
+      "branches": [
+        "arena/78b8088d-engine"
+      ],
+      "jobs": [
+        "workflow_dispatch",
+        "push",
+        "resources"
+      ],
+      "has_lfs": false,
+      "publishes_release": true
+    },
+    "export-lfs.yml": {
+      "triggers": [
+        "workflow_dispatch"
+      ],
+      "branches": [],
+      "jobs": [
+        "export"
+      ],
+      "has_lfs": true,
+      "publishes_release": false
+    },
+    "lfs-pull-test.yml": {
+      "triggers": [
+        "workflow_dispatch"
+      ],
+      "branches": [],
+      "jobs": [
+        "t"
+      ],
+      "has_lfs": true,
+      "publishes_release": false
+    },
+    "probe.yml": {
+      "triggers": [
+        "workflow_dispatch"
+      ],
+      "branches": [],
+      "jobs": [
+        "probe"
+      ],
+      "has_lfs": true,
+      "publishes_release": true
+    },
+    "push-test.yml": {
+      "triggers": [
+        "workflow_dispatch"
+      ],
+      "branches": [],
+      "jobs": [
+        "t"
+      ],
+      "has_lfs": false,
+      "publishes_release": false
+    },
+    "rebuild.yml": {
+      "triggers": [
+        "workflow_dispatch",
+        "push"
+      ],
+      "branches": [],
+      "jobs": [
+        "build"
+      ],
+      "has_lfs": true,
+      "publishes_release": false
+    }
+  },
+  "branches": [
+    {
+      "ref": "arena/16a9390d-engine",
+      "sha": "300c9e9bb",
+      "subject": "Full app: import assistant + build pipeline, exclude upstream signing keys"
+    },
+    {
+      "ref": "main",
+      "sha": "a6e269c8c",
+      "subject": "Include gallery_files split in LFS export"
+    },
+    {
+      "ref": "origin/HEAD",
+      "sha": "a6e269c8c",
+      "subject": "Include gallery_files split in LFS export"
+    },
+    {
+      "ref": "origin/arena/16a9390d-engine",
+      "sha": "300c9e9bb",
+      "subject": "Full app: import assistant + build pipeline, exclude upstream signing keys"
+    },
+    {
+      "ref": "origin/arena/78b8088d-engine",
+      "sha": "5cc2831cb",
+      "subject": "ONE app: assistant lives inside Engine, MCP removed from this build"
+    },
+    {
+      "ref": "origin/arena/910edf01-engine",
+      "sha": "6cd6223f7",
+      "subject": "Fix AI Studio build: d8 requires pre-existing output dir; add --min-api 24"
+    },
+    {
+      "ref": "origin/lfs-real-content",
+      "sha": "038c7c4dc",
+      "subject": "Export real LFS content for clone and code splits"
+    },
+    {
+      "ref": "origin/main",
+      "sha": "a6e269c8c",
+      "subject": "Include gallery_files split in LFS export"
+    }
+  ],
+  "key_material_paths": [
+    {
+      "path": "clones/Engine/assets/Editor/Builder/apkReleaseKeystore.jks",
+      "lfs_pointer_only": true,
+      "stored_bytes": 129,
+      "real_bytes": 2789,
+      "sha256": null
+    },
+    {
+      "path": "clones/Engine/assets/Editor/Builder/key0.cer",
+      "lfs_pointer_only": true,
+      "stored_bytes": 129,
+      "real_bytes": 1398,
+      "sha256": null
+    },
+    {
+      "path": "clones/Engine/assets/Editor/Builder/key0.p8",
+      "lfs_pointer_only": true,
+      "stored_bytes": 129,
+      "real_bytes": 1218,
+      "sha256": null
+    },
+    {
+      "path": "clones/Engine/assets/Editor/Builder/pass.txt",
+      "lfs_pointer_only": false,
+      "stored_bytes": 26,
+      "real_bytes": 26,
+      "sha256": "ad3c07da00c5601498239d010c3eb19527998881229ea01707a6bfcc18db680c"
+    },
+    {
+      "path": "decoded/apktool/com.itsmagic.enginestable/assets/Editor/Builder/apkReleaseKeystore.jks",
+      "lfs_pointer_only": true,
+      "stored_bytes": 129,
+      "real_bytes": 2789,
+      "sha256": null
+    },
+    {
+      "path": "decoded/apktool/com.itsmagic.enginestable/assets/Editor/Builder/key0.cer",
+      "lfs_pointer_only": true,
+      "stored_bytes": 129,
+      "real_bytes": 1398,
+      "sha256": null
+    },
+    {
+      "path": "decoded/apktool/com.itsmagic.enginestable/assets/Editor/Builder/key0.p8",
+      "lfs_pointer_only": true,
+      "stored_bytes": 129,
+      "real_bytes": 1218,
+      "sha256": null
+    },
+    {
+      "path": "decoded/apktool/com.itsmagic.enginestable/assets/Editor/Builder/pass.txt",
+      "lfs_pointer_only": false,
+      "stored_bytes": 26,
+      "real_bytes": 26,
+      "sha256": "ad3c07da00c5601498239d010c3eb19527998881229ea01707a6bfcc18db680c"
+    }
+  ],
+  "doc_claims": {
+    "decoded/jadx/com.itsmagic.enginestable/sources": false,
+    "native/ghidra": false,
+    "original/splits/*.apk real": false,
+    "_classes.txt classes listed": 0,
+    "docs/SECRETS-WITHHELD.md exists": true,
+    "pass.txt in repo": true,
+    "pass.txt is not an LFS pointer": true
+  }
+}

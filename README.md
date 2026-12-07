@@ -1,98 +1,107 @@
-# ITsMagic Engine 2.0 Basic — Full Reverse-Engineering Dump
+# ITsMagic Engine 2.0 Basic — decompilation dump + `com.engine` clone
 
-Source artifact: `ITsMagic Engine 2.0 - Basic B2.2026.05f8` (APKPure `.xapk`)
-Package: `com.itsmagic.enginestable`
-Version: `B2.2026.05f8` (code 2107), minSdk 26 / targetSdk 36
+Source artefact: `ITsMagic Engine 2.0 - Basic B2.2026.05f8` (APKPure `.xapk`)
+Package `com.itsmagic.enginestable`, versionCode `2107`, minSdk 26 / targetSdk 36,
+arm64-v8a.
 
-This repository holds a **complete decompilation / disassembly** of every split in
-the XAPK so that a faithful clone can be rebuilt later (e.g. from GitHub Actions).
-Nothing in this repo is secret — key material was deliberately withheld
-(see `docs/SECRETS-WITHHELD.md`).
+This repository holds a **complete decompilation of every split** in the XAPK, plus
+the **`com.engine` clone** built on top of it (an in-app AI assistant and an optional
+in-app MCP server), plus the CI that turns the dump back into a signed, installable
+XAPK.
 
-## What was decompiled
+- Full inspection report: [`docs/INSPECTION.md`](docs/INSPECTION.md)
+- Generated inventory: [`docs/INVENTORY.md`](docs/INVENTORY.md) (`tools/inspect_repo.py`)
+- Release with the built app: [`vB2.2026.05f8-full-app`](https://github.com/official-hub-000/Engine/releases/tag/vB2.2026.05f8-full-app)
 
-| Layer | Artifact | Where | Rebuildable? |
-|-------|----------|-------|--------------|
-| Java/Kotlin source (decompiled) | 8 × `classesN.dex` → ~22k classes | `decoded/apktool/*/smali*` (exact) + `decoded/jadx/*/sources/*.java` (readable) | **smali: yes** · jadx: readable reference |
-| Resources / UI | layouts, drawables, anim, color, font, xml | `decoded/apktool/*/res/` | yes |
-| Assets | shaders, models, cubemaps, HTML, fonts, builder zip | `decoded/apktool/*/assets/` + `shaders/` | yes |
-| Native libs | 41 × `.so` (arm64-v8a) + darwin/win zstd | `native/analysis/` (readelf/objdump/nm) + `original/splits/` | disassembly only |
-| Shaders | GLSL/frag/vert/j3md/j3m (PBR, IBL, post-process, GUI, Vulkan) | `shaders/glsl/` + raw `vsc` binary shaders → strings | source present |
-| AndroidManifest | permissions, components, features | `decoded/apktool/com.itsmagic.enginestable/AndroidManifest.xml` | yes |
-| Original XAPK | all 5 splits + manifest.json + icon | `original/` | reference |
+## Status — what is actually here
 
-## Splits (from manifest.json)
+| layer | where | state |
+|---|---|---|
+| Code | `decoded/apktool/*/smali*` + `clones/Engine/smali*` — 8 dex, **58 608 classes** | complete (smali is the only code form; there is **no** jadx/Java source in this repo) |
+| Resources / UI | `*/res/` — 46 qualifier dirs, 462 layouts | complete |
+| Assets | `*/assets/` — Editor, Engine, EditorGallery (142 4K HDRIs, ~3 500 PBR textures) | complete *after* the LFS restore step (§Build) |
+| Shaders | `shaders/` — 122 `.glsl`, 69 `.frag`, 34 `.vert`, 36 `.j3md`, 32 `.j3sn`, 25 `.glsllib`, 488 Vulkan `.vsc` + `shaders/vsc-extracted/` string dumps | complete |
+| Native | 37 `.so` (Filament, LiteRT/TFLite, Bullet, Assimp, imgui, jxatlas, jme3 JNI…) | binaries are **LFS pointers**; `native/analysis/` has `file`/`readelf`/`objdump`/`nm` text for **10** of them (no Ghidra output) |
+| Original splits / XAPK | `original/` | **pointers only** (817.9 MiB of payload absent) — the documented checksums therefore cannot be re-verified here |
+| App additions | `assist/`, `mcp/`, `template-project/`, `tests/` | complete, built into the XAPK |
 
-- `com.itsmagic.enginestable.apk` (base, 174 MB) — code + resources + assets
-- `config.arm64_v8a.apk` (52 MB) — native libraries
-- `config.en.apk` (50 KB) — English strings
-- `config.mdpi.apk` (68 KB) — mdpi drawables
-- `gallery_files.apk` (631 MB) — cubemap / gallery assets
+Total: 129 471 files / 1.34 GiB checked out; **6 652 files are Git-LFS pointers**
+(≈1.66 GiB of payload that this repo's LFS does not serve). The build restores the
+real bytes from the pinned export commit `038c7c4dc` and verifies every file
+against its pointer (`mcp/scripts/restore-assets.py`).
 
-## Directory layout
+## Build the full app
+
+The canonical build is CI — it has the JDK, Android SDK and network the dump needs:
 
 ```
-Engine/
-├── README.md                      # this file
-├── docs/
-│   ├── SECRETS-WITHHELD.md        # original keystore/key/password NOT in repo
-│   ├── 12-REBUILD.md              # how to rebuild a clone
-│   ├── _inventory_extensions.md   # file-type inventory across all splits
-│   ├── _original_checksums.md     # SHA-256 of every original XAPK split
-│   ├── _classes.txt               # decompiled class list (from jadx)
-│   └── _components_and_permissions.md  # AndroidManifest inventory
-├── decoded/
-│   ├── apktool/                   # apktool decode of each split (smali + res + assets + manifest) — BUILDABLE
-│   │   ├── com.itsmagic.enginestable/
-│   │   ├── config.arm64_v8a/
-│   │   ├── config.en/
-│   │   ├── config.mdpi/
-│   │   └── gallery_files/
-│   └── jadx/                      # jadx Java decompilation of the base APK (readable reference)
-│       └── com.itsmagic.enginestable/
-│           ├── sources/*.java
-│           └── resources/
-├── native/
-│   ├── analysis/                  # per-lib: readelf -a/-d/-p, objdump -h/-d/-T, nm -D (disassembly + symbols)
-│   └── ghidra/                    # Ghidra headless attempts (decompiler native component unavailable on this host)
-├── shaders/
-│   ├── glsl/                      # .glsl/.frag/.vert/.glsllib/.j3md/.j3m/.j3sn source
-│   └── vsc-extracted/             # strings extracted from binary Vulkan .vsc shaders
-├── original/
-│   ├── splits/                    # the 5 original .apk splits (untouched copies)
-│   ├── manifest.json
-│   └── icon.png
-├── scripts/
-│   ├── rebuild-apk.sh             # apktool rebuild of decoded splits → unsigned APKs
-│   └── repack-xapk.sh             # reassemble splits into an XAPK
-└── .github/workflows/rebuild.yml  # GitHub Actions rebuild (fresh signing key)
+.github/workflows/engine-assistant-build.yml
 ```
 
-## Rebuilding a clone
+It restores LFS content, compiles the assistant into `classes9.dex`, rebuilds the
+base APK with apktool and the four splits with `aapt2`, validates every manifest as
+compiled binary AXML, zipaligns, signs with a **fresh throwaway key**, verifies,
+assembles the XAPK, and publishes it as a release asset together with
+`BUILD-INFO.txt` (per-APK SHA-256 and sizes).
 
-1. `git lfs pull` (large binaries are LFS-tracked).
-2. `bash scripts/rebuild-apk.sh` → unsigned APKs in `build/` (from smali + res).
-3. Sign each APK with **your own** keystore via `apksigner` (do **not** reuse the original key — it is withheld).
-4. `bash scripts/repack-xapk.sh` to reassemble an XAPK, or install splits together.
-5. CI: `.github/workflows/rebuild.yml` runs on GitHub Actions (provide `CLONE_KS_PASS` secret; it generates a fresh key).
+Locally (JDK 17, Android SDK, apktool, Gson):
 
-Full details: `docs/12-REBUILD.md`.
+```sh
+export ANDROID_JAR=$ANDROID_HOME/platforms/android-36/android.jar \
+       AAPT2=$ANDROID_HOME/build-tools/36.0.0/aapt2 \
+       D8=$ANDROID_HOME/build-tools/36.0.0/d8 \
+       ZIPALIGN=$ANDROID_HOME/build-tools/36.0.0/zipalign \
+       APKSIGNER=$ANDROID_HOME/build-tools/36.0.0/apksigner \
+       APKTOOL_JAR=/path/apktool.jar GSON_JAR=/path/gson.jar
+python3 mcp/scripts/restore-assets.py /path/to/real-content-export
+bash assist/scripts/build-xapk.sh          # -> build/Engine-Assistant.xapk
+```
 
-## Shader / rendering features present
+`scripts/rebuild-apk.sh` (plain apktool rebuild) and `scripts/repack-xapk.sh`
+(re-zip the original splits) are the simple, incomplete paths; they produce unsafe
+or unusable output on their own — see `docs/12-REBUILD.md`.
 
-PBR metallic/roughness, IBL irradiance/specular kernels, spherical harmonics,
-tone-mapping, blur (horizontal/vertical/radial), GUI, Vulkan editor materials,
-sky cubemaps (day/night/evening 4K), filament + LiteRT (TFLite) rendering,
-Bullet physics, Assimp model import, imgui.
+### Rebuild traps (all handled by the pipeline)
 
-## Important: signing key withheld
+- Split manifests must be **compiled AXML** with `versionCode`/`versionName`;
+  text manifests install as `INSTALL_PARSE_FAILED … Corrupt XML binary file`, and
+  a hand-rolled AXML serialiser loses `android:hasCode` (`INSTALL_FAILED_INVALID_APK:
+  code is missing`). So the SDK `aapt2` links the split manifests.
+- apktool cannot build manifest-only splits, so payloads are merged by hand
+  (`assist/scripts/add_split_content.py`).
+- `-P 16 4` alignment + v2 signing are required because `extractNativeLibs=false`.
+- Builds are not byte-reproducible (fresh key, timestamps, dex layout); content is.
 
-The app ships `assets/Editor/Builder/{apkReleaseKeystore.jks,key0.p8,key0.cer,pass.txt}`
-for its in-app Builder feature. Those private-key/password files are **not**
-committed here. Rebuilds are signed with a fresh key you generate. See
-`docs/SECRETS-WITHHELD.md`.
+## What the clone adds
+
+- **`com.engine.assist`** — floating AI assistant inside the Engine app: a
+  `ContentProvider` bootstrap that starts a foreground overlay service on app start,
+  an OpenAI-compatible tool-calling loop, tools for `write_file`/`read_file`/
+  `list_files`/`download_file`/`list_assets`/`copy_asset`, phone file import, and a
+  first-run seeding of `TemplateProject/` + `EngineResources/` from bundled assets.
+  Cloud API only; the key lives in app-private preferences.
+- **`com.engine.mcp`** — optional opt-in in-app MCP server on loopback with a
+  per-install token (shipped only in the MCP XAPK; stripped from this build), plus a
+  PC-side `adb` MCP server under `mcp/adb/`.
+- **`template-project/`** — the EmptyProject template and resource libraries the
+  assistant copies at first run.
+
+## Security notes
+
+- The upstream app's Builder signing material
+  (`assets/Editor/Builder/{apkReleaseKeystore.jks,key0.p8,key0.cer,pass.txt}`) is
+  **never shipped**: the build deletes it after the asset restore and fails if any
+  of it reaches an APK. The in-app "Builder" export is therefore inert here.
+- `pass.txt` **is committed in plaintext** in this repo (26 B) and the keystore/key/
+  cert are LFS pointers whose real bytes are in the pinned export. Treat that
+  password as public; never sign with the vendor's key. See
+  `docs/SECRETS-WITHHELD.md` and finding S1 in `docs/INSPECTION.md`.
+- The clone inherits the vendor's manifest: `usesCleartextTraffic="true"`, an
+  exported `DocumentsProvider`, exported share/import activities, `RECORD_AUDIO`,
+  billing and Play/Ads components. Review `docs/INSPECTION.md` §13 before shipping.
 
 ## Disclaimer
 
-Reverse-engineered for private interoperability / clone-building. Respect the
-original app's license and applicable law.
+Reverse-engineered for private interoperability / clone-building. The original app
+is proprietary: respect its licence and applicable law, and do not redistribute it
+or its key material.

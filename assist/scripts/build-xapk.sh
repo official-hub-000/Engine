@@ -70,7 +70,9 @@ for split in base config.arm64_v8a config.en config.mdpi gallery_files; do
   "$APKSIGNER" verify --min-sdk-version 26 "$WORK/final/$split.apk"
   "$ZIPALIGN" -c -P 16 4 "$WORK/final/$split.apk"
 done
-cp "$WORK/final/base.apk" build/assist-release/com.itsmagic.enginestable.apk
+# Name the base split after the package it actually declares (com.engine); the
+# vendor's file name would be misleading inside the clone XAPK.
+cp "$WORK/final/base.apk" build/assist-release/com.engine.apk
 for split in config.arm64_v8a config.en config.mdpi gallery_files; do cp "$WORK/final/$split.apk" "build/assist-release/$split.apk"; done
 cp clones/Engine/res/mipmap-xxxhdpi/icon_square.png build/assist-release/icon.png
 python3 - <<'PY'
@@ -79,11 +81,14 @@ from pathlib import Path
 out = Path('build/assist-release')
 data = json.loads(Path('original/manifest.json').read_text())
 data['package_name'] = 'com.engine'; data['name'] = 'Engine'
+for split in data['split_apks']:
+    if split['id'] == 'base':
+        split['file'] = 'com.engine.apk'
 data['permissions'] = [p.replace('com.itsmagic.enginestable.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION', 'com.engine.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION') for p in data['permissions']]
 data['total_size'] = sum((out / x['file']).stat().st_size for x in data['split_apks'])
 (out / 'manifest.json').write_text(json.dumps(data, indent=2) + '\n')
 PY
-(cd build/assist-release && zip -q -0 ../Engine-Assistant.xapk manifest.json icon.png com.itsmagic.enginestable.apk config.arm64_v8a.apk config.en.apk config.mdpi.apk gallery_files.apk)
+(cd build/assist-release && zip -q -0 ../Engine-Assistant.xapk manifest.json icon.png com.engine.apk config.arm64_v8a.apk config.en.apk config.mdpi.apk gallery_files.apk)
 unzip -tq build/Engine-Assistant.xapk
 rm -f "$WORK/build.keystore"
 {
